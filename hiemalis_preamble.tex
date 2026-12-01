@@ -122,16 +122,22 @@
 \newcommand{\rubric}[1]{\textcolor{red}{#1}}
 \newcommand{\rubricblack}[1]{\textcolor{black}{#1}}
 
-% --- Major section-opening title: the five true section titles
-%     (Ordinarium, Psalterium, Proprium de Tempore, Proprium
-%     Sanctorum, Commune Sanctorum) get the full-width woodcut
-%     headband + blackletter title treatment, each word's first
-%     letter red, and start a fresh page, exactly as the printed
-%     edition does. Ordinary \partheading{} (used for every feast
-%     day's own heading) is untouched above. This command takes the
-%     already color-marked-up title text and the image filename.
-\newcommand{\majorsectiontitle}[2]{%
+% --- Major section-opening title: the six true section titles with
+%     their own unique woodcut (Ordinarium, Psalterium, Proprium de
+%     Tempore, Proprium Sanctorum, Commune Sanctorum, Officium
+%     Defunctorum) get the full-width headband + blackletter title
+%     treatment, each word's first letter red, and start a fresh
+%     page, exactly as the printed edition does. (Officium Parvum,
+%     by contrast, is only ever a plain centered heading in the
+%     print -- no illustration -- so it keeps using \sectionheading.)
+%     Ordinary \partheading{} (used for every feast day's own
+%     heading) is untouched above. Takes the already color-marked-up
+%     title text, the image filename, and a plain-text running-head
+%     string (so the header doesn't show stale text from whatever
+%     section preceded this one on the title page itself).
+\newcommand{\majorsectiontitle}[3]{%
   \clearpage
+  \markright{#3}%
   \twocolumn[{%
     \centering
     \includegraphics[width=0.8\linewidth]{#2}\par\bigskip

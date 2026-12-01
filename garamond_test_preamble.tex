@@ -1,0 +1,158 @@
+% =====================================================================
+% hiemalis_preamble.tex -- the real, visually-faithful preamble for
+% hiemalis.tex (Breviarium Romanum, Pars Hiemalis, 1948 ed.).
+%
+% Unlike sample_preamble.tex (a generic placeholder kept for quick
+% structural compiles), this preamble aims at actually reproducing the
+% printed page: small octavo trim size, two-column body text, running
+% heads (black in the front matter, red from the Commune Sanctorum
+% onward -- matching the point where the back matter's own restarted
+% bracket-pagination begins), red V/R marks even over black response
+% text, and the five cropped section-opening woodcut headbands actually
+% used in the 1948 print (Ordinarium, Psalterium, Proprium de Tempore,
+% Proprium Sanctorum, Commune Sanctorum), stored in images/.
+%
+% Usage (XeLaTeX required):
+%   \input{hiemalis_preamble.tex}
+%   \begin{document}
+%   \input{hiemalis.tex}
+%   \end{document}
+% =====================================================================
+
+\documentclass[10pt,twocolumn]{extarticle}
+
+\usepackage{fontspec}
+\usepackage{textcomp}
+\usepackage{lettrine}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[paperwidth=243pt,paperheight=422.76pt,margin=14pt,columnsep=10pt,headsep=8pt,top=30pt]{geometry}
+\usepackage{parskip}
+\usepackage{newunicodechar}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{needspace}
+
+% --- Fonts ---
+\setmainfont{EBGaramond}[
+  Path=/usr/share/fonts/truetype/ebgaramond_full/,
+  Extension=.ttf,
+  UprightFont=*-Regular,
+  BoldFont=*-Bold,
+  ItalicFont=*-Italic,
+  BoldItalicFont=*-BoldItalic,
+]
+\newfontfamily\liturgicalsymbolfont{DejaVu Sans}
+% Haralambous's Gothic face (yfonts-otf, ygoth.otf), used for all
+% blackletter in this document: the five major section titles and
+% every \lettrine drop-cap initial. Explicitly disables historical
+% ligatures (hlig) and the long-s stylistic sets (ss01 "gothvarlongs",
+% ss11 "longs", which is the contextual long/round-s switch): the
+% font's base glyphs are round s, so turning both off guarantees
+% round s throughout with no historical-ligature substitutions,
+% regardless of any shaper defaults.
+\newfontfamily\blackletterfont{ygoth.otf}[
+  Path=/usr/share/texlive/texmf-dist/fonts/opentype/public/yfonts-otf/,
+  RawFeature={-hlig,-ss01,-ss11}
+]
+
+\setlength{\parindent}{0pt}
+\linespread{0.97}
+
+% --- Every \lettrine drop-cap initial renders in the Gothic face,
+%     matching the original's historiated/blackletter-style initials
+%     throughout the body (not just the five major section titles). ---
+\renewcommand{\LettrineFontHook}{\blackletterfont}
+
+% --- Versicle/Response/Cross marks: red even over black response text ---
+\newunicodechar{℣}{{\color{red}\liturgicalsymbolfont\char"2123}}
+\newunicodechar{℟}{{\color{red}\liturgicalsymbolfont\char"211F}}
+\newunicodechar{☩}{{\color{red}\liturgicalsymbolfont\char"2629}}
+
+% --- Running heads: black in front matter, red from the Commune
+%     Sanctorum (and the rest of the back matter) onward ---
+\newif\ifredrunningheads
+\redrunningheadsfalse
+\newcommand{\setblackheads}{\global\redrunningheadsfalse}
+\newcommand{\setredheads}{\global\redrunningheadstrue}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{{\ifredrunningheads\color{red}\else\color{black}\fi\hrule width\headwidth height\headrulewidth}}
+\fancyhead[L]{\ifredrunningheads\color{red}\else\color{black}\fi\thepage}
+\fancyhead[R]{\ifredrunningheads\color{red}\else\color{black}\fi\rightmark}
+
+% --- Heading commands: each updates the running head via \markright,
+%     so \rightmark always reflects the most recent heading, as in a
+%     real running head. ---
+\newcommand{\partheading}[1]{\markright{#1}{\bigskip\noindent\LARGE\bfseries #1\par\medskip}}
+\newcommand{\partsubtitle}[1]{{\noindent\large\itshape #1\par\medskip}}
+\newcommand{\sectionheading}[1]{\markright{#1}{\bigskip\noindent\Large\bfseries #1\par\medskip}}
+\newcommand{\feriaheading}[1]{\markright{#1}{\bigskip\noindent\large\bfseries #1\par\smallskip}}
+\newcommand{\hourheading}[1]{\markright{#1}{\medskip\noindent\bfseries\scshape #1\par\smallskip}}
+\newcommand{\nocturnoheading}[1]{{\medskip\noindent\itshape #1\par\smallskip}}
+\newcommand{\psalmheading}[1]{{\smallskip\noindent\itshape #1\par}}
+\newcommand{\hymnusheading}[1]{{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\oratioheading}[1]{{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\variantheading}[1]{{\smallskip\noindent\bfseries\itshape #1\par}}
+\newcommand{\absolutioheading}[1]{{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\suffragiumheading}[1]{{\smallskip\noindent\bfseries\itshape #1\par}}
+\newcommand{\symbolumheading}[1]{{\bigskip\noindent\Large\bfseries #1\par\medskip}}
+\newcommand{\antiphonaheading}[1]{{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\feastheading}[1]{\markright{#1}{\bigskip\noindent\large\bfseries #1\par\smallskip}}
+\newcommand{\sanctusheading}[1]{{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\diesheading}[1]{{\smallskip\noindent\itshape #1\par}}
+\newcommand{\monthheading}[1]{{\bigskip\noindent\Large\bfseries #1\par\medskip}}
+
+% --- Decorative divider ornament (reused at every \sectionornament,
+%     as in the original print, which itself reuses the same small
+%     typographic fleuron throughout) ---
+\newcommand{\sectionornament}{{\par\bigskip\noindent\centering\includegraphics[width=0.75\linewidth]{images/sectionornament.png}\par\bigskip}}
+
+% --- Two-argument heading/label commands ---
+\newcommand{\lectioheading}[2]{{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
+\newcommand{\capitulumlabel}[2]{{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
+\newcommand{\canticumheading}[2]{{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
+\newcommand{\lectiolabel}[2]{{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
+
+% --- One-argument label commands ---
+\newcommand{\antlabel}[1]{\textbf{#1}}
+\newcommand{\invitatlabel}[1]{\textbf{#1}}
+\newcommand{\psalmlabel}[1]{\textbf{#1}}
+\newcommand{\benedlabel}[1]{\textbf{#1}}
+\newcommand{\benedictiolabel}[1]{\textbf{#1}}
+\newcommand{\absolutiolabel}[1]{\textbf{#1}}
+\newcommand{\formulalabel}[1]{\textbf{#1}}
+\newcommand{\oratiolabel}[1]{\textbf{#1}}
+
+% --- Rubric (red text; embedded rubrics may nest \textit, etc.) ---
+\newcommand{\rubric}[1]{\textcolor{red}{#1}}
+\newcommand{\rubricblack}[1]{\textcolor{black}{#1}}
+
+% --- Major section-opening title: the six true section titles with
+%     their own unique woodcut (Ordinarium, Psalterium, Proprium de
+%     Tempore, Proprium Sanctorum, Commune Sanctorum, Officium
+%     Defunctorum) get the full-width headband + blackletter title
+%     treatment, each word's first letter red, and start a fresh
+%     page, exactly as the printed edition does. (Officium Parvum,
+%     by contrast, is only ever a plain centered heading in the
+%     print -- no illustration -- so it keeps using \sectionheading.)
+%     Ordinary \partheading{} (used for every feast day's own
+%     heading) is untouched above. Takes the already color-marked-up
+%     title text, the image filename, and a plain-text running-head
+%     string (so the header doesn't show stale text from whatever
+%     section preceded this one on the title page itself).
+\newcommand{\majorsectiontitle}[3]{%
+  \clearpage
+  \markright{#3}%
+  \twocolumn[{%
+    \centering
+    \includegraphics[width=0.8\linewidth]{#2}\par\bigskip
+    {\blackletterfont\fontsize{22pt}{26pt}\selectfont #1}\par
+    \bigskip\hrule\bigskip
+  }]%
+}
+
+% \P (pilcrow), \dag, \ddag, \label, \pageref, \hspace, \textbf,
+% \textsuperscript, \textit, \textsc, \textdagger, \textdaggerdbl are
+% all standard LaTeX/textcomp commands and need no definition here.

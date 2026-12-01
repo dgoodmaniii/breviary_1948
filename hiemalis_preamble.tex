@@ -35,10 +35,26 @@
 % --- Fonts ---
 \setmainfont{DejaVu Serif}
 \newfontfamily\liturgicalsymbolfont{DejaVu Sans}
-\newfontfamily\blackletterfont{Blankenburg_UNZ1A}[Scale=1.0]
+% Haralambous's Gothic face (yfonts-otf, ygoth.otf), used for all
+% blackletter in this document: the five major section titles and
+% every \lettrine drop-cap initial. Explicitly disables historical
+% ligatures (hlig) and the long-s stylistic sets (ss01 "gothvarlongs",
+% ss11 "longs", which is the contextual long/round-s switch): the
+% font's base glyphs are round s, so turning both off guarantees
+% round s throughout with no historical-ligature substitutions,
+% regardless of any shaper defaults.
+\newfontfamily\blackletterfont{ygoth.otf}[
+  Path=/usr/share/texlive/texmf-dist/fonts/opentype/public/yfonts-otf/,
+  RawFeature={-hlig,-ss01,-ss11}
+]
 
 \setlength{\parindent}{0pt}
 \linespread{0.97}
+
+% --- Every \lettrine drop-cap initial renders in the Gothic face,
+%     matching the original's historiated/blackletter-style initials
+%     throughout the body (not just the five major section titles). ---
+\renewcommand{\LettrineFontHook}{\blackletterfont}
 
 % --- Versicle/Response/Cross marks: red even over black response text ---
 \newunicodechar{℣}{{\color{red}\liturgicalsymbolfont\char"2123}}

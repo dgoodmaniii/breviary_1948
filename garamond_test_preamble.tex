@@ -85,24 +85,24 @@
 % --- Heading commands: each updates the running head via \markright,
 %     so \rightmark always reflects the most recent heading, as in a
 %     real running head. ---
-\newcommand{\partheading}[1]{\markright{#1}{\bigskip\noindent\LARGE\bfseries #1\par\medskip}}
+\newcommand{\partheading}[1]{\needspace{5\baselineskip}\markright{#1}{\bigskip\noindent\LARGE\bfseries #1\par\medskip}}
 \newcommand{\partsubtitle}[1]{{\noindent\large\itshape #1\par\medskip}}
-\newcommand{\sectionheading}[1]{\markright{#1}{\bigskip\noindent\Large\bfseries #1\par\medskip}}
-\newcommand{\feriaheading}[1]{\markright{#1}{\bigskip\noindent\large\bfseries #1\par\smallskip}}
-\newcommand{\hourheading}[1]{\markright{#1}{\medskip\noindent\bfseries\scshape #1\par\smallskip}}
-\newcommand{\nocturnoheading}[1]{{\medskip\noindent\itshape #1\par\smallskip}}
-\newcommand{\psalmheading}[1]{{\smallskip\noindent\itshape #1\par}}
-\newcommand{\hymnusheading}[1]{{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\oratioheading}[1]{{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\variantheading}[1]{{\smallskip\noindent\bfseries\itshape #1\par}}
-\newcommand{\absolutioheading}[1]{{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\suffragiumheading}[1]{{\smallskip\noindent\bfseries\itshape #1\par}}
-\newcommand{\symbolumheading}[1]{{\bigskip\noindent\Large\bfseries #1\par\medskip}}
-\newcommand{\antiphonaheading}[1]{{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\feastheading}[1]{\markright{#1}{\bigskip\noindent\large\bfseries #1\par\smallskip}}
-\newcommand{\sanctusheading}[1]{{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\diesheading}[1]{{\smallskip\noindent\itshape #1\par}}
-\newcommand{\monthheading}[1]{{\bigskip\noindent\Large\bfseries #1\par\medskip}}
+\newcommand{\sectionheading}[1]{\needspace{5\baselineskip}\markright{#1}{\bigskip\noindent\Large\bfseries #1\par\medskip}}
+\newcommand{\feriaheading}[1]{\needspace{4\baselineskip}\markright{#1}{\bigskip\noindent\large\bfseries #1\par\smallskip}}
+\newcommand{\hourheading}[1]{\needspace{3\baselineskip}\markright{#1}{\medskip\noindent\bfseries\scshape #1\par\smallskip}}
+\newcommand{\nocturnoheading}[1]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\par\smallskip}}
+\newcommand{\psalmheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\itshape #1\par}}
+\newcommand{\hymnusheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\oratioheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\variantheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries\itshape #1\par}}
+\newcommand{\absolutioheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\suffragiumheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries\itshape #1\par}}
+\newcommand{\symbolumheading}[1]{\needspace{5\baselineskip}{\bigskip\noindent\Large\bfseries #1\par\medskip}}
+\newcommand{\antiphonaheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\feastheading}[1]{\needspace{4\baselineskip}\markright{#1}{\bigskip\noindent\large\bfseries #1\par\smallskip}}
+\newcommand{\sanctusheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
+\newcommand{\diesheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\itshape #1\par}}
+\newcommand{\monthheading}[1]{\needspace{5\baselineskip}{\bigskip\noindent\Large\bfseries #1\par\medskip}}
 
 % --- Decorative divider ornament (reused at every \sectionornament,
 %     as in the original print, which itself reuses the same small
@@ -110,10 +110,10 @@
 \newcommand{\sectionornament}{{\par\bigskip\noindent\centering\includegraphics[width=0.75\linewidth]{images/sectionornament.png}\par\bigskip}}
 
 % --- Two-argument heading/label commands ---
-\newcommand{\lectioheading}[2]{{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
-\newcommand{\capitulumlabel}[2]{{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
-\newcommand{\canticumheading}[2]{{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
-\newcommand{\lectiolabel}[2]{{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
+\newcommand{\lectioheading}[2]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
+\newcommand{\capitulumlabel}[2]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
+\newcommand{\canticumheading}[2]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
+\newcommand{\lectiolabel}[2]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
 
 % --- One-argument label commands ---
 \newcommand{\antlabel}[1]{\textbf{#1}}

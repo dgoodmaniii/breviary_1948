@@ -146,9 +146,19 @@
 % --- Heading commands: each updates the running head via \markright,
 %     so \rightmark always reflects the most recent heading, as in a
 %     real running head. ---
-\newcommand{\partheading}[1]{\needspace{5\baselineskip}\markright{#1}{\bigskip\noindent\LARGE\bfseries #1\par\medskip}}
-\newcommand{\partsubtitle}[1]{{\noindent\large\itshape #1\par\medskip}}
-\newcommand{\sectionheading}[1]{\needspace{5\baselineskip}\ifdayhourheads\else\markright{#1}\fi{\bigskip\noindent\Large\bfseries #1\par\medskip}}
+% --- Headings are centered; every one not set in the Gothic
+%     blackletter face (i.e. all of them -- \majorsectiontitle is the
+%     only Gothic heading, and is untouched above) is set in small
+%     caps instead of its former italic/upright styling. Vollkorn's
+%     italic faces lack the smcp/c2sc small-caps features that its
+%     upright and bold faces have, so headings that were italic
+%     (\nocturnoheading, \psalmheading, \diesheading, \variantheading,
+%     \suffragiumheading, and the two-argument heading/label commands
+%     below) drop italic in favor of genuine small caps rather than
+%     silently falling back to plain italic. ---
+\newcommand{\partheading}[1]{\needspace{5\baselineskip}\markright{#1}{\bigskip\centering\LARGE\bfseries\scshape #1\par\medskip}}
+\newcommand{\partsubtitle}[1]{{\centering\large\scshape #1\par\medskip}}
+\newcommand{\sectionheading}[1]{\needspace{5\baselineskip}\ifdayhourheads\else\markright{#1}\fi{\bigskip\centering\Large\bfseries\scshape #1\par\medskip}}
 \newcommand{\feriaheading}[1]{\needspace{4\baselineskip}%
   \ifdayhourheads
     \global\renewcommand{\currentferia}{#1}%
@@ -156,7 +166,7 @@
   \else
     \markright{#1}%
   \fi
-  {\bigskip\noindent\large\bfseries #1\par\smallskip}}
+  {\bigskip\centering\large\bfseries\scshape #1\par\smallskip}}
 \newcommand{\hourheading}[1]{\needspace{3\baselineskip}%
   \ifdayhourheads
     \global\StrGobbleLeft{#1}{3}[\currenthourtext]%
@@ -164,20 +174,20 @@
   \else
     \markright{#1}%
   \fi
-  {\medskip\noindent\bfseries\scshape #1\par\smallskip}}
-\newcommand{\nocturnoheading}[1]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\par\smallskip}}
-\newcommand{\psalmheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\itshape #1\par}}
-\newcommand{\hymnusheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\oratioheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\variantheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries\itshape #1\par}}
-\newcommand{\absolutioheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\suffragiumheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries\itshape #1\par}}
-\newcommand{\symbolumheading}[1]{\needspace{5\baselineskip}{\bigskip\noindent\Large\bfseries #1\par\medskip}}
-\newcommand{\antiphonaheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\feastheading}[1]{\needspace{4\baselineskip}\markright{#1}{\bigskip\noindent\large\bfseries #1\par\smallskip}}
-\newcommand{\sanctusheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\bfseries #1\par}}
-\newcommand{\diesheading}[1]{\needspace{3\baselineskip}{\smallskip\noindent\itshape #1\par}}
-\newcommand{\monthheading}[1]{\needspace{5\baselineskip}{\bigskip\noindent\Large\bfseries #1\par\medskip}}
+  {\medskip\centering\bfseries\scshape #1\par\smallskip}}
+\newcommand{\nocturnoheading}[1]{\needspace{3\baselineskip}{\medskip\centering\scshape #1\par\smallskip}}
+\newcommand{\psalmheading}[1]{\needspace{3\baselineskip}{\smallskip\centering\scshape #1\par}}
+\newcommand{\hymnusheading}[1]{\needspace{3\baselineskip}{\smallskip\centering\bfseries\scshape #1\par}}
+\newcommand{\oratioheading}[1]{\needspace{3\baselineskip}{\smallskip\centering\bfseries\scshape #1\par}}
+\newcommand{\variantheading}[1]{\needspace{3\baselineskip}{\smallskip\centering\bfseries\scshape #1\par}}
+\newcommand{\absolutioheading}[1]{\needspace{3\baselineskip}{\smallskip\centering\bfseries\scshape #1\par}}
+\newcommand{\suffragiumheading}[1]{\needspace{3\baselineskip}{\smallskip\centering\bfseries\scshape #1\par}}
+\newcommand{\symbolumheading}[1]{\needspace{5\baselineskip}{\bigskip\centering\Large\bfseries\scshape #1\par\medskip}}
+\newcommand{\antiphonaheading}[1]{\needspace{3\baselineskip}{\smallskip\centering\bfseries\scshape #1\par}}
+\newcommand{\feastheading}[1]{\needspace{4\baselineskip}\markright{#1}{\bigskip\centering\large\bfseries\scshape #1\par\smallskip}}
+\newcommand{\sanctusheading}[1]{\needspace{3\baselineskip}{\smallskip\centering\bfseries\scshape #1\par}}
+\newcommand{\diesheading}[1]{\needspace{3\baselineskip}{\smallskip\centering\scshape #1\par}}
+\newcommand{\monthheading}[1]{\needspace{5\baselineskip}{\bigskip\centering\Large\bfseries\scshape #1\par\medskip}}
 
 % --- Decorative divider ornament (reused at every \sectionornament,
 %     as in the original print, which itself reuses the same small
@@ -185,10 +195,10 @@
 \newcommand{\sectionornament}{{\par\bigskip\noindent\centering\includegraphics[width=0.75\linewidth]{images/sectionornament.png}\par\bigskip}}
 
 % --- Two-argument heading/label commands ---
-\newcommand{\lectioheading}[2]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
-\newcommand{\capitulumlabel}[2]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
-\newcommand{\canticumheading}[2]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
-\newcommand{\lectiolabel}[2]{\needspace{3\baselineskip}{\medskip\noindent\itshape #1\quad\textit{#2}\par\smallskip}}
+\newcommand{\lectioheading}[2]{\needspace{3\baselineskip}{\medskip\centering\scshape #1\quad\textsc{#2}\par\smallskip}}
+\newcommand{\capitulumlabel}[2]{\needspace{3\baselineskip}{\medskip\centering\scshape #1\quad\textsc{#2}\par\smallskip}}
+\newcommand{\canticumheading}[2]{\needspace{3\baselineskip}{\medskip\centering\scshape #1\quad\textsc{#2}\par\smallskip}}
+\newcommand{\lectiolabel}[2]{\needspace{3\baselineskip}{\medskip\centering\scshape #1\quad\textsc{#2}\par\smallskip}}
 
 % --- One-argument label commands ---
 \newcommand{\antlabel}[1]{\textbf{#1}}

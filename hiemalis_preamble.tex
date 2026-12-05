@@ -157,7 +157,7 @@
 %     below) drop italic in favor of genuine small caps rather than
 %     silently falling back to plain italic. ---
 \newcommand{\partheading}[1]{\needspace{5\baselineskip}\markright{#1}{\bigskip\centering\LARGE\bfseries\scshape #1\par\medskip}}
-\newcommand{\partsubtitle}[1]{{\centering\large\scshape #1\par\medskip}}
+\newcommand{\partsubtitle}[1]{\needspace{8\baselineskip}{\centering\large\scshape #1\par\medskip}}
 \newcommand{\sectionheading}[1]{\needspace{5\baselineskip}\ifdayhourheads\else\markright{#1}\fi{\bigskip\centering\Large\bfseries\scshape #1\par\medskip}}
 \newcommand{\feriaheading}[1]{\needspace{4\baselineskip}%
   \ifdayhourheads

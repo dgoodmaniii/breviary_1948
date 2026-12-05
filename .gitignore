@@ -1,0 +1,27 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
+
+# Diagnostic/instrumentation scratch files (not part of the real deliverable)
+hb_*_full.tex
+hb_*_full.pdf
+hb_*_preamble.tex
+headbreak_*.log
+*_real_test.pdf
+
+# One-off font/layout experiment scratch files
+fancytest*.pdf
+ft_margin_test*.pdf
+garamond_test_full*.pdf
+isolate_test2.pdf
+lora_test_full.pdf
+ptserif_test_full.pdf
+vollkorn_75pt_full.pdf
+vollkorn_test_full.pdf
+hiemalis_full_dejavu.pdf
+*_vollkorn_75pt_full.pdf

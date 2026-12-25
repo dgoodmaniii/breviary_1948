@@ -1,4 +1,4 @@
-# Psalter: Thursday at matins and lauds (Psalms 68–79)
+# Psalter: Thursday at matins and lauds (Psalms 68–79), and the start of Friday
 
 ### Fol. 132r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000270_sap.jpg)) {#f132r}
 
@@ -557,3 +557,87 @@ Et custodia in nocte: que p*ro* nichilo habentur eor*um* anni erunt.
 Mane sicut herba transeat, mane floreat et transeat: uespere decidat induret *et* arescat.  
 Quia defecimus in ira tua: et in furore tuo turbati sumus.  
 Posuisti ini-  
+
+### Fol. 154v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000315_sap.jpg)) {#f154v}
+
+quitates nostras in co*n*spectu tuo: s*e*c*u*l*u*m nostru*m* in illuminatione uultus tui.  
+Quo*niam* omnes dies nostri defecerunt: et in ira tua defecim*us*.  
+Anni nostri sicut aranea meditabuntur: dies annor*um* nr*or*u*m* in ipsis septuaginta anni.  
+Si [ed.: the initial corrected from another letter] autem in potentatib*us* octoginta anni: *et* amplius eor*um* labor et dolor.  
+Quo*niam* sup*er*uenit mansuetudo: et corripiemur.  
+Quis nouit potestate*m* ire tue: et pre timore tuo iram tuam dinumerare.  
+Dexteram tuam sic notam fac: et eruditos corde in sapiencia.  
+Conu*er*tere domine usq*ue*quo: et deprecabilis esto sup*er* seruos tuos.  
+Repleti sum*us*  
+
+### Fol. 155r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000316_sap.jpg)) {#f155r}
+
+mane misericordia tua: [ed.: et, erased] exultauimus et delectati sumus in omnib*us* dieb*us* nostris.  
+Letati sumus pro dieb*us* quib*us* nos humiliasti: annis quib*us* uidim*us* mala.  
+Respice in seruos tuos et in opera tua: et dirige filios eor*um*.  
+Et sit splendor domini dei nostri sup*er* nos: et op*er*a manuu*m* nostrar*um* dirige sup*er* nos, et opus manuu*m* nr*ar*um dirige.  
+**a*ntiphona*** Domine refugiu*m* factus es nobis. **ps*almus*** Deus deus meus. **a*ntiphona*** In matutinis d*omi*ne meditabor in te. **a*ntiphona*** Cantem*us* do*mino*.  
+
+*[Canticle of Moses (Exod. 15)]*
+
+Cantemus domino gloriose enim honorificatus est: equu*m* et ascensorem ei*us* deiecit [ed.: the last two words over an erasure] in mare.  
+Fortitudo mea et laus mea d*omi*n*u*s:  
+
+### Fol. 155v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000317_sap.jpg)) {#f155v}
+
+et factus est m*ich*i in salutem.  
+Iste deus meus et glorificabo eum: d*eu*s patris mei et exaltabo eu*m*.  
+Dominus quasi uir pugnator, omnipotens nom*en* eius: currus pharaonis et exercitu*m* eius proiecit in mare.  
+Electi principes eius submersi sunt in mari rubro: abyssi operuerunt eos descenderu*n*t in profundum quasi lapis.  
+Dextera tua domine magnificata est in fortitudine, dextera tua d*omi*ne percussit inimicum: et in multitudine glorie tue deposuisti adu*er*sarios meos.  
+Misisti iram tua*m* que deuorauit eos sicut stipulam: et in sp*irit*u furoris tui co*n*gregate su*n*t aque.  
+Ste-  
+
+### Fol. 156r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000318_sap.jpg)) {#f156r}
+
+tit unda fluens: co*n*gregate sunt abyssi in medio mari.  
+Dixit inimicus p*er*sequar et co*m*prehendam: diuidam spolia implebitur anima mea.  
+Euaginabo gladiu*m* meum: interficiet eos manus mea.  
+Flauit spiritus tuus et operuit eos mare: submersi sunt quasi plu*m*bu*m* in aquis uehementib*us*.  
+Quis similis tui in fortib*us* domine: quis similis tui magnificus in sanctitate, terribilis atq*ue* laudabilis *et* facie*n*s mirabilia.  
+Extendisti manu*m* tua*m* et deuorauit eos terra: dux fuisti in misericordia tua populo que*m* redemisti.  
+Et portasti eu*m* in fortitudine tua: ad habitaculu*m*  
+
+### Fol. 156v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000319_sap.jpg)) {#f156v}
+
+sanctu*m* tuu*m*.  
+Ascenderunt populi et irati sunt: dolores obtinueru*n*t habitatores philistim.  
+Tunc conturbati sunt principes edom, robustus [ed.: sic] moab obtinuit tremor: obriguerunt om*ne*s habitatores chanaan.  
+Irruat sup*er* eos formido et pauor: in magnitudine brachij tui.  
+Fiant inmobiles quasi lapis, donec pertranseat popul*us* tuus d*omi*ne: donec pertranseat populus tuus iste que*m* possedisti.  
+Introduces eos et plantabis eos in monte hereditatis tue: firmissimo habitaculo tuo quod operatus es d*omi*ne.  
+Sanctuarium tuu*m* d*omi*ne quod firmaueru*n*t ma-  
+
+### Fol. 157r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000320_sap.jpg)) {#f157r}
+
+nus tue: dominus regnauit in eternu*m* et ultra.  
+Ingressus est eni*m* eques [ed.: supplied in the margin] pharao cu*m* currib*us* et equitib*us* eius in mare: et reduxit super eos d*omi*n*u*s aquas maris.  
+Filij aute*m* israhel: ambulauerunt per siccum in medio eius.  
+**a*ntiphona*** In et*er*nu*m* d*omi*n*u*s regnau*i*t *et* ult*ra*. **a*ntiphona*** In sanctis. **ps*almus*** Laudate do*minum*. **a*ntiphona*** Cantate d*omi*no ca*n*ticu*m* nouu*m*. [ed.: The first and third antiphons are in a later hand over erasures.]  
+**Cap*i*t*ulum*** Nox precessit dies aut*em*.  
+**ymn*us***  
+Lux ecce surgit aurea, pallens facilcat [ed.: sic, for facessat] cecitas, quo [ed.: sic, for que] nosmet in p*re*ceps diu errore traxit deuios.  
+Hec lux [ed.: a red N has been painted for H] serenum co*n*ferat, purosq*ue* nos prestet sibi, nichil loquamur [ed.: subdolum omitted] uoluam*us* obscurum nichil.  
+Hic [ed.: sic, for Sic] tota decurrat dies, nec lingua mendax nec manus oculi nec  
+
+### Fol. 157v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000321_sap.jpg)) {#f157v}
+
+[ed.: An animal, seated, in the upper margin.]  
+peccent lubrici, nec noxa corpus inquinet.  
+Speculator astat desup*er* qui nos diebus omnib*us* actusq*ue* nostros prospicit a luce p*ri*ma in uesperu*m*.  
+Deo patri sit.  
+**v*ersus*** Repleti sumus mane m*isericord*ia tua d*omi*ne. **ps*almus*** Benedictus d*omi*n*u*s deus isr*ae*l. **a*ntiphona*** In sanctitate seruiam*us* d*omi*no et liberabit nos ab inimicis nostris.  
+Die collecta alse des sundais. [ed.: German: "the collect as on Sunday".]  
+
+*[Friday matins]*
+
+**Des vridais** [ed.: German: "for Friday".]  
+Domine labia mea aperies. **Inuitator*ium*** Dominu*m* qui fecit nos uenite adorem*us*. **ps*almus*** Venite exultemus d*omi*no iub*ilemus*.  
+**ymn*us***  
+Tu trinitatis unitas orbem potent*er* qui [ed.: sic] regis, attende laudu*m* cantica que excubantes psallim*us*.  
+Nam [ed.: a red I has been painted for N] lectulo co*n*surgim*us* noctis quieto te*m*pore  

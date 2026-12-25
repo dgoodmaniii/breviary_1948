@@ -7,7 +7,7 @@ A transcription of the Franciscan Liturgical Psalter, Walters Art Museum, Ms. W.
 | [01-calendar](01-calendar.md) | 1r–7v | Calendar |
 | [02-breviary-texts](02-breviary-texts.md) | 8r–20r | Added hymns, antiphons, invitatories and versicles |
 | [03-prayers](03-prayers.md) | 20v–23v | Added prayers |
-| [04-psalter-sunday](04-psalter-sunday.md) | 24r–68r | Psalms 1–25, Sunday matins and lauds |
+| [04-psalter-sunday](04-psalter-sunday.md) | 24r–68r | Psalms 2–25, Sunday matins and lauds |
 | [05-psalter-monday](05-psalter-monday.md) | 68v–92r | Psalms 26–37, Monday |
 | [06-psalter-tuesday](06-psalter-tuesday.md) | 92v–113r | Psalms 38–51, Tuesday |
 | [07-psalter-wednesday](07-psalter-wednesday.md) | 113v–131v | Psalms 52–67, Wednesday |
@@ -38,7 +38,7 @@ Psalms are numbered as in the Vulgate. Psalms used at lauds, Prime or Compline s
 
 ## Things to know about the manuscript and scans
 
-- At least one leaf is lost between fols. 204 and 205.
+- A leaf with Psalm 1 is missing after fol. 25, and at least one leaf is lost between fols. 204 and 205.
 - The site files three scans out of order: image 210 is fol. 101v, 211 is fol. 102r and 209 is fol. 102v. The links here are corrected.
 - The bottom of fol. 260v is badly worn. Its last seven lines were read with the help of the known text of the Creed.
 

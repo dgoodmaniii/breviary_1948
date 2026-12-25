@@ -101,7 +101,7 @@ Que non exaudiet uocem incantancium: et uenefici incantantis sapienter.
 Deus conteret dentes eorum in ore ipsorum: molas leonum confringet dominus.  
 Ad nichilum deuenient tamquam aqua decurrens: intendit arcum suum <sup>[119r]</sup> donec infirmentur.  
 Sicut cera que fluit auferentur: super cecidit ignis et non uiderunt solem.  
-Priusquam intelligerent spine nostre[^14] ramum[^15]: sicut uiuentes sic in ira obsorbet eos.  
+Priusquam intelligerent spine nostre[^14] ramum:[^15] sicut uiuentes sic in ira obsorbet eos.  
 Letabitur iustus cum uiderit uindictam: manus suas lauabit in sanguine peccatoris.  
 Et dicet homo si utique est fructus iusto: utique est deus iudicans eos in terra.  
 **Psalmus**  
@@ -222,7 +222,7 @@ Exultate in conspectu eius: <sup>[125v]</sup> turbabuntur a facie eius, patres[^
 Deus in loco sancto suo: deus qui inhabitare facit unius moris in domo.  
 Qui educit uinctos in fortitudine: similiter eos qui exasperant, qui habitant in sepulchris.  
 Deus cum egredieris in conspectu populi tui: cum pertransieris in deserto.  
-Terra mota est, etenim celi distillauerunt: a facie dei synai[^24], a facie dei israel.  
+Terra mota est, etenim celi distillauerunt: a facie dei synai,[^24] a facie dei israel.  
 Pluuiam uoluntariam segregabis deus hereditati tue: et infirmata est, tu uero perfecisti eam.  
 Animalia tua habitabunt in ea: parasti in dulcedine tua pauperi deus.  
 Dominus dabit uerbum ewangelizantibus: <sup>[126r]</sup> uirtute multa.  
@@ -305,7 +305,7 @@ Dominus iudicabit fines terre et dabit imperium regi suo: et sublimabit cornu ch
 **antiphona** Exultauit cor meum in domino. **psalmus** Laudate dominum de celis. **antiphona** Celi celorum laudate deum.  
 **Capitulum** Nox precessit dies autem appropinquabit.  
 **ymnus.**  
-Nox tenebre et nubila confusa mundi et turbida[^30], lux intrat albescit polus <sup>[131v]</sup> christus uenit discedite.  
+Nox tenebre et nubila confusa mundi et turbida,[^30] lux intrat albescit polus <sup>[131v]</sup> christus uenit discedite.  
 Caligo terre scinditur percussa solis spiculo, rebusque iam color redit uultu nitentis syderis.  
 Te Christe solum nouimus, te mente pura et simplici, flendo et canendo quesumus intende nostris sensibus.  
 Sint multa fulcis[^31] illita que luce purgentur tua, tu lux eorum[^32] syderis uultu sereno illumina.  

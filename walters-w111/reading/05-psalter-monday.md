@@ -147,7 +147,7 @@ Gloria. **antiphona** In tua iusticia libera me domine. **antiphona** Rectos dec
 Exultate iusti in domino: rectos decet collaudatio.  
 Confitemini domino in cythara: in psalterio decem cordarum psallite ei.  
 Cantate ei canticum nouum: bene <sup>[76v]</sup> psallite ei in uociferatione.  
-Quia rectum est uerbum dei[^7]: et omnia opera eius in fide.  
+Quia rectum est uerbum dei:[^7] et omnia opera eius in fide.  
 Diligit misericordiam et iudicium: misericordia domini plena est terra.  
 Verbo domini celi firmati sunt: et spiritu oris eius omnis uirtus eorum.  
 Congregans sicut in utrem aquas maris: ponens in thesauris abyssos.  
@@ -206,7 +206,7 @@ Fiat uia illorum tenebre et lubricum: et angelus domini persequens eos.
 Quoniam gratis absconderunt michi interitum laquei sui: superuacue exprobrauerunt animam meam.  
 Veniat illi laqueus quem ignorat, et captio quam abscondit apprehendat eum: et in laqueum cadat in ipso.  
 Anima autem mea exultabit in domino: delectabitur super salutari suo.  
-Omnia ossa mea dicent: domine quis similis tui[^9].  
+Omnia ossa mea dicent: domine quis similis tui.[^9]  
 Eripiens inopem de manu forciorum eius: egenum et pauperem a diripientibus eum.  
 Surgentes testes iniqui: que ignorabam interrogabant <sup>[80r]</sup> me.  
 Retribuebant michi mala pro bonis: sterilitatem anime mee.  
@@ -387,7 +387,7 @@ Exulta et lauda habitacio syon: qui[^13] magnus in medio tui sanctus israhel.
 **antiphona** Conuersus est furor tuus domine et consolatus es me.  
 **psalmus** Laudate dominum de celis. **antiphona** Laudate dominum de celis.  
 **Capitulum.**  
-Nox precessit dies autem appropinquabit[^14]. abiciamus ergo opera tenebrarum et induamur arma lucis, sicut in die honeste ambulemus. Deo gratias.  
+Nox precessit dies autem appropinquabit.[^14] abiciamus ergo opera tenebrarum et induamur arma lucis, sicut in die honeste ambulemus. Deo gratias.  
 **ymnus.**  
 Splendor paterne glorie de luce lucem proferens, lux lucis et fons luminis, dies diem illuminans.  
 Verusque sol illabere micans nitore perpetim, iubarque sancti spiritus infunde nostris sensibus.  
@@ -410,7 +410,7 @@ Saluum fac populum tuum domine. Et benedic hereditati tue. Et rege eos et extoll
 Memor esto congregationis tue. Quam possedisti ab inicio.  
 <sup>[92r]</sup> Fiat pax in uirtute tua. Et habundancia in turribus tuis.  
 Oremus pro fidelibus defunctis. Requiem eternam dona eis domine. et lux perpetua luceat eis. Requiescant in pace. amen.  
-Pro fratribus nostris absentibus. Saluos fac seruos tuos deus meus[^18] salutis mee[^19].  
+Pro fratribus nostris absentibus. Saluos fac seruos tuos deus meus[^18] salutis mee.[^19]  
 Pro afflictis et captiuis. Libera dos[^20] deus israel de tribulationibus.  
 Mitte eis domine auxilium de sancto. et de syon tuere eos.  
 Domine exaudi orationem meam. Et clamor meus ad te ueniat.  

@@ -135,7 +135,7 @@ Producens fenum iumentis: et herbam seruituti hominum.
 Vt educas panem de terra: et uinum letificet cor hominis.  
 Vt exhilaret faciem in oleo: et panis cor hominis confirmet.  
 Saturabuntur <sup>[185v]</sup> ligna campi, et cedri libani quas plantauit: illic passeres nidificabunt.  
-Herodij domus dux est eorum: montes excelsi ceruis, petra refugium hermacijs[^11].  
+Herodij domus dux est eorum: montes excelsi ceruis, petra refugium hermacijs.[^11]  
 Fecit lunam in tempora: sol cognouit occasum suum.  
 Posuisti tenebras et facta est nox: in ipsa pertransibunt omnes bestie silue.  
 Catuli leonum rugientes ut rapiant: ut[^12] querant a deo escam sibi.  
@@ -218,7 +218,7 @@ Et saluauit eos de manu odientium: et redemit eos de manu inimici.
 Et operuit aqua tribulantes eos: unus ex eis non remansit.  
 Et crediderunt in uerbis eius: et laudauerunt laudem eius.  
 Cito fecerunt obliti sunt operum eius: non sustinuerunt consilium eius.  
-Et concupierunt concupiscenciam in deserto: et temptauerunt deum in aquoso[^20].  
+Et concupierunt concupiscenciam in deserto: et temptauerunt deum in aquoso.[^20]  
 Et dedit eis peticionem ipsorum: et misit saturitatem in animas[^21] eorum.  
 Et irritauerunt moysen in castris: aaron sanctum domini.  
 Aperta est terra et deglutiuit dathan: et operuit super congregationem abyron.  
@@ -288,7 +288,7 @@ Et letati sunt quia siluerunt: et deduxit eos in portum uoluntatis eorum.
 Et exaltent eum in ecclesia plebis: et in cathedra seniorum laudent eum.  
 Posuit flumina in desertum: et exitus aquarum in sitim.  
 Terram fructiferam in salsuginem: a malicia inhabitancium in ea.  
-Posuit desertum in stagna aquarum[^28]: et terram sine aqua in exitus aquarum.  
+Posuit desertum in stagna aquarum:[^28] et terram sine aqua in exitus aquarum.  
 Et collocauit illic esurientes: et constituerunt illic ciuitatem habitationis.  
 Et seminauerunt agros et plantauerunt uineas: et fecerunt fructum natiuitatis.  
 Et benedixit eis et multiplicati sunt nimis: et iumenta eorum non minorauit.  

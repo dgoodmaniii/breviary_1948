@@ -98,7 +98,8 @@ def reading(f):
                     if out: out[-1] = out[-1].rstrip()
                     out.append(fn(t))
             else: out.append(plain(p))
-        return re.sub(r" +([.,:;])", r"\1", re.sub(r"  +", " ", "".join(out))).strip()
+        s = re.sub(r" +([.,:;])", r"\1", re.sub(r"  +", " ", "".join(out))).strip()
+        return re.sub(r"((?:\[\^\d+\])+)([.,:;])", r"\2\1", s)  # note marks follow the stop
     cal = f.stem.startswith("01"); tab = False; pend = ""
     for l in L:
         if not l: continue

@@ -77,7 +77,7 @@ Beati qui in lege tua iugiter meditantur domine. Beati qui in te confidentes tib
 **antiphona.** Qui saluos facis rectos corde, cuius nomen admirabile, de porta mortis erue, quia confidimus in te domine. **psalmus** Domine deus.  
 **antiphona** In eternum tu nos serua, oculos nostros illumina, uiam pacis agnoscere teque pauendum inuocare, qui glorificas omnes te domine timentes. **psalmus.** Saluum.  
 **versus** Memor fui. **In quadragesima versus.** Dicet domino susceptor meus es tu. Et refugium meum deus meus sperabo in eum.  
-**In passione domini. versus.** Eripe me de inimicis meus[^6] deus meus. Et ab insurgentibus in me libera me domine[^7].  
+**In passione domini. versus.** Eripe me de inimicis meus[^6] deus meus. Et ab insurgentibus in me libera me domine.[^7]  
 **In secundo nocturno. antiphona.**  
 Tribue nobis domine intellectum tibi benedicere, ut mereamur adimpleri leticia uultus tui. **psalmus** Conserua.  
 **antiphona** Inclina domine aurem tuam et exaudi nos, qui saluos facis sperantes in te. **psalmus** Exaudi.  
@@ -128,7 +128,7 @@ Omnipotens sempiterne deus, qui celestia simul et terrena moderaris, supplicacio
 <sup>[16v]</sup> Sancti nominis tui domine timorem pariter et amorem fac nos habere perpetuum, quia numquam tua gubernacione destituis quos in soliditate tue dilectionis instituis.  
 **Dominica tercia.** Protector in te sperancium deus, sine quo nichil est ualidum nichil sanctum, multiplica super nos misericordiam tuam, ut te rectore te duce sic transeamus per bona temporalia, ut non amittamus eterna.  
 **Dominica quarta.** Da nobis quesumus domine, et[^11] ut mundi cursus pacifice tuo ordine dirigatur et ecclesia tua tranquilla deuocione letetur.  
-**Dominica. v.** Deus qui diligentibus te bona inuisibilia preparasti, infunde cordibus nostris tui amoris affectum, ut te in omnibus et super omnia diligentes, promissiones tuas que omne desiderium superant consequantur[^12].  
+**Dominica. v.** Deus qui diligentibus te bona inuisibilia preparasti, infunde cordibus nostris tui amoris affectum, ut te in omnibus et super omnia diligentes, promissiones tuas que omne desiderium superant consequantur.[^12]  
 **Dominica. vj.**  
 <sup>[17r]</sup> Deus uirtutum cuius est totum quod est optimum, insere pectoribus nostris amorem tui nominis, et presta in nobis pie[^13] religionis augmentum, et ut que sunt bona nutrias, ac pietatis studio que sunt nutrita custodias.  
 **Dominica. vij.** Deus cuius prouidencia in sui disposicione non fallitur, te supplices exoramus, ut noxia cuncta submoueas et omnia nobis profutura concedas.  

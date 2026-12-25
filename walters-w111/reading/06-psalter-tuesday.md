@@ -140,7 +140,7 @@ Exurge domine adiuua nos: et redime nos propter nomen tuum.
 
 *[Psalm 44]*
 
-Eructauit cor meum uerbum[^10]: dico ego opera mea regi.  
+Eructauit cor meum uerbum:[^10] dico ego opera mea regi.  
 Lingua mea calamus scribe: uelociter scribentis.  
 Speciosus forma pre filijs hominum, diffusa est gratia in labijs tuis: propterea benedixit te deus in eternum.  
 Accingere gladio tuo super femur tuum: potentissime.  
@@ -158,7 +158,7 @@ Omnis gloria eius filie regis ab intus: in fimbreis aureis circumamicta uarietat
 Adducentur regi uirgines post eam: proxime eius afferentur tibi.  
 Afferentur in leticia et exultatione: adducentur in templum regis.  
 Pro patribus tuis nati sunt tibi filij: constitues eos principes super omnem terram.  
-Memor ero[^12] nominis[^13]: in omni generatione et generationem.  
+Memor ero[^12] nominis:[^13] in omni generatione et generationem.  
 <sup>[102r]</sup> Propterea populi confitebuntur tibi in eternum: et in seculum seculi.  
 **antiphona** Eructauit cor meum uerbum bonum.  
 
@@ -253,7 +253,7 @@ Et inuoca me in die tribulationis: et eruam te et honorificabis me.
 Peccatori autem dixit deus: quare tu enarras iusticias meas, et assumis testamentum meum per os tuum.  
 [T]u uero odisti disciplinam: et proiecisti sermones meos retrorsum.[^15]  
 Si uidebas furem currebas cum eo: et cum adulteris portionem tuam ponebas.  
-Os tuum habundauit malia[^16]: et lingua tua concinnabat dolos.  
+Os tuum habundauit malia:[^16] et lingua tua concinnabat dolos.  
 Sedens aduersus fratrem <sup>[107r]</sup> tuum loquebaris: et aduersus filium matris tue ponebas scandalum, hec fecisti et tacui.  
 Existimasti inique quod ero tui similis: arguam te et statuam contra faciem tuam.  
 Intelligite hec qui obliuiscimini deum: ne quando rapiat et non sit qui eripiat.  
@@ -301,7 +301,7 @@ Confitebor tibi in seculum quia fecisti: et expectabo nomen tuum quoniam bonum e
 Si enim ueritatem[^19] dei in mendatio meo habundabit gloriam ipsius, quid adhuc et ego tamquam peccator iudicor? et non sicut blasphemamur, et sicut aiunt <sup>[110r]</sup> nos quidam dicere, faciamus mala ut ueniant bona. quorum dampnatio iusta est. Tu autem.  
 **Responsorium** Statuit dominus supra petram pedes meos et direxit gressus meos deus meus, et inmisit in os meum canticum nouum. **versus** Expectans expectaui dominum et respexit me et exaudiuit deprecationem meam. et inmisit.  
 **Lectio. iij.**  
-Quid ergo precellimus eos? Nequaquam. Causati enim sumus iudeos et grecos omnes sub peccato[^20] sicut scriptum est. Quia non est quisquam[^21], non est intelligens, non est requirens deum. Tu autem.  
+Quid ergo precellimus eos? Nequaquam. Causati enim sumus iudeos et grecos omnes sub peccato[^20] sicut scriptum est. Quia non est quisquam,[^21] non est intelligens, non est requirens deum. Tu autem.  
 **Responsorium** Ego dixi domine miserere mei sana animam meam quia peccaui tibi. **versus**  
 <sup>[110v]</sup> Domine ne in ira tua arguas me neque in in[^22] furore tuo corripias me. Sana animam. Te deum laudamus. Deus in adiutorium.  
 **Laudes.**  
@@ -326,8 +326,8 @@ Generatio mea ablata <sup>[111v]</sup> est et conuoluta est a me: quasi tabernac
 Precisa est uelud a texente uita mea, dum adhuc ordirer succidit me: de mane usque ad uesperam finies me.  
 Sperabam usque ad mane: quasi leo sic contriuit omnia ossa mea.  
 De mane usque ad uesperam finies me: sicut pullus hyrundinis sic clamabo, meditabor ut columba.  
-Attenuati sunt oculi mei: suspicientes in excelso[^25].  
-Domine uim patior responde pro me: quid dicam aut quis respondebit michi cum ipse fecerim[^26].  
+Attenuati sunt oculi mei: suspicientes in excelso.[^25]  
+Domine uim patior responde pro me: quid dicam aut quis respondebit michi cum ipse fecerim.[^26]  
 Recogitabo omnes annos meos: in amaritudine anime mee.  
 Domine si sic uiuitur <sup>[112r]</sup> et in talibus uita spiritus mei, corripies me et uiuificabis me: ecce in pace amaritudo mea amarissima.  
 Tu autem eruisti animam meam ut non periret: proiecisti post tergum tuum omnia peccata mea.  
@@ -335,7 +335,7 @@ Quia non infernus confitebitur tibi neque mors laudabit te: non expectabunt qui 
 Viuens uiuens ipse confitebitur tibi sicut et ego hodie: pater filijs notam faciet ueritatem tuam.  
 Domine saluum me fac: et psalmos nostros cantabimus cunctis diebus uite nostre in domo domini.  
 **antiphona** Cunctis diebus uite nostre saluos nos fac domine.  
-<sup>[112v]</sup> Laudate dominum de celis laudate. **Antiphona** In excelsis laudate[^27].  
+<sup>[112v]</sup> Laudate dominum de celis laudate. **Antiphona** In excelsis laudate.[^27]  
 **Capitulum**  
 Nox precessit dies autem appropinquabit, abiciamus ergo opera tenebrarum et induamur arma lucis, sicut in die honeste ambulemus. Deo gratias.  
 

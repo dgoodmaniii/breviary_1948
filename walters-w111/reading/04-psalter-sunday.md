@@ -5,7 +5,7 @@
 <sup>[24r]</sup> Domine labia mea aperies. Et os meum annuntiabit laudem tuam.  
 Deus in adiutorium meum intende. Domine ad adiuuandum me festina.  
 Gloria patri. Sicut erat.  
-**Inuitatorium** [A]doremus dominum qui fecit nos[^1]. **psalmus** Venite exultemus domino.  
+**Inuitatorium** [A]doremus dominum qui fecit nos.[^1] **psalmus** Venite exultemus domino.  
 Diesen ymnus heldit man van drucinde octauen biz des eristen sundais in der uasten. Inde van sente Remeigis missen biz aduente. **ymnus**  
 <sup>[24v]</sup> Primo dierum omnium quo mundus extat conditus, uel quo resurgens conditor nos morte uita[^2] liberat.  
 Pulsis procul temporibus[^3] surgamus omnes ocius, et nocte queramus pium sicut prophetam nouimus.  
@@ -97,7 +97,7 @@ Discedite a me omnes qui operamini iniquitatem meam, quoniam exaudiuit dominus u
 Exaudiuit dominus deprecationem meam: dominus orationem meam suscepit.  
 Erubescant et conturbentur <sup>[30r]</sup> uehementer omnes inimici mei: conuertantur et erubescant ualde uelociter.  
 Gloria.  
-Seruite domino in timore et exultate ei cum tremore[^8]. **Psalmus**  
+Seruite domino in timore et exultate ei cum tremore.[^8] **Psalmus**  
 
 *[Psalm 7]*
 
@@ -254,9 +254,9 @@ Per quem accepimus gratiam et apostolatum ad obediendum fidei in omnibus gentibu
 **versus** Tibi enim derelictus est pauper, pupillo tu eris adiutor. Quia tu solus.  
 Iube domine benedicere. Sancti spiritus gratia illuminet sensus et corpora nostra. amen.  
 **Lectio tercia**  
-Primum quidem gratias ago deo meo per ihesum Christum pro omnibus nobis[^14], quia fides nostra[^15] annunciatur in uniuerso mundo. Testis enim est michi deus cui seruio in spiritu <sup>[39v]</sup> meo in ewangelio filij eius, quod sine intermissione memoriam uestri facio in orationibus meis, obsecrans si quomodo tandem aliquando per[^16] spiritum[^17] iter habeam in uoluntate dei ueniendi ad uos. Tu autem.  
+Primum quidem gratias ago deo meo per ihesum Christum pro omnibus nobis,[^14] quia fides nostra[^15] annunciatur in uniuerso mundo. Testis enim est michi deus cui seruio in spiritu <sup>[39v]</sup> meo in ewangelio filij eius, quod sine intermissione memoriam uestri facio in orationibus meis, obsecrans si quomodo tandem aliquando per[^16] spiritum[^17] iter habeam in uoluntate dei ueniendi ad uos. Tu autem.  
 **Responsorium** A dextris michi dominus ne commouear. Propter hoc dilatatum est cor meum et exultauit[^18] mea.  
-**versus** Dominus pars hereditatis mee et calicis meis[^19], tu es qui restitues hereditatem meam michi. Propter hoc dilatatum.  
+**versus** Dominus pars hereditatis mee et calicis meis,[^19] tu es qui restitues hereditatem meam michi. Propter hoc dilatatum.  
 **In secundo. antiphona** Bonorum.  
 
 *[Psalm 15]*
@@ -354,7 +354,7 @@ Magnificans salutes regis eius: et faciens misericordiam Christo suo dauid, et s
 **antiphona** Bonorum meorum non indigens[^20] in te speraui, exaudi me domine. **versus** Quoniam tu illuminas lucernam meam domine, deus meus illumina tenebras meas.[^21]  
 Pater noster. Ipsius pietas et misericordia nos adiuuet. Qui cum patre et spiritu sancto uiuit et regnat in secula seculorum amen. Iube domine benedicere. Deus pater omnipotens sit nobis *[At the foot, in a later hand:]* **antiphona.** Dominus firmamentum meum et refugium meum. **versus** Media nocte surgebam ad confitendum tibi. Super iudicia iustificationis tue.  
 <sup>[46r]</sup> propicius et clemens. amen. **Lectio. quarta**  
-Desidero enim uos uidere ut aliquid imperciar uobis gratie spiritualis ad confirmandos nos[^22], id est simul consolari in nobis[^23] per ea que inuicem est fidem fidem[^24] nram[^25] atque meam. Nolo autem ignorare uos fratres quia sepe proposui uenire ad uos, sed prohibitus sum usque adhuc, ut aliquem fructum habeam in uobis sicut et in ceteris gentibus. Tu autem.  
+Desidero enim uos uidere ut aliquid imperciar uobis gratie spiritualis ad confirmandos nos,[^22] id est simul consolari in nobis[^23] per ea que inuicem est fidem fidem[^24] nram[^25] atque meam. Nolo autem ignorare uos fratres quia sepe proposui uenire ad uos, sed prohibitus sum usque adhuc, ut aliquem fructum habeam in uobis sicut et in ceteris gentibus. Tu autem.  
 **Responsorium** Notas michi fecisti domine uias uite, adimplebis me leticia uultus tui, delectationes in dextera tua usque in finem. **versus** Tu es qui restitues hereditatem meam michi. Adimplebis me.  
 Iube domne benedicere.  
 <sup>[46v]</sup> Christus perpetue det nobis gaudia uite. amen. **Lectio. v.**  
@@ -423,7 +423,7 @@ Assit dominus deus noster ut docet[^32] nobis reddere quod promisimus. hesterno 
 **Responsorium** Ad te domine leuaui animam meam, deus meus in te confido non erubescam.  
 <sup>[51r]</sup> **versus** Custodi animam meam et eripe me. Deus meus.  
 Iube domine benedicere. Diuinum auxilium maneat semper nobiscum. amen. **Lectio. viij.**  
-Bonum[^34] itaque opus est iam morari diucius in commendando miracula dei. Ipse est enim deus qui per uniuersam creaturam cotidiana miracula fecit, que hominibus non facilitate sed assiduitate inluerunt[^35]. Rara autem que facta sunt ab eodem domino, id est a uerbo propter nos incarnato, maiorem stuporem hominibus intulerunt. non quia maiora erant quam sunt ea que cotidie in creatura facit. Tu autem.  
+Bonum[^34] itaque opus est iam morari diucius in commendando miracula dei. Ipse est enim deus qui per uniuersam creaturam cotidiana miracula fecit, que hominibus non facilitate sed assiduitate inluerunt.[^35] Rara autem que facta sunt ab eodem domino, id est a uerbo propter nos incarnato, maiorem stuporem hominibus intulerunt. non quia maiora erant quam sunt ea que cotidie in creatura facit. Tu autem.  
 **Responsorium** Audiam domine uocem <sup>[51v]</sup> laudis tue, ut enarrem uniuersa mirabilia tua. **versus**[^36] Domine dilexi decorem domus tue, et locum habitationis glorie tue. Ut enarrem.  
 Iube domine benedicere. Ad societatem ciuium supernorum perducat nos rex angelorum. amen. **Lectio ix.**  
 Ista que cotidie fiunt tamquam naturali cursu peraguntur. illa uero efficatiam potencie tamquam presentis exibuisse uidentur oculis hominum. Diximus sicut meministis, resurrexit unus a mortuis, obstupuerunt homines. cum cotidie nasci qui non erat nemo miretur. Sed aquam in uinum uersam quis non miretur. cum et hoc annis omnibus deus in uitibus faciat. Tu autem.  
@@ -576,10 +576,10 @@ Diesen ymnus heldit man up laudes van drucinde octauen bis des eristen sundais i
 Preco dierum iam sonet noctis profunde peruigil, nocturna lux uiantibus et noctem nocte[^41] segregans.  
 Hoc excitatus lucifer soluit polum caligine, hoc omnis error[^42] chorus uiam nocendi deserit.  
 Hoc nauta uirens[^43] colligit pontique mitescunt freta, hoc ipsa petra ecclesie canente culpam diluit.  
-Surgamus ergo strenniue[^44], gallus iacentes excitat et sompnolentes increpat, gallus negantes arguit.  
+Surgamus ergo strenniue,[^44] gallus iacentes excitat et sompnolentes increpat, gallus negantes arguit.  
 Gallo canente spes redit, egris salus refunditur, mucro latronis conditur, lapsis fides reuertitur.  
 Ihesu labentes respice et nos uidendo corrige, si respicis <sup>[59v]</sup> lapsi stabunt fletuque culpa soluitur.  
-Tu lux refulge sensibus mentisque sompnum discute, te nostra uox primum sonet et soluamus tibi[^45].  
+Tu lux refulge sensibus mentisque sompnum discute, te nostra uox primum sonet et soluamus tibi.[^45]  
 Deo patri sit gloria eiusque soli filio cum spiritu paraclito et nunc et in perpetuum. amen.  
 Diesen ymnus heldit man up laudes van andais pincsten bis sente Remeismissen. **ymnus**  
 Ecce iam noctis tenuatur umbra, lucis aurora rutilans choruscat, uiribus totis rogitemus omnes cuncti potentem.  

@@ -13,7 +13,7 @@ Sumite psalmum et date tympanum: psalterium iocundum <sup>[158v]</sup> cum cytha
 Bucinate in eomenia tuba: in insigni die sollempnitatis uestre.  
 Quia preceptum in israel est: et iudicium deo iacob.  
 Testimonium in ioseph posuit illud cum exiret de terra egypti: linguam quam non nouerat audiuit.  
-Diuertit ab oneribus dorsum eius: manus eius in cophino seruerunt[^3].  
+Diuertit ab oneribus dorsum eius: manus eius in cophino seruerunt.[^3]  
 In tribulatione inuocasti me et liberaui te: et exaudiui te in abscondito tempestatis, probaui te apud aquam contradictionis.  
 Audi populus meus et contestabor te: israhel si me audieris, non erit in te deus recens neque adorabis deum alienum.  
 Ego enim sum dominus deus tuus: qui eduxi te de terra egypti, dilata <sup>[159r]</sup> os tuum et implebo illud.  
@@ -162,13 +162,13 @@ Tui sunt celi et tua est terra: orbem terre et plenitudinem eius tu fundasti, aq
 Thabor et hermon in nomine tuo exultabunt: tuum brachium cum potencia.  
 Firmetur manus <sup>[166v]</sup> tua et exaltetur dextera tua: iusticia et iudicium preparatio sedis tue.  
 Misericordia et ueritas precedent faciem tuam: beatus populus qui scit iubilationem.  
-Domine in lumine uultus tui ambulabunt, et in nomine tuo exultabunt tota die: et in iusticia tua exultabuntur[^11].  
+Domine in lumine uultus tui ambulabunt, et in nomine tuo exultabunt tota die: et in iusticia tua exultabuntur.[^11]  
 Quia[^12] gloria uirtutis eorum tu es: et in beneplacito tuo exaltabitur cornu nostrum.  
 Quia domini est assumptio nostra: et sancti israel regis nostri.  
 Tunc locutus es in uisione sanctis tuis: et dixisti posui adiutorium in potente, et exaltaui electum de plebe mea.  
 Inueni dauid seruum meum: oleo sancto meo unxi eum.  
 Manus enim mea auxiliabitur ei: et brachium <sup>[167r]</sup> meum confirmabit eum.  
-Nichil proficiet inimicus in nobis[^13]: et filius iniquitatis non apponet nocere ei.  
+Nichil proficiet inimicus in nobis:[^13] et filius iniquitatis non apponet nocere ei.  
 Et concidam a facie ipsius inimicos eius: et odientes eum in fugam conuertam.  
 Et ueritas mea et misericordia mea cum ipso: et in nomine meo exaltabitur cornu eius.  
 Et ponam in mari manum eius: et in fluminibus dexteram eius.  
@@ -272,11 +272,11 @@ Confundantur omnes qui adorant sculptilia: aut[^19] qui gloriantur in simulacris
 Adorate eum omnes <sup>[172v]</sup> angeli eius: audiuit et letata est syon.  
 Et exultauerunt filie iude: propter iudicia tua domine.  
 Quoniam tu dominus altissimus super omnem terram: nimis exaltatus es super omnes deos.  
-Qui diligitis dominum odite malum: custodit dominus animas sanctorum suorum, de manu peccatoris liberate[^20].  
+Qui diligitis dominum odite malum: custodit dominus animas sanctorum suorum, de manu peccatoris liberate.[^20]  
 Lux orta est iusto: et rectis corde leticia.  
 Letamini iusti in domino: et confitemini memorie sanctificationis eius.  
 **antiphona** Cantate domino et benedicite nomini eius. **versus** Intret in conspectu tuo oratio mea. Inclina aurem tuam ad precem meam. Pater noster. Exaudi domine ihesu Christe. **Lectio prima**  
-<sup>[173r]</sup> Sapienciam autem loquimur inter perfectos, sapienciam uero non huius seculi neque principium huius seculi qui destruuntitur[^21]. sed loquimur dei sapienciam in mysterio que abscondita est, quam predestinauit deus ante secula in gloriam nostram, quam nemo principum huius seculi cognouit. Si enim cognouissent numquam dominum glorie crucifixissent. Tu autem.  
+<sup>[173r]</sup> Sapienciam autem loquimur inter perfectos, sapienciam uero non huius seculi neque principium huius seculi qui destruuntitur.[^21] sed loquimur dei sapienciam in mysterio que abscondita est, quam predestinauit deus ante secula in gloriam nostram, quam nemo principum huius seculi cognouit. Si enim cognouissent numquam dominum glorie crucifixissent. Tu autem.  
 **Responsorium** Confiteor[^22] tibi domine deus in toto corde meo et glorificabo nomen tuum in eternum. Quia misericordia tua domine magna est super me. **versus** Deus meus es tu et confitebor tibi, deus meus es tu et exaltabo te. Quia misericordia.  
 **Lectio**  
 Sed sicut scriptum est, quod oculus non uidit nec <sup>[173v]</sup> auris audiuit, nec in cor hominis ascendit que preparauit deus hijs qui diligunt illum. nobis autem reuelauit deus per spiritum sanctum. Spiritus enim omnia scrutatur, etiam profunda dei. Tu autem.  
@@ -336,7 +336,7 @@ Viam fecisti in mari equis tuis: in luto aquarum multarum.
 Audiui et conturbatus est uenter meus: a uoce contremuerunt labia mea.  
 Ingrediatur putredo in ossibus meis: et subter[^31] me scateat.  
 Vt requiescam <sup>[177r]</sup> in die tribulationis: ut ascendam ad populum accinctum nostrum.  
-Ficus enim non florebit: ei[^32] non erit germen inimicis[^33].  
+Ficus enim non florebit: ei[^32] non erit germen inimicis.[^33]  
 Mencietur opus oliue: et arua non afferet[^34] cibum.  
 Abscidetur de ouili pecus: et non erit armentum in presepibus.  
 Ego autem in domino gaudebo: et exultabo in deo ihesu meo.  

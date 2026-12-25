@@ -156,8 +156,8 @@ Memor esto congregationis tue: quam possedisti ab inicio.
 Redemisti uirgam hereditatis <sup>[140v]</sup> tue: mons syon in quo habitasti in eo.  
 Leua manus tuas in superbias eorum in finem: quanta malignatus est inimicus in sancto.  
 Et gloriati sunt qui oderunt te: in medio sollempnitatis tue.  
-Posuerunt signa sua signa: et non cognouerunt sicut in exitu super sompnum[^18].  
-Quasi in silua lignorum securibus exciderunt ianuas eius in idipsum: in securi et ascia deiecerunt eos[^19].  
+Posuerunt signa sua signa: et non cognouerunt sicut in exitu super sompnum.[^18]  
+Quasi in silua lignorum securibus exciderunt ianuas eius in idipsum: in securi et ascia deiecerunt eos.[^19]  
 Incenderunt igni sanctuarium tuum: in terra polluerunt tabernaculum nominis tui.  
 Dixerunt in corde suo cognatio eorum simul: quiescere faciamus omnes dies festos dei a terra.  
 Signa nostra <sup>[141r]</sup> non uidimus iam non est propheta: et nos non cognoscet amplius.  
@@ -183,7 +183,7 @@ Gloria. **antiphona** [Li]berasti uirgam hereditatis tue.[^22] **antiphona** Et 
 Narrabimus mirabilia tua: cum accepero tempus ego iusticias iudicabo.  
 Liquefacta est terra et omnes qui habitant in ea: ego confirmaui columpnas eius.  
 Dixi iniquis nolite inique agere:[^23] delinquentibus nolite exaltare cornu.  
-Nolite extollere in altum cornu n[o]strum[^24]: nolite loqui aduersus deum iniquitatem.  
+Nolite extollere in altum cornu n[o]strum:[^24] nolite loqui aduersus deum iniquitatem.  
 Quia neque ab oriente neque ab occidente neque a desertis montibus: quoniam deus iudex est.  
 Hunc humiliat et hunc exaltat: quia calix in manu domini uini meri plenus mixto.  
 Et inclinauit ex hoc in <sup>[142v]</sup> hoc ueruntamen fex eius non est exinanita: bibent omnes peccatores terre.  
@@ -247,7 +247,7 @@ Filij effrem intendentes et intendentes[^30] arcum: conuersi sunt in die belli.
 Non custodierunt testamentum dei: et in lege eius noluerunt ambulare.  
 Et obliti sunt benefactorum eius: et mirabilium eius que ostendit eis.  
 Coram patribus eorum fecit mirabilia: in terra egypti in campo thaneos.  
-Interrupit mare et perduxit eos: et statuit aquas quasi in utrem[^31].  
+Interrupit mare et perduxit eos: et statuit aquas quasi in utrem.[^31]  
 Et deduxit eos in nube diei: et tota nocte in illuminatione ignis.  
 Interrupit petram in heremo: et adequauit eos uelud in abysso multa.  
 Et eduxit aquam de <sup>[146r]</sup> petra: et deduxit tamquam flumina aquas.  
@@ -281,7 +281,7 @@ Et conuersi sunt et temptauerunt deum: et sanctum israhel exacerbauerunt.
 Non sunt recordati manus eius: die qua redemit eos de manu tribulantis.  
 Sicut posuit in egypto signa sua: et prodigia sua in campo thaneos.  
 Et conuertit in sanguinem flumina eorum: et imbres eorum ne biberent.  
-Misit in eos cynomiam et comedit <sup>[148r]</sup> eos: et ranam et disperdidit eos eos[^34].  
+Misit in eos cynomiam et comedit <sup>[148r]</sup> eos: et ranam et disperdidit eos eos.[^34]  
 Et dedit erugini fructus eorum: et labores eorum locuste.  
 Et occidit in grandine uineas eorum: et moros eorum in pruina.  
 Et tradidit grandini iumenta eorum: et possessionem eorum igni.  
@@ -308,7 +308,7 @@ Et reppulit tabernaculum ioseph: et tribum effrem non elegit.
 Sed elegit tribum iuda: montem syon quem dilexit.  
 Et edificauit sicut unicornis sanctificium suum: in terra quam fundauit in secula.  
 Et elegit dauid seruum suum, et sustulit eum de gregibus ouium: de post phetantes accepit eum.  
-Pascere iacob seruum[^36]: et israel hereditatem suam.  
+Pascere iacob seruum:[^36] et israel hereditatem suam.  
 Et pauit eos in innocencia cordis sui: et in[^37] intellectibus manuum suarum deduxit eos.  
 Gloria. **antiphona** Tu es deus qui facis mirabilia. **antiphona** Propicius.  
 
@@ -361,7 +361,7 @@ Videte enim uocationem nostram[^42] fratres, quia non multi sapientes secundum c
 Ex ipso enim uos estis in Christo ihesu qui factus nobis sapienciam a deo et iusticia et sanctificatio et redemptio, ut quemadmodum scriptum est, qui gloriatur in domino glorietur. Et ego cum uenissem ad uos fratres, ueni non in sublimitate sermonis aut sapiencie, annuncians uobis testimonium Christi. Tu autem.  
 **Responsorium** Repleatur os meum laude ut ymnum dicam glorie tue tota die magnificenciam tuam. noli me proicere in tempore senectutis. dum defecerit uirtus mea deus ne derelinquas me. **versus** Gaudebunt labia mea dum cantauero <sup>[153v]</sup> tibi et anima mea quam redemisti. Dum defecerit.  
 **Lectio tercia**  
-Non enim iudicaui me scire aliquid inter uos nisi Christum ihesum et hunc crucifixum. Et ego in infirmitate et tremore multo fui inter uos. et sermo meus et predicatio mea non in persuasilibus humane sapiencie uerbis, sed in ostensione spiritus et ueritatis[^43]. ut fides nostra[^44] non sit in sapiencia hominum sed in uirtute dei. Tu autem domine.  
+Non enim iudicaui me scire aliquid inter uos nisi Christum ihesum et hunc crucifixum. Et ego in infirmitate et tremore multo fui inter uos. et sermo meus et predicatio mea non in persuasilibus humane sapiencie uerbis, sed in ostensione spiritus et ueritatis.[^43] ut fides nostra[^44] non sit in sapiencia hominum sed in uirtute dei. Tu autem domine.  
 **Responsorium** Gaudebunt labia mea dum cantauero tibi, et anima mea quam redemisti domine. **versus** Sed et lingua mea meditabitur iusticiam tuam. Et anima mea.  
 
 *[Thursday lauds]*

@@ -206,7 +206,7 @@ Tu mandasti: mandata tua custodiri nimis.
 Vtinam dirigantur uie mee: ad custodiendas iustificationes tuas.  
 Tunc non confundar: cum perspexero in omnibus mandatis tuis.  
 Confitebor <sup>[215r]</sup> tibi in directione cordis: in eo quod didici iudicia iusticie tue.  
-Iustificationes tuas costodiam[^12]: non me derelinquas usquequaque.  
+Iustificationes tuas costodiam:[^12] non me derelinquas usquequaque.  
 In quo corrigit adolescentior uiam suam: in custodiendo sermones tuos.  
 In toto corde meo exquisiui te: ne repellas me a mandatis tuis.  
 In corde meo abscondi eloquia tua: ut non peccem tibi.  
@@ -284,7 +284,7 @@ Deus in adiutorium. Sanctus deus, sanctus fortis, sanctus et immortalis miserere
 Benedic anima mea domino. Et omnia que intra me sunt nomini sancto eius.  
 Benedic anima domino. Et noli obliuisci omnes retributiones eius.  
 Qui propiciatur <sup>[220r]</sup> omnibus iniquitatibus tuis. Qui sanat omnes infirmitates tuas.  
-Qui redimit de interitu uitam meam[^17]. Qui coronat te in misericordia et miserationibus.  
+Qui redimit de interitu uitam meam.[^17] Qui coronat te in misericordia et miserationibus.  
 Qui replet in bonis desiderium tuum. Renouabitur ut aquile iuuentus tua.  
 Adiutorium nostrum in nomine domini. Qui fecit celum et terram.  
 Confiteor deo omnipotenti. Als da uuor. *[German: "as there before"; written uůr.]*  
@@ -368,7 +368,7 @@ Extingue <sup>[224v]</sup> flammas litium, aufer calorem noxium, confer salutem 
 Presta pater pijssime. **antiphona** Te semper.  
 Defecit in salutare tuum anima mea: et in uerbum tuum supersperaui.  
 Defecerunt oculi mei in eloquium tuum: dicentes quando consolaberis me.  
-Quia factus sum sicut uter in pruma[^20]: iustificationes tuas non sum oblitus.  
+Quia factus sum sicut uter in pruma:[^20] iustificationes tuas non sum oblitus.  
 Quot sunt dies serui tui: quando facies de persequentibus me iudicium.  
 Narrauerunt michi iniqui fabulationes: sed non ut lex tua.  
 Omnia mandata tua ueritas: iniqui persecuti sunt me adiuua me.  
@@ -411,7 +411,7 @@ Confite[^23] timore tuo carnes meas: a iudicijs enim tuis timui.
 Feci iudicium et iusticiam: non tradas me calumpniantibus me.  
 Suscipe seruum tuum in bonum: non calumpnientur me superbi.  
 Oculi mei defecerunt in salutare tuum: et in eloquium iusticie tue.  
-Fac cum seruo tuo secundum misericordiam tuam tuam[^24]: et iustificationes tuas doce me.  
+Fac cum seruo tuo secundum misericordiam tuam tuam:[^24] et iustificationes tuas doce me.  
 Seruus tuus sum ego <sup>[227v]</sup> da michi intellectum: ut sciam testimonia tua.  
 Tempus faciendi domine: dissipauerunt legem tuam.  
 Ideo dilexi mandata tua: super aurum et topazion.  
@@ -432,7 +432,7 @@ Collecta als des sundais. *[German: "the collect as on Sunday".]*
 
 **Zuo nonen. ymnus** *[German: "at none"; written zů.]*  
 Deus in adiutorium.  
-Rerum deus tenax uigor, inmotus in te permanet[^26], lucis diurne tempora successibus determinans.  
+Rerum deus tenax uigor, inmotus in te permanet,[^26] lucis diurne tempora successibus determinans.  
 Largire clarum uespere, quo uita nusquam decidat, set premium mortis sacre uite perhennis[^27] gloria.  
 Presta pater pijssime. **antiphona** Karitas.  
 Mirabilia testimonia tua: ideo scrutata est <sup>[228v]</sup> anima mea.  
@@ -591,7 +591,7 @@ Collecta als des sundais. *[German: "the collect as on Sunday".]*
 *[Wednesday vespers]*
 
 **Des gudestais vespere** *[German: "Wednesday vespers".]*  
-Deus in adiutorium. **antiphona** Non confundantur[^36]. **psalmus**  
+Deus in adiutorium. **antiphona** Non confundantur.[^36] **psalmus**  
 
 *[Psalm 126]*
 
@@ -693,13 +693,13 @@ Quoniam illic mandauit dominus benedictionem: et uitam usque in seculum.
 
 *[Psalm 134]*
 
-Laudate nomen domini: laudate serui domini[^42].  
+Laudate nomen domini: laudate serui domini.[^42]  
 Qui statis in domo domini: in atrijs domus dei nostri.  
 Laudate dominum quia bonus dominus: psallite nomini eius quoniam suaue est.  
 Quoniam iacob elegit sibi dominus: israel in possessionem sibi.  
 Quia ego cognoui quod magnus est dominus: et deus noster pre omnibus dijs.  
 Omnia[^43] quecumque uoluit dominus[^44] fecit: <sup>[240v]</sup> in celo et in terra, in mari et in omnibus abyssis.  
-Educens nubes ab extre[^45]: fulgura in pluuiam fecit.  
+Educens nubes ab extre:[^45] fulgura in pluuiam fecit.  
 Qui producit uentos de thesauris suis: qui percussit primogenita egypti ab homine usque ad pecus.  
 Emisit signa et prodigia in medio tui egypte: in pharahonem et in omnes seruos eius.  
 Qui percussit gentes multas: et occidit reges fortes.  
@@ -733,7 +733,7 @@ Quomodo cantabimus canticum domini: in terra aliena.
 Si oblitus fuero tui iherusalem: obliuioni detur dextera mea.  
 Adhereat lingua mea faucibus meis: si non meminero tui.  
 Si non proposuero iherusalem: in principio leticie mee.  
-Memor esto domine filiorum edon[^50]: in die iherusalem.  
+Memor esto domine filiorum edon:[^50] in die iherusalem.  
 Qui dicunt exinanite exinanite: usque ad fundamentum in ea.  
 Filia babilonis misera: beatus qui retribuet tibi retributionem tuam quam retribuisti nobis.  
 Beatus qui tenebit: et allidet paruulos suos ad petram.  
@@ -759,7 +759,7 @@ Confitebor tibi domine in toto corde meo: quoniam audisti uerba oris mei.
 In conspectu angelorum psallam tibi: adorabo ad templum sanctum tuum et confitebor nomini tuo.  
 Super misericordia tua et ueritate tua: quoniam magnificasti super omne nomen sanctum tuum.  
 In quacumque die inuocauero te exaudi me: multiplicabis in anima mea uirtutem.  
-Confiteantur tibi domine omnes reges terre: quia audierunt omnia uerba oris mei[^52].  
+Confiteantur tibi domine omnes reges terre: quia audierunt omnia uerba oris mei.[^52]  
 Et cantent in uijs domini: quoniam magna est gloria domini.  
 Quoniam <sup>[244r]</sup> excelsus dominus et humilia respicit: et alta a longe cognoscit.  
 Si ambulauero in medio tribulationis uiuificabis me: et super iram inimicorum meorum extendisti manum tuam, et saluum me fecit dextera tua.  
@@ -772,7 +772,7 @@ Domine probasti me et cognouisti me: tu cognouisti sessionem meam et resurrectio
 Intellexisti cogitationes meas de longe: semitam meam et funiculum meum inuestigasti.  
 Et omnes uias meas preuidisti: quia non est sermo in lingua mea.  
 Ecce <sup>[244v]</sup> tu domine cognouisti omnia nouissima et antiqua: tu formasti me et posuisti super me manum tuam.  
-Mirabilis facta est scientia tua ex me: confortata est et non potero ad eum[^53].  
+Mirabilis facta est scientia tua ex me: confortata est et non potero ad eum.[^53]  
 Quo ibo a spiritu tuo: et quo a facie tua fugiam.  
 Si ascendero in celum tu illic es: si descendero ad infernum ades.  
 Si sumpsero pennas meas diluculo: et habitauero in extremis maris.  
@@ -797,7 +797,7 @@ Gloria. **antiphona** Domine probasti me et cognouisti me. **antiphona** A uiro.
 
 Eripe me domine ab homine malo: a uiro iniquo eripe me.  
 Qui cogitauerunt iniquitates in corde: tota die constituebant prelia.  
-Acuerunt linguam suam sicut serpentes[^56]: uenenum aspidum sub labijs eorum.  
+Acuerunt linguam suam sicut serpentes:[^56] uenenum aspidum sub labijs eorum.  
 Custodi me <sup>[246r]</sup> domine de manu peccatoris: et ab hominibus iniquis eripe me.  
 Qui cogitauerunt subplantare gressus meos: absconderunt superbi laqueum michi.  
 Et funes extenderunt in laqueum: iuxta inter[^57] scandalum posuerunt michi.  
@@ -813,7 +813,7 @@ Gloria. **antiphona** A uiro iniquo libera me domine. **antiphona** Domine.
 
 *[Psalm 140]*
 
-Domine clamaui ad te et sanasti me[^60]: intende uoci mee cum clamauero ad te.  
+Domine clamaui ad te et sanasti me:[^60] intende uoci mee cum clamauero ad te.  
 Dirigatur oratio mea sicut incensum in conspectu tuo: eleuatio manuum mearum sacrificium uespertinum.  
 Pone domine custodiam ori meo: et hostium circumstancie labijs meis.  
 Non declines cor meum in uerba malicie: ad excusandas <sup>[247r]</sup> excusationes in peccatis.  
@@ -897,7 +897,7 @@ Oculi omnium in te sperant domine: et tu das escam illorum in tempore oportuno.
 Aperis tu manum tuam: et imples omne animal benedictione.  
 Iustus dominus in omnibus uijs suis: et sanctus in omnibus operibus suis.  
 Prope est dominus omnibus inuocantibus eum: omnibus inuocantibus eum in ueritate.  
-<sup>[251r]</sup> Voluntatem timentium se faciet: et deprecationem eorum exaudiet et saluos faciet ea[^64].  
+<sup>[251r]</sup> Voluntatem timentium se faciet: et deprecationem eorum exaudiet et saluos faciet ea.[^64]  
 Custodit dominus omnes diligentes se: et omnes peccatores disperdet.  
 Laudationem domini loquetur os meum: et benedicat omnis caro nomini sancto eius in seculum et in seculum seculi.  
 Gloria. **antiphona** Per singulos dies benedicant[^65] te domine. **antiphona** Laudabo.  
@@ -959,7 +959,7 @@ Collecta als des sundais. *[German: "the collect as on Sunday".]*
 Iube domine benedicere. Noctem quietem et finem perfectum concedas[^72] nobis omnipotens dominus. amen.  
 **Lectio**  
 Fratres sobrij estote et uigilate, quia aduersarius uester dyabolus tamquam leo rugiens circuit querens quem deuoret, <sup>[254r]</sup> cui resistite fortes in fide. Tu autem.  
-**Responsorium** Adiutorium nostrum in nomine domine[^73]. Qui fecit celum et terram. Pater noster. Confiteor deo omnipotenti.  
+**Responsorium** Adiutorium nostrum in nomine domine.[^73] Qui fecit celum et terram. Pater noster. Confiteor deo omnipotenti.  
 Alse zuo primen. *[German: "as at prime"; written zů.]*  
 Conuerte nos deus salutaris noster. Et auerte iram tuam a nobis.  
 Deus in adiutorium meum. Domine ad adiuuandum. **antiphona** Miserere.  
@@ -1012,11 +1012,11 @@ Gloria.
 
 Ecce nunc benedicite dominum: omnes serui domini.  
 Qui statis in domo domini: in atrijs domus <sup>[256v]</sup> dei nostri.  
-In noctibus extollite manus uestras in sancta: et benedicite domino[^75].  
+In noctibus extollite manus uestras in sancta: et benedicite domino.[^75]  
 Benedicat te dominus ex syon: qui fecit celum et terram.  
 Gloria. **antiphona** Miserere michi domine et exaudi orationem meam.  
 **ymnus**  
-Te lucis ante terminum rerum creator poscimus, ut solita clementia sis presul a custodia[^76].  
+Te lucis ante terminum rerum creator poscimus, ut solita clementia sis presul a custodia.[^76]  
 Procul recedant sompnia et noxium[^77] fantasmata, hostemque nostrum comprime ne polluantur corpora.  
 Presta pater omnipotens per ihesum Christum dominum, qui tecum inperpetuum regnat cum sancto spiritu. amen.  
 **Capitulum.**  
@@ -1062,7 +1062,7 @@ Et tamen non tres omnipotentes: sed unus <sup>[259r]</sup> omnipotens.
 Ita deus pater[^80] deus filius: deus et spiritus sanctus.  
 Et tamen non tres dij: sed unus est deus.  
 Ita dominus pater dominus filius: dominus et spiritus sanctus.  
-Et tamen non domini[^81]: sed unus est dominus.  
+Et tamen non domini:[^81] sed unus est dominus.  
 Quia sicut singillatim unamquamque personam deum et dominum confiteri cristiana ueritate compellimur: ita tres deos aut dominos dicere catholica religione prohibemur.  
 Pater a nullo est factus: nec creatus nec genitus.  
 Filius a patre solo est: non factus nec creatus sed genitus.  

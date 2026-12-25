@@ -1,4 +1,4 @@
-# Psalter: Wednesday at matins and lauds (Psalms 52–67)
+# Psalter: Wednesday at matins and lauds (Psalms 52–67), and the start of Thursday
 
 ### Fol. 113v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000233_sap.jpg)) {#f113v}
 
@@ -431,3 +431,43 @@ Induti sunt arietes ouium et ualles habundabu*n*t frumento: clamabunt et enim ym
 Exultauit cor meu*m* in d*omi*no: et exaltatu*m* est cornu meu*m* in deo meo.  
 Dilatatum est os meu*m* super inimicos meos: quia letata sum in salutari tuo.  
 Non est sanctus ut est d*omi*n*u*s: neq*ue* enim est alius extra te et no*n* est fortis sicut d*eu*s  
+
+### Fol. 130v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000267_sap.jpg)) {#f130v}
+
+noster.  
+Nolite multiplicare loqui sublimia: gloriantes.  
+Recedant uetera de ore uestro: quia deus scienciar*um* d*omi*n*u*s et ipsi p*re*parantur cogitationes.  
+Arcus forciu*m* sup*er*atus est: et infirmi accincti su*n*t robore.  
+Repleti prius pro panib*us* se locauerunt: et famelici saturati su*n*t.  
+Donec sterilis peperit plurimos: et que multos habebat filios infirmata est.  
+Dominus mortificat et uiuificat: deducit ad inferos et reducit.  
+Dominus pauperem facit et ditat: humiliat et sublimat.  
+Suscitans de puluere egenu*m*: et de stercore erigens paupere*m*.  
+Vt sedeat cu*m* principib*us*:  
+
+### Fol. 131r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000268_sap.jpg)) {#f131r}
+
+et solium glorie teneat.  
+Domini enim sunt cardines t*er*re: et posuit super eos orbem.  
+Pedes [ed.: a blue S has been painted for P] sanctor*um* suor*um* seruabit et impij in tenebris [ed.: written tenebbs] co*n*ticescent: quia no*n* in fortitudine sua roborabitur uir.  
+Dominum formidabu*n*t aduersarij ei*us*: et sup*er* ipsos in celis tonabit.  
+Dominus iudicabit fines t*er*re et dabit imperiu*m* regi suo: et sublimabit cornu *christi* [ed.: written xpi] sui.  
+**a*ntiphona*** Exultauit cor meum in d*omi*no. **ps*almus*** Laudate d*omi*n*u*m de celis. **a*ntiphona*** Celi celor*um* laudate deum.  
+**Capit*u*l*um*** Nox p*re*cessit dies aut*em* app*ropinquabit*.  
+**ymnus.**  
+Nox tenebre et nubila co*n*fusa mu*n*di et turbida [ed.: partly blotted], lux intrat albescit po-  
+
+### Fol. 131v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000269_sap.jpg)) {#f131v}
+
+[ed.: A bird in the upper margin.]  
+lus *christus* [ed.: written xpc] uenit discedite.  
+Caligo terre scinditur percussa solis spiculo, rebusq*ue* iam color redit uultu nitentis syderis.  
+Te *Christ*e solum nouim*us*, te mente pura et simplici, flendo et canendo q*ue*sumus intende nostris sensib*us*.  
+Sint multa fulcis [ed.: sic, for fucis] illita que luce purgent*ur* tua, tu lux eor*um* [ed.: sic, for eoi] syderis uultu sereno illumina.  
+Presta pat*er* pijssime patri*sque*.  
+**v*ersus*** Repleti sum*us* mane m*isericord*ia tua d*omi*ne. **ps*almus*** Benedictus d*omi*n*u*s d*eu*s israhel. **a*ntiphona*** Salute*m* ex inimicis n*ost*ris *et* de manu o*m*n*iu*m qui oderunt nos libera nos domine. [ed.: later hand, over an erasure]  
+
+*[Thursday matins]*
+
+**Des Dunrestais** [ed.: German, "for Thursday", in the Cologne form of the day's name.]  
+Domine labia mea aperies. Et os meu*m*. **Inuitat*orium*** Adorem*us* d*omi*n*u*m q*uonia*m ipse fecit nos.  

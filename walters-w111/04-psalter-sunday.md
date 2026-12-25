@@ -2,7 +2,9 @@
 
 [ed.: The original late 13th-century manuscript begins here. Colored initials, which open each verse, are not marked separately. In the decoration notes, "bar border" means the illuminated bar in the margin beside a new psalm.]  
 
-### Fol. 24r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000054_sap.jpg)) {#f24r}
+<a id="f24r"></a>
+
+### Fol. 24r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000054_sap.jpg))
 
 [ed.: Historiated initial D: a crowned and nimbed woman seated, holding a covered vessel or reliquary (my description, not the catalogue's); full border with a winged grotesque below.]  
 Domine labia mea aperies. Et os meum annuntiabit laude*m* tuam.  
@@ -11,7 +13,9 @@ Gloria patri. Sicut erat.
 **Inuitatori*um*** [A]doremus d*omi*n*u*m qui fecit nos [ed.: the initial A was never supplied]. **psalm*us*** Venite exultem*us* do*mino*.  
 Diesen ymnus heldit man van drucinde octauen biz des eristen sundais in der uasten. Inde van sente Remeigis missen biz aduente. **ymnus**  
 
-### Fol. 24v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000055_sap.jpg)) {#f24v}
+<a id="f24v"></a>
+
+### Fol. 24v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000055_sap.jpg))
 
 Primo dieru*m* omniu*m* quo mu*n*dus extat conditus, u*e*l quo resurgens conditor nos morte uita [ed.: sic, for uicta] liberat.  
 Pulsis procul te*m*porib*us* [ed.: sic, for torporibus] surgamus om*ne*s ocius, *et* nocte queramus pium sicut p*ro*ph*et*am nouim*us*.  
@@ -21,7 +25,9 @@ Iam nu*n*c paterna claritas te postulam*us* affatim, assit [ed.: sic, for absit]
 Ne feda sit u*e*l lubrica compago n*ost*ri corporis, per que auerni ignib*us* ip*s*i crememur acrius.  
 Ob hoc  
 
-### Fol. 25r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000056_sap.jpg)) {#f25r}
+<a id="f25r"></a>
+
+### Fol. 25r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000056_sap.jpg))
 
 redemptor quesumus ut probra n*ost*ra diluas, uite perennis co*m*moda nobis benigne co*n*feras.  
 Quo carnis actu exules effecti ip*s*i celibes, ut prestolamur cernui melos canamus glorie.  
@@ -30,13 +36,17 @@ Diesen ymnus heldit man vp nocturne. van andais pincsten biz sente Remeismissen.
 Nocte surgentes uigilemus om*ne*s, semper in psalmis meditemur, atq*ue* uirib*us* totis domino canamus dulciter ymnos.  
 Vt pio regi parit*er* canentes, cum suis sanctis meream*ur* aulam ingredi celi, simul et beata*m*  
 
-### Fol. 25v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000057_sap.jpg)) {#f25v}
+<a id="f25v"></a>
+
+### Fol. 25v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000057_sap.jpg))
 
 ducere uitam.  
 Prestet hoc nobis deitas beata patris ac nati pariterq*ue* spiritus sancti, cuius roborat [ed.: sic, for reboat] in omni gloria mundo. am*en*.  
 [ed.: Below, in later hands, the numerals 1–14; the rest of the ruled page is blank. A leaf with Psalm 1 is missing after this page.]  
 
-### Fol. 26r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000058_sap.jpg)) {#f26r}
+<a id="f26r"></a>
+
+### Fol. 26r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000058_sap.jpg))
 
 *[Psalm 2]*
 
@@ -45,11 +55,13 @@ Astiterunt reges terre et principes co*n*uenerunt in unu*m*: aduersus dominu*m* 
 Dirumpamus uincula eorum: et proiciamus a nobis iugum ipsor*um*.  
 Qui habitat in celis irridebit eos: et dominus subsannabit eos.  
 Tunc loquetur ad eos in ira sua: et in furore suo co*n*turbabit eos.  
-Ego aute*m* constitutus sum rex ab eo super syon monte*m* sanctu*m* eius: predicant [?] preceptu*m* eius.  
+Ego aute*m* constitutus sum rex ab eo super syon monte*m* sanctu*m* eius: predicant [ed.: sic, for predicans] preceptu*m* eius.  
 Domin*us* dixit ad me filius meus es tu: ego hodie genui te.  
 Postula a  
 
-### Fol. 26v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000059_sap.jpg)) {#f26v}
+<a id="f26v"></a>
+
+### Fol. 26v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000059_sap.jpg))
 
 me et dabo tibi gentes hereditatem tuam: et possessionem tuam terminos terre.  
 Rege eos in uirga ferrea: tamquam uas figuli co*n*fringes eos.  
@@ -62,7 +74,9 @@ Cum exarserit in breui ira eius: beati omnes qui confidunt in eo. **P*salmu*s**
 
 Domine quid multiplicati sunt qui tribulant me: multi insurgunt aduersum  
 
-### Fol. 27r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000060_sap.jpg)) {#f27r}
+<a id="f27r"></a>
+
+### Fol. 27r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000060_sap.jpg))
 
 me.  
 Multi dicunt anime mee: no*n* est salus ipsi in deo eius.  
@@ -76,7 +90,9 @@ Gloria patri. **P*salmu*s**
 
 *[Psalm 4]*
 
-### Fol. 27v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000061_sap.jpg)) {#f27v}
+<a id="f27v"></a>
+
+### Fol. 27v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000061_sap.jpg))
 
 Cum inuocarem exaudiuit me deus iusticie mee: in tribulatione dilatasti michi.  
 Miserere mei: et exaudi orationem meam.  
@@ -86,7 +102,9 @@ Irascimini *et* nolite peccare: que dicitis in cordib*us* uestris, et in cubilib
 Sacrificate sacrificium iusticie et sperate in d*omi*no: multi dicunt quis ostendit nobis bona.  
 Signatum est sup*er* nos lumen uul-  
 
-### Fol. 28r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000062_sap.jpg)) {#f28r}
+<a id="f28r"></a>
+
+### Fol. 28r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000062_sap.jpg))
 
 tus tui domine: dedisti leticiam in corde meo.  
 A fructu frume*n*ti uini et olei sui: multiplicati su*n*t.  
@@ -102,7 +120,9 @@ Q*uonia*m ad te orabo domine: mane exaudies uoce*m* mea*m*.
 Mane astabo tibi et uidebo: q*uonia*m non deus uolens iniquitate*m* tu es.  
 Neq*ue* habitabit iuxta te malignus: neq*ue* permanebu*n*t  
 
-### Fol. 28v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000063_sap.jpg)) {#f28v}
+<a id="f28v"></a>
+
+### Fol. 28v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000063_sap.jpg))
 
 iniusti ante oculos tuos.  
 Odisti om*ne*s qui operantur iniquitatem: perdes om*ne*s qui locuntur mendatiu*m*.  
@@ -113,7 +133,9 @@ Quonia*m* non est in ore eor*um* ueritas: cor eor*um* uanu*m* est.
 Sepulchru*m* patens est guttur eor*um* linguis suis dolose agebant: iudica illos deus.  
 Decida*n*t a cogitationib*us* suis: secundum  
 
-### Fol. 29r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000064_sap.jpg)) {#f29r}
+<a id="f29r"></a>
+
+### Fol. 29r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000064_sap.jpg))
 
 multitudine*m* impietatu*m* eor*um* expelle eos, q*uonia*m irritauerunt te domine.  
 Et letentur om*ne*s qui sperant in te: in eternu*m* exultabunt et habitabis in eis.  
@@ -127,7 +149,9 @@ Domine ne in furore tuo arguas me: neq*ue* in ira tua corripias me.
 Misere*re* mei domine q*uonia*m infirmus su*m*: sana me d*omi*ne quonia*m* co*n*turbata su*n*t ossa mea.  
 Et anima mea turbata est ualde: et tu domine  
 
-### Fol. 29v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000065_sap.jpg)) {#f29v}
+<a id="f29v"></a>
+
+### Fol. 29v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000065_sap.jpg))
 
 usq*ue*quo.  
 Conu*er*tere domine et eripe animam meam: saluu*m* me fac p*ro*pter misericordia*m* tuam.  
@@ -138,7 +162,9 @@ Discedite a me om*ne*s qui operamini iniq*ui*tatem meam, quonia*m* exaudiuit d*o
 Exaudiuit d*omi*n*u*s dep*re*cationem meam: d*omi*n*u*s oratione*m* meam suscepit.  
 Erubescant et co*n*turbent*ur*  
 
-### Fol. 30r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000066_sap.jpg)) {#f30r}
+<a id="f30r"></a>
+
+### Fol. 30r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000066_sap.jpg))
 
 uehementer omnes inimici mei: conuertantur et erubescant ualde uelociter.  
 Gloria.  
@@ -152,7 +178,9 @@ Domine deus meus si feci istud: si est iniquitas in manib*us* meis.
 Si reddidi retribuentib*us* michi mala: decidam merito ab inimicis meis inanis.  
 Persequatur inimicus animam meam:  
 
-### Fol. 30v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000067_sap.jpg)) {#f30v}
+<a id="f30v"></a>
+
+### Fol. 30v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000067_sap.jpg))
 
 et co*m*prehendat *et* co*n*culcet in terra uitam mea*m*: et gloriam mea*m* in puluerem deducat.  
 Exurge d*omi*ne in ira tua: *et* exaltare in finib*us* inimicor*um* meor*um*.  
@@ -162,7 +190,9 @@ Iudica me d*omi*ne secundu*m* iusticiam mea*m*: et secundu*m* innocenciam mea*m*
 Consumetur nequicia peccator*um*: et diriges iustu*m*, scruta*n*s corda et renes deus.  
 Iustu*m* adiutorium meu*m* a domino: qui saluos facit rectos corde.  
 
-### Fol. 31r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000068_sap.jpg)) {#f31r}
+<a id="f31r"></a>
+
+### Fol. 31r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000068_sap.jpg))
 
 Deus iudex iustus fortis *et* patiens: nu*m*quid irascetur p*er* singulos dies.  
 Nisi co*n*uersi fueritis gladiu*m* suu*m* uibrauit: arcu*m* suum tetendit *et* parauit illu*m*.  
@@ -175,7 +205,9 @@ Gloria patri. **P*salmu*s**
 
 *[Psalm 8]*
 
-### Fol. 31v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000069_sap.jpg)) {#f31v}
+<a id="f31v"></a>
+
+### Fol. 31v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000069_sap.jpg))
 
 Domine d*omi*n*u*s noster: quam admirabile est nom*en* tuu*m* in uniuersa terra.  
 Q*uonia*m eleuata e*st* magnifice*n*cia tua: super celos.  
@@ -185,7 +217,9 @@ Quid est homo quod memor es eius: aut filius hominis q*uonia*m uisitas eum.
 Minuisti eu*m* paulomin*us* ab ang*e*lis gl*ori*a *et* honore coronasti eu*m*: *et* constituisti eu*m* sup*er* opera manuu*m* tuar*um*.  
 Omnia subiecisti sub pedib*us* eius: oues *et* boues uniuersas insup*er* *et* peccora  
 
-### Fol. 32r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000070_sap.jpg)) {#f32r}
+<a id="f32r"></a>
+
+### Fol. 32r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000070_sap.jpg))
 
 campi.  
 Volucres celi *et* pisces maris: qui p*er*ambulant semitas maris.  
@@ -200,7 +234,9 @@ Q*uonia*m fecisti iudiciu*m* meu*m* *et* causam meam: sedisti sup*er* thronu*m* 
 Increpasti gentes *et* perijt impius: nomen eor*um* delesti i*n* eternu*m* *et* in seculu*m* seculi.  
 Ini-  
 
-### Fol. 32v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000071_sap.jpg)) {#f32v}
+<a id="f32v"></a>
+
+### Fol. 32v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000071_sap.jpg))
 
 mici defecerunt framee in finem: et ciuitas [ed.: sic] eor*um* destruxisti.  
 Perijt memoria eor*um* cu*m* sonitu: *et* d*omi*n*u*s in eternu*m* p*er*manet.  
@@ -210,7 +246,9 @@ Et sperent in te qui nouerunt nomen tuu*m*: q*uonia*m no*n* dereliquisti querent
 Psallite d*omi*no qui habitat in syon: annu*n*tiate inter gentes studia eius.  
 Q*uonia*m requirens sanguinem eor*um* recordatus est: n*on* est oblitus clamore*m* pauperu*m*.  
 
-### Fol. 33r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000072_sap.jpg)) {#f33r}
+<a id="f33r"></a>
+
+### Fol. 33r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000072_sap.jpg))
 
 Misere*re* mei d*omi*ne: uide humilitatem meam de inimicis meis.  
 Qui exaltas me de portis mortis: ut a*n*nunciem om*ne*s laudationes tuas in portis filie syon.  
@@ -221,7 +259,9 @@ Conu*er*tantur peccatores in infernu*m*: om*ne*s gentes que obliuiscuntur deum.
 Q*uonia*m no*n* in finem obliuio erit paup*er*is: patiencia pauperu*m* n*on* p*er*ibit in finem.  
 Exurge d*omi*ne n*on* confortetur homo: iudicent*ur*  
 
-### Fol. 33v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000073_sap.jpg)) {#f33v}
+<a id="f33v"></a>
+
+### Fol. 33v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000073_sap.jpg))
 
 gentes i*n* co*n*spectu tuo.  
 Constitue domine legis latore*m* sup*er* eos: sciant gentes q*uonia*m homines su*n*t.  
@@ -233,7 +273,9 @@ Non est deus in conspectu eius: inquinate sunt uie illi*us* in omni te*m*pore.
 Auferuntur iudicia tua a facie eius: omniu*m* inimicor*um* suoru*m* dominabit*ur*.  
 Dixit eni*m* in corde suo no*n* mouebor: a generatione  
 
-### Fol. 34r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000074_sap.jpg)) {#f34r}
+<a id="f34r"></a>
+
+### Fol. 34r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000074_sap.jpg))
 
 i*n* generatione*m* sine malo.  
 Cuius maledictione os plenu*m* est, et amaritudine *et* dolo: sub lingua ei*us* labor *et* dolor.  
@@ -245,7 +287,9 @@ Dixit enim in corde suo oblitus est deus: auertit faciem suam ne uideat in finem
 Exurge domine deus exaltetur manus tua: ne obliuiscaris pauperum.  
 Propter  
 
-### Fol. 34v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000075_sap.jpg)) {#f34v}
+<a id="f34v"></a>
+
+### Fol. 34v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000075_sap.jpg))
 
 quid irritauit impius deu*m*: dixit enim in corde suo no*n* requiret.  
 Vides q*uonia*m tu laborem *et* dolorem co*n*sideras: ut tradas eos i*n* man*us* tuas.  
@@ -259,7 +303,9 @@ Iudicare pupillo *et* humili: ut no*n* apponat ultra magnificare se homo super t
 
 In domino co*n*fido quomodo di-  
 
-### Fol. 35r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000076_sap.jpg)) {#f35r}
+<a id="f35r"></a>
+
+### Fol. 35r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000076_sap.jpg))
 
 citis anime mee: transmigra in monte*m* sicut passer.  
 Q*uonia*m ecce peccatores intenderunt arcum, paraueru*n*t sagittas suas i*n* pharetra: ut sagittent in obscuro rectos corde.  
@@ -270,7 +316,9 @@ D*omi*n*u*s interrogat iustu*m* *et* impiu*m*: qui aute*m* diligit iniquitatem o
 Pluit sup*er* peccatores laqueos: ignis sulphur et sp*iritu*s p*ro*cellar*um* pars calicis eor*um*.  
 Quonia*m* iustus d*omi*n*u*s *et* iusticias dilexit: equitatem  
 
-### Fol. 35v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000077_sap.jpg)) {#f35v}
+<a id="f35v"></a>
+
+### Fol. 35v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000077_sap.jpg))
 
 uidit uultus eius. Gl*ori*a.  
 **a*ntiphona*** Saluu*m* me fac d*omi*ne de*us* me*us* q*uonia*m i*n* te sp*er*aui. nu*m*quid irascet*ur* per singulos dies. [ed.: The antiphon is squeezed in, partly over an erasure.]  
@@ -285,7 +333,9 @@ Propter miseria*m* inopum *et* gemitum pauperu*m*: nu*n*c exurgam dicit d*omi*n*
 Ponam i*n* salutari: fiducialiter agam in eo.  
 Eloquia  
 
-### Fol. 36r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000078_sap.jpg)) {#f36r}
+<a id="f36r"></a>
+
+### Fol. 36r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000078_sap.jpg))
 
 domini eloquia casta: argentum igne examinatu*m*, probatu*m* terre purgatu*m* septuplum.  
 Tu d*omi*ne seruabis nos et custodies nos: a generatione hac in eternu*m*.  
@@ -298,7 +348,9 @@ Quam diu pona*m* co*n*silia in anima mea: dolorem in corde meo per diem.
 Vsq*ue*quo exaltabitur inimicus meus sup*er* me: respice *et* exaudi me d*omi*ne deus meus.  
 Illumina oculos meos ne umqua*m* obdormiam i*n* morte: ne qua*n*do dicat  
 
-### Fol. 36v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000079_sap.jpg)) {#f36v}
+<a id="f36v"></a>
+
+### Fol. 36v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000079_sap.jpg))
 
 inimicus meus p*re*ualui adu*er*sus eum.  
 Qui tribulant me exultabu*n*t si motus fuero: ego aute*m* i*n* m*iser*ic*or*dia tua speraui.  
@@ -311,7 +363,9 @@ Corrupti su*n*t et abhominabiles facti su*n*t in studijs suis: no*n* e*st* qui f
 D*omi*n*u*s de celo prospexit sup*er* filios hominu*m*: ut uideat si est intelligens aut require*n*s deu*m*.  
 Omnes declinauerunt simul inutiles facti sunt: no*n* est qui faciat bonu*m* non est  
 
-### Fol. 37r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000080_sap.jpg)) {#f37r}
+<a id="f37r"></a>
+
+### Fol. 37r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000080_sap.jpg))
 
 usq*ue* ad unu*m*.  
 Sepulchru*m* patens est guttur eor*um*, linguis suis dolose agebant: uenenu*m* aspidu*m* sub labijs eor*um*.  
@@ -321,7 +375,9 @@ Nonne cognoscet [ed.: sic] omnes qui operant*ur* iniquitate*m*: qui deuorant ple
 Dominu*m* no*n* inuocauerunt: illic trepidaueru*n*t timore ubi no*n* erat timor.  
 Q*uonia*m d*omi*n*u*s in generatione iusta est: co*n*siliu*m* inopis co*n*fudisti, q*uonia*m d*omi*n*u*s spes  
 
-### Fol. 37v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000081_sap.jpg)) {#f37v}
+<a id="f37v"></a>
+
+### Fol. 37v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000081_sap.jpg))
 
 ei*us* est.  
 Quis dabit ex syon salutare isr*ae*l: cu*m* au*er*terit d*omi*n*u*s captiuitate*m* plebis sue exultabit iacob et letabitur isr*ae*l. [ed.: letetur struck through before letabitur]  
@@ -335,7 +391,9 @@ Nec fecit p*ro*ximo suo malu*m*: *et* obprobrium no*n* accepit aduersus p*ro*xim
 Ad nichilu*m* deductus e*st* in co*n*spectu ei*us* malignus: timentes aute*m* d*omi*n*u*m glorificat.  
 Qui iurat proximo suo et n*on* decipit: qui pecuniam suam n*on*  
 
-### Fol. 38r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000082_sap.jpg)) {#f38r}
+<a id="f38r"></a>
+
+### Fol. 38r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000082_sap.jpg))
 
 [ed.: In the top margin, in a smaller later hand, antiphon:] Tu d*omi*ne s*er*uab*is* nos *et* custodias nos i*n* et*er*nu*m*.  
 dedit ad usura*m*: *et* munera super innocente*m* n*on* accepit.  
@@ -349,7 +407,9 @@ Iube domne benedicere. Benedictione perpetua benedicat nos pat*er* etern*us*. am
 **L*e*c*ti*o j.**  
 Paulus seruus ih*es*u *Christ*i, uocatus ap*osto*l*u*s, segregatus in ewang*e*l*iu*m dei, quod ante promiserat per p*ro*ph*et*as suas [ed.: sic] in scripturis sanctis de filio suo, qui fact*us*  
 
-### Fol. 38v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000083_sap.jpg)) {#f38v}
+<a id="f38v"></a>
+
+### Fol. 38v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000083_sap.jpg))
 
 est ei ex semine dauid secundu*m* carnem, qui p*re*destinatus est fili*us* dei in uirtute s*e*c*un*d*u*m sp*iritu*m sanctificationis ex resurrectione mortuor*um* ih*es*u *Christ*i domini n*ost*ri. Tu.  
 Domine ne in ira tua arguas me, neq*ue* in furore tuo corripias me. Misere*re* m*ich*i d*omi*ne quonia*m* infirmus sum.  
@@ -358,7 +418,9 @@ Iube domne b*e*n*e*dic*er*e. Vnigenitus dei fili*us* sit nobis clemens *et* p*ro
 **L*e*c*ti*o. ij.**  
 Per quem accepimus gratiam et apostolatu*m* ad obediendu*m* fidei i*n* omnib*us* gentibus pro nomine eius, in quib*us* estis  
 
-### Fol. 39r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000084_sap.jpg)) {#f39r}
+<a id="f39r"></a>
+
+### Fol. 39r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000084_sap.jpg))
 
 et uos uocati ih*es*u *Christ*i. omnib*us* qui sunt rome dilectis dei uocatis s*an*c*t*is. gr*ati*a uobis et pax a deo patre nostro et domino ih*es*u *Christ*o. Tu.  
 **R*esponsorium*** Deus qui sedes sup*er* thronu*m* et iudicas equitatem, esto refugiu*m* pauperu*m* in tribulatione. Quia tu solus laborem *et* dolorem co*n*sideras.  
@@ -367,7 +429,9 @@ Iube d*omi*ne b*enedicere*. Sancti sp*iritu*s gr*ati*a illuminet sensus et corpo
 **L*e*c*ti*o tercia**  
 Primu*m* quidem gratias ago deo meo per ih*esu*m *Christu*m pro o*mn*ib*us* nobis [ed.: sic, for uobis], quia fides n*ost*ra [ed.: sic, for uestra] annunciat*ur* in uniuerso mundo. Testis eni*m* est michi deus cui seruio in sp*irit*u  
 
-### Fol. 39v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000085_sap.jpg)) {#f39v}
+<a id="f39v"></a>
+
+### Fol. 39v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000085_sap.jpg))
 
 meo in ewang*e*lio filij eius, quod sine intermissione memoria*m* u*est*ri facio in orationib*us* meis, obsecrans si quomodo tandem aliqua*n*do per [ed.: sic, for prosperum] spiritum [ed.: sic] iter habeam in uoluntate dei ueniendi ad uos. Tu aute*m*.  
 **R*esponsorium*** A dextris michi d*omi*n*u*s ne co*m*mouear. Propt*er* hoc dilatatu*m* est cor meu*m* et exultauit [ed.: sic] mea.  
@@ -379,7 +443,9 @@ meo in ewang*e*lio filij eius, quod sine intermissione memoria*m* u*est*ri facio
 Conserua me d*omi*ne quoniam speraui in te: dixi d*omi*no deus m*eu*s es tu, q*uonia*m bonor*um* meor*um* non eges.  
 Sanctis qui su*n*t in terra eius: mirificauit om*ne*s uoluntates meas i*n*  
 
-### Fol. 40r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000086_sap.jpg)) {#f40r}
+<a id="f40r"></a>
+
+### Fol. 40r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000086_sap.jpg))
 
 eis.  
 Multiplicate sunt infirmitates eor*um*: postea acceleraueru*n*t.  
@@ -390,7 +456,9 @@ Benedicam d*omi*n*u*m qui tribuit michi intellectu*m*: insup*er* et usq*ue* ad n
 Prouideba*m* d*omi*n*u*m in co*n*spectu meo semp*er*: q*uonia*m a dextris est michi ne co*m*mouear.  
 Propter hoc letatu*m* est cor meum et exultabit lingua mea: insup*er*  
 
-### Fol. 40v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000087_sap.jpg)) {#f40v}
+<a id="f40v"></a>
+
+### Fol. 40v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000087_sap.jpg))
 
 et caro mea requiescet in spe.  
 Q*uonia*m no*n* derelinques anima*m* mea*m* in inferno: nec dabis sanctu*m* tuu*m* uidere corruptionem.  
@@ -405,7 +473,9 @@ De uultu tuo iudicium meu*m* prodeat: oculi tui uideant equitates.
 Probasti cor meu*m* et uisitasti nocte: igne me examinasti et no*n* est inuenta in me iniquitas.  
 Vt non loquatur os meu*m* opera hominu*m*:  
 
-### Fol. 41r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000088_sap.jpg)) {#f41r}
+<a id="f41r"></a>
+
+### Fol. 41r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000088_sap.jpg))
 
 propter u*er*ba labior*um* tuor*um* ego custodiui uias duras.  
 Perfice gress*us* meos in semitis tuis: ut no*n* moueant*ur* uestigia mea.  
@@ -416,7 +486,9 @@ Sub umbra alar*um* tuar*um* protege me: a facie impior*um* qui me afflixer*un*t.
 Inimici mei anima*m* meam circumdederunt: adipem suu*m* concluserunt, os eor*um* locutum est sup*er*biam.  
 Proicientes me nu*n*c circu*m*dederunt me: oculos suos  
 
-### Fol. 41v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000089_sap.jpg)) {#f41v}
+<a id="f41v"></a>
+
+### Fol. 41v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000089_sap.jpg))
 
 statuerunt declinare in terra*m*.  
 Susceperunt me sicut leo paratus ad p*re*dam: et sicut catulus leonis habitans in abditis.  
@@ -430,7 +502,9 @@ Ego aute*m* in iusticia apparebo conspectui tuo: satiabor cum apparuerit gloria 
 
 Diligam te domine fortitudo mea: d*omi*n*u*s firmamentu*m*  
 
-### Fol. 42r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000090_sap.jpg)) {#f42r}
+<a id="f42r"></a>
+
+### Fol. 42r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000090_sap.jpg))
 
 meu*m* et refugium meu*m* et liberator meus.  
 Deus meus adiutor meus: et sperabo in eum.  
@@ -441,7 +515,9 @@ Dolores inferni circu*m*dederunt: preoccupaueru*n*t me laquei mortis.
 In tribulatione mea inuocaui dominu*m*: et ad deu*m* meu*m* clamaui.  
 Et exaudiuit de templo s*an*c*t*o suo uocem mea*m*: et clamor meus in co*n*spectu eius introiuit in aures eius.  
 
-### Fol. 42v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000091_sap.jpg)) {#f42v}
+<a id="f42v"></a>
+
+### Fol. 42v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000091_sap.jpg))
 
 Co*m*mota est et co*n*tremuit terra: fundamenta montiu*m* co*n*turbata sunt et co*m*mota su*n*t q*uonia*m iratus est eis.  
 Ascendit fumus in ira eius: et ignis a facie eius exarsit, carbones succensi su*n*t ab eo.  
@@ -451,7 +527,9 @@ Et posuit tenebras latibulu*m* suu*m* in circuitu eius: tabernaculu*m* eius, ten
 Prefulgore in co*n*spectu eius nubes transieru*n*t: grando et carbones ignis.  
 Et intonuit de celo d*omi*n*u*s: et altissim*us* dedit uocem suam  
 
-### Fol. 43r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000092_sap.jpg)) {#f43r}
+<a id="f43r"></a>
+
+### Fol. 43r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000092_sap.jpg))
 
 grando et carbones ignis.  
 Et misit sagittas suas et dissipauit eos: fulgura multiplicauit *et* co*n*turbauit eos.  
@@ -462,7 +540,9 @@ Eripuit me de inimicis meis fortissimis: *et* ab hijs qui oderunt me quoniam con
 Preuenerunt me in die afflictionis mee: et factus est d*omi*n*u*s protector meus.  
 Et eduxit me in latitudinem: saluu*m* me fecit quonia*m*  
 
-### Fol. 43v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000093_sap.jpg)) {#f43v}
+<a id="f43v"></a>
+
+### Fol. 43v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000093_sap.jpg))
 
 uoluit me.  
 Et retribuet michi d*omi*n*u*s secundum iusticia*m* meam: et secundu*m* puritate*m* manuu*m* mear*um* retribuet m*ich*i.  
@@ -473,7 +553,9 @@ Et retribuet michi d*omi*n*u*s secundu*m* iusticiam meam: et secundu*m* puritate
 Cum sancto sanctus eris: et cu*m* uiro innocente innocens eris.  
 Et cu*m* electo electus eris: et cu*m* peru*er*so p*er*uerteris.  
 
-### Fol. 44r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000094_sap.jpg)) {#f44r}
+<a id="f44r"></a>
+
+### Fol. 44r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000094_sap.jpg))
 
 Q*uonia*m tu populu*m* humilem saluu*m* facies: et oculos sup*er*bor*um* humiliabis.  
 Q*uonia*m tu illuminas lucerna*m* meam: d*omi*ne deus meus illumina tenebras meas.  
@@ -484,7 +566,9 @@ Deus qui p*re*cinxit me uirtute: et posuit i*m*maculata*m* uia*m* meam.
 Qui p*er*fecit pedes meos tamqua*m* ceruor*um*: et sup*er* excelsa statuens me.  
 Qui docet manus meas  
 
-### Fol. 44v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000095_sap.jpg)) {#f44v}
+<a id="f44v"></a>
+
+### Fol. 44v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000095_sap.jpg))
 
 ad preliu*m*: et posuisti ut arcum ereum brachia mea.  
 Et dedisti m*ichi* p*ro*tectione*m* salutis tue: et dextera tua suscepit me.  
@@ -495,7 +579,9 @@ Confringam illos nec poterunt stare: cadent subtus pedes meos.
 Et p*re*cinxisti me uirtute ad bellum: et supplantasti insurgentes in me subtus me.  
 Et inimicos meos dedisti m*ichi* dorsum: et odien-  
 
-### Fol. 45r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000096_sap.jpg)) {#f45r}
+<a id="f45r"></a>
+
+### Fol. 45r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000096_sap.jpg))
 
 tes me disp*er*didisti.  
 Clamauer*un*t nec erat qui saluos faceret: ad dominu*m* nec exaudiuit eos.  
@@ -506,7 +592,9 @@ Filij alieni mentiti su*n*t m*ichi*: filij alieni inueterati su*n*t et claudicau
 Viuit d*omi*n*u*s et benedict*us* deus meus: et exaltetur d*eu*s salutis mee.  
 Deus qui das uindictas m*ichi* et subdis p*o*p*u*los sub me: liberator meus de inimicis meis  
 
-### Fol. 45v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000097_sap.jpg)) {#f45v}
+<a id="f45v"></a>
+
+### Fol. 45v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000097_sap.jpg))
 
 iracundis.  
 Et ab insurgentibus in me exaltabis me: a uiro iniq*uo* eripies me.  
@@ -516,21 +604,27 @@ Magnificans salutes regis ei*us*: et facie*n*s misericordia*m* *Christ*o suo dau
 Pater nost*er*. Ipsius pietas *et* misericordia nos adiuuet. Qui cu*m* patre *et* sp*irit*u s*an*c*t*o uiuit *et* regnat in secula s*e*c*u*lor*um* am*en*. Iube d*omi*ne b*e*n*e*dic*er*e. Deus pat*er* om*n*ip*oten*s sit nobis  
 [ed.: At the foot, in a later hand:] **a*ntiphona*.** D*omi*n*u*s f*ir*mam*en*tu*m* meu*m* *et* r*e*fug*iu*m meu*m*. **v*ersus*** Media nocte surgeba*m* ad *con*fite*n*du*m* t*ibi*. Sup*er* iudi*cia* iustifi*cati*o*n*is tue.  
 
-### Fol. 46r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000098_sap.jpg)) {#f46r}
+<a id="f46r"></a>
+
+### Fol. 46r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000098_sap.jpg))
 
 propicius et clemens. am*en*. **L*e*c*ti*o. q*ua*rta**  
 Desidero enim uos uidere ut aliquid imp*er*ciar uobis gr*ati*e spiritualis ad co*n*firmandos nos [ed.: sic, for uos], id est simul co*n*solari in nobis [ed.: sic, for uobis] per ea que inuicem est fidem fidem [ed.: sic] nr*a*m [ed.: sic] atq*ue* mea*m*. Nolo aute*m* ignorare uos fratres quia sepe p*ro*posui uenire ad uos, sed p*ro*hibitus sum usq*ue* adhu*c*, ut aliquem fructu*m* habeam i*n* uobis sicut *et* in ceteris gentibus. Tu au*te*m.  
 **R*esponsorium*** Notas m*ichi* fecisti d*omi*ne uias uite, adimplebis me leticia uultus tui, delectationes in dextera tua usq*ue* in finem. **v*ersus*** Tu es qui restitues hereditate*m* meam michi. Adimplebis me.  
 Iube domne b*e*n*e*dic*er*e.  
 
-### Fol. 46v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000099_sap.jpg)) {#f46v}
+<a id="f46v"></a>
+
+### Fol. 46v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000099_sap.jpg))
 
 *Christu*c [ed.: written xpc] perpetue det nobis gaudia uite. am*en*. **L*e*c*ti*o. v.**  
 Grecis ac barbaris, sapientib*us* et insipientib*us* debitor sum. ita quod in me promptu*m* est et uobis qui rome estis ewangelizare. Non eni*m* erubesco ewangeliu*m*. uirtus eni*m* dei est i*n* salutem omni credenti, iudeo primu*m* et greco. Iusticia eni*m* dei in eo reuelatur ex fide in fidem, sicut scriptu*m* est. Iustus aute*m* ex fide uiuit. T*u*.  
 **R*esponsorium*** Diligam te d*omi*ne uirtus mea, d*omi*n*u*s firmamentu*m* meu*m* et refugiu*m* meu*m*. **v*ersus*** Liberator meus deus meus adiutor meus. Et refugiu*m*.  
 Iube d*omi*ne b*enedicere*. Ignem sui amoris accendat d*eu*s in cordibus nostris. am*en*. **L*e*c*ti*o. vj**  
 
-### Fol. 47r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000100_sap.jpg)) {#f47r}
+<a id="f47r"></a>
+
+### Fol. 47r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000100_sap.jpg))
 
 Reuelatur enim ira dei de celo sup*er* omne*m* impietate*m* et iniusticiam hominu*m* eor*um* qui ueritatem dei in iusticia [ed.: sic, for iniusticia] detinent, quia q*uo*d notu*m* est dei manifestu*m* est illis. D*eu*s enim illis manifestauit. Inuisibilia enim ipsi*us* a creatura mundi p*er* ea que facta sunt intellecta co*n*spiciunt*ur*. sempiterna quoq*ue* eius uirtus et diuinitas, ita ut sint inexcusabiles. Tu au*te*m.  
 **R*esponsorium*** Domini est terra et plenitudo eius. orbis terrarum et uniu*er*si qui habitant in eo. Ipse sup*er* maria fundauit eam *et* sup*er* flumina p*re*parauit eum. Orbis t*er*rar*um*.  
@@ -539,7 +633,9 @@ Reuelatur enim ira dei de celo sup*er* omne*m* impietate*m* et iniusticiam homin
 
 Celi enarrant gloriam dei: et opera manuu*m* eius annu*n*-  
 
-### Fol. 47v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000101_sap.jpg)) {#f47v}
+<a id="f47v"></a>
+
+### Fol. 47v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000101_sap.jpg))
 
 ciat firmamentu*m*.  
 Dies diei eructat uerbu*m*: et nox nocti indicat scientiam.  
@@ -550,7 +646,9 @@ Exultauit ut gygas ad currendam uia*m* sua*m*: a summo celo egressio eius.
 Et occursus eius usq*ue* ad summu*m* ei*us*: nec est qui se abscondat a calore eius.  
 Lex d*omi*ni i*m*maculata co*n*uertens animas: testimoniu*m* d*omi*ni fidele sapientia*m* prestans paruulis.  
 
-### Fol. 48r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000102_sap.jpg)) {#f48r}
+<a id="f48r"></a>
+
+### Fol. 48r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000102_sap.jpg))
 
 Iusticie domini recte letificantes corda: p*re*ceptum d*omi*ni lucidu*m* illuminans oculos.  
 Timor d*omi*ni sanctus permanet in seculu*m* s*e*c*u*li: iudicia domini uera iustificata in semetip*s*a.  
@@ -560,7 +658,9 @@ Delicta quis intelligit: ab occultis meis munda me, et ab alienis parce seruo tu
 Si mei no*n* fuerint dominati tunc i*m*maculatus ero: et emundabor a delicto maximo.  
 Et erunt ut co*m*placeant eloquia oris mei: et meditatio cordis  
 
-### Fol. 48v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000103_sap.jpg)) {#f48v}
+<a id="f48v"></a>
+
+### Fol. 48v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000103_sap.jpg))
 
 [ed.: In the top margin, in a later hand:] **a*ntiphona*** Op*er*a manuu*m* e*ius* a*n*nu*n*ciat f*ir*mamentu*m*.  
 mei in co*n*spectu tuo semper.  
@@ -577,7 +677,9 @@ Letabimur in salutari tuo: et in nomine dei nostri magnificabim*ur*.
 Impleat d*omi*n*u*s omnes peticiones tuas: nu*n*c cognoui quonia*m* saluum fecit d*omi*n*u*s *Christu*m suu*m*.  
 Exaudiet illu*m* de celo sancto suo:  
 
-### Fol. 49r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000104_sap.jpg)) {#f49r}
+<a id="f49r"></a>
+
+### Fol. 49r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000104_sap.jpg))
 
 [ed.: In the top margin, in a later hand:] **a*ntiphona*** Exaudiat te d*omi*n*u*s i*n* die t*ri*bulacio*n*is.  
 in potentatib*us* salus dextere eius.  
@@ -592,7 +694,9 @@ Desiderium cordis eius tribuisti ei: *et* uoluntate labior*um* eius no*n* frauda
 Q*uonia*m preuenisti eu*m* in benedictionib*us* dulcedinis: posuisti in capite eius coronam de lapide p*re*cioso.  
 Vitam pecijt a te et tribu-  
 
-### Fol. 49v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000105_sap.jpg)) {#f49v}
+<a id="f49v"></a>
+
+### Fol. 49v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000105_sap.jpg))
 
 isti ei: longitudine*m* dieru*m* in s*e*c*u*l*u*m et in seculu*m* seculi.  
 Magna gloria eius in salutari tuo: gloriam et magnu*m* decorem impones super eum.  
@@ -602,7 +706,9 @@ Inueniatur man*us* tua omnib*us* inimicis tuis: dextera tua inueniet om*ne*s qui
 Pones eos ut clibanu*m* ignis i*n* te*m*pore uultus tui: d*omi*n*u*s in ira sua conturbabit eos et deuorabit eos ignis.  
 Fructu*m* eor*um* de terra p*er*des: et semen eor*um* a filijs hominu*m*.  
 
-### Fol. 50r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000106_sap.jpg)) {#f50r}
+<a id="f50r"></a>
+
+### Fol. 50r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000106_sap.jpg))
 
 Quonia*m* declinauerunt in te mala: cogitaueru*n*t co*n*silia que no*n* potuerunt stabilire.  
 Q*uonia*m pones eos dorsum: in reliquijs tuis p*re*parabis uultu*m* eor*um*.  
@@ -613,26 +719,34 @@ A uinculis peccatoru*m* nr*o*r*um* absoluat nos omnipote*n*s et misericors d*omi
 Per ewangelica dicta deleantur n*ost*ra delicta. am*en*. **S*e*c*un*d*u*m Joh*ann*em**  
 In illo t*em*p*or*e. Nupcie facte  
 
-### Fol. 50v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000107_sap.jpg)) {#f50v}
+<a id="f50v"></a>
+
+### Fol. 50v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000107_sap.jpg))
 
 sunt in chana galylee, et erat mater ihesu ibi. uocatus est aute*m* ih*esu*c et discipuli ei*us* ad nuptias. Et reliqua. **Augustini ep*iscop*i.**  
 Assit dominus deus noster ut docet [ed.: sic, for donet] nobis redd*er*e quod promisimus. hesterno enim die se meminit [ed.: sic, for si meminit] sanctitas u*est*ra cu*m* te*m*poris excluderemur angustia, ne sermone*m* inchoatu*m* explerem*us* in hodiernu*m* diem distulimus. ut ea que in hoc facto ewang*e*lice lectionis mistice in sacramentis posita essent, ipso adiuuante aperientur. Tu au*te*m.  
 **R*esponsorium*** Ad te domine leuaui anima*m* meam, deus meus in te co*n*fido no*n* erubescam.  
 
-### Fol. 51r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000108_sap.jpg)) {#f51r}
+<a id="f51r"></a>
+
+### Fol. 51r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000108_sap.jpg))
 
 **v*ersus*** Custodi anima*m* meam et eripe me. Deus meus.  
 Iube d*omi*ne benedic*er*e. Diuinu*m* auxiliu*m* maneat semper nobiscum. amen. **L*e*c*ti*o. viij.**  
 Bonu*m* [ed.: sic, for Non] itaq*ue* opus est iam morari diucius in co*m*mendando miracula dei. Ip*s*e est enim deus qui per uniu*er*sam creatura*m* cotidiana miracula fecit, q*ue* hominib*us* n*on* facilitate sed assiduitate inluerunt [ed.: sic, for uiluerunt]. Rara aute*m* que f*ac*ta su*n*t ab eodem d*omi*no, id est a uerbo p*ro*pter nos incarnato, maiorem stuporem hominib*us* intuleru*n*t. no*n* quia maiora erant qua*m* su*n*t ea que cotidie in creatura facit. Tu au*te*m.  
 **R*esponsorium*** Audiam d*omi*ne uocem  
 
-### Fol. 51v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000109_sap.jpg)) {#f51v}
+<a id="f51v"></a>
+
+### Fol. 51v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000109_sap.jpg))
 
 laudis tue, ut enarrem uniuersa mirabilia tua. **v*ersus*** D*omi*ne dilexi decore*m* domus tue, et locum habitationis glorie tue. Ut enarrem.  
 Iube d*omi*ne benedic*er*e. Ad societate*m* ciuiu*m* sup*er*nor*um* perducat nos rex angelor*um*. am*en*. **L*e*c*ti*o ix.**  
 Ista que cotidie fiunt tamqua*m* naturali cursu peraguntur. illa uero efficatiam potencie ta*m*qua*m* p*re*sentis exibuisse uident*ur* oculis hominu*m*. Dixim*us* sicut meministis, resurrexit unus a mortuis, obstupueru*n*t homines. cu*m* cotidie nasci qui no*n* erat nemo miretur. Sed aqua*m* in uinu*m* uersam quis no*n* miretur. cu*m* et hoc annis o*mn*ib*us* deus in uitib*us* faciat. Tu au*te*m.  
 
-### Fol. 52r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000110_sap.jpg)) {#f52r}
+<a id="f52r"></a>
+
+### Fol. 52r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000110_sap.jpg))
 
 **R*esponsorium*** Duo seraphin clamabant alter ad alterum. sanctus s*an*c*tu*s s*an*c*tu*s d*omi*n*u*s deus sabaoth. plena e*st* omnis t*er*ra gloria eius. **v*ersus*** Tres su*n*t qui testimoniu*m* dant i*n* celo, pat*er* uerbu*m* et sp*iritu*s sanctus. hij tres unu*m* sunt. Sanctus s*an*c*tu*s. Gloria p*atri*. Sanct*us*.  
 
@@ -647,7 +761,9 @@ Pleni sunt celi *et* terra: maiestatis gl*ori*e tue.
 Te gloriosus ap*osto*lor*um* chorus.  
 Te p*ro*phetar*um* laudabilis numer*us*  
 
-### Fol. 52v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000111_sap.jpg)) {#f52v}
+<a id="f52v"></a>
+
+### Fol. 52v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000111_sap.jpg))
 
 Te martyru*m* candidatus: laudat exercitus.  
 Te p*er* orbem t*er*rar*um*: s*an*c*t*a co*n*fitetur ecclesia.  
@@ -663,7 +779,9 @@ Iudex crederis esse uenturus.
 Te ergo quesum*us* tuis famulis subueni: q*uo*s p*re*cioso sanguine redemisti.  
 Eterna fac cum sanctis tuis gloria  
 
-### Fol. 53r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000112_sap.jpg)) {#f53r}
+<a id="f53r"></a>
+
+### Fol. 53r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000112_sap.jpg))
 
 numerari.  
 Saluu*m* fac populu*m* tuu*m* d*omi*ne: et benedic hereditati tue.  
@@ -677,7 +795,9 @@ In te d*omi*ne speraui: no*n* confundar in eternum.
 **v*ersus*** Exaltare d*omi*ne in uirtute tua. Cantabimus et psallemus uirtutes tuas.  
 Deus in adiutoriu*m* meum intende. d*omi*ne ad adiuua*n*d*um*.  
 
-### Fol. 53v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000113_sap.jpg)) {#f53v}
+<a id="f53v"></a>
+
+### Fol. 53v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000113_sap.jpg))
 
 [ed.: A dog in the top margin.]  
 
@@ -693,7 +813,9 @@ Testimonia tua credibilia facta sunt: nimis domu*m* tua*m* decet sanctitudo d*om
 Gl*ori*a patri.  
 **a*ntiphona*** Indutus [ed.: partly erased] est d*omi*n*u*s fortitudinem *et* p*re*cinxit se u*ir*tute. all*eluia* all*eluia*.  
 
-### Fol. 54r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000114_sap.jpg)) {#f54r}
+<a id="f54r"></a>
+
+### Fol. 54r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000114_sap.jpg))
 
 *[Psalm 99]*
 
@@ -710,7 +832,9 @@ Gl*ori*a p*atri*.
 Deus deus meus: ad te de luce uigilo.  
 Sitiuit in te anima mea: qua*m*  
 
-### Fol. 54v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000115_sap.jpg)) {#f54v}
+<a id="f54v"></a>
+
+### Fol. 54v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000115_sap.jpg))
 
 multiplicit*er* tibi caro mea.  
 In terra deserta *et* inuia et inaquosa: sic in sancto apparui tibi, ut uiderem uirtutem tua*m* et gl*ori*am tuam.  
@@ -720,7 +844,9 @@ Sicut adipe *et* pinguedine repleatur anima mea: *et* labijs exultationis laudab
 Sic [ed.: sic, for Si] memor fui tui sup*er* stratu*m* meu*m*, in matutinis meditabor in te: quia fuisti adiutor meu*s*.  
 Et in uelamento alar*um* tuar*um* exultabo, adhesit anima mea  
 
-### Fol. 55r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000116_sap.jpg)) {#f55r}
+<a id="f55r"></a>
+
+### Fol. 55r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000116_sap.jpg))
 
 post te: me suscepit dextera tua.  
 Ipsi uero in uanu*m* quesierunt anima*m* meam, introibunt in inferiora t*er*re: tradentur i*n* man*us* gladij, partes uulpiu*m* erunt.  
@@ -733,7 +859,9 @@ Vt cognoscam*us* in t*er*ra uiam tuam: in omnib*us* gentib*us* salutare tuu*m*.
 Confiteantur tibi populi deus: co*n*fiteantur tibi populi om*ne*s.  
 Letentur *et* exultent ge*n*tes: q*uonia*m iudicas p*o*p*u*los in equitate,  
 
-### Fol. 55v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000117_sap.jpg)) {#f55v}
+<a id="f55v"></a>
+
+### Fol. 55v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000117_sap.jpg))
 
 et gentes in t*er*ra dirigis.  
 Confiteantur tibi p*o*p*u*li deus, co*n*fiteantur tibi p*o*p*u*li omnes: terra dedit fructum suu*m*.  
@@ -748,7 +876,9 @@ Benedicite angeli d*omi*ni d*omi*no: benedicite celi d*omi*no.
 Bened*icite* aque om*ne*s que sup*er* celos sunt d*omi*no: bened*icite* om*ne*s uirtutes d*omi*ni d*omi*no.  
 Benedicite sol *et* luna  
 
-### Fol. 56r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000118_sap.jpg)) {#f56r}
+<a id="f56r"></a>
+
+### Fol. 56r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000118_sap.jpg))
 
 d*omi*no: bened*icite* stelle *et* celi domino.  
 Bened*icite* omnis ymber *et* ros d*omi*no: bened*icite* omnis [ed.: sic] spiritus dei d*omi*no.  
@@ -761,7 +891,9 @@ Benedicite montes *et* colles domino: ben*edicite* uniu*er*sa germina*n*cia in t
 Bened*icite* fontes d*omi*no: bened*icite* maria *et* flumina d*omi*no.  
 Bened*icite* cete *et* omnia q*ue* mouent*ur*  
 
-### Fol. 56v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000119_sap.jpg)) {#f56v}
+<a id="f56v"></a>
+
+### Fol. 56v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000119_sap.jpg))
 
 i*n* aq*ui*s d*omi*no: ben*edicite* om*ne*s uolucres celi d*omi*no.  
 Ben*edicite* om*ne*s bestie *et* pecora d*omi*no: ben*edicite* filij hominu*m* d*omi*no.  
@@ -773,7 +905,9 @@ Benedicam*us* patre*m* *et* filiu*m* cu*m* s*an*c*t*o sp*irit*u: laudem*us* *et*
 Benedictus es d*omi*ne i*n* firmam*en*to celi: laudabil*is* *et* gloriosus et sup*er*exaltatus i*n* s*e*c*u*la.  
 **a*ntiphona*** Benedict*i*o *et* claritas *et* sapientia et gratiar*um* actio honor uirtus *et* fortitudo deo n*ost*ro in s*e*c*u*la s*e*c*u*lor*um*. amen.  
 
-### Fol. 57r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000120_sap.jpg)) {#f57r}
+<a id="f57r"></a>
+
+### Fol. 57r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000120_sap.jpg))
 
 *[Psalm 148]*
 
@@ -788,7 +922,9 @@ Ignis gra*n*do nix glacies sp*iritu*s p*ro*cellar*um*: q*ue* faciunt uerbu*m* ei
 Montes *et* om*ne*s colles: ligna fructifera *et* om*ne*s cedri.  
 Bestie *et* uniu*er*sa pecora: serpentes *et* uolucres pen-  
 
-### Fol. 57v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000121_sap.jpg)) {#f57v}
+<a id="f57v"></a>
+
+### Fol. 57v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000121_sap.jpg))
 
 nate.  
 Reges t*er*re *et* om*ne*s p*o*p*u*li: p*ri*ncipes *et* omnes iudices t*er*re.  
@@ -804,7 +940,9 @@ Laudent nom*en* eius in choro: i*n* tympano *et* psalterio psallant ei.
 Quia beneplacitu*m* e*st* d*omi*no in p*o*p*u*lo suo: *et* exaltabit ma*n*suetos in salutem.  
 Exultabu*n*t s*an*c*t*i in gl*ori*a: letabuntur i*n* cubilib*us*  
 
-### Fol. 58r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000122_sap.jpg)) {#f58r}
+<a id="f58r"></a>
+
+### Fol. 58r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000122_sap.jpg))
 
 suis.  
 Exultationes dei in gutture eor*um*: *et* gladij ancipites i*n* manib*us* eor*um*.  
@@ -819,7 +957,9 @@ Laudate eu*m* in uirtutib*us* eius: laudate eum s*e*c*un*d*u*m multitudine*m* ma
 Laudate eu*m* in sono *et* tube: laudate eu*m* in psalterio *et* cythara.  
 Laudate eum in tympano *et* choro: lau-  
 
-### Fol. 58v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000123_sap.jpg)) {#f58v}
+<a id="f58v"></a>
+
+### Fol. 58v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000123_sap.jpg))
 
 date eum in cordis *et* organo.  
 Laudate eum in cymbalis benesonantib*us*, laudate eum i*n* cymbalis iubilationis: omnis spiritus laudet d*omi*n*u*m.  
@@ -828,7 +968,9 @@ Gl*ori*a. **a*ntiphona*** Sanctus s*an*c*tu*s sanctus d*omi*n*u*s deus omnipote*
 Benedictio et claritas et sapiencia et gr*aci*ar*um* actio honor uirtus et fortitudo deo n*ost*ro in secula seculor*um* amen. Deo gr*ati*as.  
 Diesen ymn*us* heldit man up laudes van drucinde octauen bis des eristen sundais in der vasten. Inde van sente Remeigis missen bis aduente. **ymnus**  
 
-### Fol. 59r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000124_sap.jpg)) {#f59r}
+<a id="f59r"></a>
+
+### Fol. 59r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000124_sap.jpg))
 
 Eterne rerum co*n*ditor nocte*m* diemq*ue* qui regis et te*m*por*um* das t*em*p*or*a ut alleues fastidiu*m*.  
 Preco dieru*m* iam sonet noctis profunde p*er*uigil, nocturna lux uiantib*us* et nocte*m* nocte [ed.: sic, for a nocte] segregans.  
@@ -838,7 +980,9 @@ Surgam*us* ergo strenniue [ed.: sic], gallus iacentes excitat *et* sompnolentes 
 Gallo canente spes redit, egris salus refunditur, mucro latronis co*n*ditur, lapsis fides reu*er*titur.  
 Ih*es*u labentes respice *et* nos uidendo corrige, si respi-  
 
-### Fol. 59v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000125_sap.jpg)) {#f59v}
+<a id="f59v"></a>
+
+### Fol. 59v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000125_sap.jpg))
 
 cis lapsi stabu*n*t fletuq*ue* culpa soluitur.  
 Tu lux refulge sensib*us* mentisq*ue* so*m*pnum discute, te n*ost*ra uox primu*m* sonet et soluam*us* tibi [ed.: sic].  
@@ -848,7 +992,9 @@ Ecce iam noctis tenuat*ur* umbra, lucis aurora rutilans choruscat, uirib*us* tot
 Vt deus noster miseratus omne*m* languorem pellat, languore*m* [ed.: the first languorem is marked for deletion with dots below] tribuat salutem, donet *et* nobis pietate patris regna polor*um*.  
 Prestet hoc nobis deitas beata patris ac nati parit*er*q*ue* sp*iritu*s s*an*c*t*i, cui*us* roborat [ed.: sic] i*n* omni  
 
-### Fol. 60r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000126_sap.jpg)) {#f60r}
+<a id="f60r"></a>
+
+### Fol. 60r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000126_sap.jpg))
 
 gloria mundo amen.  
 **v*ersus*** Dominus regnauit decorem indutus est. Indutus est dominus fortitudinem et precinxit se. D*omi*ne exaudi or*ationem*.  
@@ -863,7 +1009,9 @@ Salutem ex inimicis n*ost*ris: et de manu omniu*m* qui oderunt nos.
 Ad facienda*m* misericordiam cum patribus nostris: et memorari testam*en*ti sui sancti.  
 Iusiurandu*m* quod iurauit ad abraham patrem  
 
-### Fol. 60v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000127_sap.jpg)) {#f60v}
+<a id="f60v"></a>
+
+### Fol. 60v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000127_sap.jpg))
 
 nostru*m*: daturu*m* se nobis.  
 Vt sine timore de manu inimicor*um* n*ost*ror*um* liberati: seruiamus illi.  
@@ -874,14 +1022,18 @@ Per uiscera misericordie dei nostri: in quib*us* uisitauit nos oriens ex alto.
 Illuminare hijs qui in tenebris *et* in umbra mortis sedent: ad dirigendos pedes nostros in uia*m* pacis.  
 Gloria. **a*ntiphona*** Nuptie facte sunt in chana galilee et erat ibi  
 
-### Fol. 61r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000128_sap.jpg)) {#f61r}
+<a id="f61r"></a>
+
+### Fol. 61r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000128_sap.jpg))
 
 ih*esu*c cu*m* Maria matre eius. D*omi*ne exaudi or*ati*onem mea*m*. Et clamor m*eu*s ad te ueniat. Oremus. **Coll*ecta*.**  
 Omnipotens sempiterne d*eu*s qui celestia simul et t*er*rena moderaris, supplicationes populi tui clementer exaudi et pacem tuam nostris co*n*cede te*m*porib*us*. P*er*.  
 Van den apostolen. **a*ntiphona*** Gloriosi p*ri*ncipes terre, quom*odo* in uita sua dilexerunt se, ita *et* in morte no*n* sunt separati. **v*ersus*** In omne*m* t*er*ram exiuit son*us* eorum. Et in fines orbis terre u*er*ba eor*um*.  
 Tu [ed.: small o above the u] vesperen spricht man. **a*ntiphona*** Petrus ap*osto*l*u*s et Paulus doctor genciu*m* ip*s*i docueru*n*t lege*m* tuam d*omi*ne. **v*ersus*** Constitues eos  
 
-### Fol. 61v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000129_sap.jpg)) {#f61v}
+<a id="f61v"></a>
+
+### Fol. 61v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000129_sap.jpg))
 
 [ed.: A trumpeter in the upper margin.]  
 principes sup*er* omne*m* terra*m*. Memores erunt nominis tui d*omi*ne. Orem*us*. **Coll*ecta***  
@@ -889,7 +1041,9 @@ Deus cui*us* dextera beatu*m* petrum apostolu*m* ambulantem in fluctib*us* ne me
 Van sente francisco.  
 Salue sancte pater patrie lux forma minor*um*, uirtutu*m* speculum recti uia regna [ed.: sic, for regula] mor*um*, carnis ab exilio duc nos ad regna poloru*m*. Ora pro nobis beate francisce. Vt digni efficiam*ur* p*ro*missionib*us* *Christ*i.  
 
-### Fol. 62r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000130_sap.jpg)) {#f62r}
+<a id="f62r"></a>
+
+### Fol. 62r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000130_sap.jpg))
 
 [ed.: The first four lines repeat the end of the last page. They are struck through, with va- and -cat written at the beginning and end: "omit".]  
 recti uia regna mor*um* carnis ab exilio duc nos ad regna polor*um*. v*ersus*. Ora pro nobis beate francisce. Vt digni efficiamur pro missionib*us* *Christ*i. Orem*us*. [ed.: End of the deleted lines.]  
@@ -898,7 +1052,9 @@ Deus qui ecclesiam tua*m* beati francisci meritis fetu noue prolis amplificas, t
 Vur den vriden. **A*ntiphona*** Da pacem d*omi*ne in dieb*us* nostris quia n*on* est alius qui pugnet pro nobis nisi tu deus noster. **v*ersus*** Fiat pax in uirtute tua. et habundantia i*n* turrib*us* tuis. Orem*us*. **Coll*ecta***  
 Deus a quo sancta desideria recta co*n*si-  
 
-### Fol. 62v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000131_sap.jpg)) {#f62v}
+<a id="f62v"></a>
+
+### Fol. 62v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000131_sap.jpg))
 
 [ed.: A grotesque of two heads, a man and a beast, in the upper margin.]  
 lia et iusta sunt opera, da seruis tuis illam quam mundus non potest dare pacem, ut et corda nostra mandatis tuis dedita *et* hostiu*m* sublata formidine te*m*pora sint tua protectione tranquilla. Per d*omi*n*u*m n*ost*r*u*m ih*esu*m *Christu*m.  
@@ -911,7 +1067,9 @@ Deus meus clamabo per diem et non exaudies: et nocte et no*n* ad insipienciam mi
 Tu autem in sancto habitas: laus isr*ae*l.  
 In te sperauerunt pa-  
 
-### Fol. 63r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000132_sap.jpg)) {#f63r}
+<a id="f63r"></a>
+
+### Fol. 63r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000132_sap.jpg))
 
 tres nostri: sperauerunt *et* liberasti eos.  
 Ad te clamauerunt *et* salui facti sunt: in te sperauerunt *et* non sunt co*n*fusi.  
@@ -922,7 +1080,9 @@ Q*uonia*m tu es qui extraxisti me de uentre: spes mea ab uberib*us* matris mee, 
 De uentre matris mee deus meus es tu: ne discesseris a me.  
 Quonia*m*  
 
-### Fol. 63v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000133_sap.jpg)) {#f63v}
+<a id="f63v"></a>
+
+### Fol. 63v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000133_sap.jpg))
 
 tribulatio proxima est: q*uonia*m no*n* est qui adiuuet.  
 Circumdederunt me uituli multi: tauri pi*n*gues obsederunt me.  
@@ -933,7 +1093,9 @@ Eriuit [ed.: sic, for Aruit] tamquam testa uirtus mea: *et* lingua mea adhesit f
 Q*uonia*m circu*m*dederunt me canes multi: co*n*cilium malignanciu*m* obsedit me.  
 Foderunt manus meas *et* pedes meos:  
 
-### Fol. 64r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000134_sap.jpg)) {#f64r}
+<a id="f64r"></a>
+
+### Fol. 64r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000134_sap.jpg))
 
 dinumeraueru*n*t omnia ossa mea.  
 Ipsi uero co*n*siderauerunt *et* inspexerunt me: diuiserunt sibi uestimenta mea, *et* sup*er* ueste*m* meam miserunt sortem.  
@@ -944,7 +1106,9 @@ Narrabo nomen tuum fratrib*us* meis: in medio ecclesie laudabo te.
 Qui timetis d*omi*n*u*m laudate eu*m*: uniuersum semen iacob glorificate eu*m*.  
 Timeat eum omne semen isr*ae*l: q*uonia*m no*n* spreuit  
 
-### Fol. 64v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000135_sap.jpg)) {#f64v}
+<a id="f64v"></a>
+
+### Fol. 64v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000135_sap.jpg))
 
 neq*ue* despexit dep*re*cationem pauperis.  
 Nec au*er*tit faciem sua*m* a me: et cu*m* clamarem ad eu*m* exaudiuit me.  
@@ -955,7 +1119,9 @@ Et adorabunt in conspectu eius: uniu*er*se familie gencium.
 Q*uonia*m domini est regnum: *et* ipse dominabit*ur* gencium.  
 Manducauerunt *et* adoraueru*n*t omnes pingues t*er*re: in co*n*spectu eius cadent om*ne*s qui descendunt in  
 
-### Fol. 65r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000136_sap.jpg)) {#f65r}
+<a id="f65r"></a>
+
+### Fol. 65r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000136_sap.jpg))
 
 t*er*ram.  
 Et anima mea illi uiuet: *et* semen meu*m* seruiet ipsi.  
@@ -970,7 +1136,9 @@ Nam *et* si ambulauero i*n* medio umbre mortis: no*n* timebo mala, q*uonia*m tu 
 Virga tua et baculus tuus: ipsa me co*n*solata sunt.  
 Parasti in conspectu meo mensam: adu*er*sus eos qui t*ri*bula*n*t  
 
-### Fol. 65v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000137_sap.jpg)) {#f65v}
+<a id="f65v"></a>
+
+### Fol. 65v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000137_sap.jpg))
 
 [ed.: A head in a green hood in the upper margin.]  
 me.  
@@ -986,7 +1154,9 @@ Quis ascendet i*n* monte*m* d*omi*ni: aut quis stabit i*n* loco s*an*c*t*o eius.
 Innocens manib*us* *et* mundo corde: qui no*n* accepit i*n* uano anima*m* suam, nec iurauit in dolo p*ro*ximo suo.  
 Hic accipiet benedictione*m* a d*omi*no: et  
 
-### Fol. 66r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000138_sap.jpg)) {#f66r}
+<a id="f66r"></a>
+
+### Fol. 66r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000138_sap.jpg))
 
 misericordia*m* a deo salutari suo.  
 Hec est generatio querenciu*m* eu*m*: querenciu*m* faciem dei iacob.  
@@ -1000,7 +1170,9 @@ Quis est iste rex gl*ori*e: d*omi*n*u*s uirtutum ip*s*e e*st* rex gl*ori*e.
 Ad te domine leuaui animam mea*m*: deus meus in te co*n*fido no*n* erubescam.  
 Neq*ue* irrideant me inimici mei: *et* enim uniu*er*si qui sustinent te no*n* con-  
 
-### Fol. 66v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000139_sap.jpg)) {#f66v}
+<a id="f66v"></a>
+
+### Fol. 66v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000139_sap.jpg))
 
 [ed.: The beginnings of the first ten lines are lost or barely legible under a large stain. Letters in square brackets are supplied from the known text of the psalm.]  
 [fund]entur.  
@@ -1014,7 +1186,9 @@ Dulcis *et* rectus d*omi*n*u*s: p*ro*pter hoc legem dabit delinquentib*us* in ui
 Diriget mansuetos in iudicio: docebit mites uias suas.  
 Vniu*er*-  
 
-### Fol. 67r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000140_sap.jpg)) {#f67r}
+<a id="f67r"></a>
+
+### Fol. 67r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000140_sap.jpg))
 
 [ed.: The ends of the first eleven lines are lost or barely legible under the same stain. Letters in square brackets are supplied from the known text of the psalm.]  
 se uie d*omi*ni m*isericord*ia *et* uerit[as]: requirentib*us* testamentu*m* eiu[s *et* testi]monia eius.  
@@ -1026,7 +1200,9 @@ Oculi mei semper ad d*omi*n*u*m: q*uonia*m ipse euellet de laqueo pedes meos.
 Respice in me et miserere mei: quia unicus *et* paup*er* sum ego.  
 Tribulationes cordis mei multiplicate  
 
-### Fol. 67v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000141_sap.jpg)) {#f67v}
+<a id="f67v"></a>
+
+### Fol. 67v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000141_sap.jpg))
 
 [ed.: A bird in the upper margin.]  
 sunt: de necessitatib*us* meis erue me.  
@@ -1041,7 +1217,9 @@ Libera deus isr*ae*l: ex omnibus tribulationibus suis.
 Iudica me d*omi*ne quonia*m* ego in innocencia mea ingressus sum: *et* in domino sperans n*on* infirmabor.  
 Proba me d*omi*ne *et* tempta me: ure renes me-  
 
-### Fol. 68r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000142_sap.jpg)) {#f68r}
+<a id="f68r"></a>
+
+### Fol. 68r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000142_sap.jpg))
 
 os *et* cor meu*m*.  
 Q*uonia*m misericordia tua ante oculos meos est: *et* conplacui in ueritate tua.  

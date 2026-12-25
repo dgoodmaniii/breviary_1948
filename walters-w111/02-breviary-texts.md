@@ -2,7 +2,9 @@
 
 [ed.: Added in the late 15th or 16th century. Hyphens at line ends are resolved; opening words displaced beside or below a rubric are put back in reading order.]  
 
-### Fol. 8r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000022_sap.jpg)) {#f8r}
+<a id="f8r"></a>
+
+### Fol. 8r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000022_sap.jpg))
 
 **In adue*n*tu d*omi*ni y*m*nus. In p*ri*mo noct*urno*.**  
 Uerbu*m* sup*er*nu*m* p*ro*die*n*s a p*at*re olym exiens, q*ui* nat*us* orbi subuenis cursu decliui t*em*p*or*is.  
@@ -13,7 +15,9 @@ Laus ho*no*r u*ir*t*us* gl*ori*a d*e*o p*at*ri et filio una cu*m* s*an*c*t*o sp*
 **In laudibus ymnus.**  
 Uox clara ecce intonat, obscura queq*ue* i*n*crepat, pella*n*t*ur*  
 
-### Fol. 8v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000023_sap.jpg)) {#f8v}
+<a id="f8v"></a>
+
+### Fol. 8v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000023_sap.jpg))
 
 emin*us* so*m*pnia, ab ethre *Christu*s p*ro*micat.  
 Mens ia*m* r*e*surgat torpida, que sorde extat saucia, syd*us* refulget iam nouu*m* ut tollat om*n*e noxiu*m*.  
@@ -23,7 +27,9 @@ Laus ho*no*r. **v*ersus*.** Vox clama*n*t*is* i*n* des*er*to. P*ar*ate uia*m* d*
 **In quadragesi*m*a y*m*n*us* in nocturno.**  
 Ex more docti mistico seruem*us* h*oc* ieiuniu*m*, deno dier*um* circulo ducto quater notissi*m*o.  
 
-### Fol. 9r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000024_sap.jpg)) {#f9r}
+<a id="f9r"></a>
+
+### Fol. 9r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000024_sap.jpg))
 
 Lex *et* p*ro*ph*et*e p*ri*mit*us* h*oc* p*ro*tuleru*n*t, *Christu*s sac*ra*uit o*mn*i*u*m rex atq*ue* factor t*em*p*oru*m.  
 Utam*ur* ergo parci*us* u*er*bis cibis *et* potib*us*, sompno ioc*is* *et* arci*us* p*er*stem*us* i*n* custodia.  
@@ -33,7 +39,9 @@ Nost*ri*s malis offe*n*dim*us* tua*m* de*us* clemencia*m*, effu*n*de nob*is* des
 Meme*n*to q*uo*d sum*us* tui lic*et* caduci plasmat*is*, ne des honore*m* no*mi*nis tui p*re*cam*ur* alteri.  
 Laxa malu*m* q*uo*d gessim*us*, auge bonu*m*  
 
-### Fol. 9v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000025_sap.jpg)) {#f9v}
+<a id="f9v"></a>
+
+### Fol. 9v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000025_sap.jpg))
 
 q*uo*d poscim*us*, place*r*e q*uo* tande*m* tibi possim*us* hinc *et* p*er*peti*m*.  
 P*res*ta b*ea*ta t*ri*nitas, *con*cede simplex u*n*itas, ut f*ru*ctuosa si*n*t tuis ieiu*n*ior*um* mu*n*era. Ame*n*.  
@@ -44,7 +52,9 @@ Si re*n*nuis q*ui*s tribuet, i*n*dulge q*uia* pote*n*s es, si corde rogam*us* mu
 Ergo accepta h*oc* n*ost*r*u*m q*ui* sacrasti ieiuniu*m*, q*uo* mistice paschalia capiam*us* sac*ra*me*n*ta.  
 Su*m*ma h*oc* nob*is* *con*ferat *et* adora*n*da t*ri*nitas, i*n* q*ua* gl*ori*at*ur*  
 
-### Fol. 10r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000026_sap.jpg)) {#f10r}
+<a id="f10r"></a>
+
+### Fol. 10r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000026_sap.jpg))
 
 un*us* p*er* cu*n*cta s*e*c*u*la d*eu*s. Ame*n*. **v*ersus*** Scuto.  
 **In passione d*omi*ni. ymn*us* in noct*ur*no.**  
@@ -53,7 +63,9 @@ De pare*n*t*is* p*ro*thoplasti fraude factor *con*dole*n*s, q*ua*n*do* pomi noxi
 Hoc op*us* n*ost*re salutis ordo depoposcerat, multiform*is* p*ro*ditoris ars ut arte*m* falleret, *et* medela*m* ferret i*n*de host*is* unde leserat.  
 Crux fidel*is* int*er* o*mn*es arbor una nobil*is*, nulla silua tale*m* p*ro*fert fro*n*de flore g*er*mi*n*e, dulce lignu*m*  
 
-### Fol. 10v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000027_sap.jpg)) {#f10v}
+<a id="f10v"></a>
+
+### Fol. 10v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000027_sap.jpg))
 
 dulces clauos sustinet.  
 Gl*ori*a *et* ho*no*r d*e*o usq*ue*q*uo* altissi*m*o, una p*at*ri filioq*ue* cu*m* i*n*clito p*ar*aclito, cui laus e*st* et potestas p*er* et*er*na s*e*c*u*la. Ame*n*.  
@@ -64,7 +76,9 @@ Q*ui* es creator syder*um*, tegmen subisti carneu*m*, dignat*us* ha*n*c uilissi*
 Ligat*us* es ut solueres mu*n*di ruent*is* *com*plices, p*er* p*ro*bra tergens c*ri*mina q*ue* mu*n*d*us* auxit pluri*m*a.  
 Cruci r*e*de*m*ptor figeris, t*er*ra*m* s*ed* o*mn*e*m* *con*cut*is*, tradis  
 
-### Fol. 11r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000028_sap.jpg)) {#f11r}
+<a id="f11r"></a>
+
+### Fol. 11r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000028_sap.jpg))
 
 potente*m* sp*iritu*m, nigrescit o*mn*e s*e*c*u*l*u*m.  
 Mox i*n* p*ate*rne gl*ori*e uictor r*e*sple*n*dens culmi*n*e, cu*m* sp*iritu*s munimi*n*e defende nos rex optime. Ame*n*.  
@@ -75,7 +89,9 @@ Chor*us* noue ih*e*r*usa*l*e*m noua*m* meli dulcedine*m* p*ro*mat, cole*n*s cu*m
 Q*uo* *Christu*s i*n*uict*us* leo dracone surgens obruto, du*m* uoce uiua p*er*sonat a morte fu*n*ctos excitat.  
 Qua*m* deuorarat i*m*prob*us* p*re*da*m* refudit tartarus, captiuitate  
 
-### Fol. 11v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000029_sap.jpg)) {#f11v}
+<a id="f11v"></a>
+
+### Fol. 11v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000029_sap.jpg))
 
 libera ih*esu*m secu*n*t*ur* agmina.  
 Triu*m*phat ille splendide *et* dign*us* amplitudi*n*e, soli poliq*ue* p*at*ria*m* una*m* facit re*m*publica*m*.  
@@ -86,7 +102,9 @@ Aurora luc*is* rutilat, celu*m* laudib*us* i*n*tonat, mu*n*d*us* exultat iubila*
 Cu*m* rex ille fortissim*us* mortis *con*fractis uirib*us*, pede *con*culca*n*s tartara, soluit a pena miseros.  
 Ille  
 
-### Fol. 12r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000030_sap.jpg)) {#f12r}
+<a id="f12r"></a>
+
+### Fol. 12r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000030_sap.jpg))
 
 q*ui* claus*us* lapide custodit*ur* sub milite, triu*m*pha*n*s po*m*pa nobili uictor surgit a funere.  
 Solut*is* ia*m* gemitib*us* *et* i*n*ferni dolorib*us*, q*uia* surrexit d*omi*n*u*s splende*n*s clamabat angel*us*.  
@@ -98,7 +116,9 @@ Ecce uenit rex. Occuram*us* obuia*m* saluatori n*ost*ro.
 Scientes q*uia* ho*r*a e*st* ia*m* nos de sompno surge*re*, nu*n*c e*n*i*m* p*ro*pior e*st* n*ost*ra sal*us* qua*m* cu*m* credidim*us*, nox p*re*cessit dies au*te*m app*ro*pi*n*q*ua*bit. **p*salmus*** B*ea*t*u*s uir.  
 **v*ersus*** Ex syo*n* species decoris ei*us*. D*eu*s n*oste*r ma*n*ifeste ue*n*iet.  
 
-### Fol. 12v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000031_sap.jpg)) {#f12v}
+<a id="f12v"></a>
+
+### Fol. 12v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000031_sap.jpg))
 
 **In s*e*c*un*do n*octurno*. a*ntiphona*.**  
 Hora e*st* iam nos de su*m*pno surg*er*e, *et* ap*er*ti su*n*t oc*u*li n*ost*ri surgere ad *Christu*m, q*uia* lux uera e*st* fulge*n*s i*n* celo.  
@@ -111,7 +131,9 @@ Prope feci iusticia*m* mea*m* di*ci*t d*omi*n*u*s, *et* sal*us* mea no*n* morabi
 **D*omi*nica i*n* lxx*gesima*. i*n* p*ri*mo n*octurno* an*tiphona*.**  
 Beati q*ui* in lege tua iugit*er* medita*n*t*ur* d*omi*ne. B*ea*ti q*ui* i*n* te *con*fide*n*tes t*ibi* seruiu*n*t i*n* timore, de mo*n*te s*an*c*t*o tuo nos cleme*n*s  
 
-### Fol. 13r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000032_sap.jpg)) {#f13r}
+<a id="f13r"></a>
+
+### Fol. 13r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000032_sap.jpg))
 
 exaudi, ne nos arguas i*n* die furoris tui. **p*salmus*** B*ea*t*u*s u*ir*.  
 **a*ntiphona*.** Qui saluos facis rectos corde, cui*us* nom*en* admirabile, de p*or*ta mort*is* erue, q*uia* *con*fidim*us* i*n* te d*omi*ne. **p*salmus*** D*omi*ne d*eu*s.  
@@ -123,7 +145,9 @@ Tribue nob*is* d*omi*ne i*n*tellectu*m* t*ibi* b*e*n*e*dic*er*e, ut m*er*eam*ur*
 **a*ntiphona*** Inclina d*omi*ne aure*m* tua*m* *et* exaudi nos, q*ui* saluos fac*is* sp*er*antes i*n* te. **p*salmus*** Exaudi.  
 **a*ntiphona*** Uirt*us*  
 
-### Fol. 13v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000033_sap.jpg)) {#f13v}
+<a id="f13v"></a>
+
+### Fol. 13v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000033_sap.jpg))
 
 n*ost*ra d*omi*ne d*eu*s, uera lux et*er*na sal*us*, esto refugiu*m* nob*is* i*n* die n*ost*re afflictio*n*is. **p*salmu*s.** Diliga*m* te.  
 **v*ersus*.** Media nocte. **i*n* xl*ma* v*ersus*.** Ip*s*e libe*r*abit me de laq*ue*o uena*n*ciu*m*. Et a u*er*bo asp*er*o. **In passio*n*e** Inte*n*de a*n*i*m*e mee *et* libe*r*a ea*m*. P*ropte*r i*n*imicos meos eripe.  
@@ -134,7 +158,9 @@ Legis tue d*omi*ne [ed.: d(omi)ne is carried up beside the rubric] testimo*ni*o 
 **v*ersus*** Exalta*r*e. **In xl*ma* v*ersus*.** Scapulis suis obu*m*brabit t*ibi*. *et* sub pe*n*nis ei*us* sp*er*abis.  
 **In passio*n*e d*omi*ni. v*ersus*.** Ne p*er*das cu*m* i*m*pijs deus  
 
-### Fol. 14r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000034_sap.jpg)) {#f14r}
+<a id="f14r"></a>
+
+### Fol. 14r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000034_sap.jpg))
 
 a*n*i*m*a*m* mea*m*. Et cu*m* uir*is* sa*n*gui*nu*m uita*m* mea*m*.  
 **Inuit*atorium*. In adue*n*tu d*omini*.** Regem ue*n*turu*m* d*omi*n*u*m ue*n*ite adorem*us*.  
@@ -143,11 +169,13 @@ a*n*i*m*a*m* mea*m*. Et cu*m* uir*is* sa*n*gui*nu*m uita*m* mea*m*.
 **D*ominica* quarta.** Surgite uigilem*us* ue*n*ite adorem*us*, q*uia* nescit*is* q*ua*n*do* ue*n*iet d*omi*n*u*s.  
 **Uig*ilia* nata*lis* d*omi*ni.** Hodie sciet*is* q*uia* ue*n*iet d*omi*n*u*s, et mane uidebitis gloria*m* ei*us*. [ed.: small note in the left margin, partly hidden in the gutter: [?]]  
 **D*ominica* i*n* lxx*gesima*. Inuit*atorium*.** Preoccupem*us* facie*m* d*omi*ni. Et i*n* psalmis iubilem*us* ei.  
-**D*ominica* i*n* l*x**gesima*.** In manu tua d*omi*ne o*mn*es fines t*er*re.  
+**D*ominica* i*n* lx*gesima*.** In manu tua d*omi*ne o*mn*es fines t*er*re.  
 **D*omi*nica i*n* xl*ma*.** Non sit uob*is* uanu*m* mane surgere ante luce*m*, q*uia* p*ro*misit d*eu*s corona*m* uigila*n*tib*us*.  
 **D*omi*nica s*e*c*un*da.** Q*uonia*m d*eu*s magn*us* d*omi*n*u*s et rex magn*us* s*upe*r o*mn*es deos.  
 
-### Fol. 14v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000035_sap.jpg)) {#f14v}
+<a id="f14v"></a>
+
+### Fol. 14v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000035_sap.jpg))
 
 **D*ominica* t*er*cia.** D*omi*n*u*m qui fec*it* nos ue*ni*te ado*remus*.  
 **D*omi*nica letare.** Hodie si uoce*m* d*omi*ni audieritis, nolite obdurare corda u*est*ra.  
@@ -159,7 +187,9 @@ Quicu*m*q*ue* i*n* *Christ*o baptizati est*is* *Christu*m i*n*duistis. O*mn*es e
 **In lxx*gesima*.**  
 Nolite amitt*er*e *con*fidencia*m* u*est*ra*m*, q*ue* magna*m* habet remune*r*acio*n*e*m*. Iust*us* au*tem* ex fide uiuit. D*eo*.  
 
-### Fol. 15r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000036_sap.jpg)) {#f15r}
+<a id="f15r"></a>
+
+### Fol. 15r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000036_sap.jpg))
 
 **D*omi*nica Inuoca*uit*.** Hortam*ur* uos ne i*n* uacuu*m* gr*aci*am dei r*e*cipiat*is*. Ait e*n*i*m*, t*em*p*or*e accepto exaudiui te *et* in die salut*is* adiuui te.  
 **D*omi*nica Oc*u*li.** Erat*is* aliq*ua*n*do* t*e*n*e*bre nu*n*c aute*m* lux i*n* d*omi*no, ut filij luc*is* a*m*bulate.  
@@ -168,7 +198,9 @@ Nolite amitt*er*e *con*fidencia*m* u*est*ra*m*, q*ue* magna*m* habet remune*r*ac
 **Si oblit*us* cap*itulum*.** Empti e*n*i*m* estis p*re*cio magno, gl*or*ificate *et* portate deu*m* i*n* corp*or*e u*est*ro.  
 **D*eu*s o*mn*i*u*m.** Hu*m*iliami*ni* sub pote*n*ti manu dei ut uos exaltet i*n* t*em*p*or*e uisitacio*n*is, o*mn*e*m* sollicitudine*m*  
 
-### Fol. 15v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000037_sap.jpg)) {#f15v}
+<a id="f15v"></a>
+
+### Fol. 15v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000037_sap.jpg))
 
 p*ro*icie*n*tes i*n* eu*m*, q*uonia*m ip*s*i cura est de uobis.  
 **Sapi*enci*e.** Ego dilige*n*tes me diligo, *et* q*ui* mane uigilauerint ad me inuenie*n*t me.  
@@ -179,7 +211,9 @@ p*ro*icie*n*tes i*n* eu*m*, q*uonia*m ip*s*i cura est de uobis.
 O*mni*p*oten*s se*m*pit*er*ne d*eu*s, q*ui* celestia sim*u*l *et* t*er*rena moderar*is*, supplicacio*n*es p*o*p*u*li tui cleme*n*t*er* exaudi, et pace*m* tua*m* n*ost*ris *con*cede t*em*p*or*ib*us*.  
 **D*omi*nica ij.**  
 
-### Fol. 16r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000038_sap.jpg)) {#f16r}
+<a id="f16r"></a>
+
+### Fol. 16r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000038_sap.jpg))
 
 O*mni*p*oten*s se*m*pit*er*ne d*eu*s, i*n*firmitate*m* n*ost*ram p*ro*pici*us* respice atq*ue* ad p*ro*tegendu*m* nos dextera*m* tue maiestat*is* exte*n*de.  
 **D*omi*ni*ca* t*er*cia.** De*us* q*ui* nos i*n* ta*n*t*is* p*er*icul*is* *con*stitutos, p*ro* hu*m*ana scis fragilitate no*n* posse subsiste*re*, da nob*is* salute*m* me*n*t*is* *et* corp*or*is, ut ea q*ue* p*ro* p*ec*c*a*tis n*ost*ris patim*ur* te adiuua*n*te ui*n*cam*us*.  
@@ -187,7 +221,9 @@ O*mni*p*oten*s se*m*pit*er*ne d*eu*s, i*n*firmitate*m* n*ost*ram p*ro*pici*us* r
 **D*omi*nica p*ost* t*ri*nitatis.** Deus i*n* te sp*er*anciu*m* fortitudo, adesto p*ro*pici*us* i*n*uocacio*n*ib*us* n*ost*ris *et* q*uia* s*i*n*e* te nichil p*otes*t mortalis i*n*firmitas, p*res*ta auxiliu*m* gr*aci*e tue, ut i*n* exeque*n*dis ma*n*dat*is* tuis *et* uolu*n*tate t*ibi* *et* actio*n*e placeam*us*.  
 **D*ominica* ij.**  
 
-### Fol. 16v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000039_sap.jpg)) {#f16v}
+<a id="f16v"></a>
+
+### Fol. 16v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000039_sap.jpg))
 
 S*an*c*t*i no*m*i*ni*s tui d*omi*ne timore*m* p*ar*iter et amore*m* fac nos hab*er*e p*er*petuu*m*, q*uia* nu*m*q*uam* tua gub*er*nacio*n*e destituis q*uo*s i*n* soliditate tue dilectio*n*is i*n*stituis.  
 **D*omi*nica t*er*cia.** Protector i*n* te sp*er*anciu*m* d*eu*s, s*i*n*e* quo nichil e*st* ualidu*m* nichil s*an*c*tu*m, m*u*ltiplica sup*er* nos m*isericord*ia*m* tua*m*, ut te rectore te duce sic tr*a*nseam*us* p*er* bona t*em*p*or*alia, ut no*n* amittam*us* et*er*na.  
@@ -195,7 +231,9 @@ S*an*c*t*i no*m*i*ni*s tui d*omi*ne timore*m* p*ar*iter et amore*m* fac nos hab*
 **D*omi*nica. v.** De*us* q*ui* dilige*n*tib*us* te bona i*n*uisibilia p*re*parasti, i*n*fu*n*de cordib*us* n*ost*ris tui amor*is* aff*e*c*tu*m, ut te i*n* o*mn*ib*us* *et* sup*er* o*mn*ia diligentes, p*ro*missio*n*es tuas q*ue* o*mn*e desideriu*m* sup*er*ant *con*sequa*n*t*ur* [ed.: sic, for (con)sequamur].  
 **D*ominica*. vj.**  
 
-### Fol. 17r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000040_sap.jpg)) {#f17r}
+<a id="f17r"></a>
+
+### Fol. 17r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000040_sap.jpg))
 
 Deus u*ir*tutu*m* cui*us* e*st* totu*m* q*uo*d e*st* optimu*m*, i*n*sere pectorib*us* n*ost*ris amore*m* tui no*m*i*ni*s, *et* p*res*ta i*n* nob*is* pie [ed.: sic] r*e*ligionis augme*n*tu*m*, *et* ut q*ue* su*n*t bona nut*ri*as, ac pietat*is* studio q*ue* su*n*t nut*ri*ta custodias.  
 **D*omi*ni*ca*. vij.** De*us* cui*us* p*ro*uide*n*cia i*n* sui disposicio*n*e no*n* fallit*ur*, te supplices exoram*us*, ut noxia cu*n*cta submoueas *et* o*mn*ia nob*is* p*ro*futu*r*a *con*cedas.  
@@ -203,14 +241,18 @@ Deus u*ir*tutu*m* cui*us* e*st* totu*m* q*uo*d e*st* optimu*m*, i*n*sere pectori
 **D*omi*nica. x.** Patea*n*t aures m*isericordi*e tue d*omi*ne p*re*cib*us* supplica*n*ciu*m*, *et* ut pete*n*tib*us* deside*r*ata *con*cedas, fac eos q*ue* t*ibi* s*un*t placita postula*re*.  
 **D*omi*nica. xi.** De*us* q*ui* o*mn*ipotencia*m* tua*m*  
 
-### Fol. 17v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000041_sap.jpg)) {#f17v}
+<a id="f17v"></a>
+
+### Fol. 17v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000041_sap.jpg))
 
 p*ar*cendo maxi*m*e *et* misera*n*do manifestas, m*u*ltiplica sup*er* nos gr*aci*am tua*m*, ut ad tua p*ro*missa curre*n*tes celestiu*m* bonor*um* facias e*ss*e *con*sortes.  
 **D*ominica*. xij.** O*mni*p*oten*s se*m*pit*er*ne d*eu*s, q*ui* habu*n*da*n*cia pietat*is* tue *et* me*r*ita supplicu*m* excedis *et* uota, effu*n*de sup*er* nos m*isericord*ia*m* tua*m*, ut dimittas q*ue* *con*sci*enci*a metuit *et* adicias q*uo*d or*aci*o n*on* p*re*sumit.  
 **D*omi*nica xiij.** O*mni*p*oten*s *et* misericors de*us*, de cui*us* mune*r*e ue*n*it ut t*ibi* a fidelib*us* tuis digne ac laudabilit*er* seruiat*ur*, tribue q*ue*s*umus* nob*is* ut ad p*ro*missiones tuas s*i*n*e* offe*n*sio*n*e curram*us*.  
 **D*ominica* xiiij.** O*mni*p*oten*s se*m*pit*er*ne d*eu*s, da nob*is* fidei spei *et* caritat*is* augme*n*tu*m*, *et* ut meream*ur* asseq*ui* q*uo*d p*ro*mitt*is*, fac nos ama-  
 
-### Fol. 18r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000042_sap.jpg)) {#f18r}
+<a id="f18r"></a>
+
+### Fol. 18r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000042_sap.jpg))
 
 re quod precipis. P*er*.  
 **D*omi*nica. xv.** Custodi q*ue*s*umus* d*omi*ne eccl*es*ia*m* tua*m* p*ro*picione [ed.: sic, for propiciacione] p*er*petua, *et* q*uia* sine te labitur hu*m*ana mortalitas, tuis s*em*p*er* auxilijs *et* abstrahat*ur* a noxijs *et* ad salutaria dirigat*ur*.  
@@ -220,7 +262,9 @@ re quod precipis. P*er*.
 **D*ominica* xix.** Dirigat corda n*ost*ra q*ue*s*umus* d*omi*ne tue mise*r*acio*n*is op*er*acio, q*uia* t*ibi* s*i*n*e* te placere no*n* possum*us*. P*er*.  
 **D*ominica*. xx.**  
 
-### Fol. 18v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000043_sap.jpg)) {#f18v}
+<a id="f18v"></a>
+
+### Fol. 18v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000043_sap.jpg))
 
 O*mni*p*oten*s *et* mise*r*icors d*eu*s, u*n*iu*er*sa nob*is* adu*er*sa*n*cia p*ro*piciat*us* exclude, ut me*n*te *et* corp*or*e p*ar*it*er* expediti, que tua su*n*t liber*is* me*n*tib*us* exequam*ur*.  
 **D*omi*nica xxi.** Largire q*ue*s*umus* d*omi*ne fidelib*us* tuis i*n*dulge*n*cia*m* placat*us* *et* pace*m*, ut p*ar*iter ab o*mn*ib*us* mu*n*de*n*t*ur* offensis, *et* secura t*ibi* me*n*te des*er*uia*n*t.  
@@ -228,7 +272,9 @@ O*mni*p*oten*s *et* mise*r*icors d*eu*s, u*n*iu*er*sa nob*is* adu*er*sa*n*cia p*
 **D*ominica* xxiij.** Deus r*e*fugiu*m* n*ost*r*u*m *et* u*ir*t*us*, adesto pijs eccl*es*ie tue p*re*cib*us* auctor ip*s*e pietat*is*, *et* p*res*ta ut q*uo*d fidelit*er* petim*us* efficacit*er* *con*sequam*ur*.  
 **D*ominica* ulti*m*a.** Excita q*ue*s*umus* d*omi*ne  
 
-### Fol. 19r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000044_sap.jpg)) {#f19r}
+<a id="f19r"></a>
+
+### Fol. 19r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000044_sap.jpg))
 
 tuor*um* fideliu*m* uolu*n*tates, ut diui*n*i op*er*is fr*u*c*tu*m p*ro*pe*n*ci*us* exeque*n*tes, pietat*is* tue r*e*media maiora p*er*cipia*n*t.  
 **Feria q*ua*rta *quatuor* t*em*p*oru*m.** M*isericordi*e tue r*e*medijs q*ue*s*umus* d*omi*ne fragilitas n*ost*ra subsistat, ut q*ue* sua *con*dicio*n*e atterit*ur* tua cleme*n*cia r*e*paret*ur*.  
@@ -236,7 +282,9 @@ tuor*um* fideliu*m* uolu*n*tates, ut diui*n*i op*er*is fr*u*c*tu*m p*ro*pe*n*ci*
 **Sabbato.** O*mni*p*oten*s se*m*pit*er*ne d*eu*s, q*ui* p*er* *con*tine*n*cia*m* salutare*m* *et* corp*or*ib*us* mederis *et* me*n*tib*us*, maiestate*m* tua*m* supplices exoram*us*, ut p*ar*iter [ed.: sic, for pia?] ieiuna*n*ciu*m* dep*re*cacio*n*e placat*us*, *et* p*re*sencia nob*is* subsidia p*re*beas *et* futura. P*er*.  
 **D*omi*nic*is* noctib*us*. l*audes*. a*ntiphona*.** Regnauit d*omi*n*u*s p*re*cinct*us* fortitu-  
 
-### Fol. 19v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000045_sap.jpg)) {#f19v}
+<a id="f19v"></a>
+
+### Fol. 19v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000045_sap.jpg))
 
 di*n*e cu*m* decore u*ir*tutu*m*, cui*us* sedes p*ar*ata e*st* in et*er*nu*m*. **p*salmus*** D*omi*n*u*s r*e*gna*uit*. cu*m* cet*eris*.  
 **a*ntiphona*.** Sciam*us* o*mn*es q*uia* d*omi*n*u*s ip*s*e e*st* d*eu*s, cui iubilem*us* *et* s*er*uiam*us* *et* laudem*us* nome*n* ei*us* i*n* leticia.  
@@ -245,6 +293,8 @@ di*n*e cu*m* decore u*ir*tutu*m*, cui*us* sedes p*ar*ata e*st* in et*er*nu*m*. *
 **a*ntiphona*** Sp*iritu*s o*mn*is laudet d*omi*n*u*m, q*uia* ip*s*e dixit *et* f*ac*ta s*un*t o*mn*ia, ma*n*dauit *et* creata su*n*t u*n*iu*er*sa.  
 **v*ersus*** Excels*us*. **In lxx*gesima*. v*er*s*us*.** D*omi*n*u*s r*e*g*na*uit decore*m* i*n*dutus e*st*. Indut*us* e*st* d*omi*n*u*s fortitudi*n*e*m* *et* p*re*cinxit se.  
 
-### Fol. 20r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000046_sap.jpg)) {#f20r}
+<a id="f20r"></a>
+
+### Fol. 20r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000046_sap.jpg))
 
 [ed.: Blank; the red initials and text of fol. 20v show through.]  

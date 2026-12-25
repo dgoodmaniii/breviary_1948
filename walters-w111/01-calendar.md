@@ -2,7 +2,9 @@
 
 [ed.: Added in the late 15th or 16th century, use of Cologne. The leaf for 1 January to 12 February is lost. Dates are editorial; blank days are left blank. In the grade column, antiphona marks a commemoration.]  
 
-### Fol. 1r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000008_sap.jpg)) {#f1r}
+<a id="f1r"></a>
+
+### Fol. 1r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000008_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -34,7 +36,9 @@
 |5 Mar.|**xix**|A|||
 |6 Mar.|**viii**|b|||
 
-### Fol. 1v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000009_sap.jpg)) {#f1v}
+<a id="f1v"></a>
+
+### Fol. 1v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000009_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -64,7 +68,9 @@
 |30 Mar.|**xiiii**|e|||
 |31 Mar.|**iii**|f|||
 
-### Fol. 2r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000010_sap.jpg)) {#f2r}
+<a id="f2r"></a>
+
+### Fol. 2r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000010_sap.jpg))
 
 **K*a*l*endas* Ap*ri*lis h*abe*t dies xxx. l*una* xxix**  
 
@@ -94,7 +100,9 @@
 |22 Apr.||g|||
 |23 Apr.|**ix**|A|**Georgij m*a*r*tyr*is**|**ix l*ectiones***|
 
-### Fol. 2v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000011_sap.jpg)) {#f2v}
+<a id="f2v"></a>
+
+### Fol. 2v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000011_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -130,7 +138,9 @@
 
 [ed.: 18–24 May are omitted in the manuscript: fol. 2v ends at 17 May and fol. 3r begins at 25 May.]  
 
-### Fol. 3r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000012_sap.jpg)) {#f3r}
+<a id="f3r"></a>
+
+### Fol. 3r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000012_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -162,7 +172,9 @@
 |14 June||d|||
 |15 June|**xv**|e|Uiti Modesti *et* Crescen*cie*.|**iii l*ectiones***|
 
-### Fol. 3v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000013_sap.jpg)) {#f3v}
+<a id="f3v"></a>
+
+### Fol. 3v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000013_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -194,7 +206,9 @@
 |6 July||e|Octa*ua* ap*osto*lor*um*|**ix l*ectiones***|
 |7 July|**xiii**|f|||
 
-### Fol. 4r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000014_sap.jpg)) {#f4r}
+<a id="f4r"></a>
+
+### Fol. 4r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000014_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -223,7 +237,9 @@
 |30 July|**xix**|A|Abdon *et* Se*n*nes|**iii l*ectiones***|
 |31 July||b|Germani ep*iscop*i|**iii l*ectiones***|
 
-### Fol. 4v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000015_sap.jpg)) {#f4v}
+<a id="f4v"></a>
+
+### Fol. 4v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000015_sap.jpg))
 
 **K*a*l*endas* August*us* h*abe*t dies xxx. l*una* xxix.** [ed.: sic: August has 31 days]  
 
@@ -251,7 +267,9 @@
 |20 Aug.||A|Bernardi abb*at*is|**ix l*ectiones***|
 |21 Aug.|**xvii**|b|||
 
-### Fol. 5r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000016_sap.jpg)) {#f5r}
+<a id="f5r"></a>
+
+### Fol. 5r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000016_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -285,7 +303,9 @@
 |13 Sept.|**iiii**|d|Mat*er*ni ep*iscop*i|**a*ntiphona*** **offi*ciu*m**|
 |14 Sept.||e|**Exalta*ci*o s*an*c*t*e Crucis. d*uplex***. Cornelij *et* Cy*priani*.|**a*ntiphona***|
 
-### Fol. 5v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000017_sap.jpg)) {#f5v}
+<a id="f5v"></a>
+
+### Fol. 5v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000017_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -320,7 +340,9 @@
 |8 Oct.|**xviii**|A|B*e*n*e*dicte v*ir*gi*ni*s|**iii l*ectiones***|
 |9 Oct.|**vii**|b|Dyonisij Rustici Eleuterij|**ix**|
 
-### Fol. 6r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000018_sap.jpg)) {#f6r}
+<a id="f6r"></a>
+
+### Fol. 6r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000018_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -353,7 +375,9 @@
 |---|---|---|---|---|
 |1 Nov.||d|**Festiuitas o*mn*i*u*m s*an*c*t*or*um*.**|**Su*m*mu*m* festu*m***|
 
-### Fol. 6v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000019_sap.jpg)) {#f6v}
+<a id="f6v"></a>
+
+### Fol. 6v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000019_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -383,7 +407,9 @@
 |25 Nov.|**xix**|g|**Katherine uirgi*ni*s**|**d*uplex***|
 |26 Nov.||A|Lini p*a*pe *et* m*a*r*tyr*is|**iii l*ectiones***|
 
-### Fol. 7r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000020_sap.jpg)) {#f7r}
+<a id="f7r"></a>
+
+### Fol. 7r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000020_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
@@ -415,7 +441,9 @@
 |17 Dec.|**xvii**|A|||
 |18 Dec.|**vi**|b|||
 
-### Fol. 7v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000021_sap.jpg)) {#f7v}
+<a id="f7v"></a>
+
+### Fol. 7v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000021_sap.jpg))
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|

@@ -1165,7 +1165,7 @@ Custodi me
 
 domine de manu peccatoris: *et* ab hominib*us* iniquis eripe me.  
 Qui cogitaueru*n*t subplantare gressus meos: absconderunt superbi laqueu*m* michi.  
-Et funes extenderunt in laqueum: iuxta it*er* scandalu*m* posueru*n*t m*ich*i.  
+Et funes extenderunt in laqueum: iuxta int*er* [ed.: sic, for iter] scandalu*m* posueru*n*t m*ich*i.  
 Dixi d*omi*no deus meus es tu: exaudi domine uocem dep*re*cationis mee.  
 D*omi*ne domine uirtus salutis mee: obumbrasti sup*er* caput meu*m* in die belli.  
 Non tradas me d*omi*ne a desiderio meo peccatori: cogitauer*un*t co*n*tra me ne derelinquas me ne forte exaltentur.  
@@ -1289,3 +1289,285 @@ Miserator *et* misericors d*omi*n*u*s: patiens *et* multu*m* misericors.
 Suauis d*omi*n*u*s uniuersis: *et* miserationes ei*us* sup*er* omnia opera eius.  
 Confiteantur tibi domine omnia opera tua: et sancti tui benedicant tibi.  
 Gloriam regni tui  
+
+### Fol. 250v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000507_sap.jpg)) {#f250v}
+
+dicent: *et* potentia*m* tuam loquent*ur*.  
+Vt notam faciant filijs hominu*m* potentia*m* tua*m*: et gl*ori*am magnificencie regni tui.  
+Regnu*m* tuu*m* regnum omniu*m* s*e*c*u*lor*um*: et dominatio tua i*n* omni generatione *et* generatio*n*e.  
+Fidelis d*omi*n*u*s in o*mn*ib*us* uerbis suis: et sanctus in o*mn*ib*us* operib*us* suis.  
+Alleuat d*omi*n*u*s om*ne*s qui corruunt: et erigit om*ne*s elisos.  
+Oculi omniu*m* in te sperant d*omi*ne: et tu das escam illor*um* in te*m*pore oportuno.  
+Aperis tu manum tuam: *et* imples omne animal benedictione.  
+Iustus d*omi*n*u*s in o*mn*ib*us* uijs suis: *et* s*an*c*tu*s in omnib*us* operib*us* suis.  
+Prope e*st* d*omi*n*u*s omnib*us* inuocantib*us* eu*m*: omnib*us* inuocantib*us* eum in ueritate.  
+
+### Fol. 251r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000508_sap.jpg)) {#f251r}
+
+Voluntate*m* timentiu*m* se faciet: et dep*re*cationem eor*um* exaudiet *et* saluos faciet ea [ed.: sic, for eos].  
+Custodit d*omi*n*u*s om*ne*s diligentes se: *et* om*ne*s peccatores disperdet.  
+Laudatione*m* domini loquet*ur* os meu*m*: et benedicat omnis caro nomini sancto eius in s*e*c*u*l*u*m et in s*e*c*u*l*u*m seculi.  
+Gl*ori*a. **an*tiphona*** Per sing*u*los dies benedicant [ed.: sic, for benedicam] te domine. **an*tiphona*** Laudabo.  
+
+*[Psalm 145]*
+
+Lauda anima mea d*omi*n*u*m, laudabo d*omi*n*u*m in uita mea: psallam deo meo qua*m*diu fuero.  
+Nolite confidere i*n* pri*n*cipib*us*: in filijs hominu*m* in quib*us* no*n* est salus.  
+Exibit sp*iritu*s eius et reuertetur in terra*m* suam: in illa die peribunt om*ne*s cogitationes eor*um*.  
+Beatus cuius deus iacob ad-  
+
+### Fol. 251v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000509_sap.jpg)) {#f251v}
+
+[ed.: A face in a round hood or frame in the upper margin.]  
+iutor eius, spes eius in d*omi*no deo ipsi*us*: qui fecit celu*m* *et* terram mare *et* omnia que in eis sunt.  
+Qui custodit ueritate*m* in seculu*m*, facit iudicium iniuriam patientib*us*: dat escam esurientib*us*.  
+Dominus soluit co*m*peditos: d*omi*n*u*s illuminat cecos.  
+Dominus erigit elisos: d*omi*n*u*s diligit iustos.  
+Dominus custodit aduenas, pupillu*m* et uiduam suscipiet: et uias peccator*um* disperdet.  
+Regnabit d*omi*n*u*s in secula deus tuus syon: in generatione *et* generationem.  
+Gl*ori*a. **a*ntiphona*** Laudabo deum meu*m* in uita mea. **a*ntiphona*** Deo nostro.  
+
+*[Psalm 146]*
+
+Laudate dominu*m* quoniam bonus est psalmus: deo n*ost*ro sit iocunda decoraq*ue* laudatio.  
+
+### Fol. 252r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000510_sap.jpg)) {#f252r}
+
+Edificans ih*e*r*usa*l*e*m d*omi*n*u*s: dispersiones isr*ae*l co*n*gregabit.  
+Qui sanat co*n*tritos corde: et alligat co*n*tritiones eor*um*.  
+Qui numerat multitudine*m* stellar*um*: et omnib*us* eis nomina uocans.  
+Magnus d*omi*n*u*s noster et magna uirtus eius: et sapientie eius no*n* est numerus.  
+Suscipiens mansuetos d*omi*n*u*s: humilians aute*m* peccatores usq*ue* ad t*er*ra*m*.  
+Precinite d*omi*no in co*n*fessione: psallite deo n*ost*ro in cythara.  
+Qui operit celu*m* nubib*us*: et parat terre pluuiam.  
+Qui producit in montib*us* fenu*m*: et herbam seruituti hominu*m*.  
+Qui dat iumentis esca*m* ip*s*or*um*: et pullis coruor*um* inuocantib*us* eum.  
+Non in fortitudine equi  
+
+### Fol. 252v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000511_sap.jpg)) {#f252v}
+
+[ed.: A bird, its upper part cut off, in the upper margin.]  
+uoluntate*m* habebit: nec in tybijs uiri beneplacitu*m* erit ei.  
+Beneplacitum est d*omi*no sup*er* timentes eu*m*: et in eis qui sperant sup*er* misericordia eius.  
+Gl*ori*a. **a*ntiphona*** Deo nostro iocunda sit laudatio. **a*ntiphona*** Lauda.  
+
+*[Psalm 147]*
+
+Lauda ih*e*r*usa*l*e*m dominu*m*: lauda deu*m* tuu*m* syon.  
+Quo*niam* co*n*fortauit seras portar*um* tuar*um*: benedixit filijs tuis in te.  
+Qui posuit fines tuos pacem: et adipe frumenti satiat te.  
+Qui emittit eloquium suu*m* terre: uelociter currit sermo eius.  
+Qui dat niuem sicut lanam: nebulam sicut cinere*m* spargit.  
+Mittit cristallu*m* suum sicut buccellas: ante faciem frigoris eius qui [ed.: sic, for quis] sustinebit.  
+Emit-  
+
+### Fol. 253r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000512_sap.jpg)) {#f253r}
+
+tet u*er*bu*m* suu*m* et liquefaciet ea: flauit [ed.: sic, for flabit] spiritus eius *et* fluent aque.  
+Qui annu*n*tiat u*er*bu*m* suu*m* iacob: iusticias et iudicia sua israhel.  
+Non facit [ed.: sic, for fecit] taliter omni nationi: et iudicia sua no*n* manifestauit eis.  
+Gl*ori*a. **a*ntiphona*** Lauda iherusalem dominu*m*.  
+**Capitul*um***  
+O altitudo diuiciar*um* sapientie et sciencie dei, quam inconp*re*hensibilia sunt iudicia eius et inuestigabiles uie eius. D*e*o. [ed.: Much of the lower part of the page is worn; every word can still be made out.]  
+**ymnus**  
+O lux beata trinitas et principalis unitas, iam sol recedit igneus, infunde lumen cordib*us*.  
+Te mane laudant [ed.: sic, for laudent] carmina, te dep*re*cemur uesperi, te nostra sup-  
+
+### Fol. 253v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000513_sap.jpg)) {#f253v}
+
+[ed.: A figure in green, praying, in the upper margin.]  
+plex gl*ori*a per cuncta laudat [ed.: sic, for laudet] secula.  
+Deo patri sit gl*ori*a eiusq*ue* soli filio cu*m*.  
+**v*ersus*** Vespertina oratio ascendat ad te domine, et descendat super nos misericordia tua.  
+**a*ntiphona*** Suscepit. **ps*almus*** Magnificat. **a*ntiphona*** Suscepit deus isr*ae*l pueru*m* suu*m* sicut locutus est ad abraham et semen eius exaltare humiles usq*ue* in seculu*m*.  
+Collecta als des sundais. [ed.: German: "the collect as on Sunday".]  
+
+*[Compline]*
+
+**Zuo co*m*pleten.** [ed.: German: "at compline"; written zů.]  
+Iube domine benedice*re*. Nocte*m* quietem *et* fine*m* p*er*fectu*m* co*n*cedas [ed.: sic] nobis omnipotens dominus. am*en*.  
+**Lectio**  
+Fratres sobrij estote *et* uigilate, quia adu*er*sarius uest*er* dyabolus tamqua*m* leo rugie*n*s circuit querens que*m* deuoret,  
+
+### Fol. 254r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000514_sap.jpg)) {#f254r}
+
+cui resistite fortes in fide. Tu aut*em*.  
+**R*esponsorium*** Adiutoriu*m* n*ost*r*u*m in no*m*i*n*e d*omi*ne [ed.: sic, for domini; the e apparently marked with a dot for deletion]. Qui fecit celu*m* *et* t*er*ra*m*. Pat*er* n*oste*r. Confiteor deo om*ni*p*oten*ti.  
+Alse zuo primen. [ed.: German: "as at prime"; written zů.]  
+Conuerte nos deus salutaris noster. Et auerte ira*m* tuam a nobis.  
+Deus in adiutoriu*m* meu*m*. D*omi*ne ad adiu*uandum*. **a*ntiphona*** Misere*re*.  
+
+*[Psalm 4]*
+
+Cum inuocarem exaudiuit me deus iusticie mee: in tribulatione dilatasti m*ich*i.  
+Misere*re* mei: et exaudi orationem mea*m*.  
+Filij hominu*m* usq*ue* quo graui corde: ut quid diligitis uanitatem et queritis mendacium.  
+Scitote quo*niam* mirificauit d*omi*n*u*s sanctu*m* suu*m*: dominus exaudi-  
+
+### Fol. 254v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000515_sap.jpg)) {#f254v}
+
+[ed.: A bird in the upper margin.]  
+et me cum clamauero ad eum.  
+Irascimini et nolite peccare: q*ue* dicitis in cordib*us* uestris in cubilibus u*est*ris co*m*pungimini.  
+Sacrificate sacrificiu*m* iusticie et sperate in d*omi*no: multi dicunt quis oste*n*dit nobis bona.  
+Signatu*m* e*st* sup*er* nos lumen uultus tui d*omi*ne: dedisti leticiam in corde meo.  
+A fructu frumenti uini et olei sui: multiplicati sunt.  
+In pace in idipsu*m*: dormiam *et* requiescam.  
+Quo*niam* tu d*omi*ne singulariter in spe: constituisti me.  
+Gloria patri.  
+
+*[Psalm 30, verses 2–6]*
+
+In te d*omi*ne speraui no*n* confundar in eternu*m*: in iusticia tua libera me.  
+Inclina ad me aure*m* tuam:  
+
+### Fol. 255r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000516_sap.jpg)) {#f255r}
+
+accelera ut eruas me.  
+Esto m*ich*i in deu*m* protectore*m*: et in domu*m* refugij ut saluu*m* me facias.  
+Quo*niam* fortitudo mea et refugiu*m* meu*m* es tu: et propt*er* nomen tuu*m* deduces me et enutries me.  
+Educes me de laqueo hoc que*m* absconderu*n*t m*ich*i: quo*niam* tu es p*ro*tector meus.  
+In manus tuas co*m*mendo spiritu*m* meu*m*: redemisti me d*omi*ne deus ueritatis.  
+Gloria pat*ri*.  
+
+*[Psalm 90]*
+
+Qui habitat in adiutorio altissimi: in protectione dei celi co*m*morabitur.  
+Dicet d*omi*no susceptor meus es tu et refugiu*m* meu*m*: d*eu*s meus sperabo in eum.  
+Quo*niam* ip*s*e liberauit me de laqueo uenan-  
+
+### Fol. 255v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000517_sap.jpg)) {#f255v}
+
+tium: et a u*er*bo aspero.  
+Scapulis suis obumbrabit tibi: et sub pennis eius sperabis.  
+Scuto circumdabit me [ed.: sic, for te] ueritas eius: no*n* timebis a timore nocturno.  
+A sagitta uolante in die, a negocio p*er*ambulante in tenebris: ab incursu et demonio meridiano.  
+Cadent a latere tuo mille *et* decem milia a dextris tuis: ad te aute*m* no*n* appropinquabit.  
+Veru*m*tamen oculis tuis co*n*siderabis: et retributione*m* p*e*cc*at*or*um* uidebis.  
+Quo*niam* tu es domine spes mea: altissimu*m* posuisti refugiu*m* tuu*m*.  
+Non accedet ad te malum: et flagellu*m* no*n* appropinq*ua*bit tabernaculo tuo.  
+Quonia*m*  
+
+### Fol. 256r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000518_sap.jpg)) {#f256r}
+
+angelis suis mandauit de te: ut custodiant te in omnib*us* uijs tuis.  
+In manib*us* portabu*n*t te: ne forte offendas ad lapidem pedem tuu*m*.  
+Sup*er* aspidem *et* basiliscum ambulabis: et co*n*culcabis leonem *et* dracone*m*.  
+Quo*niam* in me sperauit liberabo eum: protegam eu*m* quo*niam* cognouit nom*en* meu*m*.  
+Clamauit ad me et exaudiam eum: cum ip*s*o sum in tribulatione eripia*m* eum et glorificabo eum.  
+Longitudine dieru*m* replebo eu*m*: et oste*n*dam illi salutare meu*m*.  
+Gl*ori*a.  
+
+*[Psalm 133]*
+
+Ecce nunc benedicite d*omi*n*u*m: om*ne*s serui domini.  
+Qui statis in domo domini: in atrijs do-  
+
+### Fol. 256v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000519_sap.jpg)) {#f256v}
+
+[ed.: An animal in the upper margin.]  
+mus dei nostri.  
+In noctib*us* extollite manus uestras in sancta: et benedicite domino [ed.: sic, for dominum].  
+Benedicat te d*omi*n*u*s ex syon: qui fecit celum *et* terram.  
+Gl*ori*a. **an*tiphona*** Misere*re* m*ich*i d*omi*ne et exaudi orationem mea*m*.  
+**ymnus**  
+Te lucis ante t*er*minu*m* reru*m* creator poscimus, ut solita clementia sis p*re*sul a custodia [ed.: sic, for ad custodiam].  
+Procul recedant so*m*pnia *et* noxiu*m* [ed.: sic, for noctium] fantasmata, hostemq*ue* n*ost*r*u*m co*m*prime ne polluant*ur* corpora.  
+Pr*est*a pat*er* *omnipotens* [ed.: written ompc] per ih*esu*m *Christu*m d*omi*n*u*m, qui tecu*m* inp*er*petuu*m* regnat cum s*an*c*t*o spiritu. amen.  
+**Capitulum.**  
+Tu in nobis es d*omi*ne et nomen tuu*m* inuocatu*m* est sup*er* nos, ne derelinquas nos d*omi*ne deus n*oste*r. D*eo*.  
+
+### Fol. 257r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000520_sap.jpg)) {#f257r}
+
+**R*esponsorium*** In manus tuas d*omi*ne co*m*mendo sp*iritu*m meu*m*. **v*ersus*** Redemisti me d*omi*ne deus ueritatis. Co*m*mendo. Gl*ori*a p*atri*. In man*us*.  
+**v*ersus*** Custodi nos d*omi*ne ut pupilla*m* oculi. Sub umbra alar*um* tuar*um* protege nos.  
+**an*tiphona*** Salua.  
+Nunc dimittis seruu*m* tuu*m* domine: secundu*m* uerbu*m* tuu*m* in pace.  
+Quia uider*un*t oculi mei: salutare tuu*m*.  
+Quod parasti: ante faciem omnium populor*um*.  
+Lumen ad reuelationem gencium: et gloriam plebis tue israhel.  
+Gl*ori*a. **a*ntiphona*** Salua nos d*omi*ne uigilantes custodi nos dormientes, ut uigilem*us* cu*m* *Christ*o requiescamus [ed.: sic; et omitted] in pace.  
+Kyriel*eison*. *Christe*el*eison* [ed.: written xpeel]. Kyrieel*eison*. Pater noster. Credo in d*eum*.  
+
+### Fol. 257v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000521_sap.jpg)) {#f257v}
+
+[ed.: An animal in the upper margin.]  
+**v*ersus*** Benedictus es d*omi*ne deus patru*m* nror*um*. et laudabilis *et* gloriosus in secula.  
+**v*ersus*** Benedicam*us* patre*m* *et* filiu*m* cu*m* sancto spiritu. Laudem*us* *et* sup*er*exaltemus eu*m* in secula.  
+Benedictus es d*omi*ne i*n* firmam*en*to celi. et laudabilis *et* gloriosus et sup*er*exaltatus in s*e*c*u*la.  
+Benedicat *et* custodiat nos *omnipotens* [ed.: written ompc] d*eu*s. am*en*.  
+Dignare d*omi*ne nocte ista. Sine p*e*cc*at*o nos custodire.  
+Misere*re* n*ost*ri d*omi*ne. Misere*re* n*ost*ri.  
+Fiat m*isericord*ia tua d*omi*ne sup*er* nos. Qu*em*admodu*m* sperauim*us* in te.  
+D*omi*ne exaudi or*ati*one*m* mea*m*. Et clamor m*eu*s ad te ueniat. Oremus.  
+**Collecta**  
+Uisita quesum*us* d*omi*ne habitatione*m* istam, et om*ne*s insidias inimici ab ea longe repelle, et  
+
+### Fol. 258r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000522_sap.jpg)) {#f258r}
+
+ang*e*li sancti tui habitent in ea, qui nos in pace custodiant, *et* benedictio tua sit sup*er* nos semper. Per d*omi*n*u*m n*ost*r*u*m ih*esu*m *Christu*m filiu*m*.  
+D*omi*ne exaudi or*ati*o*nem*. Benedicamus d*omi*no. Deo gra*tia*s. Benedicat *et* custodiat nos *omnipotens* [ed.: written ompc] d*omi*n*u*s. am*en*.  
+
+*[The Athanasian Creed]*
+
+**Fides cathol*ica*.**  
+Quicu*m*q*ue* uult saluus esse: ante omnia opus est ut teneat catholicam fidem.  
+Quam nisi quisq*ue* integram inuiolata*m*q*ue* seruauerit: absq*ue* dubio in eternu*m* p*er*ibit.  
+Fides aute*m* catholica hec est: ut unu*m* deu*m* in trinitate *et* trinitate*m* in unitate ueneremur.  
+Neq*ue* co*n*fundentes personas: neq*ue* substancia*m* separantes.  
+Alia  
+
+### Fol. 258v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000523_sap.jpg)) {#f258v}
+
+est eni*m* p*er*sona patris: alia filij alia et sp*iritu*s sancti.  
+Sed patris et filij et sp*iritu*s s*an*c*t*i una est diuinitas: equalis gl*ori*a coeterna maiestas.  
+Qualis pat*er* talis filius: talis *et* sp*iritu*s sanctus.  
+Increatus pater increatus filius: increatus *et* sp*iritu*s sanctus.  
+Inmensus pat*er* inmensus filius: inmensus *et* sp*iritu*s sanctus.  
+Eternus pater et*er*nus fili*us*: eternus *et* sp*iritu*s sanct*us*.  
+Et tamen no*n* tres [ed.: supplied over the line] eterni: sed un*us* eternus.  
+Sicut no*n* tres increati nec tres inmensi: sed unus increat*us* et un*us* inmensus.  
+Similit*er* omnipotens pat*er* *omnipotens* [ed.: written ompc] filius: omnipotens *et* sp*iritu*s sanctus.  
+Et tam*en* no*n* tres omnipotentes: sed unus  
+
+### Fol. 259r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000524_sap.jpg)) {#f259r}
+
+*omnipotens* [ed.: written ompc].  
+Ita deus pater [ed.: blotted] deus fili*us*: deus et sp*iritu*s sanctus.  
+Et tamen no*n* tres dij: sed un*us* est deus.  
+Ita d*omi*n*u*s pater d*omi*n*u*s filius: dominus et spiritus sanctus.  
+Et tame*n* no*n* domini [ed.: sic, for tres domini]: sed un*us* est d*omi*n*u*s.  
+Quia sicut singillatim unamquamq*ue* p*er*sonam deu*m* *et* d*omi*n*u*m confiteri cristiana ueritate co*m*pellimur: ita tres deos aut dominos dice*re* catholica religione prohibem*ur*.  
+Pater a nullo est factus: nec creatus nec genitus.  
+Filius a patre solo est: no*n* factus nec creat*us* sed genitus.  
+Spiritus sanctus a patre *et* filio: no*n* factus nec creatus nec genitus s*ed* procede*n*s.  
+
+### Fol. 259v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000525_sap.jpg)) {#f259v}
+
+Vnus ergo pater no*n* tres patres: un*us* filius non tres filij, un*us* sp*iritu*s sanctus no*n* tres sp*iritu*s sancti.  
+Et in hac trinitate nichil prius aut posterius, nichil maius aut minus: sed tote tres p*er*sone coeterne sibi sunt *et* coequales.  
+Ita ut per omnia sicut iam supra dictu*m* est: et trinitas in unitate et unitas in trinitate ueneranda sit.  
+Qui uult ergo saluus esse: ita de trinitate senciat.  
+Sed necessarium est ad eternam salutem: ut incarnatione*m* quoq*ue* domini n*ost*ri *iesu* [ed.: written ihu] *christi* [ed.: written xpi] fideliter credat.  
+Est ergo fides recta: ut credamus *et* confiteamur quia d*omi*n*u*s noster  
+
+### Fol. 260r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000526_sap.jpg)) {#f260r}
+
+*iesus* [ed.: written ihc] *christus* [ed.: written xpc] dei filius deus *et* homo est.  
+Deus est ex substancia patris ante secula genitus: et homo est ex substantia matris in seculo natus.  
+Perfectus deus p*er*fectus homo: ex anima rationali *et* humana carne subsistens.  
+Equalis patri secundu*m* diuinitate*m*: minor patre s*e*c*un*d*u*m humanitate*m*.  
+Qui licet deus sit *et* homo: no*n* duo tam*en* sed un*us* est *christus* [ed.: written xpc].  
+Vnus aute*m* no*n* co*n*uersione diuinitatis in carne: sed assumptione humanitatis in deo.  
+Vnus omnino no*n* co*n*fusione substantie: s*ed* unitate p*er*sone.  
+Nam sicut anima rationalis et caro unus est homo: ita  
+
+### Fol. 260v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000527_sap.jpg)) {#f260v}
+
+deus et homo unus est *christus* [ed.: written xpc].  
+Qui passus est pro salute nostra: descendit ad inferos [ed.: tercia die omitted] resurrexit a mortuis.  
+Ascendit ad celos sedet ad dexteram dei patris omnipotentis: inde uenturus est iudicare uiuos *et* mortuos.  
+Ad cuius aduentu*m* om*ne*s homines resurgere habent cu*m* corporib*us* suis: et reddituri sunt de factis proprijs ratione*m*.  
+Et qui bona egerunt ibunt in uitam eternam: qui uero mala in ignem eternu*m*.  
+Hec est fides catholica: quam nisi quisq*ue* fideliter firmiterq*ue* crediderit, saluus esse non poterit.  
+[ed.: The lower half of the page is badly worn. The text can be followed, but the last seven lines were read with the help of the known text.]  

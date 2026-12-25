@@ -191,7 +191,7 @@ Letabitur iustus in domino et sperabit in eo: et laudabuntur omnes recti corde.
 
 *[Psalm 65]*
 
-Iubilate deo omnis terra, psalmum dicite nomini eius: date gloriam laudi eius.  
+Ivbilate deo omnis terra, psalmum dicite nomini eius: date gloriam laudi eius.  
 Dicite deo quam terribilia sunt opera tua domine: in multitudine uirtutis tue mencientur tibi inimici tui.  
 Omnis terra adoret te et psallat tibi: psalmum <sup>[124r]</sup> dicat nomini tuo.  
 Venite et uidete opera dei: terribilis in consilijs super filios hominum.  
@@ -261,7 +261,7 @@ Secundum duriciam autem tuam et inpenitens cor thesaurizas tibi iram <sup>[128r]
 Hijs autem qui sunt ex contemptione, et qui non acquiescunt ueritati, credunt autem iniquitati, ira et indignatio. tribulatio et angustia in omnem animam hominis operantis malum, iudei primum et greci. gloria autem et <sup>[128v]</sup> honor et pax omni operanti bonum, iudeo primum et greco. non est enim personarum acceptio apud deum. Tu autem domine.  
 **Responsorium** Paratum cor meum deus paratum cor meum. Cantabo et psalmum dicam domino. **versus** Exurge gloria mea exurge psalterium meum et cythara exurgam diluculo. Cantabo et psalmum.  
 **Lectio Tercia.**  
-Quicumque enim sine lege peccauerunt sine lege peribunt. et quicumque in lege peccauerunt per legem iudicabuntur. Non enim auditores legis iusti sunt apud deum, sed factores legis iustificabuntur. Tu autem.  
+Qvicumque enim sine lege peccauerunt sine lege peribunt. et quicumque in lege peccauerunt per legem iudicabuntur. Non enim auditores legis iusti sunt apud deum, sed factores legis iustificabuntur. Tu autem.  
 **Responsorium** Adiutor meus tibi psallam quia deus susceptor meus es. Deus meus misericordia <sup>[129r]</sup> mea. **versus** Letabor et exultabo in te, psallam nomini tuo altissime. Deus meus. Gloria patri et filio. Deus meus.  
 **Laudes**  
 Deus in adiutorium. **antiphona** Tibi soli peccaui domine miserere mei.[^28] **psalmus** Miserere mei. **antiphona** Amplius laua me domine.  

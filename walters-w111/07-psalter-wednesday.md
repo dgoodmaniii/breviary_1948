@@ -321,7 +321,7 @@ Letabitur iustus in d*omi*no *et* sperabit in eo: et laudabunt*ur* om*ne*s recti
 
 *[Psalm 65]*
 
-Iubilate deo omnis t*er*ra, psalmu*m* dicite nomini eius: date gl*ori*am laudi eius.  
+Ivbilate deo omnis t*er*ra, psalmu*m* dicite nomini eius: date gl*ori*am laudi eius.  
 Dicite deo quam terribilia sunt opera tua d*omi*ne: i*n* multitudine uirtutis tue mencientur tibi inimici tui.  
 Omnis t*er*ra adoret te et psallat tibi: psalmu*m*  
 
@@ -453,7 +453,7 @@ Hijs aute*m* qui sunt ex co*n*te*m*ptione, et qui no*n* acquiescunt ueritati, cr
 honor et pax omni operanti bonu*m*, iudeo p*ri*mu*m* et greco. no*n* est enim personar*um* acceptio apud deum. Tu *autem domine*.  
 **R*esponsorium*** Paratu*m* cor meu*m* deus paratum cor meu*m*. Cantabo et psalmu*m* dicam d*omi*no. **v*ersus*** Exurge gl*ori*a mea exurge psalteriu*m* meu*m* et cythara exurgam diluculo. Cantabo et psalmu*m*.  
 **L*e*c*ti*o Tercia.**  
-Quicumq*ue* enim sine lege peccauerunt sine lege p*er*ibunt. et quicu*m*q*ue* in lege peccauerunt per legem iudicabunt*ur*. Non enim auditores legis iusti sunt apud deu*m*, sed factores legis iustificabu*n*tur. Tu aut*em*.  
+Qvicumq*ue* enim sine lege peccauerunt sine lege p*er*ibunt. et quicu*m*q*ue* in lege peccauerunt per legem iudicabunt*ur*. Non enim auditores legis iusti sunt apud deu*m*, sed factores legis iustificabu*n*tur. Tu aut*em*.  
 **R*esponsorium*** Adiutor meus tibi psallam quia deus susceptor meus es. Deus meus misericordia  
 
 <a id="f129r"></a>

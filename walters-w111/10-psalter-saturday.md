@@ -6,7 +6,7 @@
 
 **ps*almus*** Venite.  
 **ymnus.**  
-Summe deus clemencie mundiq*ue* factor machine, unus potencialit*er* trinusq*ue* p*er*sonalit*er*.  
+Svmme deus clemencie mundiq*ue* factor machine, unus potencialit*er* trinusq*ue* p*er*sonalit*er*.  
 Nostros per iustu*m* [ed.: sic, for pius cum] canticis fletus benigne suscipe, quo corde puro sordib*us* te perfluamur [ed.: sic, for perfruamur] largius.  
 Lumbos iecurq*ue* morbidu*m* adure igni congruo, accincti ut sint perpetim luxu remoto pessimo.  
 Vt quiq*ue* horas noxium nu*n*c co*n*cinendo rumpim*us*, donis beate patrie ditemur om*ne*s affatim.  
@@ -61,7 +61,7 @@ Exaltate d*omi*n*u*m deum nostru*m*, et adorate in monte s*an*c*t*o eius: quo*ni
 
 *[Psalm 99]*
 
-Iubilate d*omi*no omnis terra: seruite d*omi*no in leticia.  
+Ivbilate d*omi*no omnis terra: seruite d*omi*no in leticia.  
 Introite in co*n*spectu eius: in exultatione.  
 Scitote quo*niam* d*omi*n*u*s ipse est d*eu*s: ip*s*e fecit nos et no*n* ipsi nos.  
 Populus eius *et*  
@@ -596,7 +596,7 @@ Co*n*fitebor domino nimis in ore meo: et in medio multor*um* laudabo eu*m*.
 Qui astitit a dextris pauperis: ut saluam faceret a persequentib*us* animam meam.  
 Gloria patri. **a*ntiphona*** Confitebor d*omi*no nimis in ore meo. Domine exaudi oratione*m* meam. Et clamor meus ad te ueniat. Pater noster. Ipsius pietas.  
 Alse des sundagis. [ed.: German: "as on Sunday".]  
-Qui autem co*n*firmat nos nobiscum in *Christ*o, et qui unxit nos deus est, et qui signauit nos *et* dedit pignus spiritus  
+Qvi autem co*n*firmat nos nobiscum in *Christ*o, et qui unxit nos deus est, et qui signauit nos *et* dedit pignus spiritus  
 
 <a id="f198v"></a>
 
@@ -663,7 +663,7 @@ Quonia*m* rectus dominus deus noster: et no*n* est iniquitas in eo.
 
 *[Canticle of Moses (Deut. 32)]*
 
-Audite celi que loquar: audi-  
+Avdite celi que loquar: audi-  
 
 <a id="f201r"></a>
 
@@ -700,7 +700,7 @@ lus dux eius fuit: et no*n* erat cu*m* eo deus alienus.
 Constituit eu*m* sup*er* excelsam terram: ut comederet fructus agror*um*.  
 Vt suggeret mel de petra: oleumq*ue* de saxo durissimo.  
 Butyru*m* de armento et lac de ouib*us*: cu*m* adipe agnoru*m* et arietum filior*um* basan.  
-Et hyrcos cu*m* medulla tritici: et sanguinem uue biberent meracissimu*m*.  
+Et hyrcos cu*m* medulla tritici: et sanguinem vue biberent meracissimu*m*.  
 Incrassatus est dilectus et recalcitrauit: incrassatus inpinguatus dilatatus.  
 Dereliquit deu*m* factorem suu*m*: et recessit a deo salutari suo.  
 Prouocauerunt eu*m* in dijs alienis: et in abhominationib*us* ad iracundiam co*n*cita-  
@@ -744,7 +744,7 @@ Quomodo persequebatur unus mille: et duo fugarent decem milia.
 Nonne ideo quia deus suus uendidit eos: et d*omi*n*u*s co*n*clusit illos.  
 Non enim est deus noster ut deus eor*um*: et inimici nostri sunt iudices.  
 De uinea sodomor*um* uinea eoru*m*: et de suburbanis gomorre.  
-Vua eor*um* uua fellis: et botrus amarissimus.  
+Vua eor*um* vua fellis: et botrus amarissimus.  
 Fel draconu*m* uinum  
 
 <a id="f204r"></a>

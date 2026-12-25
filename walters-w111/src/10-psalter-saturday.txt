@@ -2,7 +2,7 @@
 =178r
 {ps(almus)} Venite.
 {ymnus.}
-Summe deus clemencie mundiq(ue) factor machine, unus potencialit(er) trinusq(ue) p(er)sonalit(er).
+Svmme deus clemencie mundiq(ue) factor machine, unus potencialit(er) trinusq(ue) p(er)sonalit(er).
 Nostros per iustu(m) <sic, for pius cum> canticis fletus benigne suscipe, quo corde puro sordib(us) te perfluamur <sic, for perfruamur> largius.
 Lumbos iecurq(ue) morbidu(m) adure igni congruo, accincti ut sint perpetim luxu remoto pessimo.
 Vt quiq(ue) horas noxium nu(n)c co(n)cinendo rumpim(us), donis beate patrie ditemur om(ne)s affatim.
@@ -39,7 +39,7 @@ Dne~ deus noster tu exaudiebas eos: deus tu p(ro)picius fuisti eis & ulciscens i
 Exaltate dnm~ deum nostru(m), et adorate in monte sco~ eius: quo(niam) sanctus dns~ deus noster.
 {a(ntiphona)} Quia mirabilia fecit dns~. {a(ntiphona)} Iubilate.
 %Psalm 99
-Iubilate dno~ omnis terra: seruite dno~ in leticia.
+Ivbilate dno~ omnis terra: seruite dno~ in leticia.
 Introite in co(n)spectu eius: in exultatione.
 Scitote quo(niam) dns~ ipse est ds~: ip(s)e fecit nos et no(n) ipsi nos.
 Populus eius &
@@ -408,7 +408,7 @@ Co(n)fitebor domino nimis in ore meo: et in medio multor(um) laudabo eu(m).
 Qui astitit a dextris pauperis: ut saluam faceret a persequentib(us) animam meam.
 Gloria patri. {a(ntiphona)} Confitebor dno~ nimis in ore meo. Domine exaudi oratione(m) meam. Et clamor meus ad te ueniat. Pater noster. Ipsius pietas.
 Alse des sundagis. <German: "as on Sunday".>
-Qui autem co(n)firmat nos nobiscum in xpo~, et qui unxit nos deus est, et qui signauit nos & dedit pignus spiritus
+Qvi autem co(n)firmat nos nobiscum in xpo~, et qui unxit nos deus est, et qui signauit nos & dedit pignus spiritus
 =198v
 <A man's head on a bird's body in the upper margin.>
 in cordib(us) eor(um). Ego aute(m) teste(m) deu(m) inuoco in animam meam, quod parcens uobis no(n) ueni ultra chorinthiu(m), no(n) quia dominamur fidei uestre, sed adiutores sumus gaudij uestri. Nam fide statis. Tu (autem domine).
@@ -449,7 +449,7 @@ Adhuc m(u)ltiplicabuntur in senecta uberi: et bene patientes erunt ut annu(n)tie
 Quonia(m) rectus dominus deus noster: et no(n) est iniquitas in eo.
 {a(ntiphona)} Bonu(m) est co(n)fiteri domino. Deus deus meus. {a(ntiphona)} Metuant dominu(m) omnes fines terre.
 %Canticle of Moses (Deut. 32)
-Audite celi que loquar: audi-
+Avdite celi que loquar: audi-
 =201r
 at t(er)ra uerba oris mei.
 Concrescat in <sic> pluuia doctrina mea: fluat ut ros eloquiu(m) meu(m).
@@ -474,7 +474,7 @@ lus dux eius fuit: et no(n) erat cu(m) eo deus alienus.
 Constituit eu(m) sup(er) excelsam terram: ut comederet fructus agror(um).
 Vt suggeret mel de petra: oleumq(ue) de saxo durissimo.
 Butyru(m) de armento et lac de ouib(us): cu(m) adipe agnoru(m) et arietum filior(um) basan.
-Et hyrcos cu(m) medulla tritici: et sanguinem uue biberent meracissimu(m).
+Et hyrcos cu(m) medulla tritici: et sanguinem vue biberent meracissimu(m).
 Incrassatus est dilectus et recalcitrauit: incrassatus inpinguatus dilatatus.
 Dereliquit deu(m) factorem suu(m): et recessit a deo salutari suo.
 Prouocauerunt eu(m) in dijs alienis: et in abhominationib(us) ad iracundiam co(n)cita-
@@ -506,7 +506,7 @@ Quomodo persequebatur unus mille: et duo fugarent decem milia.
 Nonne ideo quia deus suus uendidit eos: et dns~ co(n)clusit illos.
 Non enim est deus noster ut deus eor(um): et inimici nostri sunt iudices.
 De uinea sodomor(um) uinea eoru(m): et de suburbanis gomorre.
-Vua eor(um) uua fellis: et botrus amarissimus.
+Vua eor(um) vua fellis: et botrus amarissimus.
 Fel draconu(m) uinum
 =204r
 eor(um): et uenenu(m) aspidum insanabile.

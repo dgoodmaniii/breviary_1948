@@ -84,7 +84,7 @@ Sed nos qui uiuimus benedicimus domino: ex hoc nunc et usque in seculum.
 **Capitulum**  
 Benedictus deus pater domini nostri ihesu christi, pater misericordiarum et deus totius consolationis, qui consolatur nos in omni consolatione[^3] nostra. Deo gratias.  
 **ymnus**  
-Lucis creator optime lucem dierum proferens, primordijs lucis noue mundi parans originem.  
+Lvcis creator optime lucem dierum proferens, primordijs lucis noue mundi parans originem.  
 Qui mane iunctum uesperi diem uocari precipis, tetrum chaos illabitur audi preces cum fletibus.  
 Ne mens grauata crimine uite sit exul munere, dum nil perhenne cogitat seseque culpis illigat.  
 Celorum pulset intimum, uitale tollat premium, uitemus omne noxium, purgemus omne pessimum.  
@@ -271,7 +271,7 @@ Adiutorium nostrum. Qui fecit. Benedicite deus. Dominus nos benedicat et ab omni
 *[Prime on weekdays]*
 
 **Des werkedais** *[German: "on a weekday".]*  
-**ymnus** Iam lucis. **antiphona** Beati qui ambulant in lege domini. **psalmus** Deus in nomine. **psalmus** Beati inmaculati. **psalmus** Retribue. **Fides** Quicumque uult.  
+**ymnus** Iam lucis. **antiphona** Beati qui ambulant in lege domini. **psalmus** Deus in nomine. **psalmus** Beati inmaculati. **psalmus** Retribue. **Fides** Quicumque vult.  
 **Capitulum** Pacem et ueritatem diligite ait dominus omnipotens. Deo gratias. **Responsorium** Christe fili dei.  
 **preces**  
 Ego ad te domine clamaui. Et mane. Repleatur os. Vt cantem. Domine <sup>[219v]</sup> auerte faciem. Et omnes iniquitates. Cor mundum crea. Ne proicias. Redde michi leticiam.  
@@ -293,7 +293,7 @@ Dignare domine. Miserere nostri domine. Fiat misericordia. Domine exaudi oration
 *[Terce]*
 
 **Zuo tercien. ymnus** *[German: "at terce"; written zů.]*  
-Nunc sancte nobis spiritus, vnum[^18] patris cum filio, dignare promtus ingeri nostro refusus pectori.  
+Nvnc sancte nobis spiritus, vnum[^18] patris cum filio, dignare promtus ingeri nostro refusus pectori.  
 Os lingua mens sensus uigor, confessionem personet, flammascat <sup>[220v]</sup> igne karitas, accendat ardor proximos.  
 Presta pater pijssime. **antiphona** Te unum.  
 Legem pone michi domine uiam iustificationum tuarum: et exquiram eam semper.  
@@ -383,7 +383,7 @@ Tuus sum ego saluum me fac: quoniam uiuificationes[^21] <sup>[225v]</sup> tuas e
 Me exspectauerunt peccatores ut perderent me: testimonia tua intellexi.  
 Omnis consummationis uidi finem: latum mandatum tuum nimis.  
 Gloria patri.  
-Quomodo dilexi legem tuam domine: tota die meditatio mea est.  
+Qvomodo dilexi legem tuam domine: tota die meditatio mea est.  
 Super inimicos meos prudentem me fecisti mandato tuo: quia in eternum michi est.  
 Super omnes docentes me intellexi: quia testimonia tua meditatio mea est.  
 Super senes intellexi: quia mandata tua quesiui.  
@@ -443,7 +443,7 @@ Gressus meos dirige secundum eloquium tuum: et non dominetur mei omnis iniustici
 Redime me a calumpnijs hominum: ut custodiam mandata tua.  
 Faciem tuam illumina super seruum tuum: et doce me iustificationes tuas.  
 Exitus aquarum deduxerunt oculi mei: quia non custodierunt legem tuam.  
-Iustus es domine: et rectum iudicium <sup>[229r]</sup> tuum.  
+Ivstus es domine: et rectum iudicium <sup>[229r]</sup> tuum.  
 Mandasti iusticiam testimonia tua: et ueritatem tuam nimis.  
 Tabescere me fecit zelus meus: quia obliti sunt uerba tua inimici mei.  
 Ignitum eloquium tuum uehementer: et seruus tuus dilexit illud.  
@@ -460,7 +460,7 @@ Vocem meam audi secundum misericordiam tuam domine: et secundum iudicium tuum ui
 Appropinquauerunt persequentes me iniquitati: a lege autem tua longe facti sunt.  
 Prope esto[^31] domine: et omnes uie tue ueritas.  
 Inicio cognoui de testimonijs tuis: quia in eternum fundasti ea.  
-Vide humilitatem meam et <sup>[230r]</sup> eripe me: quia legem tuam non sum oblitus.  
+Uide humilitatem meam et <sup>[230r]</sup> eripe me: quia legem tuam non sum oblitus.  
 Iudica iudicium meum et redime me: propter eloquium tuum uiuifica me.  
 Longe a peccatoribus salus: quia iustificationes tuas non exquisierunt.  
 Misericordie tue multe domine: secundum iudicium tuum uiuifica me.  
@@ -650,7 +650,7 @@ Gloria. **antiphona** Speret israhel in domino.
 Celi deus sanctissime, qui lucidum centrum poli candore pingis igneo augens decoro lumine.  
 Quarto die qui flammeam solis rotam constituens, lune ministrans ordini uagosque cursus siderum.  
 Vt noctibus uel lumini direptionis[^39] terminum, primordijs et mensium signum dares notissimum.  
-Illumina cor hominum, absterge <sup>[238v]</sup> sordes mentium, resolue culpe uinculum, euerte melos[^40] criminum.  
+Illumina cor hominum, absterge <sup>[238v]</sup> sordes mentium, resolue culpe vinculum, euerte melos[^40] criminum.  
 Presta pater pijssime.  
 **versus** Dirigatur domine. **antiphona** Respexit. **psalmus** Magnificat. **antiphona** Respexit dominus humilitatem meam et fecit in me magna quia potens est.  
 Collecta als des sundais. *[German: "the collect as on Sunday".]*  
@@ -844,7 +844,7 @@ Gloria. **antiphona** Portio mea domine sit in terra uiuentium.
 Plasmator hominis deus, qui cuncta solus ordinans humum iubes producere reptantis et fere genus.  
 Qui magna rerum corpora dictu iubentis uiuida, ut seruiant per ordinem, subdens dedisti homini.  
 Repelle a seruis tuis quicquid per inmundiciam aut moribus se suggerit aut actibus se interserit.  
-Da gaudiorum premia, da gratiarum munera, dissolue litis uincula, <sup>[248v]</sup> astringe pacis federa.  
+Da gaudiorum premia, da gratiarum munera, dissolue litis vincula, <sup>[248v]</sup> astringe pacis federa.  
 Presta pater pijssime.  
 **versus** Dirigatur domine. **antiphona** Deposuit potentes. **psalmus** Magnificat anima mea. **antiphona** Deposuit potentes sanctos persequentes et exaltauit humiles Christum confitentes.  
 Collecta als des sundais. *[German: "the collect as on Sunday".]*  
@@ -886,7 +886,7 @@ Magnificentiam glorie sanctitatis tue loquentur: et mirabilia tua narrabunt.
 Et uirtutem terribilium tuorum dicent: et magnitudinem tuam narrabunt.  
 Memoriam habundantie suauitatis tue eructabunt: et iusticia tua exultabunt.  
 Miserator et misericors dominus: patiens et multum misericors.  
-Suauis dominus uniuersis: et miserationes eius super omnia opera eius.  
+Suauis dominus vniuersis: et miserationes eius super omnia opera eius.  
 Confiteantur tibi domine omnia opera tua: et sancti tui benedicant tibi.  
 Gloriam regni tui <sup>[250v]</sup> dicent: et potentiam tuam loquentur.  
 Vt notam faciant filijs hominum potentiam tuam: et gloriam magnificencie regni tui.  
@@ -946,7 +946,7 @@ Gloria. **antiphona** Lauda iherusalem dominum.
 **Capitulum**  
 O altitudo diuiciarum sapientie et sciencie dei, quam inconprehensibilia sunt iudicia eius et inuestigabiles uie eius. Deo gratias.[^69]  
 **ymnus**  
-O lux beata trinitas et principalis unitas, iam sol recedit igneus, infunde lumen cordibus.  
+O lux beata trinitas et principalis vnitas, iam sol recedit igneus, infunde lumen cordibus.  
 Te mane laudant[^70] carmina, te deprecemur uesperi, te nostra supplex <sup>[253v]</sup> gloria per cuncta laudat[^71] secula.  
 Deo patri sit gloria eiusque soli filio cum.  
 **versus** Vespertina oratio ascendat ad te domine, et descendat super nos misericordia tua.  
@@ -956,7 +956,7 @@ Collecta als des sundais. *[German: "the collect as on Sunday".]*
 *[Compline]*
 
 **Zuo completen.** *[German: "at compline"; written zů.]*  
-Iube domine benedicere. Noctem quietem et finem perfectum concedas[^72] nobis omnipotens dominus. amen.  
+Ivbe domine benedicere. Noctem quietem et finem perfectum concedas[^72] nobis omnipotens dominus. amen.  
 **Lectio**  
 Fratres sobrij estote et uigilate, quia aduersarius uester dyabolus tamquam leo rugiens circuit querens quem deuoret, <sup>[254r]</sup> cui resistite fortes in fide. Tu autem.  
 **Responsorium** Adiutorium nostrum in nomine domine.[^73] Qui fecit celum et terram. Pater noster. Confiteor deo omnipotenti.  
@@ -990,7 +990,7 @@ Gloria patri.
 
 *[Psalm 90]*
 
-Qui habitat in adiutorio altissimi: in protectione dei celi commorabitur.  
+Qvi habitat in adiutorio altissimi: in protectione dei celi commorabitur.  
 Dicet domino susceptor meus es tu et refugium meum: deus meus sperabo in eum.  
 Quoniam ipse liberauit me de laqueo uenantium: <sup>[255v]</sup> et a uerbo aspero.  
 Scapulis suis obumbrabit tibi: et sub pennis eius sperabis.  

@@ -120,7 +120,7 @@ Gloria. **antiphona** Esto michi in deum protectorem. **antiphona** Uerteretur. 
 
 *[Psalm 72]*
 
-Quam bonus israel deus: hijs qui recto sunt corde.  
+Qvam bonus israel deus: hijs qui recto sunt corde.  
 Mei autem pene moti sunt pedes: pene effusi sunt gressus mei.  
 Quia zelaui super iniquos: pacem peccatorum uidens.  
 Quia non est respectus morti eorum: et firmamentum in plaga eorum.  
@@ -151,7 +151,7 @@ Vt annunciem omnes laudationes[^17] tuas: in portis filie syon.
 
 *[Psalm 73]*
 
-Vt quid deus repulisti in finem: iratus est furor tuus super oues pascue tue.  
+Ut quid deus repulisti in finem: iratus est furor tuus super oues pascue tue.  
 Memor esto congregationis tue: quam possedisti ab inicio.  
 Redemisti uirgam hereditatis <sup>[140v]</sup> tue: mons syon in quo habitasti in eo.  
 Leua manus tuas in superbias eorum in finem: quanta malignatus est inimicus in sancto.  
@@ -162,7 +162,7 @@ Incenderunt igni sanctuarium tuum: in terra polluerunt tabernaculum nominis tui.
 Dixerunt in corde suo cognatio eorum simul: quiescere faciamus omnes dies festos dei a terra.  
 Signa nostra <sup>[141r]</sup> non uidimus iam non est propheta: et nos non cognoscet amplius.  
 Vsquequo deus improperabit inimicus: irritat aduersarius nomen tuum in finem.  
-Vt[^20] quid auertis manum tuam et dexteram tuam: de medio sinu tuo in finem.  
+Ut[^20] quid auertis manum tuam et dexteram tuam: de medio sinu tuo in finem.  
 Deus autem rex noster ante secula: operatus est salutem in medio terre.  
 Tu confirmasti in uirtute tua mare: contribulasti capita draconum in aquis.  
 Tu confregisti capita draconis: dedisti eum escam populis ethyopum.[^21]  
@@ -209,7 +209,7 @@ Terribili et ei qui aufert spiritum principum: terribili apud omnes[^26] reges t
 
 *[Psalm 76]*
 
-<sup>[143v]</sup> Voce mea ad dominum clamaui: uoce mea ad dominum[^27] et intendit michi.  
+<sup>[143v]</sup> Uoce mea ad dominum clamaui: uoce mea ad dominum[^27] et intendit michi.  
 In die tribulationis mee deum exquisiui manibus meis: nocte contra eum et non sum deceptus.  
 Rennuit consolari anima mea, memor fui dei et delectatus sum: et exercitatus sum et defecit spiritus meus.  
 Anticipauerunt uigilias oculi mei: turbatus sum et non sum locutus.  
@@ -355,7 +355,7 @@ Et non discedimus a te et uiuificabis nos: et nomen tuum inuocabimus.
 Domine deus uirtutum conuerte nos: et ostende faciem tuam et salui erimus.  
 Gloria. **antiphona** Propicius <sup>[152v]</sup> esto peccatis nostris domine. **versus** Gaudebunt labia mea dum cantauero tibi. Et anima mea quam redemisti. Pater noster. Ipsius pietas. Iube domne benedicere.  
 **Lectio prima**  
-Videte enim uocationem nostram[^42] fratres, quia non multi sapientes secundum carnem, non multi potentes non multi nobiles. sed que stulta sunt mundi eligit deus ut confundat sapientes, et infirma mundi eligit deus ut confundat forcia, et ignobilia et contemptibilia mundi eligit deus, et ea que non sunt ut ea que sunt destrueret, ut non glorietur omnis caro in conspectu dei. Tu autem domine.  
+Uidete enim uocationem nostram[^42] fratres, quia non multi sapientes secundum carnem, non multi potentes non multi nobiles. sed que stulta sunt mundi eligit deus ut confundat sapientes, et infirma mundi eligit deus ut confundat forcia, et ignobilia et contemptibilia mundi eligit deus, et ea que non sunt ut ea que sunt destrueret, ut non glorietur omnis caro in conspectu dei. Tu autem domine.  
 **Responsorium** Deus in te speraui domine non confundar in eternum, in tua iusticia libera me. Et eripe <sup>[153r]</sup> me. **versus** Inclina ad me aurem tuam et salua me. Et eripe me.  
 **Lectio secunda**  
 Ex ipso enim uos estis in Christo ihesu qui factus nobis sapienciam a deo et iusticia et sanctificatio et redemptio, ut quemadmodum scriptum est, qui gloriatur in domino glorietur. Et ego cum uenissem ad uos fratres, ueni non in sublimitate sermonis aut sapiencie, annuncians uobis testimonium Christi. Tu autem.  
@@ -432,7 +432,7 @@ Die collecta alse des sundais. *[German: "the collect as on Sunday".]*
 **Des vridais** *[German: "for Friday".]*  
 Domine labia mea aperies. **Inuitatorium** Dominum qui fecit nos uenite adoremus. **psalmus** Venite exultemus domino iubilemus.  
 **ymnus**  
-Tu trinitatis unitas orbem potenter qui[^58] regis, attende laudum cantica que excubantes psallimus.  
+Tv trinitatis unitas orbem potenter qui[^58] regis, attende laudum cantica que excubantes psallimus.  
 Nam[^59] lectulo consurgimus noctis quieto tempore  
 
 [^1]: sic, for confitentes

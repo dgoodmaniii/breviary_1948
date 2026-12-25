@@ -1,6 +1,6 @@
 # Calendar (fols. 1r–7v)
 
-[ed.: Added in the late 15th or 16th century, use of Cologne. The leaf for 1 January to 12 February is lost. Dates are editorial; blank days are left blank. In the grade column, antiphona marks a commemoration. In October, festum after duplex expands a letter that looks like f; this is my interpretation. The letters u and v are both given as u, though the later hands often write v at the start of a word.]  
+[ed.: Added in the late 15th or 16th century, use of Cologne. The leaf for 1 January to 12 February is lost. Dates are editorial; blank days are left blank. In the grade column, antiphona marks a commemoration. In October, festum after duplex expands a letter that looks like f; this is my interpretation. The letters u and v follow the manuscript.]  
 
 <a id="f1r"></a>
 
@@ -18,7 +18,7 @@
 |20 Feb.|**xii**|b|||
 |21 Feb.|**i**|c|||
 |22 Feb.||d|**Cathedra s*an*c*t*i Petri**|**d*uplex***|
-|23 Feb.|**ix**|e||Uigi*li*a|
+|23 Feb.|**ix**|e||Vigi*li*a|
 |24 Feb.||f|**Mathie ap*osto*li.**|**d*uplex***|
 |25 Feb.|**xvii**|g|||
 |26 Feb.|**vi**|A|||
@@ -42,10 +42,10 @@
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
-|7 Mar.||c|P*er*petue *et* Felicitatis|**iii l*ectiones* u*e*l a*ntiphona*.**|
+|7 Mar.||c|P*er*petue *et* Felicitatis|**iii l*ectiones* v*e*l a*ntiphona*.**|
 |8 Mar.|**xvi**|d|||
 |9 Mar.|**v**|e|||
-|10 Mar.||f|Tra*n*slacio s*an*c*t*i Uiti|**offi*ciu*m**|
+|10 Mar.||f|Tra*n*slacio s*an*c*t*i Viti|**offi*ciu*m**|
 |11 Mar.|**xiii**|g|||
 |12 Mar.|**ii**|A|Gregorij doctoris|**d*uplex***|
 |13 Mar.||b|||
@@ -89,7 +89,7 @@
 |11 Apr.||c|Leonis p*a*pe|**iii l*ectiones***|
 |12 Apr.|**x**|d|||
 |13 Apr.||e|||
-|14 Apr.|**xviii**|f|Tyburcij *et* Ualeriani.|**ix l*ectiones***|
+|14 Apr.|**xviii**|f|Tyburcij *et* Valeriani.|**ix l*ectiones***|
 |15 Apr.|**vii**|g|||
 |16 Apr.||A|||
 |17 Apr.|**xv**|b|||
@@ -144,7 +144,7 @@
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
-|25 May|**xvii**|e|Urbani ep*iscop*i|**iii l*ectiones***|
+|25 May|**xvii**|e|Vrbani ep*iscop*i|**iii l*ectiones***|
 |26 May|**vi**|f|||
 |27 May||g|||
 |28 May|**xiiii**|A|||
@@ -170,7 +170,7 @@
 |12 June|**xviii**|b|Basilidis Cyrini *et* Naboris|**iii l*ectiones***|
 |13 June|**vii**|c|||
 |14 June||d|||
-|15 June|**xv**|e|Uiti Modesti *et* Crescen*cie*.|**iii l*ectiones***|
+|15 June|**xv**|e|Viti Modesti *et* Crescen*cie*.|**iii l*ectiones***|
 
 <a id="f3v"></a>
 
@@ -185,12 +185,12 @@
 |20 June||c|||
 |21 June|**ix**|d|||
 |22 June||e|Albini m*a*r*tyr*is. Agacij *et* socior*um*|**ix l*ectiones***|
-|23 June|**xvii**|f||Uigilia|
+|23 June|**xvii**|f||Vigilia|
 |24 June|**vi**|g|**Natiuitas s*an*c*t*i Joh*ann*is**|**d*uplex***|
 |25 June||A|||
 |26 June|**xiiii**|b|Joha*n*nis *et* Pauli|**ix l*ectiones***|
 |27 June|**iii**|c|Septe*m* dormienciu*m*|**iii l*ectiones***|
-|28 June||d|Leonis p*a*pe. **a*ntiphona*.**|Uigilia|
+|28 June||d|Leonis p*a*pe. **a*ntiphona*.**|Vigilia|
 |29 June|**ix** [ed.: sic]|e|**Petri *et* Pauli ap*osto*lor*um*.**|**d*uplex***|
 |30 June||f|Co*m*memora*ci*o s*an*c*t*i Pauli|**ix l*ectiones***|
 
@@ -199,9 +199,9 @@
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
 |1 July|**xix**|g|Octaua s*an*c*t*i Joh*ann*is|**ix l*ectiones***|
-|2 July|**viii**|A|**Uisitacio s*an*c*t*e Ma*ri*e. d*uplex***. P*ro*cessi|**a*ntiphona***|
+|2 July|**viii**|A|**Visitacio s*an*c*t*e Ma*ri*e. d*uplex***. P*ro*cessi|**a*ntiphona***|
 |3 July||b|||
-|4 July|**xvi**|c|Udelrici ep*iscop*i|**ix l*ectiones***|
+|4 July|**xvi**|c|Vdelrici ep*iscop*i|**ix l*ectiones***|
 |5 July|**v**|d|||
 |6 July||e|Octa*ua* ap*osto*lor*um*|**ix l*ectiones***|
 |7 July|**xiii**|f|||
@@ -228,7 +228,7 @@
 |21 July|**ix**|f|Praxedis v*ir*gi*ni*s|**iii l*ectiones***|
 |22 July||g|**Marie Mag*dalen*e. duplex**. Appol*linaris*.|**a*ntiphona***|
 |23 July|**xvii**|A|**Tra*n*slacio triu*m* regu*m***|**d*uplex***|
-|24 July|**vi**|b|Cristine v*ir*gi*ni*s **ix l*ectiones***|Uigi*li*a|
+|24 July|**vi**|b|Cristine v*ir*gi*ni*s **ix l*ectiones***|Vigi*li*a|
 |25 July||c|**Jacobi ap*osto*li. d*uplex***. ***Christ*oferi**|**a*ntiphona***|
 |26 July|**xiiii**|d|**Anne matris Marie.**|**d*uplex***|
 |27 July|**iii**|e|||
@@ -245,7 +245,7 @@
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
-|1 Aug.|**viii**|c|**Ad uincula s*an*c*t*i Petri. d*uplex*.** Machabeor*um*|**a*ntiphona***|
+|1 Aug.|**viii**|c|**Ad vincula s*an*c*t*i Petri. d*uplex*.** Machabeor*um*|**a*ntiphona***|
 |2 Aug.|**xvi**|d|Stephani p*a*pe *et* m*a*r*tyr*is|**iii l*ectiones***|
 |3 Aug.|**v**|e|Inue*n*cio Stephani **ix l*ectiones***. Nicomed*is*|**a*ntiphona***|
 |4 Aug.||f|||
@@ -253,12 +253,12 @@
 |6 Aug.|**ii**|A|Tra*n*sfiguracio d*omi*ni. **d*uplex*.** Felicissi*mi*.|**a*ntiphona***|
 |7 Aug.||b|Sixti p*a*pe **ix l*ectiones***. Donati **a*ntiphona***. Afre|**a*ntiphona***|
 |8 Aug.|**x**|c|Cyriaci *et* socior*um* ei*us*|**ix l*ectiones***|
-|9 Aug.||d|Romani m*a*r*tyr*is **iii l*ectiones***|Uigi*li*a|
+|9 Aug.||d|Romani m*a*r*tyr*is **iii l*ectiones***|Vigi*li*a|
 |10 Aug.|**xviii**|e|**Laurencij m*a*r*tyr*is.**|**d*uplex***|
 |11 Aug.||f|Tyburcij m*a*r*tyr*is|**iii l*ectiones***|
 |12 Aug.||g|Susanna virginis [ed.: added in a later hand]||
 |13 Aug.|**xv**|A|Ypoliti m*a*r*tyr*is *et* so*ciorum*.|**ix l*ectiones***|
-|14 Aug.|**iiii**|b|Eusebij *con*f*essoris* **iii l*ectiones***|Uigilia|
+|14 Aug.|**iiii**|b|Eusebij *con*f*essoris* **iii l*ectiones***|Vigilia|
 |15 Aug.||c|**Assu*m*pcio s*an*c*t*e Marie v*irginis*.**|**triplex f*estum*.**|
 |16 Aug.|**xii**|d|||
 |17 Aug.|**i**|e|Octa*ua* s*an*c*t*i Laure*n*cij|**offi*ciu*m**|
@@ -274,7 +274,7 @@
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
 |22 Aug.|**vi**|c|Octa*ua* s*an*c*t*e Ma*ri*e **ix l*ectiones***. Thymo*thei* *et* Sy*m*pho*riani*||
-|23 Aug.||d|Thimothei *et* Appolli*naris*. **iii l*ectiones***|Uigilia|
+|23 Aug.||d|Thimothei *et* Appolli*naris*. **iii l*ectiones***|Vigilia|
 |24 Aug.|**xiiii**|e|**Bartholomei ap*osto*l*i***|**d*uplex***|
 |25 Aug.|**iii**|f|||
 |26 Aug.||g|||
@@ -314,7 +314,7 @@
 |17 Sept.||A|Lamb*er*ti ep*iscop*i|**ix l*ectiones***|
 |18 Sept.|**ix**|b|||
 |19 Sept.||c|||
-|20 Sept.|**xvii**|d||Uigilia|
+|20 Sept.|**xvii**|d||Vigilia|
 |21 Sept.|**vi**|e|**Mathei ap*osto*li**|**d*uplex***|
 |22 Sept.||f|**Dedicacio eccl*es*ie**|**Su*m*mu*m* festu*m***|
 |23 Sept.|**xiiii**|g|Mauricij *et* socior*um* **ix l*ectiones***. Tecle v*irginis*|**a*ntiphona***|
@@ -332,7 +332,7 @@
 |---|---|---|---|---|
 |1 Oct.|**xvi**|A|Remigij ep*iscop*i **ix l*ectiones***. Germani|**a*ntiphona***|
 |2 Oct.|**v**|b|Leodegarij m*a*r*tyr*is|**iii l*ectiones***|
-|3 Oct.|**xiii**|c|Duor*um* Ewaldor*um*|**ix l*ectiones***|
+|3 Oct.|**xiii**|c|Duor*um* Eualdor*um*|**ix l*ectiones***|
 |4 Oct.|**ii**|d|Francisci *con*fessor*is*|**ix l*ectiones***|
 |5 Oct.||e|||
 |6 Oct.|**x**|f|Fidis v*ir*gi*ni*s|**iii l*ectiones***|
@@ -357,17 +357,17 @@
 |18 Oct.||d|Luce eua*n*geliste|**d*uplex* f*estum***|
 |19 Oct.|**xvii**|e|||
 |20 Oct.|**vi**|f|A*nn*o 1622 obijt dilectissim*us* p*ate*r me*us* Emu*n*d*us* Koull Binsfelt. Orate pro eu*m* [ed.: 17th-century note]||
-|21 Oct.||g|**Undeci*m* miliu*m* v*ir*ginu*m***|**d*uplex* f*estum***|
+|21 Oct.||g|**Vndeci*m* miliu*m* v*ir*ginu*m***|**d*uplex* f*estum***|
 |22 Oct.|**xiiii**|A|Cordule v*ir*gi*ni*s|**a*ntiphona***|
 |23 Oct.|**iii**|b|**Seuerini ep*iscop*i**|**ix l*ectiones***|
 |24 Oct.||c|**Euergisli ep*iscop*i *et* m*a*r*tyr*is**|**d*uplex* f*estum***|
 |25 Oct.|**xi**|d|Crispini *et* Crispiniani|**a*ntiphona***|
 |26 Oct.|**xix**|e|||
-|27 Oct.||f|Octa*ua* s*an*c*t*ar*um* v*ir*ginu*m* *undecim milium* [ed.: written xi with superscript m] **ix l*ectiones***|Uigilia|
+|27 Oct.||f|Octa*ua* s*an*c*t*ar*um* v*ir*ginu*m* *undecim milium* [ed.: written xi with superscript m] **ix l*ectiones***|Vigilia|
 |28 Oct.|**viii**|g|**Symo*n*is *et* Jude ap*osto*lor*um***|**d*uplex* f*estum***|
 |29 Oct.||A|||
 |30 Oct.|**xvi**|b|Octa*ua* s*an*c*t*i Eu*er*gisli|**ix l*ectiones***|
-|31 Oct.||c|Qui*n*tini *et* Foillani **iii l*ectiones***|Uig*ili*a|
+|31 Oct.||c|Qui*n*tini *et* Foillani **iii l*ectiones***|Vig*ili*a|
 
 **K*a*l*endas* Noue*m*ber h*abe*t dies xxx. l*una* xxix**  
 
@@ -398,13 +398,13 @@
 |16 Nov.|**ix**|e|||
 |17 Nov.||f|||
 |18 Nov.|**xvii**|g|Octa*ua* s*an*c*t*i Martini|**ix l*ectiones***|
-|19 Nov.|**iii** [ed.: sic]|A|Elyzabeth uidue|**ix l*ectiones***|
+|19 Nov.|**iii** [ed.: sic]|A|Elyzabeth vidue|**ix l*ectiones***|
 |20 Nov.||b|||
 |21 Nov.|**xiiii**|c|**P*re*sentacio s*an*c*t*e Marie**|**d*uplex*** [ed.: pen trials follow: jkj ja]|
 |22 Nov.|**iii**|d|**S*an*c*t*e Cecilie v*ir*gi*ni*s**|**Su*m*mu*m* f*estum*** [ed.: pen trials follow: jkjsj]|
 |23 Nov.||e|Clement*is* p*a*pe **ix l*ectiones***. Felicitat*is*|**a*ntiphona***|
 |24 Nov.|**xi**|f|Crisogoni m*a*r*tyr*is **a*ntiphona***. *Con*me*mora*c*i*o the. [?] [ed.: perhaps for Thebeorum, the Theban martyrs; not certain]|**offi*ciu*m**|
-|25 Nov.|**xix**|g|**Katherine uirgi*ni*s**|**d*uplex***|
+|25 Nov.|**xix**|g|**Katherine virgi*ni*s**|**d*uplex***|
 |26 Nov.||A|Lini p*a*pe *et* m*a*r*tyr*is|**iii l*ectiones***|
 
 <a id="f7r"></a>
@@ -415,7 +415,7 @@
 |---|---|---|---|---|
 |27 Nov.|**viii**|b|||
 |28 Nov.||c|Octaua s*an*c*t*e Cecilie v*ir*gi*ni*s|**ix l*ectiones***|
-|29 Nov.|**xvi**|d|Saturnini. Crisa*n*ti **iii l*ectiones***|Uigi*li*a|
+|29 Nov.|**xvi**|d|Saturnini. Crisa*n*ti **iii l*ectiones***|Vigi*li*a|
 |30 Nov.|**v**|e|**Andree ap*osto*li**|**d*uplex***|
 
 **K*a*l*endas* Decemb*er* h*abe*t dies xxxi. l*una* xxx.**  
@@ -448,11 +448,11 @@
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
 |19 Dec.||c|||
-|20 Dec.|**xiiii**|d||Uigilia|
+|20 Dec.|**xiiii**|d||Vigilia|
 |21 Dec.|**iii**|e|**Thome ap*osto*li**||
 |22 Dec.||f|Gregorij m*a*r*tyr*is|**offi*ciu*m**|
 |23 Dec.|**xi**|g|||
-|24 Dec.|**xix**|A||Uigilia|
+|24 Dec.|**xix**|A||Vigilia|
 |25 Dec.||b|**Natiuitas d*omi*ni n*ost*ri Jh*es*u *Christi*.**|**Su*m*mu*m* f*estum*.**|
 |26 Dec.|**viii**|c|**Stephani p*ro*thom*a*r*tyr*is.**|**d*uplex***|
 |27 Dec.||d|**S*an*c*t*i Joh*ann*is eua*n*geliste.**|**d*uplex***|

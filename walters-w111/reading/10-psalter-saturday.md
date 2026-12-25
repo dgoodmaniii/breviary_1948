@@ -2,7 +2,7 @@
 
 <sup>[178r]</sup> **psalmus** Venite.  
 **ymnus.**  
-Summe deus clemencie mundique factor machine, unus potencialiter trinusque personaliter.  
+Svmme deus clemencie mundique factor machine, unus potencialiter trinusque personaliter.  
 Nostros per iustum[^1] canticis fletus benigne suscipe, quo corde puro sordibus te perfluamur[^2] largius.  
 Lumbos iecurque morbidum adure igni congruo, accincti ut sint perpetim luxu remoto pessimo.  
 Vt quique horas noxium nunc concinendo rumpimus, donis beate patrie ditemur omnes affatim.  
@@ -37,7 +37,7 @@ Exaltate dominum deum nostrum, et adorate in monte sancto eius: quoniam sanctus 
 
 *[Psalm 99]*
 
-Iubilate domino omnis terra: seruite domino in leticia.  
+Ivbilate domino omnis terra: seruite domino in leticia.  
 Introite in conspectu eius: in exultatione.  
 Scitote quoniam dominus ipse est deus: ipse fecit nos et non ipsi nos.  
 Populus eius et <sup>[180r]</sup> oues pascue eius, introite portas eius in confessione, atria eius in ymnis: confitemini illi.  
@@ -350,7 +350,7 @@ Confitebor domino nimis in ore meo: et in medio multorum laudabo eum.
 Qui astitit a dextris pauperis: ut saluam faceret a persequentibus animam meam.  
 Gloria patri. **antiphona** Confitebor domino nimis in ore meo. Domine exaudi orationem meam. Et clamor meus ad te ueniat. Pater noster. Ipsius pietas.  
 Alse des sundagis. *[German: "as on Sunday".]*  
-Qui autem confirmat nos nobiscum in Christo, et qui unxit nos deus est, et qui signauit nos et dedit pignus spiritus <sup>[198v]</sup> in cordibus eorum. Ego autem testem deum inuoco in animam meam, quod parcens uobis non ueni ultra chorinthium, non quia dominamur fidei uestre, sed adiutores sumus gaudij uestri. Nam fide statis. Tu autem domine.  
+Qvi autem confirmat nos nobiscum in Christo, et qui unxit nos deus est, et qui signauit nos et dedit pignus spiritus <sup>[198v]</sup> in cordibus eorum. Ego autem testem deum inuoco in animam meam, quod parcens uobis non ueni ultra chorinthium, non quia dominamur fidei uestre, sed adiutores sumus gaudij uestri. Nam fide statis. Tu autem domine.  
 **Responsorium** Misericordiam et iudicium cantabo tibi domine, psallam et intelligam in uia inmaculata quando uenies ad me. **versus** Perambulam[^38] in innocencia cordis mei in medio domus mee. Psallam et intelligam.  
 **Lectio**  
 Statui autem hoc ipsum apud me, ne iterum ne iterum[^39] in tristicia uenirem ad uos. Si enim ego contristo uos, et quis est qui me letificet nisi qui contristatur ex me.  
@@ -386,7 +386,7 @@ Quoniam rectus dominus deus noster: et non est iniquitas in eo.
 
 *[Canticle of Moses (Deut. 32)]*
 
-Audite celi que loquar: audiat <sup>[201r]</sup> terra uerba oris mei.  
+Avdite celi que loquar: audiat <sup>[201r]</sup> terra uerba oris mei.  
 Concrescat in[^48] pluuia doctrina mea: fluat ut ros eloquium meum.  
 Quasi ymber super herbam et quasi stille super gramina: quia nomen domini inuocabo.  
 Date magnificenciam deo nostro: dei perfecta sunt opera, et omnes uie eius iudicia.  
@@ -406,7 +406,7 @@ Dominus solus <sup>[202r]</sup> dux eius fuit: et non erat cum eo deus alienus.
 Constituit eum super excelsam terram: ut comederet fructus agrorum.  
 Vt suggeret mel de petra: oleumque de saxo durissimo.  
 Butyrum de armento et lac de ouibus: cum adipe agnorum et arietum filiorum basan.  
-Et hyrcos cum medulla tritici: et sanguinem uue biberent meracissimum.  
+Et hyrcos cum medulla tritici: et sanguinem vue biberent meracissimum.  
 Incrassatus est dilectus et recalcitrauit: incrassatus inpinguatus dilatatus.  
 Dereliquit deum factorem suum: et recessit a deo salutari suo.  
 Prouocauerunt eum in dijs alienis: et in abhominationibus ad iracundiam concitauerunt.  
@@ -432,7 +432,7 @@ Quomodo persequebatur unus mille: et duo fugarent decem milia.
 Nonne ideo quia deus suus uendidit eos: et dominus conclusit illos.  
 Non enim est deus noster ut deus eorum: et inimici nostri sunt iudices.  
 De uinea sodomorum uinea eorum: et de suburbanis gomorre.  
-Vua eorum uua fellis: et botrus amarissimus.  
+Vua eorum vua fellis: et botrus amarissimus.  
 Fel draconum uinum <sup>[204r]</sup> eorum: et uenenum aspidum insanabile.  
 Nonne hec condita sunt apud me: et signata in thesauris meis.  
 Mea est ultio et ego retribuam eis in tempore: ut labatur pes eorum.  

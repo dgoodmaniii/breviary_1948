@@ -95,7 +95,7 @@ Vt cognoscant quia nomen tibi d*omi*n*u*s: tu solus altissimus in omni terra.
 
 *[Psalm 83]*
 
-Quam dilecta tabernacula tua  
+Qvam dilecta tabernacula tua  
 
 <a id="f161r"></a>
 
@@ -385,7 +385,7 @@ Et reddet illis iniquitate*m* ipsor*um*, et in malicia eor*um* disperdet eos: di
 
 *[Psalm 94]*
 
-Venite exultemus domino: iubilemus deo salutari n*ost*ro.  
+Uenite exultemus domino: iubilemus deo salutari n*ost*ro.  
 
 <a id="f170v"></a>
 
@@ -478,7 +478,7 @@ Sed sicut scriptu*m* est, quod oculus no*n* uidit nec
 auris audiuit, nec in cor hominis ascendit que p*re*parauit deus hijs qui diligunt illu*m*. nobis aute*m* reuelauit deus per spiritu*m* sanctu*m*. Spiritus eni*m* omnia scrutatur, etia*m* profunda dei. Tu aut*em*.  
 **R*esponsorium*** Misericordia tua d*omi*ne magna est sup*er* me. *et* liberasti anima*m* meam ex inferno inferiori. **v*ersus*** In die tribulationis mee clamaui ad te quia exaudisti me. Et liberast*i*.  
 **L*e*c*ti*o. iij.**  
-Quis enim scit homine*m* [ed.: sic, for hominum] que su*n*t hominis, nisi spirit*us* hominis qui in ipso est. Ita que d*e*i sunt nemo cognouit nisi spiritus dei. Nos aute*m* no*n* spiritu*m* hui*us* mundi accepim*us*, sed sp*iritu*m qui ex deo est, ut sciamus que a deo donata su*n*t  
+Qvis enim scit homine*m* [ed.: sic, for hominum] que su*n*t hominis, nisi spirit*us* hominis qui in ipso est. Ita que d*e*i sunt nemo cognouit nisi spiritus dei. Nos aute*m* no*n* spiritu*m* hui*us* mundi accepim*us*, sed sp*iritu*m qui ex deo est, ut sciamus que a deo donata su*n*t  
 
 <a id="f174r"></a>
 
@@ -600,4 +600,4 @@ Die collecta als da vu*o*re. [ed.: German: "the collect as there before".]
 *[Saturday matins]*
 
 **Des satersdais.** [ed.: German: "for Saturday".]  
-Domine labia. Et os. **Inu*itatorium*** D*omi*n*u*m deu*m* nostru*m* uenite adorem*us*.  
+Domine labia. Et os. **Inu*itatorium*** D*omi*n*u*m deu*m* nostru*m* venite adorem*us*.  

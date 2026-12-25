@@ -15,7 +15,7 @@ Iam nunc paterna claritas te postulamus affatim, assit[^4] libido sordidans omni
 Ne feda sit uel lubrica compago nostri corporis, per que auerni ignibus ipsi crememur acrius.  
 Ob hoc <sup>[25r]</sup> redemptor quesumus ut probra nostra diluas, uite perennis commoda nobis benigne conferas.  
 Quo carnis actu exules effecti ipsi celibes, ut prestolamur cernui melos canamus glorie.  
-Presta pater pijssime patrique compar unice, cum spiritu paraclito regnat[^5] per omne seculum. amen.  
+Presta pater pijssime patrique compar vnice, cum spiritu paraclito regnat[^5] per omne seculum. amen.  
 Diesen ymnus heldit man vp nocturne. van andais pincsten biz sente Remeismissen. **ymnus.**  
 Nocte surgentes uigilemus omnes, semper in psalmis meditemur, atque uiribus totis domino canamus dulciter ymnos.  
 Vt pio regi pariter canentes, cum suis sanctis mereamur aulam ingredi celi, simul et beatam <sup>[25v]</sup> ducere uitam.  
@@ -25,7 +25,7 @@ Prestet hoc nobis deitas beata patris ac nati pariterque spiritus sancti, cuius 
 
 *[Psalm 2]*
 
-<sup>[26r]</sup> Quare fremuerunt gentes: et populi meditati sunt inania.  
+<sup>[26r]</sup> Qvare fremuerunt gentes: et populi meditati sunt inania.  
 Astiterunt reges terre et principes conuenerunt in unum: aduersus dominum et aduersus Christum eius.  
 Dirumpamus uincula eorum: et proiciamus a nobis iugum ipsorum.  
 Qui habitat in celis irridebit eos: et dominus subsannabit eos.  
@@ -53,7 +53,7 @@ Gloria patri. **Psalmus**
 
 *[Psalm 4]*
 
-<sup>[27v]</sup> Cum inuocarem exaudiuit me deus iusticie mee: in tribulatione dilatasti michi.  
+<sup>[27v]</sup> Cvm inuocarem exaudiuit me deus iusticie mee: in tribulatione dilatasti michi.  
 Miserere mei: et exaudi orationem meam.  
 Filij hominum usquequo graui corde: ut quid diligitis uanitatem et queritis mendatium.  
 Et scitote quoniam mirificauit dominus sanctum suum: dominus exaudiet me cum clamauero ad eum.  
@@ -129,7 +129,7 @@ Ex ore infancium et lactencium perfecisti laudem propter inimicos tuos: ut destr
 Quoniam uidebo celos tuos opera digitorum tuorum: lunam et stellas que tu fundasti.  
 Quid est homo quod memor es eius: aut filius hominis quoniam uisitas eum.  
 Minuisti eum paulominus ab angelis gloria et honore coronasti eum: et constituisti eum super opera manuum tuarum.  
-Omnia subiecisti sub pedibus eius: oues et boues uniuersas insuper et peccora <sup>[32r]</sup> campi.  
+Omnia subiecisti sub pedibus eius: oues et boues vniuersas insuper et peccora <sup>[32r]</sup> campi.  
 Volucres celi et pisces maris: qui perambulant semitas maris.  
 Domine dominus noster: quam admirabile est nomen tuum in uniuersa terra.  
 
@@ -193,8 +193,8 @@ Quoniam iustus dominus et iusticias dilexit: equitatem <sup>[35v]</sup> uidit uu
 *[Psalm 11]*
 
 Saluum me fac domine quoniam defecit sanctus: quoniam diminute sunt ueritates a filijs hominum.  
-Vana locuti sunt unusquisque ad proximum suum: labia dolosa in corde et corde locuti sunt.  
-Disperdat dominus uniuersa labia dolosa: linguam magniloquam.  
+Vana locuti sunt vnusquisque ad proximum suum: labia dolosa in corde et corde locuti sunt.  
+Disperdat dominus vniuersa labia dolosa: linguam magniloquam.  
 Qui dixerunt linguam nostram magnificabimus: labia nostra a nobis sunt, quis noster dominus est.  
 Propter miseriam inopum et gemitum pauperum: nunc exurgam dicit dominus.  
 Ponam in salutari: fiducialiter agam in eo.  
@@ -347,22 +347,22 @@ Eripies me de contradictionibus populi: constitues me in caput gencium.
 Populus quem non cognoui seruiuit michi: in auditu auris obediuit michi.  
 Filij alieni mentiti sunt michi: filij alieni inueterati sunt et claudicauerunt a semitis suis.  
 Viuit dominus et benedictus deus meus: et exaltetur deus salutis mee.  
-Deus qui das uindictas michi et subdis populos sub me: liberator meus de inimicis meis <sup>[45v]</sup> iracundis.  
+Deus qui das vindictas michi et subdis populos sub me: liberator meus de inimicis meis <sup>[45v]</sup> iracundis.  
 Et ab insurgentibus in me exaltabis me: a uiro iniquo eripies me.  
 Propterea confitebor tibi in nationibus domine: et nomini tuo psalmum dicam.  
 Magnificans salutes regis eius: et faciens misericordiam Christo suo dauid, et semini eius usque in seculum.  
 **antiphona** Bonorum meorum non indigens[^20] in te speraui, exaudi me domine. **versus** Quoniam tu illuminas lucernam meam domine, deus meus illumina tenebras meas.[^21]  
-Pater noster. Ipsius pietas et misericordia nos adiuuet. Qui cum patre et spiritu sancto uiuit et regnat in secula seculorum amen. Iube domine benedicere. Deus pater omnipotens sit nobis *[At the foot, in a later hand:]* **antiphona.** Dominus firmamentum meum et refugium meum. **versus** Media nocte surgebam ad confitendum tibi. Super iudicia iustificationis tue.  
+Pater noster. Ipsius pietas et misericordia nos adiuuet. Qui cum patre et spiritu sancto viuit et regnat in secula seculorum amen. Iube domine benedicere. Deus pater omnipotens sit nobis *[At the foot, in a later hand:]* **antiphona.** Dominus firmamentum meum et refugium meum. **versus** Media nocte surgebam ad confitendum tibi. Super iudicia iustificationis tue.  
 <sup>[46r]</sup> propicius et clemens. amen. **Lectio. quarta**  
 Desidero enim uos uidere ut aliquid imperciar uobis gratie spiritualis ad confirmandos nos,[^22] id est simul consolari in nobis[^23] per ea que inuicem est fidem fidem[^24] nram[^25] atque meam. Nolo autem ignorare uos fratres quia sepe proposui uenire ad uos, sed prohibitus sum usque adhuc, ut aliquem fructum habeam in uobis sicut et in ceteris gentibus. Tu autem.  
 **Responsorium** Notas michi fecisti domine uias uite, adimplebis me leticia uultus tui, delectationes in dextera tua usque in finem. **versus** Tu es qui restitues hereditatem meam michi. Adimplebis me.  
 Iube domne benedicere.  
 <sup>[46v]</sup> Christus perpetue det nobis gaudia uite. amen. **Lectio. v.**  
-Grecis ac barbaris, sapientibus et insipientibus debitor sum. ita quod in me promptum est et uobis qui rome estis ewangelizare. Non enim erubesco ewangelium. uirtus enim dei est in salutem omni credenti, iudeo primum et greco. Iusticia enim dei in eo reuelatur ex fide in fidem, sicut scriptum est. Iustus autem ex fide uiuit. Tu autem domine.  
+Grecis ac barbaris, sapientibus et insipientibus debitor sum. ita quod in me promptum est et uobis qui rome estis ewangelizare. Non enim erubesco ewangelium. virtus enim dei est in salutem omni credenti, iudeo primum et greco. Iusticia enim dei in eo reuelatur ex fide in fidem, sicut scriptum est. Iustus autem ex fide uiuit. Tu autem domine.  
 **Responsorium** Diligam te domine uirtus mea, dominus firmamentum meum et refugium meum. **versus** Liberator meus deus meus adiutor meus. Et refugium.  
 Iube domine benedicere. Ignem sui amoris accendat deus in cordibus nostris. amen. **Lectio. vj**  
 <sup>[47r]</sup> Reuelatur enim ira dei de celo super omnem impietatem et iniusticiam hominum eorum qui ueritatem dei in iusticia[^26] detinent, quia quod notum est dei manifestum est illis. Deus enim illis manifestauit. Inuisibilia enim ipsius a creatura mundi per ea que facta sunt intellecta conspiciuntur. sempiterna quoque eius uirtus et diuinitas, ita ut sint inexcusabiles. Tu autem.  
-**Responsorium** Domini est terra et plenitudo eius. orbis terrarum et uniuersi qui habitant in eo. Ipse super maria fundauit eam et super flumina preparauit eum. Orbis terrarum.  
+**Responsorium** Domini est terra et plenitudo eius. orbis terrarum et vniuersi qui habitant in eo. Ipse super maria fundauit eam et super flumina preparauit eum. Orbis terrarum.  
 
 *[Psalm 18]*
 
@@ -424,16 +424,16 @@ Assit dominus deus noster ut docet[^32] nobis reddere quod promisimus. hesterno 
 <sup>[51r]</sup> **versus** Custodi animam meam et eripe me. Deus meus.  
 Iube domine benedicere. Diuinum auxilium maneat semper nobiscum. amen. **Lectio. viij.**  
 Bonum[^34] itaque opus est iam morari diucius in commendando miracula dei. Ipse est enim deus qui per uniuersam creaturam cotidiana miracula fecit, que hominibus non facilitate sed assiduitate inluerunt.[^35] Rara autem que facta sunt ab eodem domino, id est a uerbo propter nos incarnato, maiorem stuporem hominibus intulerunt. non quia maiora erant quam sunt ea que cotidie in creatura facit. Tu autem.  
-**Responsorium** Audiam domine uocem <sup>[51v]</sup> laudis tue, ut enarrem uniuersa mirabilia tua. **versus**[^36] Domine dilexi decorem domus tue, et locum habitationis glorie tue. Ut enarrem.  
+**Responsorium** Audiam domine uocem <sup>[51v]</sup> laudis tue, vt enarrem uniuersa mirabilia tua. **versus**[^36] Domine dilexi decorem domus tue, et locum habitationis glorie tue. Vt enarrem.  
 Iube domine benedicere. Ad societatem ciuium supernorum perducat nos rex angelorum. amen. **Lectio ix.**  
-Ista que cotidie fiunt tamquam naturali cursu peraguntur. illa uero efficatiam potencie tamquam presentis exibuisse uidentur oculis hominum. Diximus sicut meministis, resurrexit unus a mortuis, obstupuerunt homines. cum cotidie nasci qui non erat nemo miretur. Sed aquam in uinum uersam quis non miretur. cum et hoc annis omnibus deus in uitibus faciat. Tu autem.  
-<sup>[52r]</sup> **Responsorium** Duo seraphin clamabant alter ad alterum. sanctus sanctus sanctus dominus deus sabaoth. plena est omnis terra gloria eius. **versus** Tres sunt qui testimonium dant in celo, pater uerbum et spiritus sanctus. hij tres unum sunt. Sanctus sanctus. Gloria patri. Sanctus.  
+Ista que cotidie fiunt tamquam naturali cursu peraguntur. illa uero efficatiam potencie tamquam presentis exibuisse uidentur oculis hominum. Diximus sicut meministis, resurrexit vnus a mortuis, obstupuerunt homines. cum cotidie nasci qui non erat nemo miretur. Sed aquam in uinum uersam quis non miretur. cum et hoc annis omnibus deus in uitibus faciat. Tu autem.  
+<sup>[52r]</sup> **Responsorium** Duo seraphin clamabant alter ad alterum. sanctus sanctus sanctus dominus deus sabaoth. plena est omnis terra gloria eius. **versus** Tres sunt qui testimonium dant in celo, pater uerbum et spiritus sanctus. hij tres vnum sunt. Sanctus sanctus. Gloria patri. Sanctus.  
 
 *[Te Deum]*
 
 Te deum laudamus: te dominum confitemur. **Laudes.**  
 Te eternum patrem: omnis terra ueneratur.  
-Tibi omnes angeli: tibi celi et uniuerse potestates.  
+Tibi omnes angeli: tibi celi et vniuerse potestates.  
 Tibi cherubin et seraphin: incessabili uoce proclamant.  
 Sanctus. Sanctus. Sanctus dominus deus sabaoth.  
 Pleni sunt celi et terra: maiestatis glorie tue.  
@@ -441,13 +441,13 @@ Te gloriosus apostolorum chorus.
 Te prophetarum laudabilis numerus <sup>[52v]</sup> Te martyrum candidatus: laudat exercitus.  
 Te per orbem terrarum: sancta confitetur ecclesia.  
 Patrem immense maiestatis.  
-Venerandum tuum uerum et unicum filium.  
+Venerandum tuum uerum et vnicum filium.  
 Sanctum quoque paraclitum spiritum.  
 Tu rex glorie Christe.  
 Tu patris sempiternus es filius.  
 Tu ad liberandum suscepturus hominem: non horruisti uirginis uterum.  
-Tu deuicto mortis aculeo: aperuisti credentibus regna celorum.  
-Tu ad dexteram dei sedes: in gloria patris.  
+Tv deuicto mortis aculeo: aperuisti credentibus regna celorum.  
+Tv ad dexteram dei sedes: in gloria patris.  
 Iudex crederis esse uenturus.  
 Te ergo quesumus tuis famulis subueni: quos precioso sanguine redemisti.  
 Eterna fac cum sanctis tuis gloria <sup>[53r]</sup> numerari.  
@@ -476,7 +476,7 @@ Gloria patri.
 
 *[Psalm 99]*
 
-<sup>[54r]</sup> Iubilate deo omnis terra: seruite domino in leticia.  
+<sup>[54r]</sup> Ivbilate deo omnis terra: seruite domino in leticia.  
 Introite in conspectu eius: in exultatione.  
 Scitote quoniam dominus ipse est deus: ipse fecit nos et non ipsi nos.  
 Populus eius et oues pascue eius: introite portas eius in confessione: atria eius in ymnis confitemini illi.  
@@ -520,7 +520,7 @@ Benedicite rores et pruina domino: benedicite gelu et frigus domino.
 Benedicite glacies et niues domino: benedicite noctes et dies domino.  
 Benedicite lux et tenebre domino: benedicite fulgura et nubes domino.  
 Benedicat terra dominum: laudet et superexaltet eum in secula.  
-Benedicite montes et colles domino: benedicite uniuersa germinancia in terra domino.  
+Benedicite montes et colles domino: benedicite vniuersa germinancia in terra domino.  
 Benedicite fontes domino: benedicite maria et flumina domino.  
 Benedicite cete et omnia que mouentur <sup>[56v]</sup> in aquis domino: benedicite omnes uolucres celi domino.  
 Benedicite omnes bestie et pecora domino: benedicite filij hominum domino.  
@@ -543,7 +543,7 @@ Statuit ea in seculum et in seculum seculi: preceptum posuit et non preteribit.
 Laudate dominum de terra: dracones et omnes abyssi.  
 Ignis grando nix glacies spiritus procellarum: que faciunt uerbum eius.  
 Montes et omnes colles: ligna fructifera et omnes cedri.  
-Bestie et uniuersa pecora: serpentes et uolucres pennate.  
+Bestie et vniuersa pecora: serpentes et volucres pennate.  
 <sup>[57v]</sup> Reges terre et omnes populi: principes et omnes iudices terre.  
 Iuuenes et uirgines senes cum iunioribus laudent nomen domini: quia exaltatum est nomen eius solius.  
 Confessio eius super celum et terram: et exaltauit cornu populi sui.  
@@ -557,7 +557,7 @@ Laudent nomen eius in choro: in tympano et psalterio psallant ei.
 Quia beneplacitum est domino in populo suo: et exaltabit mansuetos in salutem.  
 Exultabunt sancti in gloria: letabuntur in cubilibus <sup>[58r]</sup> suis.  
 Exultationes dei in gutture eorum: et gladij ancipites in manibus eorum.  
-Ad faciendam uindictam in nationibus: increpationes in populis.  
+Ad faciendam vindictam in nationibus: increpationes in populis.  
 Ad alligandos reges eorum in compedibus: et nobiles eorum in manicis ferreis.  
 Vt faciant in eis iudicium conscriptum: gloria hec est omnibus sanctis eius.  
 
@@ -641,16 +641,16 @@ Quoniam circumdederunt me canes multi: concilium malignancium obsedit me.
 Foderunt manus meas et pedes meos: <sup>[64r]</sup> dinumerauerunt omnia ossa mea.  
 Ipsi uero considerauerunt et inspexerunt me: diuiserunt sibi uestimenta mea, et super uestem meam miserunt sortem.  
 Tu autem domine ne elongaueris auxilium tuum: ad defensionem meam conspice.  
-Erue a framea animam meam: et de manu canis unicam meam.  
-Salua me ex ore leonis: et a cornibus unicornium humilitatem meam.  
+Erue a framea animam meam: et de manu canis vnicam meam.  
+Salua me ex ore leonis: et a cornibus vnicornium humilitatem meam.  
 Narrabo nomen tuum fratribus meis: in medio ecclesie laudabo te.  
 Qui timetis dominum laudate eum: uniuersum semen iacob glorificate eum.  
 Timeat eum omne semen israel: quoniam non spreuit <sup>[64v]</sup> neque despexit deprecationem pauperis.  
 Nec auertit faciem suam a me: et cum clamarem ad eum exaudiuit me.  
 Apud te laus mea in ecclesia magna: uota mea reddam in conspectu timencium eum.  
 Edent pauperes et saturabuntur, et laudabunt dominum qui requirunt eum: uiuent corda eorum in seculum seculi.  
-Reminiscentur et conuertentur ad dominum: uniuersi fines terre.  
-Et adorabunt in conspectu eius: uniuerse familie gencium.  
+Reminiscentur et conuertentur ad dominum: vniuersi fines terre.  
+Et adorabunt in conspectu eius: vniuerse familie gencium.  
 Quoniam domini est regnum: et ipse dominabitur gencium.  
 Manducauerunt et adorauerunt omnes pingues terre: in conspectu eius cadent omnes qui descendunt in <sup>[65r]</sup> terram.  
 Et anima mea illi uiuet: et semen meum seruiet ipsi.  
@@ -670,7 +670,7 @@ Vt inhabitem in domo domini: in longitudine dierum.
 
 *[Psalm 23]*
 
-Domini est terra et plenitudo eius: orbis terrarum et uniuersi qui habitant in eo.  
+Domini est terra et plenitudo eius: orbis terrarum et vniuersi qui habitant in eo.  
 Quia ipse super maria fundauit eum: et super flumina preparauit eum.  
 Quis ascendet in montem domini: aut quis stabit in loco sancto eius.  
 Innocens manibus et mundo corde: qui non accepit in uano animam suam, nec iurauit in dolo proximo suo.  
@@ -684,7 +684,7 @@ Quis est iste rex glorie: dominus uirtutum ipse est rex glorie.
 *[Psalm 24]*
 
 Ad te domine leuaui animam meam: deus meus in te confido non erubescam.  
-Neque irrideant me inimici mei: et enim uniuersi qui sustinent te non con[fund]entur.  
+Neque irrideant me inimici mei: et enim vniuersi qui sustinent te non con[fund]entur.  
 
 <sup>[66v]</sup> *[The beginnings of the first ten lines are lost or barely legible under a large stain. Letters in square brackets are supplied from the known text of the psalm.]*
 
@@ -702,9 +702,9 @@ Propter [nomen] tuum domine propiciaberis [peccato] meo: multum est enim.
 Anima eius in bonis demora[bitur: et se]men eius hereditab[it terra]m.  
 [Fir]mamentum est dominus [timentib]us eum: et testamentum ipsius ut manifestetur illis.  
 Oculi mei semper ad dominum: quoniam ipse euellet de laqueo pedes meos.  
-Respice in me et miserere mei: quia unicus et pauper sum ego.  
+Respice in me et miserere mei: quia vnicus et pauper sum ego.  
 Tribulationes cordis mei multiplicate <sup>[67v]</sup> sunt: de necessitatibus meis erue me.  
-Vide humilitatem meam et laborem meum: et dimitte uniuersa delicta mea.  
+Vide humilitatem meam et laborem meum: et dimitte vniuersa delicta mea.  
 Respice inimicos meos quoniam multiplicati sunt: et odio iniquo oderunt me.  
 Custodi animam meam et erue me: non erubescam quoniam speraui in te.  
 Innocentes et recti adheserunt michi: quia sustinui te.  
@@ -712,15 +712,15 @@ Libera deus israel: ex omnibus tribulationibus suis.
 
 *[Psalm 25]*
 
-Iudica me domine quoniam ego in innocencia mea ingressus sum: et in domino sperans non infirmabor.  
+Ivdica me domine quoniam ego in innocencia mea ingressus sum: et in domino sperans non infirmabor.  
 Proba me domine et tempta me: ure renes meos <sup>[68r]</sup> et cor meum.  
 Quoniam misericordia tua ante oculos meos est: et conplacui in ueritate tua.  
 Non sedi cum consilio uanitatis: et cum iniqua gerentibus non introibo.  
 Odiui ecclesiam malignancium: et cum impijs non sedebo.  
 Lauabo inter innocentes manus meas: et circumdabo altare tuum domine.  
-Vt audiam uocem laudis: et enarrem uniuersa mirabilia tua.  
+Vt audiam uocem laudis: et enarrem vniuersa mirabilia tua.  
 Domine dilexi decorem domus tue: et locum habitacionis glorie tue.  
-Ne perdas cum impijs animam meam: et cum uiris sanguinum uitam meam.  
+Ne perdas cum impijs animam meam: et cum uiris sanguinum vitam meam.  
 In quorum manibus iniquitates sunt:  
 
 [^1]: the initial A was never supplied

@@ -9,19 +9,19 @@
 Consors paterni luminis lux ipse lucis et dies, noctem canendo rumpimus, assiste postulantibus.  
 Aufer tenebras mencium, fuga cateruas demonum, expelle sompnolenciam ne pigritantes obruat.  
 Hic[^1] Christe nobis omnibus indulgeas credentibus, ut prosit exorantibus quod precinentibus[^2] psallimus.  
-Presta pater pijssime patrique compar unice cum spiritu paraclito.  
+Presta pater pijssime patrique compar vnice cum spiritu paraclito.  
 **antiphona** Et non delinquam  
 
 *[Psalm 38]*
 
-<sup>[93r]</sup> Dixi custodiam uias meas: ut non delinquam in lingua mea.  
+<sup>[93r]</sup> Dixi custodiam vias meas: ut non delinquam in lingua mea.  
 Posui ori meo custodiam: cum consisteret peccator aduersum me.  
 Obmutui et humiliatus sum et silui a bonis: et dolor meus renouatus est.  
 Concaluit cor meum intra me: et in meditatione mea exardescet ignis.  
 Locutus sum in lingua mea: notum fac michi domine finem meum.  
 Et numerum dierum meorum quis est: ut sciam quid desit michi.  
 <sup>[93v]</sup> Ecce mensurabiles posuisti dies meos: et substancia mea tamquam nichilum ante te.  
-Veruntamen uniuersa uanitas: omnis homo uiuens.  
+Veruntamen vniuersa uanitas: omnis homo uiuens.  
 Verumtamen in imagine pertransit homo: sed et frustra conturbatur.  
 Thesaurizat: et ignorat cui congregabit ea.  
 Et nunc que est expectacio mea nonne dominus: et substancia mea aput te est.  
@@ -65,7 +65,7 @@ Adiutor meus et protector <sup>[96r]</sup> meus tu es: deus meus ne tardaueris.
 
 Beatus qui intelligit super egenum et pauperem: in die mala liberauit[^4] eum dominus.  
 Dominus conseruet eum et uiuificet eum, et beatum faciat eum in terra: et non tradat eum in animam inimicorum eius.  
-Dominus opem ferat illi super lectum doloris eius: uniuersum stratum eius uersasti in infirmitate eius.  
+Dominus opem ferat illi super lectum doloris eius: vniuersum stratum eius uersasti in infirmitate eius.  
 Ego dixi domine miserere mei: sana animam meam quoniam peccaui tibi.  
 Inimici mei dixerunt mala michi: quando morietur et peribit nomen eius.[^5]  
 Et si ingrediebatur ut uideret <sup>[96v]</sup> uana loquebatur: cor eius congregabit[^6] iniquitatem sibi.  
@@ -80,7 +80,7 @@ Benedictus dominus deus israel a seculo et in seculum: fiat fiat.
 
 *[Psalm 41]*
 
-Quemadmodum desiderat ceruus ad fontes aquarum: ita desiderat anima mea ad te deus.  
+Qvemadmodum desiderat ceruus ad fontes aquarum: ita desiderat anima mea ad te deus.  
 Sitiuit anima mea ad deum fontem uiuum: quando ueniam et apparebo ante faciem dei.  
 Fuerunt michi lacrime mee panes die ac nocte: dum dicitur michi cottidie ubi est deus tuus.  
 Hec recordatus sum et effudi in me animam meam: quoniam transibo in locum tabernaculi admirabilis usque ad domum dei.  
@@ -99,7 +99,7 @@ Spera in deo quoniam adhuc confitebor illi: salutare uultus mei et deus meus.
 
 *[Psalm 42]*
 
-Iudica me deus et discerne causam meam: de gente non sancta, ab homine iniquo et doloso erue me.  
+Ivdica me deus et discerne causam meam: de gente non sancta, ab homine iniquo et doloso erue me.  
 Quia tu es deus fortitudo mea: quare me repulisti et quare tristis incedo dum affligit me inimicus.  
 Emitte lucem tuam <sup>[98v]</sup> et ueritatem tuam: ipsa me deduxerunt et adduxerunt in montem sanctum tuum, et in tabernacula tua.  
 Et introibo ad altare dei: ad deum qui letificat iuuentutem meam.  
@@ -285,7 +285,7 @@ Tunc acceptabis sacrificium iusticie, oblationes et holocausta: tunc imponent su
 
 *[Psalm 51]*
 
-Quid gloriaris in malicia: qui potens es in iniquitate.  
+Qvid gloriaris in malicia: qui potens es in iniquitate.  
 Tota die iniusticiam cogitauit lingua tua: sicut nouacula acuta fecisti dolum.  
 Dilexisti maliciam super benignitatem: iniquitatem magis quam loqui equitatem.  
 Dilexisti omnia uerba precipitationis: lingua dolosa.  
@@ -301,7 +301,7 @@ Confitebor tibi in seculum quia fecisti: et expectabo nomen tuum quoniam bonum e
 Si enim ueritatem[^19] dei in mendatio meo habundabit gloriam ipsius, quid adhuc et ego tamquam peccator iudicor? et non sicut blasphemamur, et sicut aiunt <sup>[110r]</sup> nos quidam dicere, faciamus mala ut ueniant bona. quorum dampnatio iusta est. Tu autem.  
 **Responsorium** Statuit dominus supra petram pedes meos et direxit gressus meos deus meus, et inmisit in os meum canticum nouum. **versus** Expectans expectaui dominum et respexit me et exaudiuit deprecationem meam. et inmisit.  
 **Lectio. iij.**  
-Quid ergo precellimus eos? Nequaquam. Causati enim sumus iudeos et grecos omnes sub peccato[^20] sicut scriptum est. Quia non est quisquam,[^21] non est intelligens, non est requirens deum. Tu autem.  
+Qvid ergo precellimus eos? Nequaquam. Causati enim sumus iudeos et grecos omnes sub peccato[^20] sicut scriptum est. Quia non est quisquam,[^21] non est intelligens, non est requirens deum. Tu autem.  
 **Responsorium** Ego dixi domine miserere mei sana animam meam quia peccaui tibi. **versus**  
 <sup>[110v]</sup> Domine ne in ira tua arguas me neque in in[^22] furore tuo corripias me. Sana animam. Te deum laudamus. Deus in adiutorium.  
 **Laudes.**  
@@ -309,7 +309,7 @@ Miserere mei deus. **antiphona** Amplius laua me deus ab iniustitia mea.[^23] **
 
 *[Psalm 42]*
 
-Iudica me deus et discerne causam meam: de gente non sancta, ab homine iniquo et doloso erue me.  
+Ivdica me deus et discerne causam meam: de gente non sancta, ab homine iniquo et doloso erue me.  
 Quia tu es deus fortitudo mea: quare me repulisti et quare tristis incedo dum affligit me inimicus.  
 Emitte lucem tuam et ueritatem tuam: ipsa me deduxerunt et adduxerunt in montem sanctum tuum et in tabernacula tua.  
 Et introibo ad altare dei: ad deum <sup>[111r]</sup> qui letificat iuuentutem meam.  
@@ -343,8 +343,8 @@ Nox precessit dies autem appropinquabit, abiciamus ergo opera tenebrarum et indu
 
 Ales diei nuncius lucem propinquam precinit, nos excitator mencium iam Christus ad uitam uocat.  
 Auferte clamat lectulos egros sopore desides, casteque recte ac sobrie uigilate, iam sum proximus.  
-Ihesum sciamus[^28] uocibus, flentes precantes sobrie, intenta supplicatio dormire cor mundum uetat.  
-Tu Christe sompnum dissice, tu rumpe noctis uincula, tu solue peccatum <sup>[113r]</sup> uetus nouumque lumen ingere.  
+Ihesum sciamus[^28] vocibus, flentes precantes sobrie, intenta supplicatio dormire cor mundum necat.[^29]  
+Tv Christe sompnum dissice, tu rumpe noctis vincula, tu solue peccatum <sup>[113r]</sup> uetus nouumque lumen ingere.  
 [D]eo patri sit gloria eiusque soli filio cum spiritu paraclito.  
 **versus** Repleti sumus mane misericordia tua domine. Exultauimus et delectati sumus omnibus diebus uite nostre.  
 **psalmus** Benedictus dominus deus israel quia uisitauit. **antiphona** Erexit dominus nobis cornu salutis in domo dauid pueri sui.  
@@ -356,7 +356,7 @@ Tu Christe sompnum dissice, tu rumpe noctis uincula, tu solue peccatum <sup>[113
 **ymnus**  
 Rerum creator optime rectorque noster aspice, nos a quiete noxia mersos sopore libera.  
 Te sancte Christe poscimus ignosce tu criminibus, ad confitendum surgimus morasque noctis rumpimus.  
-[M]entesque et manusque tollimus, prophetam[^29] sicut nouimus nobis[^30]  
+[M]entesque et manusque tollimus, prophetam[^30] sicut nouimus nobis[^31]  
 
 [^1]: sic, for Sic; a blue H has been painted
 [^2]: sic
@@ -386,8 +386,9 @@ Te sancte Christe poscimus ignosce tu criminibus, ad confitendum surgimus morasq
 [^26]: sic, for fecerit
 [^27]: later hand over an erasure; the words laudate dominum de celis, which followed, are struck through
 [^28]: sic, for ciamus
-[^29]: sic
-[^30]: A smudge covers part of this hymn; the coloured initials D and M on this page were never painted.
+[^29]: sic, for uetat
+[^30]: sic
+[^31]: A smudge covers part of this hymn; the coloured initials D and M on this page were never painted.
 
 [92v]: https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000191_sap.jpg
 [93r]: https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000192_sap.jpg

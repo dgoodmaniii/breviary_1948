@@ -59,7 +59,7 @@ Vt cognoscant quia nomen tibi dominus: tu solus altissimus in omni terra.
 
 *[Psalm 83]*
 
-Quam dilecta tabernacula tua <sup>[161r]</sup> domine uirtutum: concupiscit et deficit anima mea in atria domini.  
+Qvam dilecta tabernacula tua <sup>[161r]</sup> domine uirtutum: concupiscit et deficit anima mea in atria domini.  
 Cor meum et caro mea: exultauerunt in deum uiuum.  
 Et enim passer inuenit sibi domum: et turtur nidum ubi reponat pullos suos.  
 Altaria tua domine uirtutum: rex meus et deus meus.  
@@ -230,7 +230,7 @@ Et reddet illis iniquitatem ipsorum, et in malicia eorum disperdet eos: disperde
 
 *[Psalm 94]*
 
-Venite exultemus domino: iubilemus deo salutari nostro.  
+Uenite exultemus domino: iubilemus deo salutari nostro.  
 <sup>[170v]</sup> Preoccupemus faciem eius in confessione: et in psalmis iubilemus ei.  
 Quoniam deus magnus dominus: et rex magnus super omnes deos.  
 Quia in manu eius sunt omnes fines terre: et altitudines moncium ipsius sunt.  
@@ -282,7 +282,7 @@ Letamini iusti in domino: et confitemini memorie sanctificationis eius.
 Sed sicut scriptum est, quod oculus non uidit nec <sup>[173v]</sup> auris audiuit, nec in cor hominis ascendit que preparauit deus hijs qui diligunt illum. nobis autem reuelauit deus per spiritum sanctum. Spiritus enim omnia scrutatur, etiam profunda dei. Tu autem.  
 **Responsorium** Misericordia tua domine magna est super me. et liberasti animam meam ex inferno inferiori. **versus** In die tribulationis mee clamaui ad te quia exaudisti me. Et liberasti.  
 **Lectio. iij.**  
-Quis enim scit hominem[^23] que sunt hominis, nisi spiritus hominis qui in ipso est. Ita que dei sunt nemo cognouit nisi spiritus dei. Nos autem non spiritum huius mundi accepimus, sed spiritum qui ex deo est, ut sciamus que a deo donata sunt <sup>[174r]</sup> nobis, que et loquimur non in doctis humane sapiencie uerbis, sed in doctrina spiritus dei, spiritualibus spiritualia comparantes. Tu autem domine.  
+Qvis enim scit hominem[^23] que sunt hominis, nisi spiritus hominis qui in ipso est. Ita que dei sunt nemo cognouit nisi spiritus dei. Nos autem non spiritum huius mundi accepimus, sed spiritum qui ex deo est, ut sciamus que a deo donata sunt <sup>[174r]</sup> nobis, que et loquimur non in doctis humane sapiencie uerbis, sed in doctrina spiritus dei, spiritualibus spiritualia comparantes. Tu autem domine.  
 **Responsorium** Factus est michi dominus in refugium, et deus meus in adiutorium spei mee. **versus** Eripuit me de inimicis meis fortissimis et factus est dominus protector meus. Et deus meus. Gloria patri. et deus meus.  
 
 *[Friday lauds]*
@@ -357,7 +357,7 @@ Die collecta als da vuore. *[German: "the collect as there before".]*
 *[Saturday matins]*
 
 **Des satersdais.** *[German: "for Saturday".]*  
-Domine labia. Et os. **Inuitatorium** Dominum deum nostrum uenite adoremus.  
+Domine labia. Et os. **Inuitatorium** Dominum deum nostrum venite adoremus.  
 
 [^1]: sic, for celitus
 [^2]: sic, for Ne

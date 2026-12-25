@@ -31,7 +31,7 @@ Ob hoc
 
 redemptor quesumus ut probra n*ost*ra diluas, uite perennis co*m*moda nobis benigne co*n*feras.  
 Quo carnis actu exules effecti ip*s*i celibes, ut prestolamur cernui melos canamus glorie.  
-Presta pater pijssime pat*ri*q*ue* co*m*par unice, cu*m* sp*irit*u paraclito regnat [ed.: sic] per omne seculum. amen.  
+Presta pater pijssime pat*ri*q*ue* co*m*par vnice, cu*m* sp*irit*u paraclito regnat [ed.: sic] per omne seculum. amen.  
 Diesen ymnus heldit man vp nocturne. van andais pincsten biz sente Remeismissen. **ymnus.**  
 Nocte surgentes uigilemus om*ne*s, semper in psalmis meditemur, atq*ue* uirib*us* totis domino canamus dulciter ymnos.  
 Vt pio regi parit*er* canentes, cum suis sanctis meream*ur* aulam ingredi celi, simul et beata*m*  
@@ -50,7 +50,7 @@ Prestet hoc nobis deitas beata patris ac nati pariterq*ue* spiritus sancti, cuiu
 
 *[Psalm 2]*
 
-Quare fremuerunt gentes: *et* populi meditati sunt inania.  
+Qvare fremuerunt gentes: *et* populi meditati sunt inania.  
 Astiterunt reges terre et principes co*n*uenerunt in unu*m*: aduersus dominu*m* et aduersus *Christu*m eius.  
 Dirumpamus uincula eorum: et proiciamus a nobis iugum ipsor*um*.  
 Qui habitat in celis irridebit eos: et dominus subsannabit eos.  
@@ -94,7 +94,7 @@ Gloria patri. **P*salmu*s**
 
 ### Fol. 27v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000061_sap.jpg))
 
-Cum inuocarem exaudiuit me deus iusticie mee: in tribulatione dilatasti michi.  
+Cvm inuocarem exaudiuit me deus iusticie mee: in tribulatione dilatasti michi.  
 Miserere mei: et exaudi orationem meam.  
 Filij hominu*m* usq*ue*quo graui corde: ut quid diligitis uanitatem et queritis me*n*datiu*m*.  
 Et scitote q*uonia*m mirificauit d*omi*n*u*s sanctu*m* suu*m*: d*omi*n*u*s exaudiet me cu*m* clamauero ad eum.  
@@ -215,7 +215,7 @@ Ex ore infanciu*m* et lactencium p*er*fecisti laudem p*ro*pter inimicos tuos: ut
 Q*uonia*m uidebo celos tuos opera digitor*um* tuor*um*: lunam et stellas que tu fundasti.  
 Quid est homo quod memor es eius: aut filius hominis q*uonia*m uisitas eum.  
 Minuisti eu*m* paulomin*us* ab ang*e*lis gl*ori*a *et* honore coronasti eu*m*: *et* constituisti eu*m* sup*er* opera manuu*m* tuar*um*.  
-Omnia subiecisti sub pedib*us* eius: oues *et* boues uniuersas insup*er* *et* peccora  
+Omnia subiecisti sub pedib*us* eius: oues *et* boues vniuersas insup*er* *et* peccora  
 
 <a id="f32r"></a>
 
@@ -326,8 +326,8 @@ uidit uultus eius. Gl*ori*a.
 *[Psalm 11]*
 
 Saluu*m* me fac d*omi*ne q*uonia*m defecit sanctus: q*uonia*m diminute sunt ueritates a filijs hominu*m*.  
-Vana locuti su*n*t unusquisq*ue* ad p*ro*ximu*m* suu*m*: labia dolosa i*n* corde et corde locuti sunt.  
-Disperdat d*omi*n*u*s uniu*er*sa labia dolosa: li*n*guam magniloqua*m*.  
+Vana locuti su*n*t vnusquisq*ue* ad p*ro*ximu*m* suu*m*: labia dolosa i*n* corde et corde locuti sunt.  
+Disperdat d*omi*n*u*s vniu*er*sa labia dolosa: li*n*guam magniloqua*m*.  
 Qui dixerunt lingua*m* nostram magnificabimus: labia n*ost*ra a nobis sunt, quis noster d*omi*n*u*s est.  
 Propter miseria*m* inopum *et* gemitum pauperu*m*: nu*n*c exurgam dicit d*omi*n*u*s.  
 Ponam i*n* salutari: fiducialiter agam in eo.  
@@ -590,7 +590,7 @@ Eripies me de contradictionib*us* populi: co*n*stitues me i*n* caput gencium.
 Populus que*m* no*n* cognoui seruiuit m*ichi*: in auditu auris obediuit m*ichi*.  
 Filij alieni mentiti su*n*t m*ichi*: filij alieni inueterati su*n*t et claudicaueru*n*t a semitis suis.  
 Viuit d*omi*n*u*s et benedict*us* deus meus: et exaltetur d*eu*s salutis mee.  
-Deus qui das uindictas m*ichi* et subdis p*o*p*u*los sub me: liberator meus de inimicis meis  
+Deus qui das vindictas m*ichi* et subdis p*o*p*u*los sub me: liberator meus de inimicis meis  
 
 <a id="f45v"></a>
 
@@ -601,7 +601,7 @@ Et ab insurgentibus in me exaltabis me: a uiro iniq*uo* eripies me.
 Propterea co*n*fitebor tibi in nationib*us* d*omi*ne: et nomini tuo psalmu*m* dicam.  
 Magnificans salutes regis ei*us*: et facie*n*s misericordia*m* *Christ*o suo dauid, et semini eius usq*ue* in seculum.  
 **an*tiphona*** Bonor*um* meor*um* no*n* indigens [ed.: sic] in te speraui, exaudi me domine. **v*ersus*** Quonia*m* tu illuminas lucernam mea*m* d*omi*ne, deus meus illumina tenebras meas. [ed.: A red mark here refers to the replacement at the foot of the page.]  
-Pater nost*er*. Ipsius pietas *et* misericordia nos adiuuet. Qui cu*m* patre *et* sp*irit*u s*an*c*t*o uiuit *et* regnat in secula s*e*c*u*lor*um* am*en*. Iube d*omi*ne b*e*n*e*dic*er*e. Deus pat*er* om*n*ip*oten*s sit nobis  
+Pater nost*er*. Ipsius pietas *et* misericordia nos adiuuet. Qui cu*m* patre *et* sp*irit*u s*an*c*t*o viuit *et* regnat in secula s*e*c*u*lor*um* am*en*. Iube d*omi*ne b*e*n*e*dic*er*e. Deus pat*er* om*n*ip*oten*s sit nobis  
 [ed.: At the foot, in a later hand:] **a*ntiphona*.** D*omi*n*u*s f*ir*mam*en*tu*m* meu*m* *et* r*e*fug*iu*m meu*m*. **v*ersus*** Media nocte surgeba*m* ad *con*fite*n*du*m* t*ibi*. Sup*er* iudi*cia* iustifi*cati*o*n*is tue.  
 
 <a id="f46r"></a>
@@ -618,7 +618,7 @@ Iube domne b*e*n*e*dic*er*e.
 ### Fol. 46v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000099_sap.jpg))
 
 *Christus* [ed.: written xpc] perpetue det nobis gaudia uite. am*en*. **L*e*c*ti*o. v.**  
-Grecis ac barbaris, sapientib*us* et insipientib*us* debitor sum. ita quod in me promptu*m* est et uobis qui rome estis ewangelizare. Non eni*m* erubesco ewangeliu*m*. uirtus eni*m* dei est i*n* salutem omni credenti, iudeo primu*m* et greco. Iusticia eni*m* dei in eo reuelatur ex fide in fidem, sicut scriptu*m* est. Iustus aute*m* ex fide uiuit. T*u autem domine*.  
+Grecis ac barbaris, sapientib*us* et insipientib*us* debitor sum. ita quod in me promptu*m* est et uobis qui rome estis ewangelizare. Non eni*m* erubesco ewangeliu*m*. virtus eni*m* dei est i*n* salutem omni credenti, iudeo primu*m* et greco. Iusticia eni*m* dei in eo reuelatur ex fide in fidem, sicut scriptu*m* est. Iustus aute*m* ex fide uiuit. T*u autem domine*.  
 **R*esponsorium*** Diligam te d*omi*ne uirtus mea, d*omi*n*u*s firmamentu*m* meu*m* et refugiu*m* meu*m*. **v*ersus*** Liberator meus deus meus adiutor meus. Et refugiu*m*.  
 Iube d*omi*ne b*enedicere*. Ignem sui amoris accendat d*eu*s in cordibus nostris. am*en*. **L*e*c*ti*o. vj**  
 
@@ -627,7 +627,7 @@ Iube d*omi*ne b*enedicere*. Ignem sui amoris accendat d*eu*s in cordibus nostris
 ### Fol. 47r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000100_sap.jpg))
 
 Reuelatur enim ira dei de celo sup*er* omne*m* impietate*m* et iniusticiam hominu*m* eor*um* qui ueritatem dei in iusticia [ed.: sic, for iniusticia] detinent, quia q*uo*d notu*m* est dei manifestu*m* est illis. D*eu*s enim illis manifestauit. Inuisibilia enim ipsi*us* a creatura mundi p*er* ea que facta sunt intellecta co*n*spiciunt*ur*. sempiterna quoq*ue* eius uirtus et diuinitas, ita ut sint inexcusabiles. Tu au*te*m.  
-**R*esponsorium*** Domini est terra et plenitudo eius. orbis terrarum et uniu*er*si qui habitant in eo. Ipse sup*er* maria fundauit eam *et* sup*er* flumina p*re*parauit eum. Orbis t*er*rar*um*.  
+**R*esponsorium*** Domini est terra et plenitudo eius. orbis terrarum et vniu*er*si qui habitant in eo. Ipse sup*er* maria fundauit eam *et* sup*er* flumina p*re*parauit eum. Orbis t*er*rar*um*.  
 
 *[Psalm 18]*
 
@@ -740,21 +740,21 @@ Bonu*m* [ed.: sic, for Non] itaq*ue* opus est iam morari diucius in co*m*mendand
 
 ### Fol. 51v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000109_sap.jpg))
 
-laudis tue, ut enarrem uniuersa mirabilia tua. ***versus*** [ed.: the sign is not written] D*omi*ne dilexi decore*m* domus tue, et locum habitationis glorie tue. Ut enarrem.  
+laudis tue, vt enarrem uniuersa mirabilia tua. ***versus*** [ed.: the sign is not written] D*omi*ne dilexi decore*m* domus tue, et locum habitationis glorie tue. Vt enarrem.  
 Iube d*omi*ne benedic*er*e. Ad societate*m* ciuiu*m* sup*er*nor*um* perducat nos rex angelor*um*. am*en*. **L*e*c*ti*o ix.**  
-Ista que cotidie fiunt tamqua*m* naturali cursu peraguntur. illa uero efficatiam potencie ta*m*qua*m* p*re*sentis exibuisse uident*ur* oculis hominu*m*. Dixim*us* sicut meministis, resurrexit unus a mortuis, obstupueru*n*t homines. cu*m* cotidie nasci qui no*n* erat nemo miretur. Sed aqua*m* in uinu*m* uersam quis no*n* miretur. cu*m* et hoc annis o*mn*ib*us* deus in uitib*us* faciat. Tu au*te*m.  
+Ista que cotidie fiunt tamqua*m* naturali cursu peraguntur. illa uero efficatiam potencie ta*m*qua*m* p*re*sentis exibuisse uident*ur* oculis hominu*m*. Dixim*us* sicut meministis, resurrexit vnus a mortuis, obstupueru*n*t homines. cu*m* cotidie nasci qui no*n* erat nemo miretur. Sed aqua*m* in uinu*m* uersam quis no*n* miretur. cu*m* et hoc annis o*mn*ib*us* deus in uitib*us* faciat. Tu au*te*m.  
 
 <a id="f52r"></a>
 
 ### Fol. 52r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000110_sap.jpg))
 
-**R*esponsorium*** Duo seraphin clamabant alter ad alterum. sanctus s*an*c*tu*s s*an*c*tu*s d*omi*n*u*s deus sabaoth. plena e*st* omnis t*er*ra gloria eius. **v*ersus*** Tres su*n*t qui testimoniu*m* dant i*n* celo, pat*er* uerbu*m* et sp*iritu*s sanctus. hij tres unu*m* sunt. Sanctus s*an*c*tu*s. Gloria p*atri*. Sanct*us*.  
+**R*esponsorium*** Duo seraphin clamabant alter ad alterum. sanctus s*an*c*tu*s s*an*c*tu*s d*omi*n*u*s deus sabaoth. plena e*st* omnis t*er*ra gloria eius. **v*ersus*** Tres su*n*t qui testimoniu*m* dant i*n* celo, pat*er* uerbu*m* et sp*iritu*s sanctus. hij tres vnu*m* sunt. Sanctus s*an*c*tu*s. Gloria p*atri*. Sanct*us*.  
 
 *[Te Deum]*
 
 Te deum laudamus: te d*omi*n*u*m co*n*fitemur. **Laudes.**  
 Te eternum patre*m*: omnis t*er*ra uenerat*ur*.  
-Tibi om*ne*s angeli: tibi celi *et* uniu*er*se potestates.  
+Tibi om*ne*s angeli: tibi celi *et* vniu*er*se potestates.  
 Tibi cherubin et seraphin: incessabili uoce proclamant.  
 Sanctus. Sanctus. S*an*c*tu*s d*omi*n*u*s deus sabaoth.  
 Pleni sunt celi *et* terra: maiestatis gl*ori*e tue.  
@@ -768,13 +768,13 @@ Te p*ro*phetar*um* laudabilis numer*us*
 Te martyru*m* candidatus: laudat exercitus.  
 Te p*er* orbem t*er*rar*um*: s*an*c*t*a co*n*fitetur ecclesia.  
 Patrem i*m*mense maiestatis.  
-Venerandu*m* tuu*m* uerum et unicum filiu*m*.  
+Venerandu*m* tuu*m* uerum et vnicum filiu*m*.  
 Sanctum quoq*ue* paraclitu*m* sp*iritu*m.  
 Tu rex gl*ori*e *Christ*e.  
 Tu patris sempiternus es filius.  
 Tu ad liberandu*m* suscepturus homine*m*: no*n* horruisti uirginis uteru*m*.  
-Tu deuicto mortis aculeo: aperuisti credentib*us* regna celor*um*.  
-Tu ad dextera*m* dei sedes: in gloria patris.  
+Tv deuicto mortis aculeo: aperuisti credentib*us* regna celor*um*.  
+Tv ad dextera*m* dei sedes: in gloria patris.  
 Iudex crederis esse uenturus.  
 Te ergo quesum*us* tuis famulis subueni: q*uo*s p*re*cioso sanguine redemisti.  
 Eterna fac cum sanctis tuis gloria  
@@ -819,7 +819,7 @@ Gl*ori*a patri.
 
 *[Psalm 99]*
 
-Iubilate deo omnis t*er*ra: seruite d*omi*no in leticia.  
+Ivbilate deo omnis t*er*ra: seruite d*omi*no in leticia.  
 Introite in co*n*spectu eius: in exultatione.  
 Scitote q*uonia*m d*omi*n*u*s ipse e*st* deus: ipse fecit nos *et* no*n* ip*s*i nos.  
 Populus eius et oues pascue eius: introite portas eius in co*n*fessione: atria eius i*n* ymnis co*n*fitemini illi.  
@@ -887,7 +887,7 @@ Bened*icite* rores *et* pruina d*omi*no: bened*icite* gelu et frigus d*omi*no.
 Bened*icite* glacies *et* niues d*omi*no: bened*icite* noctes *et* dies domino.  
 Bened*icite* lux *et* tenebre d*omi*no: bened*icite* fulgura et nubes domino.  
 Benedicat terra d*omi*n*u*m: laudet *et* sup*er*exaltet eu*m* in s*e*c*u*la.  
-Benedicite montes *et* colles domino: ben*edicite* uniu*er*sa germina*n*cia in t*er*ra d*omi*no.  
+Benedicite montes *et* colles domino: ben*edicite* vniu*er*sa germina*n*cia in t*er*ra d*omi*no.  
 Bened*icite* fontes d*omi*no: bened*icite* maria *et* flumina d*omi*no.  
 Bened*icite* cete *et* omnia q*ue* mouent*ur*  
 
@@ -920,7 +920,7 @@ Statuit ea in s*e*c*u*l*u*m *et* in s*e*c*u*l*u*m s*e*c*u*li: p*re*ceptu*m* posu
 Laudate d*omi*n*u*m de t*er*ra: dracones *et* om*ne*s abyssi.  
 Ignis gra*n*do nix glacies sp*iritu*s p*ro*cellar*um*: q*ue* faciunt uerbu*m* eius.  
 Montes *et* om*ne*s colles: ligna fructifera *et* om*ne*s cedri.  
-Bestie *et* uniu*er*sa pecora: serpentes *et* uolucres pen-  
+Bestie *et* vniu*er*sa pecora: serpentes *et* volucres pen-  
 
 <a id="f57v"></a>
 
@@ -946,7 +946,7 @@ Exultabu*n*t s*an*c*t*i in gl*ori*a: letabuntur i*n* cubilib*us*
 
 suis.  
 Exultationes dei in gutture eor*um*: *et* gladij ancipites i*n* manib*us* eor*um*.  
-Ad faciendam uindicta*m* in nationib*us*: increpationes i*n* p*o*p*u*lis.  
+Ad faciendam vindicta*m* in nationib*us*: increpationes i*n* p*o*p*u*lis.  
 Ad alligandos reges eor*um* in co*m*pedibus: *et* nobiles eor*um* in manicis ferreis.  
 Vt faciant in eis iudicium co*n*scriptum: gl*ori*a hec est o*mn*ib*us* sanctis eius.  
 
@@ -1100,8 +1100,8 @@ Foderunt manus meas *et* pedes meos:
 dinumeraueru*n*t omnia ossa mea.  
 Ipsi uero co*n*siderauerunt *et* inspexerunt me: diuiserunt sibi uestimenta mea, *et* sup*er* ueste*m* meam miserunt sortem.  
 Tu autem d*omi*ne ne elongaueris auxilium tuu*m*: ad defensione*m* meam co*n*spice.  
-Erue a framea anima*m* meam: *et* de manu canis unica*m* mea*m*.  
-Salua me ex ore leonis: et a cornib*us* unicorniu*m* humilitate*m* meam.  
+Erue a framea anima*m* meam: *et* de manu canis vnica*m* mea*m*.  
+Salua me ex ore leonis: et a cornib*us* vnicorniu*m* humilitate*m* meam.  
 Narrabo nomen tuum fratrib*us* meis: in medio ecclesie laudabo te.  
 Qui timetis d*omi*n*u*m laudate eu*m*: uniuersum semen iacob glorificate eu*m*.  
 Timeat eum omne semen isr*ae*l: q*uonia*m no*n* spreuit  
@@ -1114,8 +1114,8 @@ neq*ue* despexit dep*re*cationem pauperis.
 Nec au*er*tit faciem sua*m* a me: et cu*m* clamarem ad eu*m* exaudiuit me.  
 Apud te laus mea in ecclesia magna: uota mea reddam i*n* conspectu timenciu*m* eu*m*.  
 Edent paup*er*es *et* saturabuntur, *et* laudabu*n*t dominu*m* qui requiru*n*t eu*m*: uiuent corda eor*um* i*n* s*e*c*u*l*u*m s*e*c*u*li.  
-Reminiscentur *et* co*n*uertentur ad d*omi*n*u*m: uniu*er*si fines t*er*re.  
-Et adorabunt in conspectu eius: uniu*er*se familie gencium.  
+Reminiscentur *et* co*n*uertentur ad d*omi*n*u*m: vniu*er*si fines t*er*re.  
+Et adorabunt in conspectu eius: vniu*er*se familie gencium.  
 Q*uonia*m domini est regnum: *et* ipse dominabit*ur* gencium.  
 Manducauerunt *et* adoraueru*n*t omnes pingues t*er*re: in co*n*spectu eius cadent om*ne*s qui descendunt in  
 
@@ -1148,7 +1148,7 @@ Vt inhabitem in domo d*omi*ni: in longitudine dier*um*.
 
 *[Psalm 23]*
 
-Domini est t*er*ra *et* plenitudo eius: orbis t*er*rar*um* et uniu*er*si q*ui* habitant in eo.  
+Domini est t*er*ra *et* plenitudo eius: orbis t*er*rar*um* et vniu*er*si q*ui* habitant in eo.  
 Quia ip*s*e super maria fundauit eum: *et* super flumina p*re*parauit eu*m*.  
 Quis ascendet i*n* monte*m* d*omi*ni: aut quis stabit i*n* loco s*an*c*t*o eius.  
 Innocens manib*us* *et* mundo corde: qui no*n* accepit i*n* uano anima*m* suam, nec iurauit in dolo p*ro*ximo suo.  
@@ -1168,7 +1168,7 @@ Quis est iste rex gl*ori*e: d*omi*n*u*s uirtutum ip*s*e e*st* rex gl*ori*e.
 *[Psalm 24]*
 
 Ad te domine leuaui animam mea*m*: deus meus in te co*n*fido no*n* erubescam.  
-Neq*ue* irrideant me inimici mei: *et* enim uniu*er*si qui sustinent te no*n* con-  
+Neq*ue* irrideant me inimici mei: *et* enim vniu*er*si qui sustinent te no*n* con-  
 
 <a id="f66v"></a>
 
@@ -1197,7 +1197,7 @@ Propter [nomen] tuu*m* d*omi*ne propiciaberis [peccato] meo: multu*m* est enim.
 Anima eius i*n* bonis demora[bitur: et se]men ei*us* hereditab[it terra]m.  
 [Fir]mamentu*m* est d*omi*n*u*s [timentib]us eum: et testam*en*tu*m* ipsius ut manifestetur illis.  
 Oculi mei semper ad d*omi*n*u*m: q*uonia*m ipse euellet de laqueo pedes meos.  
-Respice in me et miserere mei: quia unicus *et* paup*er* sum ego.  
+Respice in me et miserere mei: quia vnicus *et* paup*er* sum ego.  
 Tribulationes cordis mei multiplicate  
 
 <a id="f67v"></a>
@@ -1206,7 +1206,7 @@ Tribulationes cordis mei multiplicate
 
 [ed.: A bird in the upper margin.]  
 sunt: de necessitatib*us* meis erue me.  
-Vide humilitate*m* meam et laborem meu*m*: *et* dimitte uniuersa delicta mea.  
+Vide humilitate*m* meam et laborem meu*m*: *et* dimitte vniuersa delicta mea.  
 Respice inimicos meos q*uonia*m multiplicati sunt: *et* odio iniquo oderu*n*t me.  
 Custodi anima*m* mea*m* *et* erue me: no*n* erubescam q*uonia*m speraui in te.  
 Innocentes *et* recti adheserunt michi: quia sustinui te.  
@@ -1214,7 +1214,7 @@ Libera deus isr*ae*l: ex omnibus tribulationibus suis.
 
 *[Psalm 25]*
 
-Iudica me d*omi*ne quonia*m* ego in innocencia mea ingressus sum: *et* in domino sperans n*on* infirmabor.  
+Ivdica me d*omi*ne quonia*m* ego in innocencia mea ingressus sum: *et* in domino sperans n*on* infirmabor.  
 Proba me d*omi*ne *et* tempta me: ure renes me-  
 
 <a id="f68r"></a>
@@ -1226,7 +1226,7 @@ Q*uonia*m misericordia tua ante oculos meos est: *et* conplacui in ueritate tua.
 Non sedi cu*m* co*n*silio uanitatis: *et* cum iniq*ua* gerentib*us* no*n* introibo.  
 Odiui ecclesiam malignancium: *et* cum impijs no*n* sedebo.  
 Lauabo inter innocentes manus meas: et circumdabo altare tuu*m* domine.  
-Vt audiam uocem laudis: et enarrem uniu*er*sa mirabilia tua.  
+Vt audiam uocem laudis: et enarrem vniu*er*sa mirabilia tua.  
 Domine dilexi decorem domus tue: *et* locum habitacionis gl*ori*e tue.  
-Ne perdas cu*m* impijs anima*m* meam: *et* cu*m* uiris sanguinu*m* uitam meam.  
+Ne perdas cu*m* impijs anima*m* meam: *et* cu*m* uiris sanguinu*m* vitam meam.  
 In quor*um* manib*us* iniquitates su*n*t:  

@@ -134,7 +134,7 @@ Sed nos qui uiuimus benedicimus d*omi*no: ex hoc nu*n*c et usq*ue* in seculu*m*.
 **Cap*i*t*ulum***  
 Benedictus deus pater domini nostri ih*es*u *christi* [ed.: written xpi], pater misericordiar*um* et deus totius co*n*solationis, qui co*n*solatur nos in omni co*n*solatione [ed.: sic, for tribulatione] nostra. Deo g*rati*as.  
 **ymn*us***  
-Lucis creator optime lucem dier*um* proferens, primordijs lucis noue mundi parans origine*m*.  
+Lvcis creator optime lucem dier*um* proferens, primordijs lucis noue mundi parans origine*m*.  
 Qui mane iunctu*m* uesperi diem uocari p*re*cipis, tetru*m* chaos illabit*ur* audi p*re*ces cu*m* fletibus.  
 Ne mens grauata crimine uite sit exul mune*re*, du*m* nil perhenne cogitat seseq*ue* culpis illigat.  
 Celor*um* pulset intimu*m*, uitale tollat p*re*miu*m*, uitemus omne noxiu*m*, purgemus omne pessimu*m*.  
@@ -440,7 +440,7 @@ Adiutoriu*m* n*ost*r*u*m. Qui fec*it*. Benedicite deus. D*omi*n*u*s nos benedica
 *[Prime on weekdays]*
 
 **Des werkedais** [ed.: German: "on a weekday".]  
-**ymn*us*** Iam lucis. **a*ntiphona*** Beati qui ambulant i*n* lege d*omi*ni. **ps*almus*** Deus in nomine. **ps*almus*** Beati inmaculati. **ps*almus*** Retribue. **Fid*es*** Quicu*m*q*ue* uult.  
+**ymn*us*** Iam lucis. **a*ntiphona*** Beati qui ambulant i*n* lege d*omi*ni. **ps*almus*** Deus in nomine. **ps*almus*** Beati inmaculati. **ps*almus*** Retribue. **Fid*es*** Quicu*m*q*ue* vult.  
 **Cap*i*t*ulum*** Pacem et ueritate*m* diligite ait d*omi*n*u*s *omnipotens* [ed.: written ompc]. Deo g*rati*a*s*. **R*esponsorium*** *Christ*e fili dei.  
 **p*re*ces**  
 Ego ad te d*omi*ne clamaui. Et mane. Repleat*ur* os. Vt cant*em*. D*omi*ne  
@@ -474,7 +474,7 @@ Dignare do*mine*. Misere*re* n*ost*ri d*omine*. Fiat m*isericord*ia. D*omi*ne ex
 *[Terce]*
 
 **Zuo tercien. ymn*us*** [ed.: German: "at terce"; written zů.]  
-Nunc s*an*c*t*e nobis sp*iritus* [ed.: written spe], vnu*m* [ed.: sic, for vnus] patris cu*m* filio, dignare promtus ingeri n*ost*ro refusus pectori.  
+Nvnc s*an*c*t*e nobis sp*iritus* [ed.: written spe], vnu*m* [ed.: sic, for vnus] patris cu*m* filio, dignare promtus ingeri n*ost*ro refusus pectori.  
 Os lingua mens sensus uigor, co*n*fessione*m* p*er*sonet, fla*m*mascat  
 
 <a id="f220v"></a>
@@ -635,7 +635,7 @@ tuas exquisiui.
 Me exspectauerunt peccatores ut perderent me: testimonia tua intellexi.  
 Omnis co*n*sum*m*ationis uidi finem: latu*m* mandatum tuum nimis.  
 Gl*ori*a p*atri*.  
-Quomodo dilexi lege*m* tuam domine: tota die meditatio mea est.  
+Qvomodo dilexi lege*m* tuam domine: tota die meditatio mea est.  
 Sup*er* inimicos meos prudentem me fecisti ma*n*dato tuo: quia in eternum m*ich*i est.  
 Sup*er* om*ne*s docentes me intellexi: quia testimonia tua meditatio mea est.  
 Sup*er* senes intellexi: quia mandata tua quesiui.  
@@ -733,7 +733,7 @@ Gressus meos dirige s*e*c*un*d*u*m eloquiu*m* tuu*m*: et no*n* dominetur mei omn
 Redime me a calu*m*pnijs hominum: ut custodiam mandata tua.  
 Faciem tua*m* illumina sup*er* seruu*m* tuu*m*: et doce me iustificationes tuas.  
 Exitus aquar*um* deduxeru*n*t oculi mei: quia non custodieru*n*t legem tuam.  
-Iustus es d*omi*ne: et rectu*m* iudiciu*m*  
+Ivstus es d*omi*ne: et rectu*m* iudiciu*m*  
 
 <a id="f229r"></a>
 
@@ -763,7 +763,7 @@ Vocem meam audi s*e*c*un*d*u*m misericordia*m* tuam d*omi*ne: et s*e*c*un*d*u*m 
 Appropinquaueru*n*t p*er*sequentes me iniquitati: a lege aute*m* tua longe facti sunt.  
 Prope esto [ed.: sic, for es tu] d*omi*ne: et om*ne*s uie tue ueritas.  
 Inicio cognoui de testimonijs tuis: quia in eternum fundasti ea.  
-Vide humilitate*m* meam et  
+Uide humilitate*m* meam et  
 
 <a id="f230r"></a>
 
@@ -1064,7 +1064,7 @@ Illumina cor hominu*m*, abster-
 ### Fol. 238v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000483_sap.jpg))
 
 [ed.: An animal in the upper margin.]  
-ge sordes mentiu*m*, resolue culpe uinculum, euerte melos [ed.: sic, for moles] criminum.  
+ge sordes mentiu*m*, resolue culpe vinculum, euerte melos [ed.: sic, for moles] criminum.  
 Pr*est*a pat*er* pijssime.  
 **v*ersus*** Dirigatur d*omi*ne. **a*ntiphona*** Respexit. **ps*almus*** Magnificat. **a*ntiphona*** Respexit d*omi*n*u*s humilitate*m* meam et fecit i*n* me magna quia potens est.  
 Collecta als des sundais. [ed.: German: "the collect as on Sunday".]  
@@ -1401,7 +1401,7 @@ Gl*ori*a. **an*tiphona*** Portio mea d*omi*ne sit in t*er*ra uiuentiu*m*.
 Plasmator hominis deus, qui cuncta solus ordinans humu*m* iubes produce*re* reptantis *et* fere genus.  
 Qui magna reru*m* corpora dictu iubentis uiuida, ut seruiant p*er* ordine*m*, subdens dedisti homini.  
 Repelle a seruis tuis quicq*ui*d per inmu*n*diciam aut morib*us* se suggerit aut actibus se interserit.  
-Da gaudior*um* p*re*mia, da gratiar*um* mun*er*a, dissolue litis uincula,  
+Da gaudior*um* p*re*mia, da gratiar*um* mun*er*a, dissolue litis vincula,  
 
 <a id="f248v"></a>
 
@@ -1468,7 +1468,7 @@ Magnificentia*m* gl*ori*e sanctitatis tue loquentur: *et* mirabilia tua narrabun
 Et uirtutem t*er*ribiliu*m* tuor*um* dicent: *et* magnitudine*m* tuam narrabu*n*t.  
 Memoria*m* habundantie suauitatis tue eructabunt: et iusticia tua exultabu*n*t.  
 Miserator *et* misericors d*omi*n*u*s: patiens *et* multu*m* misericors.  
-Suauis d*omi*n*u*s uniuersis: *et* miserationes ei*us* sup*er* omnia opera eius.  
+Suauis d*omi*n*u*s vniuersis: *et* miserationes ei*us* sup*er* omnia opera eius.  
 Confiteantur tibi domine omnia opera tua: et sancti tui benedicant tibi.  
 Gloriam regni tui  
 
@@ -1564,7 +1564,7 @@ Gl*ori*a. **a*ntiphona*** Lauda iherusalem dominu*m*.
 **Capitul*um***  
 O altitudo diuiciar*um* sapientie et sciencie dei, quam inconp*re*hensibilia sunt iudicia eius et inuestigabiles uie eius. D*e*o *gratias*. [ed.: Much of the lower part of the page is worn; every word can still be made out.]  
 **ymnus**  
-O lux beata trinitas et principalis unitas, iam sol recedit igneus, infunde lumen cordib*us*.  
+O lux beata trinitas et principalis vnitas, iam sol recedit igneus, infunde lumen cordib*us*.  
 Te mane laudant [ed.: sic, for laudent] carmina, te dep*re*cemur uesperi, te nostra sup-  
 
 <a id="f253v"></a>
@@ -1581,7 +1581,7 @@ Collecta als des sundais. [ed.: German: "the collect as on Sunday".]
 *[Compline]*
 
 **Zuo co*m*pleten.** [ed.: German: "at compline"; written zů.]  
-Iube domine benedice*re*. Nocte*m* quietem *et* fine*m* p*er*fectu*m* co*n*cedas [ed.: sic] nobis omnipotens dominus. am*en*.  
+Ivbe domine benedice*re*. Nocte*m* quietem *et* fine*m* p*er*fectu*m* co*n*cedas [ed.: sic] nobis omnipotens dominus. am*en*.  
 **Lectio**  
 Fratres sobrij estote *et* uigilate, quia adu*er*sarius uest*er* dyabolus tamqua*m* leo rugie*n*s circuit querens que*m* deuoret,  
 
@@ -1634,7 +1634,7 @@ Gloria pat*ri*.
 
 *[Psalm 90]*
 
-Qui habitat in adiutorio altissimi: in protectione dei celi co*m*morabitur.  
+Qvi habitat in adiutorio altissimi: in protectione dei celi co*m*morabitur.  
 Dicet d*omi*no susceptor meus es tu et refugiu*m* meu*m*: d*eu*s meus sperabo in eum.  
 Quo*niam* ip*s*e liberauit me de laqueo uenan-  
 

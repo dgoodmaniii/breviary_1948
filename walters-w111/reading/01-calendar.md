@@ -1,6 +1,6 @@
 # Calendar (fols. 1r–7v)
 
-*[Added in the late 15th or 16th century, use of Cologne. The leaf for 1 January to 12 February is lost. Dates are editorial; blank days are left blank. In the grade column, antiphona marks a commemoration. In October, festum after duplex expands a letter that looks like f; this is my interpretation. The letters u and v are both given as u, though the later hands often write v at the start of a word.]*
+*[Added in the late 15th or 16th century, use of Cologne. The leaf for 1 January to 12 February is lost. Dates are editorial; blank days are left blank. In the grade column, antiphona marks a commemoration. In October, festum after duplex expands a letter that looks like f; this is my interpretation. The letters u and v follow the manuscript.]*
 
 ### Fol. 1r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000008_sap.jpg))
 
@@ -16,7 +16,7 @@
 |20 Feb.|**xii**|b|||
 |21 Feb.|i|c|||
 |22 Feb.||d|**Cathedra sancti Petri**|**duplex**|
-|23 Feb.|**ix**|e||Uigilia|
+|23 Feb.|**ix**|e||Vigilia|
 |24 Feb.||f|**Mathie apostoli.**|**duplex**|
 |25 Feb.|**xvii**|g|||
 |26 Feb.|**vi**|A|||
@@ -38,10 +38,10 @@
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
-|7 Mar.||c|Perpetue et Felicitatis|**iii lectiones uel antiphona.**|
+|7 Mar.||c|Perpetue et Felicitatis|**iii lectiones vel antiphona.**|
 |8 Mar.|**xvi**|d|||
 |9 Mar.|v|e|||
-|10 Mar.||f|Translacio sancti Uiti|**officium**|
+|10 Mar.||f|Translacio sancti Viti|**officium**|
 |11 Mar.|**xiii**|g|||
 |12 Mar.|**ii**|A|Gregorij doctoris|**duplex**|
 |13 Mar.||b|||
@@ -83,7 +83,7 @@
 |11 Apr.||c|Leonis pape|**iii lectiones**|
 |12 Apr.|x|d|||
 |13 Apr.||e|||
-|14 Apr.|**xviii**|f|Tyburcij et Ualeriani.|**ix lectiones**|
+|14 Apr.|**xviii**|f|Tyburcij et Valeriani.|**ix lectiones**|
 |15 Apr.|**vii**|g|||
 |16 Apr.||A|||
 |17 Apr.|**xv**|b|||
@@ -134,7 +134,7 @@
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
-|25 May|**xvii**|e|Urbani episcopi|**iii lectiones**|
+|25 May|**xvii**|e|Vrbani episcopi|**iii lectiones**|
 |26 May|**vi**|f|||
 |27 May||g|||
 |28 May|**xiiii**|A|||
@@ -160,7 +160,7 @@
 |12 June|**xviii**|b|Basilidis Cyrini et Naboris|**iii lectiones**|
 |13 June|**vii**|c|||
 |14 June||d|||
-|15 June|**xv**|e|Uiti Modesti et Crescencie.|**iii lectiones**|
+|15 June|**xv**|e|Viti Modesti et Crescencie.|**iii lectiones**|
 
 ### Fol. 3v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000013_sap.jpg))
 
@@ -173,12 +173,12 @@
 |20 June||c|||
 |21 June|**ix**|d|||
 |22 June||e|Albini martyris. Agacij et sociorum|**ix lectiones**|
-|23 June|**xvii**|f||Uigilia|
+|23 June|**xvii**|f||Vigilia|
 |24 June|**vi**|g|**Natiuitas sancti Johannis**|**duplex**|
 |25 June||A|||
 |26 June|**xiiii**|b|Johannis et Pauli|**ix lectiones**|
 |27 June|**iii**|c|Septem dormiencium|**iii lectiones**|
-|28 June||d|Leonis pape. **antiphona.**|Uigilia|
+|28 June||d|Leonis pape. **antiphona.**|Vigilia|
 |29 June|**ix**[^5]|e|**Petri et Pauli apostolorum.**|**duplex**|
 |30 June||f|Commemoracio sancti Pauli|**ix lectiones**|
 
@@ -187,9 +187,9 @@
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
 |1 July|**xix**|g|Octaua sancti Johannis|**ix lectiones**|
-|2 July|**viii**|A|**Uisitacio sancte Marie. duplex**. Processi|**antiphona**|
+|2 July|**viii**|A|**Visitacio sancte Marie. duplex**. Processi|**antiphona**|
 |3 July||b|||
-|4 July|**xvi**|c|Udelrici episcopi|**ix lectiones**|
+|4 July|**xvi**|c|Vdelrici episcopi|**ix lectiones**|
 |5 July|v|d|||
 |6 July||e|Octaua apostolorum|**ix lectiones**|
 |7 July|**xiii**|f|||
@@ -214,7 +214,7 @@
 |21 July|**ix**|f|Praxedis virginis|**iii lectiones**|
 |22 July||g|**Marie Magdalene. duplex**. Appollinaris.|**antiphona**|
 |23 July|**xvii**|A|**Translacio trium regum**|**duplex**|
-|24 July|**vi**|b|Cristine virginis **ix lectiones**|Uigilia|
+|24 July|**vi**|b|Cristine virginis **ix lectiones**|Vigilia|
 |25 July||c|**Jacobi apostoli. duplex**. **Christoferi**|**antiphona**|
 |26 July|**xiiii**|d|**Anne matris Marie.**|**duplex**|
 |27 July|**iii**|e|||
@@ -229,7 +229,7 @@
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
-|1 Aug.|**viii**|c|**Ad uincula sancti Petri. duplex.** Machabeorum|**antiphona**|
+|1 Aug.|**viii**|c|**Ad vincula sancti Petri. duplex.** Machabeorum|**antiphona**|
 |2 Aug.|**xvi**|d|Stephani pape et martyris|**iii lectiones**|
 |3 Aug.|v|e|Inuencio Stephani **ix lectiones**. Nicomedis|**antiphona**|
 |4 Aug.||f|||
@@ -237,12 +237,12 @@
 |6 Aug.|**ii**|A|Transfiguracio domini. **duplex.** Felicissimi.|**antiphona**|
 |7 Aug.||b|Sixti pape **ix lectiones**. Donati **antiphona**. Afre|**antiphona**|
 |8 Aug.|x|c|Cyriaci et sociorum eius|**ix lectiones**|
-|9 Aug.||d|Romani martyris **iii lectiones**|Uigilia|
+|9 Aug.||d|Romani martyris **iii lectiones**|Vigilia|
 |10 Aug.|**xviii**|e|**Laurencij martyris.**|**duplex**|
 |11 Aug.||f|Tyburcij martyris|**iii lectiones**|
 |12 Aug.||g|Susanna virginis[^7]||
 |13 Aug.|**xv**|A|Ypoliti martyris et sociorum.|**ix lectiones**|
-|14 Aug.|**iiii**|b|Eusebij confessoris **iii lectiones**|Uigilia|
+|14 Aug.|**iiii**|b|Eusebij confessoris **iii lectiones**|Vigilia|
 |15 Aug.||c|**Assumpcio sancte Marie virginis.**|**triplex festum.**|
 |16 Aug.|**xii**|d|||
 |17 Aug.|i|e|Octaua sancti Laurencij|**officium**|
@@ -256,7 +256,7 @@
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
 |22 Aug.|**vi**|c|Octaua sancte Marie **ix lectiones**. Thymothei et Symphoriani||
-|23 Aug.||d|Thimothei et Appollinaris. **iii lectiones**|Uigilia|
+|23 Aug.||d|Thimothei et Appollinaris. **iii lectiones**|Vigilia|
 |24 Aug.|**xiiii**|e|**Bartholomei apostoli**|**duplex**|
 |25 Aug.|**iii**|f|||
 |26 Aug.||g|||
@@ -294,7 +294,7 @@
 |17 Sept.||A|Lamberti episcopi|**ix lectiones**|
 |18 Sept.|**ix**|b|||
 |19 Sept.||c|||
-|20 Sept.|**xvii**|d||Uigilia|
+|20 Sept.|**xvii**|d||Vigilia|
 |21 Sept.|**vi**|e|**Mathei apostoli**|**duplex**|
 |22 Sept.||f|**Dedicacio ecclesie**|**Summum festum**|
 |23 Sept.|**xiiii**|g|Mauricij et sociorum **ix lectiones**. Tecle virginis|**antiphona**|
@@ -312,7 +312,7 @@
 |---|---|---|---|---|
 |1 Oct.|**xvi**|A|Remigij episcopi **ix lectiones**. Germani|**antiphona**|
 |2 Oct.|v|b|Leodegarij martyris|**iii lectiones**|
-|3 Oct.|**xiii**|c|Duorum Ewaldorum|**ix lectiones**|
+|3 Oct.|**xiii**|c|Duorum Eualdorum|**ix lectiones**|
 |4 Oct.|**ii**|d|Francisci confessoris|**ix lectiones**|
 |5 Oct.||e|||
 |6 Oct.|x|f|Fidis virginis|**iii lectiones**|
@@ -335,17 +335,17 @@
 |18 Oct.||d|Luce euangeliste|**duplex festum**|
 |19 Oct.|**xvii**|e|||
 |20 Oct.|**vi**|f|Anno 1622 obijt dilectissimus pater meus Emundus Koull Binsfelt. Orate pro eum[^12]||
-|21 Oct.||g|**Undecim milium virginum**|**duplex festum**|
+|21 Oct.||g|**Vndecim milium virginum**|**duplex festum**|
 |22 Oct.|**xiiii**|A|Cordule virginis|**antiphona**|
 |23 Oct.|**iii**|b|**Seuerini episcopi**|**ix lectiones**|
 |24 Oct.||c|**Euergisli episcopi et martyris**|**duplex festum**|
 |25 Oct.|**xi**|d|Crispini et Crispiniani|**antiphona**|
 |26 Oct.|**xix**|e|||
-|27 Oct.||f|Octaua sanctarum virginum undecim milium **ix lectiones**|Uigilia|
+|27 Oct.||f|Octaua sanctarum virginum undecim milium **ix lectiones**|Vigilia|
 |28 Oct.|**viii**|g|**Symonis et Jude apostolorum**|**duplex festum**|
 |29 Oct.||A|||
 |30 Oct.|**xvi**|b|Octaua sancti Euergisli|**ix lectiones**|
-|31 Oct.||c|Quintini et Foillani **iii lectiones**|Uigilia|
+|31 Oct.||c|Quintini et Foillani **iii lectiones**|Vigilia|
 
 **Kalendas Nouember habet dies xxx. luna xxix**  
 
@@ -374,13 +374,13 @@
 |16 Nov.|**ix**|e|||
 |17 Nov.||f|||
 |18 Nov.|**xvii**|g|Octaua sancti Martini|**ix lectiones**|
-|19 Nov.|**iii**[^14]|A|Elyzabeth uidue|**ix lectiones**|
+|19 Nov.|**iii**[^14]|A|Elyzabeth vidue|**ix lectiones**|
 |20 Nov.||b|||
 |21 Nov.|**xiiii**|c|**Presentacio sancte Marie**|**duplex**[^15]|
 |22 Nov.|**iii**|d|**Sancte Cecilie virginis**|**Summum festum**[^16]|
 |23 Nov.||e|Clementis pape **ix lectiones**. Felicitatis|**antiphona**|
 |24 Nov.|**xi**|f|Crisogoni martyris **antiphona**. Conmemoracio the. [?][^17]|**officium**|
-|25 Nov.|**xix**|g|**Katherine uirginis**|**duplex**|
+|25 Nov.|**xix**|g|**Katherine virginis**|**duplex**|
 |26 Nov.||A|Lini pape et martyris|**iii lectiones**|
 
 ### Fol. 7r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000020_sap.jpg))
@@ -389,7 +389,7 @@
 |---|---|---|---|---|
 |27 Nov.|**viii**|b|||
 |28 Nov.||c|Octaua sancte Cecilie virginis|**ix lectiones**|
-|29 Nov.|**xvi**|d|Saturnini. Crisanti **iii lectiones**|Uigilia|
+|29 Nov.|**xvi**|d|Saturnini. Crisanti **iii lectiones**|Vigilia|
 |30 Nov.|v|e|**Andree apostoli**|**duplex**|
 
 **Kalendas December habet dies xxxi. luna xxx.**  
@@ -420,11 +420,11 @@
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
 |19 Dec.||c|||
-|20 Dec.|**xiiii**|d||Uigilia|
+|20 Dec.|**xiiii**|d||Vigilia|
 |21 Dec.|**iii**|e|**Thome apostoli**||
 |22 Dec.||f|Gregorij martyris|**officium**|
 |23 Dec.|**xi**|g|||
-|24 Dec.|**xix**|A||Uigilia|
+|24 Dec.|**xix**|A||Vigilia|
 |25 Dec.||b|**Natiuitas domini nostri Jhesu Christi.**|**Summum festum.**|
 |26 Dec.|**viii**|c|**Stephani prothomartyris.**|**duplex**|
 |27 Dec.||d|**Sancti Johannis euangeliste.**|**duplex**|

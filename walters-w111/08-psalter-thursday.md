@@ -204,7 +204,7 @@ Gl*ori*a. **a*ntiphona*** Esto michi in deum protectore*m*. **a*ntiphona*** Uert
 
 *[Psalm 72]*
 
-Quam bonus isr*ae*l deus: hijs qui recto sunt corde.  
+Qvam bonus isr*ae*l deus: hijs qui recto sunt corde.  
 Mei autem pene moti sunt pedes: pene effusi sunt gressus mei.  
 Quia zelaui sup*er* iniquos: pacem p*ec*c*at*or*um* uidens.  
 Quia no*n* est respectus morti eor*um*: et firmam*en*tu*m* i*n* plaga eor*um*.  
@@ -253,7 +253,7 @@ Vt annu*n*ciem om*ne*s laudationes [ed.: sic] tuas: in portis filie syon.
 
 *[Psalm 73]*
 
-Vt quid deus repulisti in finem: iratus est furor tuus sup*er* oues pascue tue.  
+Ut quid deus repulisti in finem: iratus est furor tuus sup*er* oues pascue tue.  
 Memor esto co*n*gregationis tue: qua*m* possedisti ab inicio.  
 Redemisti uirga*m* here-  
 
@@ -276,7 +276,7 @@ Signa n*ost*ra
 
 no*n* uidimus iam no*n* est p*ro*pheta: *et* nos no*n* cognoscet amplius.  
 Vsq*ue*q*uo* deus imp*ro*perabit inimicus: irritat adu*er*sarius nom*en* tuu*m* in fine*m*.  
-Vt [ed.: a T has been painted for U] q*ui*d au*er*tis manu*m* tua*m* et dextera*m* tuam: de medio sinu tuo in finem.  
+Ut [ed.: a T has been painted for U] q*ui*d au*er*tis manu*m* tua*m* et dextera*m* tuam: de medio sinu tuo in finem.  
 Deus aute*m* rex noster ante secula: operatus est salute*m* in medio t*er*re.  
 Tu co*n*firmasti i*n* uirtute tua mare: contribulasti capita draconu*m* i*n* aquis.  
 Tu co*n*fregisti capita draconis: dedisti eu*m* escam populis ethyopu*m*. [ed.: The scribe had left out Tu confregisti capita draconis dedisti; it is supplied at the foot of the page with a reference mark, and i(n) aquis at the line end by the same hand.]  
@@ -352,7 +352,7 @@ Terribili et ei qui aufert sp*iritu*m principum: terribili apud omnes [ed.: part
 
 *[Psalm 76]*
 
-Voce mea ad d*omi*n*u*m clamaui: uoce mea ad d*omi*n*u*m [ed.: sic, for deum] et inte*n*dit michi.  
+Uoce mea ad d*omi*n*u*m clamaui: uoce mea ad d*omi*n*u*m [ed.: sic, for deum] et inte*n*dit michi.  
 In die tribulationis mee deum exquisiui manib*us* meis: nocte contra eu*m* et no*n* sum deceptus.  
 Rennuit co*n*solari anima mea, memor fui dei et delectatus sum: et exercitatus sum et defecit spiritus meus.  
 Anticipaueru*n*t uigilias oculi mei: turbatus su*m* et no*n* sum locutus.  
@@ -604,7 +604,7 @@ Gl*ori*a. **a*ntiphona*** Propicius
 [ed.: A grotesque in the upper margin.]  
 esto peccatis nostris d*omi*ne. **v*ersus*** Gaudeb*un*t labia mea dum cantauero tibi. Et anima mea qua*m* redemisti. Pater noster. Ipsius pietas. Iube domne benedice*re*.  
 **L*e*c*ti*o p*ri*ma**  
-Videte enim uocatione*m* nostra*m* [ed.: sic, for uestram] fratres, quia no*n* multi sapientes secundu*m* carnem, no*n* multi potentes no*n* multi nobiles. s*ed* que stulta sunt mundi eligit d*eu*s ut co*n*fundat sapientes, et infirma mu*n*di eligit deus ut co*n*fundat forcia, *et* ignobilia et co*n*temptibilia mu*n*di eligit deus, et ea que no*n* sunt ut ea que su*n*t destrueret, ut no*n* gloriet*ur* omnis caro in co*n*spectu dei. Tu *autem domine*.  
+Uidete enim uocatione*m* nostra*m* [ed.: sic, for uestram] fratres, quia no*n* multi sapientes secundu*m* carnem, no*n* multi potentes no*n* multi nobiles. s*ed* que stulta sunt mundi eligit d*eu*s ut co*n*fundat sapientes, et infirma mu*n*di eligit deus ut co*n*fundat forcia, *et* ignobilia et co*n*temptibilia mu*n*di eligit deus, et ea que no*n* sunt ut ea que su*n*t destrueret, ut no*n* gloriet*ur* omnis caro in co*n*spectu dei. Tu *autem domine*.  
 **R*esponsorium*** Deus in te speraui d*omi*ne no*n* co*n*fundar in et*er*nu*m*, in tua iusticia libera me. Et eri-  
 
 <a id="f153r"></a>
@@ -743,5 +743,5 @@ Die collecta alse des sundais. [ed.: German: "the collect as on Sunday".]
 **Des vridais** [ed.: German: "for Friday".]  
 Domine labia mea aperies. **Inuitator*ium*** Dominu*m* qui fecit nos uenite adorem*us*. **ps*almus*** Venite exultemus d*omi*no iub*ilemus*.  
 **ymn*us***  
-Tu trinitatis unitas orbem potent*er* qui [ed.: sic] regis, attende laudu*m* cantica que excubantes psallim*us*.  
+Tv trinitatis unitas orbem potent*er* qui [ed.: sic] regis, attende laudu*m* cantica que excubantes psallim*us*.  
 Nam [ed.: a red I has been painted for N] lectulo co*n*surgim*us* noctis quieto te*m*pore  

@@ -106,7 +106,7 @@ Afferte domino gl*ori*am *et* honorem, afferte d*omi*no gloriam nomini eius: ado
 Vox d*omi*ni sup*er* aquas, deus maiestatis intonuit: d*omi*n*u*s sup*er* aquas multas.  
 Vox d*omi*ni in uirtute: uox d*omi*ni in magnificencia.  
 Vox d*omi*ni co*n*fringentis cedros: *et* co*n*fringet d*omi*n*u*s cedros lybani.  
-Et co*m*minuet eos tamq*uam* uitulu*m* lybani: *et* dilectus que*m*admodu*m* filius unicorniu*m*.  
+Et co*m*minuet eos tamq*uam* uitulu*m* lybani: *et* dilectus que*m*admodu*m* filius vnicorniu*m*.  
 Vox d*omi*ni intercidentis flamma*m* ignis: uox d*omi*ni co*n*cucientis deser-  
 
 <a id="f72r"></a>
@@ -126,7 +126,7 @@ D*omi*ne eduxisti ab inferno animam meam: saluasti me a descendentib*us* in lacu
 Psallite d*omi*no sancti eius: *et* co*n*fitemini memorie sanctitatis eius.  
 Q*uonia*m ira in indignatione eius: et uita in uoluntate ei*us*.  
 Ad ues-  
-[ed.: At the foot, in another hand, the last verse of Psalm 28:] [D]*omi*n*u*s uirtute*m* p*o*p*u*lo suo dabit: d*omi*n*u*s benedicet p*o*p*u*lo suo in pace.  
+[ed.: At the foot, in another hand, the last verse of Psalm 28:] [D]*omi*n*u*s virtute*m* p*o*p*u*lo suo dabit: d*omi*n*u*s benedicet p*o*p*u*lo suo in pace.  
 
 <a id="f72v"></a>
 
@@ -330,7 +330,7 @@ Redimet d*omi*n*u*s animas seruoru*m* suor*um*: et no*n* delinquent omnes qui sp
 
 *[Psalm 34]*
 
-Iudica domine nocentes me: expugna inpugnantes me.  
+Ivdica domine nocentes me: expugna inpugnantes me.  
 Apprehende arma *et* scutu*m*: *et* exurge in adiutoriu*m* m*ich*i.  
 Effunde frameam *et* co*n*clude aduersus eos qui p*er*secuntur me: dic anime mee salus tua ego sum.  
 Confundant*ur* *et* reuereant*ur*: querentes anima*m* mea*m*.  
@@ -553,7 +553,7 @@ Sicut no*n* probaueru*n*t deum habere in noticia, tradidit illos deus in reprobu
 ### Fol. 87r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000180_sap.jpg))
 
 **L*e*c*ti*o. s*e*c*un*da.**  
-Qui cum iusticia*m* dei cognouissent no*n* intellexer*un*t q*uonia*m qui talia agunt digni su*n*t morte, no*n* solum qui ea faciunt, sed etia*m* qui co*n*senciunt facientib*us*. Tu aut*em*.  
+Qvi cum iusticia*m* dei cognouissent no*n* intellexer*un*t q*uonia*m qui talia agunt digni su*n*t morte, no*n* solum qui ea faciunt, sed etia*m* qui co*n*senciunt facientib*us*. Tu aut*em*.  
 **R*esponsorium*** Benedicam d*omi*n*u*m in omni te*m*pore, semp*er* laus eius in ore meo. **v*ersus*** In d*omi*no laudabit*ur* anima mea, audiant ma*n*sueti *et* letentur. Semp*er* laus.  
 **L*e*c*ti*o. iij.**  
 Propter quod inexcusabilis es o homo omnis qui iudicas. In quo enim iudicas alteru*m* teip*su*m co*n*dempnas, eadem enim agis que iudicas. Tu aute*m*.  
@@ -606,7 +606,7 @@ Tunc acceptabis sacrificium iusticie, oblationes *et* holocausta: tunc imponent 
 
 *[Psalm 5]*
 
-Verba mea aurib*us* percipe domine: intellige clamorem  
+Uerba mea aurib*us* percipe domine: intellige clamorem  
 
 <a id="f89r"></a>
 

@@ -14,7 +14,7 @@ adiuua nos. Et libera nos propter nom*en* tuu*m*. D*omi*ne exaudi or*ati*one*m* 
 Consors paterni luminis lux ip*s*e lucis *et* dies, noctem canendo ru*m*pimus, assiste postulantib*us*.  
 Aufer tenebras menciu*m*, fuga cat*er*uas demonum, expelle sompnolencia*m* ne pigritantes obruat.  
 Hic [ed.: sic, for Sic; a blue H has been painted] *Christ*e nobis o*mn*ib*us* indulgeas credentib*us*, ut prosit exorantib*us* q*uod* p*re*cinentib*us* [ed.: sic] psallim*us*.  
-Pr*est*a pater pijssime patriq*ue* *com*par unice cu*m* sp*irit*u paracl*ito*.  
+Pr*est*a pater pijssime patriq*ue* *com*par vnice cu*m* sp*irit*u paracl*ito*.  
 **a*ntiphona*** Et no*n* delinqua*m*  
 
 <a id="f93r"></a>
@@ -24,7 +24,7 @@ Pr*est*a pater pijssime patriq*ue* *com*par unice cu*m* sp*irit*u paracl*ito*.
 *[Psalm 38]*
 
 [ed.: Historiated initial: a man in a hat with a cloak slung on a staff over his shoulder, pointing to his mouth, with the face of Christ above.]  
-Dixi custodia*m* uias meas: ut no*n* delinquam i*n* lingua mea.  
+Dixi custodia*m* vias meas: ut no*n* delinquam i*n* lingua mea.  
 Posui ori meo custodiam: cu*m* co*n*sisteret peccator aduersum me.  
 Obmutui *et* humiliatus sum *et* silui a bonis: et dolor meus renouat*us* est.  
 Concaluit cor meu*m* intra me: et in meditatione mea exardescet ignis.  
@@ -36,7 +36,7 @@ Et numeru*m* dier*um* meoru*m* quis est: ut sciam quid desit m*ich*i.
 ### Fol. 93v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000193_sap.jpg))
 
 Ecce mensurabiles posuisti dies meos: *et* substancia mea tamqua*m* nichilu*m* ante te.  
-Veruntam*en* uniu*er*sa uanitas: omnis homo uiuens.  
+Veruntam*en* vniu*er*sa uanitas: omnis homo uiuens.  
 Veru*m*tamen in imagine pertransit homo: sed et frustra conturbatur.  
 Thesaurizat: *et* ignorat cui congregabit ea.  
 Et nunc que est expectacio mea no*n*ne d*omi*n*u*s: *et* substancia mea aput te est.  
@@ -110,7 +110,7 @@ meus tu es: deus meus ne tardaueris.
 
 Beatus qui intelligit sup*er* egenu*m* et pauperem: in die mala liberauit [ed.: sic] eu*m* dominus.  
 Dominus co*n*seruet eu*m* *et* uiuificet eu*m*, et beatu*m* faciat eu*m* in terra: et no*n* tradat eu*m* in anima*m* inimicor*um* eius.  
-D*omi*n*u*s opem ferat illi sup*er* lectum doloris eius: uniu*er*sum stratu*m* eius uersasti in infirmitate eius.  
+D*omi*n*u*s opem ferat illi sup*er* lectum doloris eius: vniu*er*sum stratu*m* eius uersasti in infirmitate eius.  
 Ego dixi domine misere*re* mei: sana anima*m* mea*m* q*uonia*m peccaui tibi.  
 Inimici mei dixerunt mala michi: qua*n*do morietur et peribit nom*en* ei*us*. [ed.: The scribe has written around a hole in the parchment.]  
 Et si ingrediebatur ut uideret  
@@ -137,7 +137,7 @@ Benedictus d*omi*n*u*s deus isr*ae*l a seculo *et* in seculu*m*: fiat fiat.
 
 *[Psalm 41]*
 
-Quemadmodu*m* desiderat ceruus ad fontes aquar*um*: ita desiderat anima mea ad te deus.  
+Qvemadmodu*m* desiderat ceruus ad fontes aquar*um*: ita desiderat anima mea ad te deus.  
 Sitiuit anima mea ad deu*m* fontem uiuu*m*: quando ueniam *et* apparebo ante faciem dei.  
 Fuerunt m*ich*i lacrime mee panes die ac nocte: dum dicitur michi cottidie ubi est deus tuus.  
 Hec recordatus sum *et* effudi in me animam mea*m*: quonia*m* transibo i*n* locum tabernaculi admirabilis usq*ue* ad domu*m* dei.  
@@ -168,7 +168,7 @@ Spera in deo quoniam adhuc confitebor illi: salutare uultus mei *et* deus meus.
 
 *[Psalm 42]*
 
-Iudica me deus et discerne causam meam: de gente no*n* sancta, ab homine iniquo *et* doloso erue me.  
+Ivdica me deus et discerne causam meam: de gente no*n* sancta, ab homine iniquo *et* doloso erue me.  
 Quia tu es deus fortitudo mea: quare me repulisti *et* q*ua*re tristis incedo dum affligit me inimicus.  
 Emitte lucem tuam  
 
@@ -486,7 +486,7 @@ Tunc acceptabis sacrificiu*m* iusticie, oblationes *et* holocausta: tunc imponen
 *[Psalm 51]*
 
 [ed.: Historiated initial: a crowned man enthroned, holding a sword and an orb; an owl in the lower margin.]  
-Quid gloriaris in malicia: qui pote*n*s es i*n* iniquitate.  
+Qvid gloriaris in malicia: qui pote*n*s es i*n* iniquitate.  
 Tota die iniusticiam cogitauit lingua tua: sicut nouacula acuta fecisti dolum.  
 Dilexisti malicia*m* sup*er* benignitate*m*: iniquitatem magis quam loqui equitatem.  
 Dilexisti om*n*ia u*er*ba p*re*cipitationis: lingua dolosa.  
@@ -520,7 +520,7 @@ Si enim ueritate*m* [ed.: sic] dei in mendatio meo habundabit gloriam ipsius, qu
 nos quidam dicere, faciamus mala ut ueniant bona. quor*um* dampnatio iusta est. Tu aut*em*.  
 **R*esponsorium*** Statuit d*omi*n*u*s supra petram pedes meos *et* direxit gressus meos d*eu*s meus, *et* inmisit in os meu*m* canticu*m* nouu*m*. **v*ersus*** Expectans expectaui d*omi*n*u*m *et* respexit me et exaudiuit dep*re*cationem mea*m*. *et* inmisit.  
 **L*e*c*ti*o. iij.**  
-Quid ergo p*re*cellimus eos? Nequaquam. Causati enim sum*us* iudeos *et* grecos om*ne*s sub peccato [ed.: esse omitted] sicut scriptu*m* est. Quia no*n* est quisqua*m* [ed.: sic], no*n* est intellige*n*s, no*n* est requirens deum. Tu au*tem*.  
+Qvid ergo p*re*cellimus eos? Nequaquam. Causati enim sum*us* iudeos *et* grecos om*ne*s sub peccato [ed.: esse omitted] sicut scriptu*m* est. Quia no*n* est quisqua*m* [ed.: sic], no*n* est intellige*n*s, no*n* est requirens deum. Tu au*tem*.  
 **R*esponsorium*** Ego dixi d*omi*ne misere*re* mei sana anima*m* mea*m* quia peccaui tibi. **v*ersus***  
 
 <a id="f110v"></a>
@@ -534,7 +534,7 @@ Miserere mei deus. **a*ntiphona*** Ampli*us* laua me de*us* ab i*n*iustitia mea.
 
 *[Psalm 42]*
 
-Iudica me deus et discerne causam meam: de gente no*n* sancta, ab homine iniquo *et* doloso erue me.  
+Ivdica me deus et discerne causam meam: de gente no*n* sancta, ab homine iniquo *et* doloso erue me.  
 Quia tu es deus fortitudo mea: quare me repulisti *et* q*ua*re tristis incedo dum affligit me inimicus.  
 Emitte lucem tua*m* *et* ueritatem tua*m*: ipsa me deduxerunt *et* adduxerunt i*n* monte*m* sanctu*m* tuu*m* *et* in tabernac*u*la tua.  
 Et introibo ad altare dei: ad d*eu*m  
@@ -592,8 +592,8 @@ Nox p*re*cessit dies autem appropinquabit, abiciamus ergo opera tenebrar*um* *et
 
 Ales diei nuncius luce*m* propinqua*m* p*re*cinit, nos excitator mencium iam *Christus* [ed.: written xpc] ad uita*m* uocat.  
 Auferte clamat lectulos egros sopore desides, casteq*ue* recte ac sobrie uigilate, iam sum proxim*us*.  
-Ihesum sciam*us* [ed.: sic, for ciamus] uocibus, flentes p*re*cantes sobrie, inte*n*ta supplicatio dormire cor mundum uetat.  
-Tu *Christ*e sompnu*m* dissice, tu rumpe noctis uincula, tu solue pec-  
+Ihesum sciam*us* [ed.: sic, for ciamus] vocibus, flentes p*re*cantes sobrie, inte*n*ta supplicatio dormire cor mundum necat [ed.: sic, for uetat].  
+Tv *Christ*e sompnu*m* dissice, tu rumpe noctis vincula, tu solue pec-  
 
 <a id="f113r"></a>
 

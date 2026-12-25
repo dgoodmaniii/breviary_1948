@@ -62,7 +62,7 @@ Afferte domino gloriam et honorem, afferte domino gloriam nomini eius: adorate d
 Vox domini super aquas, deus maiestatis intonuit: dominus super aquas multas.  
 Vox domini in uirtute: uox domini in magnificencia.  
 Vox domini confringentis cedros: et confringet dominus cedros lybani.  
-Et comminuet eos tamquam uitulum lybani: et dilectus quemadmodum filius unicornium.  
+Et comminuet eos tamquam uitulum lybani: et dilectus quemadmodum filius vnicornium.  
 Vox domini intercidentis flammam ignis: uox domini concucientis desertum, <sup>[72r]</sup> et commouebit dominus desertum cades.  
 Vox domini preparantis ceruos, et reuelabit condensa: et in templo eius omnes dicent gloriam.  
 Dominus diluuium inhabitare facit: et sedebit dominus rex in eternum.[^2]  
@@ -75,7 +75,7 @@ Domine deus meus clamaui ad te: et sanasti me.
 Domine eduxisti ab inferno animam meam: saluasti me a descendentibus in lacum.  
 Psallite domino sancti eius: et confitemini memorie sanctitatis eius.  
 Quoniam ira in indignatione eius: et uita in uoluntate eius.  
-Ad uesperum *[At the foot, in another hand, the last verse of Psalm 28:]* [D]ominus uirtutem populo suo dabit: dominus benedicet populo suo in pace.  
+Ad uesperum *[At the foot, in another hand, the last verse of Psalm 28:]* [D]ominus virtutem populo suo dabit: dominus benedicet populo suo in pace.  
 <sup>[72v]</sup> demorabitur fletus: et ad matutinum leticia.  
 Ego autem dixi in habundancia mea: non mouebor in eternum.  
 Domine in uoluntate tua: prestitisti decori meo uirtutem.  
@@ -196,7 +196,7 @@ Redimet dominus animas seruorum suorum: et non delinquent omnes qui sperant in e
 
 *[Psalm 34]*
 
-Iudica domine nocentes me: expugna inpugnantes me.  
+Ivdica domine nocentes me: expugna inpugnantes me.  
 Apprehende arma et scutum: et exurge in adiutorium michi.  
 Effunde frameam et conclude aduersus eos qui persecuntur me: dic anime mee salus tua ego sum.  
 Confundantur et reuereantur: querentes animam meam.  
@@ -323,7 +323,7 @@ Intende in adiutorium meum: domine deus salutis <sup>[86v]</sup> mee.
 Sicut non probauerunt deum habere in noticia, tradidit illos deus in reprobum sensum ut faciant ea que non conueniunt, repletos omni iniquitate, malicia, fornicatione, dolo, malignitate, susurrones, detractores, deo odibiles, contumeliosos, superbos, elatos, inuentores malorum, parentibus non obedientes, insipientes, incompositos, sine affectione, absque federe, sine misericordia. Tu autem.  
 **Responsorium** Adiutor meus esto deus ne derelinquas me. **versus** Neque despicias me deus salutaris meus. Ne derelinquas.  
 <sup>[87r]</sup> **Lectio. secunda.**  
-Qui cum iusticiam dei cognouissent non intellexerunt quoniam qui talia agunt digni sunt morte, non solum qui ea faciunt, sed etiam qui consenciunt facientibus. Tu autem.  
+Qvi cum iusticiam dei cognouissent non intellexerunt quoniam qui talia agunt digni sunt morte, non solum qui ea faciunt, sed etiam qui consenciunt facientibus. Tu autem.  
 **Responsorium** Benedicam dominum in omni tempore, semper laus eius in ore meo. **versus** In domino laudabitur anima mea, audiant mansueti et letentur. Semper laus.  
 **Lectio. iij.**  
 Propter quod inexcusabilis es o homo omnis qui iudicas. In quo enim iudicas alterum teipsum condempnas, eadem enim agis que iudicas. Tu autem.  
@@ -357,7 +357,7 @@ Tunc acceptabis sacrificium iusticie, oblationes et holocausta: tunc imponent su
 
 *[Psalm 5]*
 
-Verba mea auribus percipe domine: intellige clamorem <sup>[89r]</sup> meum.  
+Uerba mea auribus percipe domine: intellige clamorem <sup>[89r]</sup> meum.  
 Intende uoci orationis mee: rex meus et deus meus.  
 Quoniam ad te orabo domine: mane exaudies uocem meam.  
 Mane astabo tibi et uidebo: quoniam non deus uolens iniquitatem tu es.  

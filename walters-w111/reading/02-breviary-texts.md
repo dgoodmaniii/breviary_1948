@@ -1,162 +1,162 @@
 # Breviary texts (fols. 8r–19v)
 
-*[Added in the late 15th or 16th century. Hyphens at line ends are resolved; opening words displaced beside or below a rubric are put back in reading order. The names of the Sundays before Easter are written with numerals lxx, xl, l and are spelled out here. The letters u and v are both given as u, though this hand often writes v at the start of a word.]*
+*[Added in the late 15th or 16th century. Hyphens at line ends are resolved; opening words displaced beside or below a rubric are put back in reading order. The names of the Sundays before Easter are written with numerals lxx, xl, l and are spelled out here. The letters u and v follow the manuscript.]*
 
 <sup>[8r]</sup> **In aduentu domini ymnus. In primo nocturno.**  
 Uerbum supernum prodiens a patre olym exiens, qui natus orbi subuenis cursu decliui temporis.  
 Illumina nunc pectora tuoque amore concrema, audito hoc preconio sint pulsa tandem lubrica.  
-Iudexque cum post aderis rimari facta pectoris, reddens uicem pro abditis iustisque regnum pro bonis.  
+Iudexque cum post aderis rimari facta pectoris, reddens vicem pro abditis iustisque regnum pro bonis.  
 Non demum artemur malis pro qualitate criminis, sed cum beatis conpotes simus perhennes celibes.  
-Laus honor uirtus gloria deo patri et filio una cum sancto spiritu in sempiterna secula. Amen.  
+Laus honor virtus gloria deo patri et filio vna cum sancto spiritu in sempiterna secula. Amen.  
 **In laudibus ymnus.**  
 Uox clara ecce intonat, obscura queque increpat, pellantur <sup>[8v]</sup> eminus sompnia, ab ethre Christus promicat.  
 Mens iam resurgat torpida, que sorde extat saucia, sydus refulget iam nouum ut tollat omne noxium.  
-E sursum agnus mittitur laxare gatis[^1] debitum, omnes pro indulgencia uocem demus cum lacrimis.  
+E sursum agnus mittitur laxare gatis[^1] debitum, omnes pro indulgencia vocem demus cum lacrimis.  
 Secundo ut cum fulserit mundumque horror cinxerit, non pro reatu puniat sed pius nos tunc protegat.  
-Laus honor. **versus.** Vox clamantis in deserto. Parate uiam domino rectas facite semitas dei nostri.  
+Laus honor. **versus.** Vox clamantis in deserto. Parate viam domino rectas facite semitas dei nostri.  
 **In quadragesima ymnus in nocturno.**  
 Ex more docti mistico seruemus hoc ieiunium, deno dierum circulo ducto quater notissimo.  
 <sup>[9r]</sup> Lex et prophete primitus hoc protulerunt, Christus sacrauit omnium rex atque factor temporum.  
-Utamur ergo parcius uerbis cibis et potibus, sompno iocis et arcius perstemus in custodia.  
-Uitemus autem pessima que subruunt mentes uagas, nullumque demus calido[^2] hosti locum tyrannidis.  
-Dicamus omnes cernui, clamemus atque singuli, ploremus ante iudicem, flectamus iram uindicem.  
+Utamur ergo parcius verbis cibis et potibus, sompno iocis et arcius perstemus in custodia.  
+Uitemus autem pessima que subruunt mentes vagas, nullumque demus calido[^2] hosti locum tyrannidis.  
+Dicamus omnes cernui, clamemus atque singuli, ploremus ante iudicem, flectamus iram vindicem.  
 Nostris malis offendimus tuam deus clemenciam, effunde nobis desuper remissor indulgenciam.  
 Memento quod sumus tui licet caduci plasmatis, ne des honorem nominis tui precamur alteri.  
 Laxa malum quod gessimus, auge bonum <sup>[9v]</sup> quod poscimus, placere quo tandem tibi possimus hinc et perpetim.  
-Presta beata trinitas, concede simplex unitas, ut fructuosa sint tuis ieiuniorum munera. Amen.  
+Presta beata trinitas, concede simplex vnitas, ut fructuosa sint tuis ieiuniorum munera. Amen.  
 **In laudibus ymnus.**  
-Summi largitor premij, spes qui es unica mundi, preces intende seruorum ad te deuote clamancium.  
+Summi largitor premij, spes qui es vnica mundi, preces intende seruorum ad te deuote clamancium.  
 Nostra te consciencia graue offendisse monstrat, quam emundas[^3] supplicamus ab omnibus piaculis.  
 Si rennuis quis tribuet, indulge quia potens es, si corde rogamus mundo certe debes ex promisso.  
 Ergo accepta hoc nostrum qui sacrasti ieiunium, quo mistice paschalia capiamus sacramenta.  
-Summa hoc nobis conferat et adoranda trinitas, in qua gloriatur <sup>[10r]</sup> unus per cuncta secula deus. Amen. **versus** Scuto.  
+Summa hoc nobis conferat et adoranda trinitas, in qua gloriatur <sup>[10r]</sup> vnus per cuncta secula deus. Amen. **versus** Scuto.  
 **In passione domini. ymnus in nocturno.**  
-Pange lingua gloriosi prelium certaminis, et super crucis tropheum dic triumphum nobilem, qualiter redemptor orbis immolatus uicerit.  
+Pange lingua gloriosi prelium certaminis, et super crucis tropheum dic triumphum nobilem, qualiter redemptor orbis immolatus vicerit.  
 De parentis prothoplasti fraude factor condolens, quando pomi noxialis morsu in mortem corruit, ipse lignum tunc notauit, dampna ligni ut solueret.  
-Hoc opus nostre salutis ordo depoposcerat, multiformis proditoris ars ut artem falleret, et medelam ferret inde hostis unde leserat.  
-Crux fidelis inter omnes arbor una nobilis, nulla silua talem profert fronde flore germine, dulce lignum <sup>[10v]</sup> dulces clauos sustinet.  
-Gloria et honor deo usquequo altissimo, una patri filioque cum inclito paraclito, cui laus est et potestas per eterna secula. Amen.  
+Hoc opus nostre salutis ordo depoposcerat, multiformis proditoris ars ut artem falleret, et medelam ferret inde hostis vnde leserat.  
+Crux fidelis inter omnes arbor vna nobilis, nulla silua talem profert fronde flore germine, dulce lignum <sup>[10v]</sup> dulces clauos sustinet.  
+Gloria et honor deo vsquequo altissimo, vna patri filioque cum inclito paraclito, cui laus est et potestas per eterna secula. Amen.  
 **Ad laudes.**  
-Rex Christe[^4] factor omnium, redemptor et credencium, placare uotis supplicum te laudibus colencium.  
-Cuius benigna gracia crucis per alma uulnera uirtute soluit ardua primi parentis uincula.  
-Qui es creator syderum, tegmen subisti carneum, dignatus hanc uilissimam pati doloris formulam.  
+Rex Christe[^4] factor omnium, redemptor et credencium, placare votis supplicum te laudibus colencium.  
+Cuius benigna gracia crucis per alma vulnera virtute soluit ardua primi parentis vincula.  
+Qui es creator syderum, tegmen subisti carneum, dignatus hanc vilissimam pati doloris formulam.  
 Ligatus es ut solueres mundi ruentis complices, per probra tergens crimina que mundus auxit plurima.  
 Cruci redemptor figeris, terram sed omnem concutis, tradis <sup>[11r]</sup> potentem spiritum, nigrescit omne seculum.  
-Mox in paterne glorie uictor resplendens culmine, cum spiritus munimine defende nos rex optime. Amen.  
-**versus.** Salua me ex ore leonis. Et a cornibus unicornium humilitatem meam.  
-**In palmis.** Diuiserunt sibi uestimenta mea. Et super uestem meam miserunt sortem.  
+Mox in paterne glorie victor resplendens culmine, cum spiritus munimine defende nos rex optime. Amen.  
+**versus.** Salua me ex ore leonis. Et a cornibus vnicornium humilitatem meam.  
+**In palmis.** Diuiserunt sibi vestimenta mea. Et super vestem meam miserunt sortem.  
 **Tempore paschali. ymnus in nocturno**  
 Chorus noue iherusalem nouam meli dulcedinem promat, colens cum sobrijs paschale festum gaudijs.  
-Quo Christus inuictus leo dracone surgens obruto, dum uoce uiua personat a morte functos excitat.  
+Quo Christus inuictus leo dracone surgens obruto, dum voce viua personat a morte functos excitat.  
 Quam deuorarat improbus predam refudit tartarus, captiuitate <sup>[11v]</sup> libera ihesum secuntur agmina.  
-Triumphat ille splendide et dignus amplitudine, soli polique patriam unam facit rempublicam.  
+Triumphat ille splendide et dignus amplitudine, soli polique patriam vnam facit rempublicam.  
 Ipsum canendo supplices regem precemur milites, ut in suo clarissimo nos ordinet palacio.  
 Per secla mete nescia patri supremo gloria honorque sit cum filio et spiritu paraclito. Amen.  
 **Ad laudes ymnus.**  
-Aurora lucis rutilat, celum laudibus intonat, mundus exultat iubilans, gemens infernus ululat.  
-Cum rex ille fortissimus mortis confractis uiribus, pede conculcans tartara, soluit a pena miseros.  
-Ille <sup>[12r]</sup> qui clausus lapide custoditur sub milite, triumphans pompa nobili uictor surgit a funere.  
+Aurora lucis rutilat, celum laudibus intonat, mundus exultat iubilans, gemens infernus vlulat.  
+Cum rex ille fortissimus mortis confractis viribus, pede conculcans tartara, soluit a pena miseros.  
+Ille <sup>[12r]</sup> qui clausus lapide custoditur sub milite, triumphans pompa nobili victor surgit a funere.  
 Solutis iam gemitibus et inferni doloribus, quia surrexit dominus splendens clamabat angelus.  
 Gloria tibi domine.  
 **versus.** In resurrectione tua Christe alleluia. Celum et terra letantur alleluia.  
 **In aduentu domini. Dominica prima. Inuitatorium.**  
-Ecce uenit rex. Occuramus obuiam saluatori nostro.  
+Ecce venit rex. Occuramus obuiam saluatori nostro.  
 **In primo nocturno antiphona.**  
-Scientes quia hora est iam nos de sompno surgere, nunc enim propior est nostra salus quam cum credidimus, nox precessit dies autem appropinquabit. **psalmus** Beatus uir.  
-**versus** Ex syon species decoris eius. Deus noster manifeste ueniet.  
+Scientes quia hora est iam nos de sompno surgere, nunc enim propior est nostra salus quam cum credidimus, nox precessit dies autem appropinquabit. **psalmus** Beatus vir.  
+**versus** Ex syon species decoris eius. Deus noster manifeste veniet.  
 <sup>[12v]</sup> **In secundo nocturno. antiphona.**  
-Hora est iam nos de sumpno surgere, et aperti sunt oculi nostri surgere ad Christum, quia lux uera est fulgens in celo.  
-**versus** Egredietur dominus de loco sancto suo. Ueniet ut saluet populum suum.  
+Hora est iam nos de sumpno surgere, et aperti sunt oculi nostri surgere ad Christum, quia lux vera est fulgens in celo.  
+**versus** Egredietur dominus de loco sancto suo. Veniet ut saluet populum suum.  
 **In tercio nocturno.**  
 Nox precessit dies autem appropinquabit, abiciamus gergo[^5] opera tenebrarum et induamur arma lucis, sic ut in die honeste ambulemus. **psalmus.** Celi enarrant.  
-**versus.** Egredietur uirga de radice Yesse. Et flos de radice eius ascendet.  
+**versus.** Egredietur virga de radice Yesse. Et flos de radice eius ascendet.  
 **Ante laudes versus** Memento nostri. **Capitulum.**  
 Prope feci iusticiam meam dicit dominus, et salus mea non morabitur. Dabo in Syon salutem et in iherusalem gloriam meam. Deo gracias.  
 **Dominica in septuagesima. in primo nocturno antiphona.**  
-Beati qui in lege tua iugiter meditantur domine. Beati qui in te confidentes tibi seruiunt in timore, de monte sancto tuo nos clemens <sup>[13r]</sup> exaudi, ne nos arguas in die furoris tui. **psalmus** Beatus uir.  
+Beati qui in lege tua iugiter meditantur domine. Beati qui in te confidentes tibi seruiunt in timore, de monte sancto tuo nos clemens <sup>[13r]</sup> exaudi, ne nos arguas in die furoris tui. **psalmus** Beatus vir.  
 **antiphona.** Qui saluos facis rectos corde, cuius nomen admirabile, de porta mortis erue, quia confidimus in te domine. **psalmus** Domine deus.  
-**antiphona** In eternum tu nos serua, oculos nostros illumina, uiam pacis agnoscere teque pauendum inuocare, qui glorificas omnes te domine timentes. **psalmus.** Saluum.  
+**antiphona** In eternum tu nos serua, oculos nostros illumina, viam pacis agnoscere teque pauendum inuocare, qui glorificas omnes te domine timentes. **psalmus.** Saluum.  
 **versus** Memor fui. **In quadragesima versus.** Dicet domino susceptor meus es tu. Et refugium meum deus meus sperabo in eum.  
 **In passione domini. versus.** Eripe me de inimicis meus[^6] deus meus. Et ab insurgentibus in me libera me domine.[^7]  
 **In secundo nocturno. antiphona.**  
-Tribue nobis domine intellectum tibi benedicere, ut mereamur adimpleri leticia uultus tui. **psalmus** Conserua.  
+Tribue nobis domine intellectum tibi benedicere, ut mereamur adimpleri leticia vultus tui. **psalmus** Conserua.  
 **antiphona** Inclina domine aurem tuam et exaudi nos, qui saluos facis sperantes in te. **psalmus** Exaudi.  
-**antiphona** Uirtus <sup>[13v]</sup> nostra domine deus, uera lux eterna salus, esto refugium nobis in die nostre afflictionis. **psalmus.** Diligam te.  
-**versus.** Media nocte. **in quadragesima versus.** Ipse liberabit me de laqueo uenancium. Et a uerbo aspero. **In passione** Intende anime mee et libera eam. Propter inimicos meos eripe.  
+**antiphona** Virtus <sup>[13v]</sup> nostra domine deus, vera lux eterna salus, esto refugium nobis in die nostre afflictionis. **psalmus.** Diligam te.  
+**versus.** Media nocte. **in quadragesima versus.** Ipse liberabit me de laqueo venancium. Et a verbo aspero. **In passione** Intende anime mee et libera eam. Propter inimicos meos eripe.  
 **In tercio nocturno antiphona**  
 Legis tue domine[^8] testimonio nos conuerte, ut tuis illuminati preceptis a nostris mundemur occultis et ab alienis. **psalmus.** Celi.  
 **antiphona.** Exaudi nos in die qua inuocauerimus nomen tuum domine. **psalmus** Exaudiat.  
-**antiphona.** Preueni nos domine celesti benedictione, ut in tua uirtute letantes, et in tua pietate sperantes, mereamur consequi promissum beate immortalitatis premium. **psalmus** Domine in uirtute.  
+**antiphona.** Preueni nos domine celesti benedictione, ut in tua virtute letantes, et in tua pietate sperantes, mereamur consequi promissum beate immortalitatis premium. **psalmus** Domine in virtute.  
 **versus** Exaltare. **In quadragesima versus.** Scapulis suis obumbrabit tibi. et sub pennis eius sperabis.  
-**In passione domini. versus.** Ne perdas cum impijs deus <sup>[14r]</sup> animam meam. Et cum uiris sanguinum uitam meam.  
-**Inuitatorium. In aduentu domini.** Regem uenturum dominum uenite adoremus.  
-**Dominica secunda.** Rex noster adueniet Christus, quem iohannes predicauit agnum esse uenturum.  
-**Dominica tercia.** Dominum qui uenturus est, cuius uirga floruit de radice Yesse, uenite adoremus.  
-**Dominica quarta.** Surgite uigilemus uenite adoremus, quia nescitis quando ueniet dominus.  
-**Uigilia natalis domini.** Hodie scietis quia ueniet dominus, et mane uidebitis gloriam eius.[^9]  
+**In passione domini. versus.** Ne perdas cum impijs deus <sup>[14r]</sup> animam meam. Et cum viris sanguinum vitam meam.  
+**Inuitatorium. In aduentu domini.** Regem venturum dominum venite adoremus.  
+**Dominica secunda.** Rex noster adueniet Christus, quem iohannes predicauit agnum esse venturum.  
+**Dominica tercia.** Dominum qui venturus est, cuius virga floruit de radice Yesse, venite adoremus.  
+**Dominica quarta.** Surgite vigilemus venite adoremus, quia nescitis quando veniet dominus.  
+**Vigilia natalis domini.** Hodie scietis quia veniet dominus, et mane videbitis gloriam eius.[^9]  
 **Dominica in septuagesima. Inuitatorium.** Preoccupemus faciem domini. Et in psalmis iubilemus ei.  
 **Dominica in quinquagesima.** In manu tua domine omnes fines terre.  
-**Dominica in quadragesima.** Non sit uobis uanum mane surgere ante lucem, quia promisit deus coronam uigilantibus.  
+**Dominica in quadragesima.** Non sit vobis vanum mane surgere ante lucem, quia promisit deus coronam vigilantibus.  
 **Dominica secunda.** Quoniam deus magnus dominus et rex magnus super omnes deos.  
-<sup>[14v]</sup> **Dominica tercia.** Dominum qui fecit nos uenite adoremus.  
-**Dominica letare.** Hodie si uocem domini audieritis, nolite obdurare corda uestra.  
-**Dominica passionis.** Populus domini et oues pascue eius, uenite adoremus eum.  
-**In palmis.** Ipsi uero non cognouerunt uias meas. Quibus iuraui in ira mea si introibunt in requiem meam.  
-**Uidi dominum.** Laudemus dominum uenite adoremus. Quia ipse est redemptor omnium seculorum.  
+<sup>[14v]</sup> **Dominica tercia.** Dominum qui fecit nos venite adoremus.  
+**Dominica letare.** Hodie si vocem domini audieritis, nolite obdurare corda vestra.  
+**Dominica passionis.** Populus domini et oues pascue eius, venite adoremus eum.  
+**In palmis.** Ipsi vero non cognouerunt vias meas. Quibus iuraui in ira mea si introibunt in requiem meam.  
+**Vidi dominum.** Laudemus dominum venite adoremus. Quia ipse est redemptor omnium seculorum.  
 **Dominica post octauas ephanie. Capitulum.**  
-Quicumque in Christo baptizati estis Christum induistis. Omnes enim uos unum estis in Christo ihesu. Deo gracias.  
+Quicumque in Christo baptizati estis Christum induistis. Omnes enim vos vnum estis in Christo ihesu. Deo gracias.  
 **In septuagesima.**  
-Nolite amittere confidenciam uestram, que magnam habet remuneracionem. Iustus autem ex fide uiuit. Deo gracias.  
-<sup>[15r]</sup> **Dominica Inuocauit.** Hortamur uos ne in uacuum graciam dei recipiatis. Ait enim, tempore accepto exaudiui te et in die salutis adiuui te.  
-**Dominica Oculi.** Eratis aliquando tenebre nunc autem lux in domino, ut filij lucis ambulate.  
-**Passione.** Corpus meum dedi percucientibus et genas meas uellentibus. faciem meam non auerti ab increpantibus et conspuentibus in me.  
+Nolite amittere confidenciam vestram, que magnam habet remuneracionem. Iustus autem ex fide viuit. Deo gracias.  
+<sup>[15r]</sup> **Dominica Inuocauit.** Hortamur vos ne in vacuum graciam dei recipiatis. Ait enim, tempore accepto exaudiui te et in die salutis adiuui te.  
+**Dominica Oculi.** Eratis aliquando tenebre nunc autem lux in domino, vt filij lucis ambulate.  
+**Passione.** Corpus meum dedi percucientibus et genas meas vellentibus. faciem meam non auerti ab increpantibus et conspuentibus in me.  
 **Quasi modo.** Deus suscitauit ihesum, solutis doloribus inferni, iuxta quod impossibile erat teneri illum ab eo. Deo gracias.  
-**Si oblitus capitulum.** Empti enim estis precio magno, glorificate et portate deum in corpore uestro.  
-**Deus omnium.** Humiliamini sub potenti manu dei ut uos exaltet in tempore uisitacionis, omnem sollicitudinem <sup>[15v]</sup> proicientes in eum, quoniam ipsi cura est de uobis.  
-**Sapiencie.** Ego diligentes me diligo, et qui mane uigilauerint ad me inuenient me.  
+**Si oblitus capitulum.** Empti enim estis precio magno, glorificate et portate deum in corpore vestro.  
+**Deus omnium.** Humiliamini sub potenti manu dei vt vos exaltet in tempore visitacionis, omnem sollicitudinem <sup>[15v]</sup> proicientes in eum, quoniam ipsi cura est de vobis.  
+**Sapiencie.** Ego diligentes me diligo, et qui mane vigilauerint ad me inuenient me.  
 **Job. Capitulum.** Estote inuicem benigni misericordes, donantes inuicem sicut et deus in Christo donauit nobis.  
-**Adaperiat.** Deponentes mendacium, loquimini ueritatem unusquisque cum proximo suo, quoniam sumus inuicem membra.  
-**Uidi dominum.** In die illa exaudiam uos dicit dominus, et dicam non populo meo, ppule meus es tu et ipse dicet michi, deus meus es tu. Deo gracias.  
+**Adaperiat.** Deponentes mendacium, loquimini veritatem vnusquisque cum proximo suo, quoniam sumus inuicem membra.  
+**Vidi dominum.** In die illa exaudiam vos dicit dominus, et dicam non populo meo, ppule meus es tu et ipse dicet michi, deus meus es tu. Deo gracias.  
 **Dominica prima post ephaniam. Collecta.**  
 Omnipotens sempiterne deus, qui celestia simul et terrena moderaris, supplicaciones populi tui clementer exaudi, et pacem tuam nostris concede temporibus.  
 **Dominica ij.**  
 <sup>[16r]</sup> Omnipotens sempiterne deus, infirmitatem nostram propicius respice atque ad protigendum[^10] nos dexteram tue maiestatis extende.  
-**Dominica tercia.** Deus qui nos in tantis periculis constitutos, pro humana scis fragilitate non posse subsistere, da nobis salutem mentis et corporis, ut ea que pro peccatis nostris patimur te adiuuante uincamus.  
+**Dominica tercia.** Deus qui nos in tantis periculis constitutos, pro humana scis fragilitate non posse subsistere, da nobis salutem mentis et corporis, ut ea que pro peccatis nostris patimur te adiuuante vincamus.  
 **Dominica quarta.** Familiam tuam quesumus domine continua pietate custodi, ut que in sola spe gracie celestis innititur, tua semper protectione muniatur.  
-**Dominica post trinitatis.** Deus in te sperancium fortitudo, adesto propicius inuocacionibus nostris et quia sine te nichil potest mortalis infirmitas, presta auxilium gracie tue, ut in exequendis mandatis tuis et uoluntate tibi et actione placeamus.  
+**Dominica post trinitatis.** Deus in te sperancium fortitudo, adesto propicius inuocacionibus nostris et quia sine te nichil potest mortalis infirmitas, presta auxilium gracie tue, ut in exequendis mandatis tuis et voluntate tibi et actione placeamus.  
 **Dominica ij.**  
 <sup>[16v]</sup> Sancti nominis tui domine timorem pariter et amorem fac nos habere perpetuum, quia numquam tua gubernacione destituis quos in soliditate tue dilectionis instituis.  
-**Dominica tercia.** Protector in te sperancium deus, sine quo nichil est ualidum nichil sanctum, multiplica super nos misericordiam tuam, ut te rectore te duce sic transeamus per bona temporalia, ut non amittamus eterna.  
+**Dominica tercia.** Protector in te sperancium deus, sine quo nichil est validum nichil sanctum, multiplica super nos misericordiam tuam, ut te rectore te duce sic transeamus per bona temporalia, ut non amittamus eterna.  
 **Dominica quarta.** Da nobis quesumus domine, et[^11] ut mundi cursus pacifice tuo ordine dirigatur et ecclesia tua tranquilla deuocione letetur.  
 **Dominica. v.** Deus qui diligentibus te bona inuisibilia preparasti, infunde cordibus nostris tui amoris affectum, ut te in omnibus et super omnia diligentes, promissiones tuas que omne desiderium superant consequantur.[^12]  
 **Dominica. vj.**  
-<sup>[17r]</sup> Deus uirtutum cuius est totum quod est optimum, insere pectoribus nostris amorem tui nominis, et presta in nobis pie[^13] religionis augmentum, et ut que sunt bona nutrias, ac pietatis studio que sunt nutrita custodias.  
+<sup>[17r]</sup> Deus virtutum cuius est totum quod est optimum, insere pectoribus nostris amorem tui nominis, et presta in nobis pie[^13] religionis augmentum, et ut que sunt bona nutrias, ac pietatis studio que sunt nutrita custodias.  
 **Dominica. vij.** Deus cuius prouidencia in sui disposicione non fallitur, te supplices exoramus, ut noxia cuncta submoueas et omnia nobis profutura concedas.  
-**Dominica nona.** Largire nobis domine quesumus spiritum semper cogitandi que recta sunt, propicius et agendi, ut qui sine te esse non possumus secundum te uiuere ualeamus.  
+**Dominica nona.** Largire nobis domine quesumus spiritum semper cogitandi que recta sunt, propicius et agendi, ut qui sine te esse non possumus secundum te viuere valeamus.  
 **Dominica. x.** Pateant aures misericordie tue domine precibus supplicancium, et ut petentibus desiderata concedas, fac eos que tibi sunt placita postulare.  
 **Dominica. xi.** Deus qui omnipotenciam tuam <sup>[17v]</sup> parcendo maxime et miserando manifestas, multiplica super nos graciam tuam, ut ad tua promissa currentes celestium bonorum facias esse consortes.  
-**Dominica. xij.** Omnipotens sempiterne deus, qui habundancia pietatis tue et merita supplicum excedis et uota, effunde super nos misericordiam tuam, ut dimittas que consciencia metuit et adicias quod oracio non presumit.  
-**Dominica xiij.** Omnipotens et misericors deus, de cuius munere uenit ut tibi a fidelibus tuis digne ac laudabiliter seruiatur, tribue quesumus nobis ut ad promissiones tuas sine offensione curramus.  
+**Dominica. xij.** Omnipotens sempiterne deus, qui habundancia pietatis tue et merita supplicum excedis et vota, effunde super nos misericordiam tuam, ut dimittas que consciencia metuit et adicias quod oracio non presumit.  
+**Dominica xiij.** Omnipotens et misericors deus, de cuius munere venit ut tibi a fidelibus tuis digne ac laudabiliter seruiatur, tribue quesumus nobis ut ad promissiones tuas sine offensione curramus.  
 **Dominica xiiij.** Omnipotens sempiterne deus, da nobis fidei spei et caritatis augmentum, et ut mereamur assequi quod promittis, fac nos amare <sup>[18r]</sup> quod precipis. Per dominum nostrum.  
 **Dominica. xv.** Custodi quesumus domine ecclesiam tuam propicione[^14] perpetua, et quia sine te labitur humana mortalitas, tuis semper auxilijs et abstrahatur a noxijs et ad salutaria dirigatur.  
 **Dominica. xvi.** Ecclesiam tuam domine miseracio continuata mundet et muniat, et quia sine te non potest salua consistere, tuo semper munere gubernetur.  
 **Dominica. xvij.** Tua nos quesumus domine gracia semper preueniat et sequatur, ac bonis operibus iugiter prestet esse intentos.  
-**Dominica. xviij.** Da quesumus domine populo tuo dyabolica uitare contagia, et te solum dominum pura mente sectari. Per dominum nostrum.  
+**Dominica. xviij.** Da quesumus domine populo tuo dyabolica vitare contagia, et te solum dominum pura mente sectari. Per dominum nostrum.  
 **Dominica xix.** Dirigat corda nostra quesumus domine tue miseracionis operacio, quia tibi sine te placere non possumus. Per dominum nostrum.  
 **Dominica. xx.**  
-<sup>[18v]</sup> Omnipotens et misericors deus, uniuersa nobis aduersancia propiciatus exclude, ut mente et corpore pariter expediti, que tua sunt liberis mentibus exequamur.  
+<sup>[18v]</sup> Omnipotens et misericors deus, vniuersa nobis aduersancia propiciatus exclude, ut mente et corpore pariter expediti, que tua sunt liberis mentibus exequamur.  
 **Dominica xxi.** Largire quesumus domine fidelibus tuis indulgenciam placatus et pacem, ut pariter ab omnibus mundentur offensis, et secura tibi mente deseruiant.  
 **Dominica xxij.** Familiam tuam quesumus domine continua pietate custodi, ut a cunctis aduersitatibus te protegente sit libera, et in bonis actibus tuo nomini sit deuota.  
-**Dominica xxiij.** Deus refugium nostrum et uirtus, adesto pijs ecclesie tue precibus auctor ipse pietatis, et presta ut quod fideliter petimus efficaciter consequamur.  
-**Dominica ultima.** Excita quesumus domine <sup>[19r]</sup> tuorum fidelium uoluntates, ut diuini operis fructum propencius exequentes, pietatis tue remedia maiora percipiant.  
+**Dominica xxiij.** Deus refugium nostrum et virtus, adesto pijs ecclesie tue precibus auctor ipse pietatis, et presta ut quod fideliter petimus efficaciter consequamur.  
+**Dominica vltima.** Excita quesumus domine <sup>[19r]</sup> tuorum fidelium voluntates, ut diuini operis fructum propencius exequentes, pietatis tue remedia maiora percipiant.  
 **Feria quarta quatuor temporum.** Misericordie tue remedijs quesumus domine fragilitas nostra subsistat, ut que sua condicione atteritur tua clemencia reparetur.  
 **Feria sexta.** Presta quesumus omnipotens deus ut[^15] obseruaciones sacras annua deuocione recolentes, et corpore tibi placeamus et mente.  
 **Sabbato.** Omnipotens sempiterne deus, qui per continenciam salutarem et corporibus mederis et mentibus, maiestatem tuam supplices exoramus, ut pariter[^16] ieiunancium deprecacione placatus, et presencia nobis subsidia prebeas et futura. Per dominum nostrum.  
-**Dominicis noctibus. laudes. antiphona.** Regnauit dominus precinctus fortitudine <sup>[19v]</sup> cum decore uirtutum, cuius sedes parata est in eternum. **psalmus** Dominus regnauit. cum ceteris.  
+**Dominicis noctibus. laudes. antiphona.** Regnauit dominus precinctus fortitudine <sup>[19v]</sup> cum decore virtutum, cuius sedes parata est in eternum. **psalmus** Dominus regnauit. cum ceteris.  
 **antiphona.** Sciamus omnes quia dominus ipse est deus, cui iubilemus et seruiamus et laudemus nomen eius in leticia.  
-**antiphona** Benedicam te domine in uita mea, ut uideam uirtutem tuam et gloriam tuam.  
+**antiphona** Benedicam te domine in vita mea, ut videam virtutem tuam et gloriam tuam.  
 **antiphona** Omnis creatura celi et terre benedicat dominum, ymnum dicat et superexaltet eum in secula.  
-**antiphona** Spiritus omnis laudet dominum, quia ipse dixit et facta sunt omnia, mandauit et creata sunt uniuersa.  
+**antiphona** Spiritus omnis laudet dominum, quia ipse dixit et facta sunt omnia, mandauit et creata sunt vniuersa.  
 **versus** Excelsus. **In septuagesima. versus.** Dominus regnauit decorem indutus est. Indutus est dominus fortitudinem et precinxit se.  
 
 <sup>[20r]</sup> *[Blank; the red initials and text of fol. 20v show through.]*

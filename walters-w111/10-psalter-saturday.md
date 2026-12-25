@@ -606,3 +606,64 @@ Et hyrcos cu*m* medulla tritici: et sanguinem uue biberent meracissimu*m*.
 Incrassatus est dilectus et recalcitrauit: incrassatus inpinguatus dilatatus.  
 Dereliquit deu*m* factorem suu*m*: et recessit a deo salutari suo.  
 Prouocauerunt eu*m* in dijs alienis: et in abhominationib*us* ad iracundiam co*n*cita-  
+
+### Fol. 202v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000411_sap.jpg)) {#f202v}
+
+uerunt.  
+Immolaueru*n*t demonijs et non deo: dijs quos ignorabant.  
+Noui recentesq*ue* uenerunt: quos no*n* colueru*n*t patres eor*um*.  
+Deu*m* qui te genuit dereliquisti: et oblitus es d*omi*ni creatoris tui.  
+Vidit d*omi*n*u*s et ad iracundiam co*n*citatus est: quia prouocaueru*n*t eum filij sui et filie.  
+Et ait abscondam faciem meam ab eis: et co*n*siderabo nouissima eor*um*.  
+Generatio enim peruersa est: et infideles filij.  
+Ipsi me prouocaueru*n*t in eo qui no*n* erat deus: et irritauerunt in uanitatib*us* suis.  
+Et ego prouocabo eos in eo qui non est populus: *et* in gente stulta irritabo illos.  
+Ig-  
+
+### Fol. 203r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000412_sap.jpg)) {#f203r}
+
+nis succensus est in furore meo: et ardebit usq*ue* ad inferni nouissima.  
+Deuorabitq*ue* t*er*ram cu*m* germine suo: et moncium fundamenta co*m*buret.  
+Congregabo super eos mala: et sagittas meas co*m*plebo i*n* eis.  
+Consumentur fame: et deuorabunt eos aues morsu amarissimo.  
+Dentes bestiar*um* inmittam in eos: cum furore trahencium sup*er* t*er*ram atq*ue* serpenciu*m*.  
+Foris uastabit eos gladius et intus pauor: iuuenem simul ac uirginem, lactante*m* cu*m* homine sene.  
+Et dixi ubinam su*n*t: cessare faciam ex hominib*us* memoriam eor*um*.  
+Sed p*ro*pter iram ini-  
+
+### Fol. 203v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000413_sap.jpg)) {#f203v}
+
+micor*um* meor*um* [ed.: sic] distuli: ne forte superbirent hostes eor*um*.  
+Et dicere*n*t manus nostra excelsa: et no*n* d*omi*n*u*s fecit hec omnia.  
+Gens absq*ue* co*n*silio est et sine prudencia: utinam saperent et intelligerent, ac nouissima prouiderent.  
+Quomodo persequebatur unus mille: et duo fugarent decem milia.  
+Nonne ideo quia deus suus uendidit eos: et d*omi*n*u*s co*n*clusit illos.  
+Non enim est deus noster ut deus eor*um*: et inimici nostri sunt iudices.  
+De uinea sodomor*um* uinea eoru*m*: et de suburbanis gomorre.  
+Vua eor*um* uua fellis: et botrus amarissimus.  
+Fel draconu*m* uinum  
+
+### Fol. 204r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000414_sap.jpg)) {#f204r}
+
+eor*um*: et uenenu*m* aspidum insanabile.  
+Nonne hec condita su*n*t ap*u*d me: et signata in thesauris meis.  
+Mea est ultio et ego retribua*m* eis in tempore: ut labatur pes eoru*m*.  
+Iuxta est dies perditionis: et adesse festinant tempora.  
+Iudicabit d*omi*n*u*s populu*m* suu*m*: et in seruis suis miserebitur.  
+Videbit quod infirmata sit manus: et clausi quoq*ue* defecerunt, residuiq*ue* consumpti sunt.  
+Et dicent ubi sunt dij eor*um*: in quib*us* habebant fiduciam.  
+De quor*um* uictimis comedebant adipes: et bibebant uinum libaminum.  
+Surgant et opitulentur uobis: et in necessitate uos  
+
+### Fol. 204v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000415_sap.jpg)) {#f204v}
+
+protegant.  
+Videte quod ego sim solus: et non sit alius deus p*re*ter me.  
+Ego occidam et ego uiuere faciam, percuciam et ego sanabo: et no*n* est qui de manu mea possit eruere.  
+Leuabo ad celum manu*m* meam: et dicam uiuo ego in eternum.  
+Si accuero [ed.: sic, for acuero] ut fulgur gladium meu*m*: et arripuerit iudicium manus mea.  
+Reddam ultionem hostib*us* meis: et hijs qui oderunt me retribuam.  
+Inebriabo sagittas meas sanguine: et gladius meus deuorauit [ed.: sic, for deuorabit] carnes.  
+De cruore occisor*um* et de captiuitate: nudati inimicor*um* capitis.  
+Laudate gentes populum eius:  
+[ed.: At least one leaf is lost here, with the end of the canticle, the rest of Saturday lauds, the start of Sunday vespers and the beginning of Psalm 109.]  

@@ -465,7 +465,7 @@ Letamini iusti in domino: et confitemini memorie sanctificationis eius.
 
 ### Fol. 173r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000352_sap.jpg))
 
-Sapienciam aute*m* loquimur inter p*er*fectos, sapiencia*m* uero no*n* huius seculi neq*ue* principiu*m* hui*us* seculi qui destruuntur. s*ed* loquimur dei sapiencia*m* in mysterio que absco*n*dita est, qua*m* predestinauit deus ante secula in gl*ori*am nostra*m*, qua*m* nemo p*ri*ncipum hui*us* s*e*c*u*li cognouit. Si eni*m* cognouissent nu*m*qua*m* d*omi*n*u*m gl*ori*e crucifixissent. Tu aut*em*.  
+Sapienciam aute*m* loquimur inter p*er*fectos, sapiencia*m* uero no*n* huius seculi neq*ue* principiu*m* hui*us* seculi qui destruuntitur [ed.: sic, for destruuntur]. s*ed* loquimur dei sapiencia*m* in mysterio que absco*n*dita est, qua*m* predestinauit deus ante secula in gl*ori*am nostra*m*, qua*m* nemo p*ri*ncipum hui*us* s*e*c*u*li cognouit. Si eni*m* cognouissent nu*m*qua*m* d*omi*n*u*m gl*ori*e crucifixissent. Tu aut*em*.  
 **R*esponsorium*** Confiteor [ed.: sic] tibi domine deus in toto corde meo et glorificabo nom*en* tuu*m* in eternu*m*. Quia misericordia tua domine magna est sup*er* me. **v*ersus*** Deus meus es tu et confitebor tibi, deus meus es tu et exaltabo te. Quia m*isericord*ia.  
 **L*e*c*ti*o**  
 Sed sicut scriptu*m* est, quod oculus no*n* uidit nec  
@@ -484,7 +484,7 @@ Quis enim scit homine*m* [ed.: sic, for hominum] que su*n*t hominis, nisi spirit
 
 ### Fol. 174r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000354_sap.jpg))
 
-nobis, que et loquimur no*n* in doctis humane sapiencie u*er*bis, sed in doctrina spiritus dei, spiritualib*us* spiritualia co*m*parantes. Tu.  
+nobis, que et loquimur no*n* in doctis humane sapiencie u*er*bis, sed in doctrina spiritus dei, spiritualib*us* spiritualia co*m*parantes. Tu *autem domine*.  
 **R*esponsorium*** Factus est m*ich*i d*omi*n*u*s in refugiu*m*, et d*eu*s meus in adiutoriu*m* spei mee. **v*ersus*** Eripuit me de inimicis meis fortissimis et factus est d*omi*n*u*s protector meus. Et d*eu*s meus. Gloria p*atri*. et d*eu*s m*eu*s.  
 
 *[Friday lauds]*

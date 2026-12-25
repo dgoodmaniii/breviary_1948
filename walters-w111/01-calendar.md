@@ -1,6 +1,6 @@
 # Calendar (fols. 1r–7v)
 
-[ed.: Added in the late 15th or 16th century, use of Cologne. The leaf for 1 January to 12 February is lost. Dates are editorial; blank days are left blank. In the grade column, antiphona marks a commemoration.]  
+[ed.: Added in the late 15th or 16th century, use of Cologne. The leaf for 1 January to 12 February is lost. Dates are editorial; blank days are left blank. In the grade column, antiphona marks a commemoration. In October, festum after duplex expands a letter that looks like f; this is my interpretation. The letters u and v are both given as u, though the later hands often write v at the start of a word.]  
 
 <a id="f1r"></a>
 
@@ -212,7 +212,7 @@
 
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
-|8 July|**ii**|g|Kyliani *et* socior*um* ei*us* **a*ntiphona*** Agilolfi|**a*ntiphona*** [?]|
+|8 July|**ii**|g|Kyliani *et* socior*um* ei*us* **a*ntiphona*** Agilolfi|**ix l*ectiones***|
 |9 July||A|Octaua s*an*c*t*e Marie|**ix l*ectiones***|
 |10 July|**x**|b|Septe*m* fr*atru*m|**iii l*ectiones***|
 |11 July||c|Tra*n*slacio B*e*n*e*dicti abb*at*is|**iii l*ectiones***|
@@ -291,10 +291,10 @@
 |1 Sept.|**xvi**|f|Egidij *con*fessoris **ix l*ectiones***. Prisce m*a*r*tyr*is|**a*ntiphona***|
 |2 Sept.|**v**|g|||
 |3 Sept.||A|||
-|4 Sept.|**xiii**|b|Octa*ua* s*an*c*t*i Augusti*ni*|**ix l*ectiones***|
+|4 Sept.|**xiii**|b|Octa*ua* s*an*c*t*i Augisti*ni* [ed.: sic, for Augustini]|**ix l*ectiones***|
 |5 Sept.|**ii**|c|||
 |6 Sept.||d|||
-|7 Sept.|**x**|e|[ed.: smudged letter F in red and black]||
+|7 Sept.|**x**|e||**d*uplex* f*estum*** [ed.: blotted; probably the grade of the next day's feast]|
 |8 Sept.||f|**Natiuitas s*an*c*t*e Marie.** Adriani|**a*ntiphona***|
 |9 Sept.|**xviii**|g|Gorgonij m*a*r*tyr*is|**a*ntiphona***|
 |10 Sept.|**vii**|A|||
@@ -317,7 +317,7 @@
 |20 Sept.|**xvii**|d||Uigilia|
 |21 Sept.|**vi**|e|**Mathei ap*osto*li**|**d*uplex***|
 |22 Sept.||f|**Dedicacio eccl*es*ie**|**Su*m*mu*m* festu*m***|
-|23 Sept.|**xiiii**|g|Mauricij *et* socior*um* **ix**. Tecle v*irginis*|**a*ntiphona***|
+|23 Sept.|**xiiii**|g|Mauricij *et* socior*um* **ix l*ectiones***. Tecle v*irginis*|**a*ntiphona***|
 |24 Sept.||A|||
 |25 Sept.||b|||
 |26 Sept.|**xi**|c|Justine *et* Cyp*ri*ani|**a*ntiphona***|
@@ -338,7 +338,7 @@
 |6 Oct.|**x**|f|Fidis v*ir*gi*ni*s|**iii l*ectiones***|
 |7 Oct.||g|Marci Marcelli *et*c*etera* **iii l*ectiones***. Brigitte|**offi*ciu*m**|
 |8 Oct.|**xviii**|A|B*e*n*e*dicte v*ir*gi*ni*s|**iii l*ectiones***|
-|9 Oct.|**vii**|b|Dyonisij Rustici Eleuterij|**ix**|
+|9 Oct.|**vii**|b|Dyonisij Rustici Eleuterij|**ix l*ectiones***|
 
 <a id="f6r"></a>
 
@@ -347,24 +347,24 @@
 | Date | Golden no. | Letter | Entry | Grade |
 |---|---|---|---|---|
 |10 Oct.||c|**Gereonis *et* socior*um* ei*us***|**d*uplex***|
-|11 Oct.|**xv**|d|Translacio s*an*c*t*i Augustini|**d*uplex*** F|
+|11 Oct.|**xv**|d|Translacio s*an*c*t*i Augustini|**d*uplex* f*estum***|
 |12 Oct.|**iiii**|e|intuta [ed.: sic, for induta] sum etatis mee 16 [ed.: 17th-century note]||
 |13 Oct.||f|||
 |14 Oct.|**xii**|g|Calixti p*a*pe|**iii l*ectiones***|
-|15 Oct.||A|S*an*c*t*or*um* Mauror*um* m*a*r*tyru*m|**d*uplex*** F|
+|15 Oct.||A|S*an*c*t*or*um* Mauror*um* m*a*r*tyru*m|**d*uplex* f*estum***|
 |16 Oct.||b|||
 |17 Oct.|**ix**|c|||
-|18 Oct.||d|Luce eua*n*geliste|**d*uplex*** F|
+|18 Oct.||d|Luce eua*n*geliste|**d*uplex* f*estum***|
 |19 Oct.|**xvii**|e|||
 |20 Oct.|**vi**|f|A*nn*o 1622 obijt dilectissim*us* p*ate*r me*us* Emu*n*d*us* Koull Binsfelt. Orate pro eu*m* [ed.: 17th-century note]||
-|21 Oct.||g|**Undeci*m* miliu*m* v*ir*ginu*m***|**d*uplex*** F|
+|21 Oct.||g|**Undeci*m* miliu*m* v*ir*ginu*m***|**d*uplex* f*estum***|
 |22 Oct.|**xiiii**|A|Cordule v*ir*gi*ni*s|**a*ntiphona***|
 |23 Oct.|**iii**|b|**Seuerini ep*iscop*i**|**ix l*ectiones***|
-|24 Oct.||c|**Euergisli ep*iscop*i *et* m*a*r*tyr*is**|**d*uplex*** F|
+|24 Oct.||c|**Euergisli ep*iscop*i *et* m*a*r*tyr*is**|**d*uplex* f*estum***|
 |25 Oct.|**xi**|d|Crispini *et* Crispiniani|**a*ntiphona***|
 |26 Oct.|**xix**|e|||
-|27 Oct.||f|Octa*ua* s*an*c*t*ar*um* v*ir*ginu*m* xi*milia* [ed.: xi with superscript m] **ix l*ectiones***|Uigilia|
-|28 Oct.|**viii**|g|**Symo*n*is *et* Jude ap*osto*lor*um***|**d*uplex*** F|
+|27 Oct.||f|Octa*ua* s*an*c*t*ar*um* v*ir*ginu*m* *undecim milium* [ed.: written xi with superscript m] **ix l*ectiones***|Uigilia|
+|28 Oct.|**viii**|g|**Symo*n*is *et* Jude ap*osto*lor*um***|**d*uplex* f*estum***|
 |29 Oct.||A|||
 |30 Oct.|**xvi**|b|Octa*ua* s*an*c*t*i Eu*er*gisli|**ix l*ectiones***|
 |31 Oct.||c|Qui*n*tini *et* Foillani **iii l*ectiones***|Uig*ili*a|
@@ -403,7 +403,7 @@
 |21 Nov.|**xiiii**|c|**P*re*sentacio s*an*c*t*e Marie**|**d*uplex*** [ed.: pen trials follow: jkj ja]|
 |22 Nov.|**iii**|d|**S*an*c*t*e Cecilie v*ir*gi*ni*s**|**Su*m*mu*m* f*estum*** [ed.: pen trials follow: jkjsj]|
 |23 Nov.||e|Clement*is* p*a*pe **ix l*ectiones***. Felicitat*is*|**a*ntiphona***|
-|24 Nov.|**xi**|f|Crisogoni m*a*r*tyr*is **a*ntiphona***. *Con*me*mora*c*i*o the. [?]|**offi*ciu*m**|
+|24 Nov.|**xi**|f|Crisogoni m*a*r*tyr*is **a*ntiphona***. *Con*me*mora*c*i*o the. [?] [ed.: perhaps for Thebeorum, the Theban martyrs; not certain]|**offi*ciu*m**|
 |25 Nov.|**xix**|g|**Katherine uirgi*ni*s**|**d*uplex***|
 |26 Nov.||A|Lini p*a*pe *et* m*a*r*tyr*is|**iii l*ectiones***|
 
@@ -434,7 +434,7 @@
 |10 Dec.|**iiii**|A|||
 |11 Dec.||b|Damasi p*a*pe **a*ntiphona***. Octa*ua* Bar*bare*.|**offi*ciu*m**|
 |12 Dec.|**xii**|c|||
-|13 Dec.|**i**|d|Lucie v*ir*gi*ni*s|**ix**|
+|13 Dec.|**i**|d|Lucie v*ir*gi*ni*s|**ix l*ectiones***|
 |14 Dec.||e|Nycasij *et* so*ciorum*.|**a*ntiphona***|
 |15 Dec.|**ix**|f|||
 |16 Dec.||g|||

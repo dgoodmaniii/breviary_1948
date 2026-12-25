@@ -13,7 +13,7 @@ adiuua nos. Et libera nos propter nom*en* tuu*m*. D*omi*ne exaudi or*ati*one*m* 
 **Inuitat*orium*** P*re*occupem*us* facie*m* d*omi*ni i*n* *con*fessi*one*. **ps*almus*** Venite exultem*us* d*omi*no. **ymn*us***  
 Consors paterni luminis lux ip*s*e lucis *et* dies, noctem canendo ru*m*pimus, assiste postulantib*us*.  
 Aufer tenebras menciu*m*, fuga cat*er*uas demonum, expelle sompnolencia*m* ne pigritantes obruat.  
-Sic *Christ*e nobis o*mn*ib*us* indulgeas credentib*us*, ut prosit exorantib*us* q*uod* p*re*cinentib*us* [ed.: sic] psallim*us*.  
+Hic [ed.: sic, for Sic; a blue H has been painted] *Christ*e nobis o*mn*ib*us* indulgeas credentib*us*, ut prosit exorantib*us* q*uod* p*re*cinentib*us* [ed.: sic] psallim*us*.  
 Pr*est*a pater pijssime patriq*ue* *com*par unice cu*m* sp*irit*u paracl*ito*.  
 **a*ntiphona*** Et no*n* delinqua*m*  
 

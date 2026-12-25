@@ -603,7 +603,7 @@ Qui autem co*n*firmat nos nobiscum in *Christ*o, et qui unxit nos deus est, et q
 ### Fol. 198v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000403_sap.jpg))
 
 [ed.: A man's head on a bird's body in the upper margin.]  
-in cordib*us* eor*um*. Ego aute*m* teste*m* deu*m* inuoco in animam meam, quod parcens uobis no*n* ueni ultra chorinthiu*m*, no*n* quia dominamur fidei uestre, sed adiutores sumus gaudij uestri. Nam fide statis. Tu.  
+in cordib*us* eor*um*. Ego aute*m* teste*m* deu*m* inuoco in animam meam, quod parcens uobis no*n* ueni ultra chorinthiu*m*, no*n* quia dominamur fidei uestre, sed adiutores sumus gaudij uestri. Nam fide statis. Tu *autem domine*.  
 **R*esponsorium*** Misericordiam et iudiciu*m* cantabo tibi domine, psallam et intelligam in uia inmaculata quando uenies ad me. **v*ersus*** Perambulam [ed.: sic, for Perambulabam] in innocencia cordis mei in medio domus mee. Psallam et intelligam.  
 **L*e*c*ti*o**  
 Statui aute*m* hoc ipsum apud me, ne iteru*m* ne iteru*m* [ed.: sic, written twice] in tristicia uenirem ad uos. Si enim ego co*n*tristo uos, et quis est qui me letificet nisi qui co*n*tristatur ex me.  
@@ -612,7 +612,7 @@ Statui aute*m* hoc ipsum apud me, ne iteru*m* ne iteru*m* [ed.: sic, written twi
 
 ### Fol. 199r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000404_sap.jpg))
 
-Et hoc ipsum scripsi uobis, ut n*on* cu*m* uenero tristicia*m* sup*er* tristicia*m* habeam, de quib*us* oportuerat me gaude*re*, co*n*fidens in omnib*us* uobis, quia meu*m* gaudiu*m* omniu*m* nostru*m* [ed.: sic, for uestrum] est. Tu aut*em*.  
+Et hoc ipsum scripsi uobis, ut n*on* cu*m* uenero tristicia insup*er* tristicia*m* [ed.: sic, for tristiciam super tristiciam] habeam, de quib*us* oportuerat me gaude*re*, co*n*fidens in omnib*us* uobis, quia meu*m* gaudiu*m* omniu*m* nostru*m* [ed.: sic, for uestrum] est. Tu aut*em*.  
 **R*esponsorium*** Domine exaudi orationem mea*m* et clamor meus ad te ueniat. Quia no*n* spernis deus preces pauperu*m*. **v*ersus*** Fiant aures tue inte*n*dentes in oratione*m* serui tui. Quia n*on* sper*nis*.  
 **L*e*c*ti*o.**  
 Nam ex multa tribulatione et angustia cordis scripsi uobis per multas lacrimas, ut no*n* co*n*tristemini, sed ut sciatis qua*m* [ed.: caritatem omitted] habeam habundancius in uobis. Siquis aute*m* co*n*tristauit me, non [ed.: sic] ex [ed.: sic] me co*n*tristauit, sed ex parte  

@@ -440,7 +440,7 @@ Secundum duriciam aute*m* tua*m* et inpenitens cor thesaurizas tibi ira*m*
 
 ### Fol. 128r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000262_sap.jpg))
 
-in die ire et reuelatione*m* [ed.: sic] iusti iudicij dei, qui reddet unicuiq*ue* secundu*m* opera eius. hijs quidem qui secundum paciencia*m* boni operis et [ed.: sic] gloriam *et* honore*m* et incorruptione*m* querentib*us* uita*m* eternam. Tu.  
+in die ire et reuelatione*m* [ed.: sic] iusti iudicij dei, qui reddet unicuiq*ue* secundu*m* opera eius. hijs quidem qui secundum paciencia*m* boni operis et [ed.: sic] gloriam *et* honore*m* et incorruptione*m* querentib*us* uita*m* eternam. Tu *autem domine*.  
 **R*esponsorium*** Ne perdideris me d*omi*ne cu*m* iniquitatibus meis, neq*ue* in finem iratus reserues mala mea. **v*ersus*** Non intres in iudicium cu*m* seruo tuo d*omi*ne. neq*ue* in fi*nem*.  
 **L*e*c*ti*o s*e*c*un*da.**  
 Hijs aute*m* qui sunt ex co*n*te*m*ptione, et qui no*n* acquiescunt ueritati, credunt autem iniquitati, ira et indignatio. tribulatio et angustia in omne*m* anima*m* hominis operantis malu*m*, iudei primu*m* et greci. gloria autem et  
@@ -450,7 +450,7 @@ Hijs aute*m* qui sunt ex co*n*te*m*ptione, et qui no*n* acquiescunt ueritati, cr
 ### Fol. 128v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000263_sap.jpg))
 
 [ed.: A bird in the upper margin.]  
-honor et pax omni operanti bonu*m*, iudeo p*ri*mu*m* et greco. no*n* est enim personar*um* acceptio apud deum. Tu.  
+honor et pax omni operanti bonu*m*, iudeo p*ri*mu*m* et greco. no*n* est enim personar*um* acceptio apud deum. Tu *autem domine*.  
 **R*esponsorium*** Paratu*m* cor meu*m* deus paratum cor meu*m*. Cantabo et psalmu*m* dicam d*omi*no. **v*ersus*** Exurge gl*ori*a mea exurge psalteriu*m* meu*m* et cythara exurgam diluculo. Cantabo et psalmu*m*.  
 **L*e*c*ti*o Tercia.**  
 Quicumq*ue* enim sine lege peccauerunt sine lege p*er*ibunt. et quicu*m*q*ue* in lege peccauerunt per legem iudicabunt*ur*. Non enim auditores legis iusti sunt apud deu*m*, sed factores legis iustificabu*n*tur. Tu aut*em*.  

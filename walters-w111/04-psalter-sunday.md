@@ -401,7 +401,7 @@ Qui facit hec: no*n* co*m*mouebit*ur* in eternu*m*.
 [ed.: A red mark refers to the margin, where uacat is written twice, against the next two lines and against Exaudi, i.e. "omit".]  
 Seruite domino in timore et exultate ei cum tremore.  
 **v*ersus*** Memor fui in nocte nominis tui d*omi*ne. Et custodiui legem tuam.  
-Pater noster. Et ne.  
+Pater noster. Et ne *nos inducas in temptationem*.  
 Exaudi d*omi*ne ih*es*u *Christ*e p*re*ces nostras et misere*re* n*ost*ri. Qui uiuis et regnas deus in secula s*e*c*u*lor*um*. am*en*.  
 Iube domne benedicere. Benedictione perpetua benedicat nos pat*er* etern*us*. am*en*.  
 **L*e*c*ti*o j.**  
@@ -411,7 +411,7 @@ Paulus seruus ih*es*u *Christ*i, uocatus ap*osto*l*u*s, segregatus in ewang*e*l*
 
 ### Fol. 38v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000083_sap.jpg))
 
-est ei ex semine dauid secundu*m* carnem, qui p*re*destinatus est fili*us* dei in uirtute s*e*c*un*d*u*m sp*iritu*m sanctificationis ex resurrectione mortuor*um* ih*es*u *Christ*i domini n*ost*ri. Tu.  
+est ei ex semine dauid secundu*m* carnem, qui p*re*destinatus est fili*us* dei in uirtute s*e*c*un*d*u*m sp*iritu*m sanctificationis ex resurrectione mortuor*um* ih*es*u *Christ*i domini n*ost*ri. Tu *autem domine*.  
 Domine ne in ira tua arguas me, neq*ue* in furore tuo corripias me. Misere*re* m*ich*i d*omi*ne quonia*m* infirmus sum.  
 **v*ersus*** Timor et tremor uener*un*t sup*er* me, et co*n*texerunt me tenebre et dixi. Miserere michi.  
 Iube domne b*e*n*e*dic*er*e. Vnigenitus dei fili*us* sit nobis clemens *et* p*ro*picius. am*en*.  
@@ -422,7 +422,7 @@ Per quem accepimus gratiam et apostolatu*m* ad obediendu*m* fidei i*n* omnib*us*
 
 ### Fol. 39r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000084_sap.jpg))
 
-et uos uocati ih*es*u *Christ*i. omnib*us* qui sunt rome dilectis dei uocatis s*an*c*t*is. gr*ati*a uobis et pax a deo patre nostro et domino ih*es*u *Christ*o. Tu.  
+et uos uocati ih*es*u *Christ*i. omnib*us* qui sunt rome dilectis dei uocatis s*an*c*t*is. gr*ati*a uobis et pax a deo patre nostro et domino ih*es*u *Christ*o. Tu *autem domine*.  
 **R*esponsorium*** Deus qui sedes sup*er* thronu*m* et iudicas equitatem, esto refugiu*m* pauperu*m* in tribulatione. Quia tu solus laborem *et* dolorem co*n*sideras.  
 **v*ersus*** Tibi enim derelictus est paup*er*, pupillo tu eris adiutor. Quia tu solus.  
 Iube d*omi*ne b*enedicere*. Sancti sp*iritu*s gr*ati*a illuminet sensus et corpora nostra. amen.  
@@ -617,8 +617,8 @@ Iube domne b*e*n*e*dic*er*e.
 
 ### Fol. 46v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000099_sap.jpg))
 
-*Christu*c [ed.: written xpc] perpetue det nobis gaudia uite. am*en*. **L*e*c*ti*o. v.**  
-Grecis ac barbaris, sapientib*us* et insipientib*us* debitor sum. ita quod in me promptu*m* est et uobis qui rome estis ewangelizare. Non eni*m* erubesco ewangeliu*m*. uirtus eni*m* dei est i*n* salutem omni credenti, iudeo primu*m* et greco. Iusticia eni*m* dei in eo reuelatur ex fide in fidem, sicut scriptu*m* est. Iustus aute*m* ex fide uiuit. T*u*.  
+*Christus* [ed.: written xpc] perpetue det nobis gaudia uite. am*en*. **L*e*c*ti*o. v.**  
+Grecis ac barbaris, sapientib*us* et insipientib*us* debitor sum. ita quod in me promptu*m* est et uobis qui rome estis ewangelizare. Non eni*m* erubesco ewangeliu*m*. uirtus eni*m* dei est i*n* salutem omni credenti, iudeo primu*m* et greco. Iusticia eni*m* dei in eo reuelatur ex fide in fidem, sicut scriptu*m* est. Iustus aute*m* ex fide uiuit. T*u autem domine*.  
 **R*esponsorium*** Diligam te d*omi*ne uirtus mea, d*omi*n*u*s firmamentu*m* meu*m* et refugiu*m* meu*m*. **v*ersus*** Liberator meus deus meus adiutor meus. Et refugiu*m*.  
 Iube d*omi*ne b*enedicere*. Ignem sui amoris accendat d*eu*s in cordibus nostris. am*en*. **L*e*c*ti*o. vj**  
 
@@ -715,7 +715,7 @@ Q*uonia*m pones eos dorsum: in reliquijs tuis p*re*parabis uultu*m* eor*um*.
 Exaltare domine in uirtute tua: cantabimus et psallemus uirtutes tuas.  
 **a*ntiphona*** D*omi*ne in u*ir*tute tua letabit*ur* rex. [ed.: later hand, over an erasure]  
 **v*ersus*** Exaltare d*omi*ne in uirtute tua. cantabim*us* *et* psallem*us* uirtutes tuas. Pater noster.  
-A uinculis peccatoru*m* nr*o*r*um* absoluat nos omnipote*n*s et misericors d*omi*n*u*s. am*en*. Iube domne benedic*er*e. [ed.: This passage is bracketed in red, with {uacat} in the margin: "omit".]  
+A uinculis peccatoru*m* nr*o*r*um* absoluat nos omnipote*n*s et misericors d*omi*n*u*s. am*en*. Iube domne benedic*er*e. [ed.: This passage is bracketed in red, with uacat in the margin: "omit".]  
 Per ewangelica dicta deleantur n*ost*ra delicta. am*en*. **S*e*c*un*d*u*m Joh*ann*em**  
 In illo t*em*p*or*e. Nupcie facte  
 
@@ -723,7 +723,7 @@ In illo t*em*p*or*e. Nupcie facte
 
 ### Fol. 50v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000107_sap.jpg))
 
-sunt in chana galylee, et erat mater ihesu ibi. uocatus est aute*m* ih*esu*c et discipuli ei*us* ad nuptias. Et reliqua. **Augustini ep*iscop*i.**  
+sunt in chana galylee, et erat mater ihesu ibi. uocatus est aute*m* ih*esus* et discipuli ei*us* ad nuptias. Et reliqua. **Augustini ep*iscop*i.**  
 Assit dominus deus noster ut docet [ed.: sic, for donet] nobis redd*er*e quod promisimus. hesterno enim die se meminit [ed.: sic, for si meminit] sanctitas u*est*ra cu*m* te*m*poris excluderemur angustia, ne sermone*m* inchoatu*m* explerem*us* in hodiernu*m* diem distulimus. ut ea que in hoc facto ewang*e*lice lectionis mistice in sacramentis posita essent, ipso adiuuante aperientur. Tu au*te*m.  
 **R*esponsorium*** Ad te domine leuaui anima*m* meam, deus meus in te co*n*fido no*n* erubescam.  
 
@@ -740,7 +740,7 @@ Bonu*m* [ed.: sic, for Non] itaq*ue* opus est iam morari diucius in co*m*mendand
 
 ### Fol. 51v ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000109_sap.jpg))
 
-laudis tue, ut enarrem uniuersa mirabilia tua. **v*ersus*** D*omi*ne dilexi decore*m* domus tue, et locum habitationis glorie tue. Ut enarrem.  
+laudis tue, ut enarrem uniuersa mirabilia tua. ***versus*** [ed.: the sign is not written] D*omi*ne dilexi decore*m* domus tue, et locum habitationis glorie tue. Ut enarrem.  
 Iube d*omi*ne benedic*er*e. Ad societate*m* ciuiu*m* sup*er*nor*um* perducat nos rex angelor*um*. am*en*. **L*e*c*ti*o ix.**  
 Ista que cotidie fiunt tamqua*m* naturali cursu peraguntur. illa uero efficatiam potencie ta*m*qua*m* p*re*sentis exibuisse uident*ur* oculis hominu*m*. Dixim*us* sicut meministis, resurrexit unus a mortuis, obstupueru*n*t homines. cu*m* cotidie nasci qui no*n* erat nemo miretur. Sed aqua*m* in uinu*m* uersam quis no*n* miretur. cu*m* et hoc annis o*mn*ib*us* deus in uitib*us* faciat. Tu au*te*m.  
 
@@ -1026,8 +1026,8 @@ Gloria. **a*ntiphona*** Nuptie facte sunt in chana galilee et erat ibi
 
 ### Fol. 61r ([scan](https://www.thedigitalwalters.org/Data/WaltersManuscripts/W111/data/W.111/sap/W111_000128_sap.jpg))
 
-ih*esu*c cu*m* Maria matre eius. D*omi*ne exaudi or*ati*onem mea*m*. Et clamor m*eu*s ad te ueniat. Oremus. **Coll*ecta*.**  
-Omnipotens sempiterne d*eu*s qui celestia simul et t*er*rena moderaris, supplicationes populi tui clementer exaudi et pacem tuam nostris co*n*cede te*m*porib*us*. P*er*.  
+ih*esus* cu*m* Maria matre eius. D*omi*ne exaudi or*ati*onem mea*m*. Et clamor m*eu*s ad te ueniat. Oremus. **Coll*ecta*.**  
+Omnipotens sempiterne d*eu*s qui celestia simul et t*er*rena moderaris, supplicationes populi tui clementer exaudi et pacem tuam nostris co*n*cede te*m*porib*us*. P*er dominum nostrum*.  
 Van den apostolen. **a*ntiphona*** Gloriosi p*ri*ncipes terre, quom*odo* in uita sua dilexerunt se, ita *et* in morte no*n* sunt separati. **v*ersus*** In omne*m* t*er*ram exiuit son*us* eorum. Et in fines orbis terre u*er*ba eor*um*.  
 Tu [ed.: small o above the u] vesperen spricht man. **a*ntiphona*** Petrus ap*osto*l*u*s et Paulus doctor genciu*m* ip*s*i docueru*n*t lege*m* tuam d*omi*ne. **v*ersus*** Constitues eos  
 

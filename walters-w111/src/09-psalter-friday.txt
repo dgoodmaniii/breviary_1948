@@ -315,7 +315,7 @@ Lux orta e(st) iusto: et rectis corde leticia.
 Letamini iusti in domino: et confitemini memorie sanctificationis eius.
 {a(ntiphona)} Cantate dno~ et benedicite nomini eius. {v(ersus)} Intret in co(n)spectu tuo oratio mea. Inclina aurem tua(m) ad precem meam. Pater noster. Exaudi domine ihesu xpe~. {L(e)c(ti)o prima}
 =173r
-Sapienciam aute(m) loquimur inter p(er)fectos, sapiencia(m) uero no(n) huius seculi neq(ue) principiu(m) hui(us) seculi qui destruuntur. s(ed) loquimur dei sapiencia(m) in mysterio que absco(n)dita est, qua(m) predestinauit deus ante secula in glam~ nostra(m), qua(m) nemo p(ri)ncipum hui(us) s(e)c(u)li cognouit. Si eni(m) cognouissent nu(m)qua(m) dnm~ gl(ori)e crucifixissent. Tu aut(em).
+Sapienciam aute(m) loquimur inter p(er)fectos, sapiencia(m) uero no(n) huius seculi neq(ue) principiu(m) hui(us) seculi qui destruuntitur <sic, for destruuntur>. s(ed) loquimur dei sapiencia(m) in mysterio que absco(n)dita est, qua(m) predestinauit deus ante secula in glam~ nostra(m), qua(m) nemo p(ri)ncipum hui(us) s(e)c(u)li cognouit. Si eni(m) cognouissent nu(m)qua(m) dnm~ gl(ori)e crucifixissent. Tu aut(em).
 {R(esponsorium)} Confiteor <sic> tibi domine deus in toto corde meo et glorificabo nom(en) tuu(m) in eternu(m). Quia misericordia tua domine magna est sup(er) me. {v(ersus)} Deus meus es tu et confitebor tibi, deus meus es tu et exaltabo te. Quia m(isericord)ia.
 {L(e)c(ti)o}
 Sed sicut scriptu(m) est, quod oculus no(n) uidit nec
@@ -326,7 +326,7 @@ auris audiuit, nec in cor hominis ascendit que p(re)parauit deus hijs qui diligu
 {L(e)c(ti)o. iij.}
 Quis enim scit homine(m) <sic, for hominum> que su(n)t hominis, nisi spirit(us) hominis qui in ipso est. Ita que d(e)i sunt nemo cognouit nisi spiritus dei. Nos aute(m) no(n) spiritu(m) hui(us) mundi accepim(us), sed spm~ qui ex deo est, ut sciamus que a deo donata su(n)t
 =174r
-nobis, que et loquimur no(n) in doctis humane sapiencie u(er)bis, sed in doctrina spiritus dei, spiritualib(us) spiritualia co(m)parantes. Tu.
+nobis, que et loquimur no(n) in doctis humane sapiencie u(er)bis, sed in doctrina spiritus dei, spiritualib(us) spiritualia co(m)parantes. Tu (autem domine).
 {R(esponsorium)} Factus est m(ich)i dns~ in refugiu(m), et ds~ meus in adiutoriu(m) spei mee. {v(ersus)} Eripuit me de inimicis meis fortissimis et factus est dns~ protector meus. Et ds~ meus. Gloria p(atri). et ds~ m(eu)s.
 %Friday lauds
 {Laudes}

@@ -271,7 +271,7 @@ sa nulla conprima*n*t.
 Presta pat*er* pijs*sime*.  
 **v*ersus*** Dirigatur d*omi*ne [ed.: mea, struck out] oratio mea. Sicut incensum in co*n*spectu tuo.  
 Vp magnificat. [ed.: German: "at the Magnificat".] **a*ntiphona*** Magnificat anima mea d*omi*n*u*m quia respexit deus humilitatem meam.  
-Kyriel*eison*. *Christe*el*eison* [ed.: written xpel]. Kyriel*eison*. Pater noster. Et ne nos.  
+Kyriel*eison*. *Christe* el*eison* [ed.: written xpel]. Kyriel*eison*. Pater noster. Et ne nos.  
 **p*re*ces.** Ego dixi d*omi*ne misere*re* mei.  
 Suke de p*re*ces des mandages zu laudes. [ed.: German: "look for the preces of Monday at lauds".]  
 **Col*lecta*** Omnipotens sempit*er*ne deus. Als zuo mettenen. [ed.: German: "as at matins"; written zů.]  
@@ -379,7 +379,7 @@ Quicu*m*q*ue* uult saluus esse ante omnia op*us* e*st*.
 **a*ntiphona*** Adesto deus unus omnipotens pater et filius et spiritus sanctus.  
 **Cap*i*t*ulum***  
 Regi seculor*um* inmortali inuisibili soli deo honor et gl*ori*a i*n* secula seculor*um* am*en*. Deo gra*tia*s.  
-**R*esponsorium*** *Christ*e fili dei uiui misere*re* nobis. Qui sedes ad dextera*m* patris. Misere*re* nob*is*. Gl*ori*a pat*ri*. *Christ*e fili. **v*ersus*** Exurge domine adiuua nos. Et libera nos p*ro*pter nom*en* tuu*m*. Kyriel*eison*. *Christe*el*eison* [ed.: written xpel]. Kyriel*eison*. Pater noster. Credo in deu*m*. Carnis.  
+**R*esponsorium*** *Christ*e fili dei uiui misere*re* nobis. Qui sedes ad dextera*m* patris. Misere*re* nob*is*. Gl*ori*a pat*ri*. *Christ*e fili. **v*ersus*** Exurge domine adiuua nos. Et libera nos p*ro*pter nom*en* tuu*m*. Kyriel*eison*. *Christe* el*eison* [ed.: written xpel]. Kyriel*eison*. Pater noster. Credo in deu*m*. Carnis.  
 **p*re*ces**  
 
 <a id="f217r"></a>
@@ -416,7 +416,7 @@ Domine deus *omnipotens* [ed.: written opc] qui ad principiu*m* hui*us* diei nos
 Preciosa in co*n*spectu d*omi*ni. Mors s*an*c*t*or*um* eius.  
 **Coll*ecta***  
 Sancta maria et om*ne*s sancti intercedite pro nobis ad d*omi*n*u*m, ut nos meream*ur* ab eo adiuuari et saluari, qui uiuit et regnat d*eu*s. Per om*n*ia s*e*c*u*la s*e*c*u*lor*um*. am*en*.  
-Deus in adiutoriu*m* meu*m* inte*n*de. D*omi*ne ad adiuua*n*d*um*. Gl*ori*a. Deus in adiutoriu*m*. Gl*ori*a. Kyriel*eison*. *Christe*el*eison* [ed.: written xpel]. Kyriel*eison*.  
+Deus in adiutoriu*m* meu*m* inte*n*de. D*omi*ne ad adiuua*n*d*um*. Gl*ori*a. Deus in adiutoriu*m*. Gl*ori*a. Kyriel*eison*. *Christe* el*eison* [ed.: written xpel]. Kyriel*eison*.  
 
 <a id="f218v"></a>
 
@@ -1562,7 +1562,7 @@ Qui annu*n*tiat u*er*bu*m* suu*m* iacob: iusticias et iudicia sua israhel.
 Non facit [ed.: sic, for fecit] taliter omni nationi: et iudicia sua no*n* manifestauit eis.  
 Gl*ori*a. **a*ntiphona*** Lauda iherusalem dominu*m*.  
 **Capitul*um***  
-O altitudo diuiciar*um* sapientie et sciencie dei, quam inconp*re*hensibilia sunt iudicia eius et inuestigabiles uie eius. D*e*o. [ed.: Much of the lower part of the page is worn; every word can still be made out.]  
+O altitudo diuiciar*um* sapientie et sciencie dei, quam inconp*re*hensibilia sunt iudicia eius et inuestigabiles uie eius. D*e*o *gratias*. [ed.: Much of the lower part of the page is worn; every word can still be made out.]  
 **ymnus**  
 O lux beata trinitas et principalis unitas, iam sol recedit igneus, infunde lumen cordib*us*.  
 Te mane laudant [ed.: sic, for laudent] carmina, te dep*re*cemur uesperi, te nostra sup-  
@@ -1683,7 +1683,7 @@ Te lucis ante t*er*minu*m* reru*m* creator poscimus, ut solita clementia sis p*r
 Procul recedant so*m*pnia *et* noxiu*m* [ed.: sic, for noctium] fantasmata, hostemq*ue* n*ost*r*u*m co*m*prime ne polluant*ur* corpora.  
 Pr*est*a pat*er* *omnipotens* [ed.: written ompc] per ih*esu*m *Christu*m d*omi*n*u*m, qui tecu*m* inp*er*petuu*m* regnat cum s*an*c*t*o spiritu. amen.  
 **Capitulum.**  
-Tu in nobis es d*omi*ne et nomen tuu*m* inuocatu*m* est sup*er* nos, ne derelinquas nos d*omi*ne deus n*oste*r. D*eo*.  
+Tu in nobis es d*omi*ne et nomen tuu*m* inuocatu*m* est sup*er* nos, ne derelinquas nos d*omi*ne deus n*oste*r. D*eo gratias*.  
 
 <a id="f257r"></a>
 
@@ -1697,7 +1697,7 @@ Quia uider*un*t oculi mei: salutare tuu*m*.
 Quod parasti: ante faciem omnium populor*um*.  
 Lumen ad reuelationem gencium: et gloriam plebis tue israhel.  
 Gl*ori*a. **a*ntiphona*** Salua nos d*omi*ne uigilantes custodi nos dormientes, ut uigilem*us* cu*m* *Christ*o requiescamus [ed.: sic; et omitted] in pace.  
-Kyriel*eison*. *Christe*el*eison* [ed.: written xpeel]. Kyrieel*eison*. Pater noster. Credo in d*eum*.  
+Kyriel*eison*. *Christe* el*eison* [ed.: written xpeel]. Kyrieel*eison*. Pater noster. Credo in d*eum*.  
 
 <a id="f257v"></a>
 

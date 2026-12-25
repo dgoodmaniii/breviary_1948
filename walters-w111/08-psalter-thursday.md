@@ -604,7 +604,7 @@ Gl*ori*a. **a*ntiphona*** Propicius
 [ed.: A grotesque in the upper margin.]  
 esto peccatis nostris d*omi*ne. **v*ersus*** Gaudeb*un*t labia mea dum cantauero tibi. Et anima mea qua*m* redemisti. Pater noster. Ipsius pietas. Iube domne benedice*re*.  
 **L*e*c*ti*o p*ri*ma**  
-Videte enim uocatione*m* nostra*m* [ed.: sic, for uestram] fratres, quia no*n* multi sapientes secundu*m* carnem, no*n* multi potentes no*n* multi nobiles. s*ed* que stulta sunt mundi eligit d*eu*s ut co*n*fundat sapientes, et infirma mu*n*di eligit deus ut co*n*fundat forcia, *et* ignobilia et co*n*temptibilia mu*n*di eligit deus, et ea que no*n* sunt ut ea que su*n*t destrueret, ut no*n* gloriet*ur* omnis caro in co*n*spectu dei. Tu.  
+Videte enim uocatione*m* nostra*m* [ed.: sic, for uestram] fratres, quia no*n* multi sapientes secundu*m* carnem, no*n* multi potentes no*n* multi nobiles. s*ed* que stulta sunt mundi eligit d*eu*s ut co*n*fundat sapientes, et infirma mu*n*di eligit deus ut co*n*fundat forcia, *et* ignobilia et co*n*temptibilia mu*n*di eligit deus, et ea que no*n* sunt ut ea que su*n*t destrueret, ut no*n* gloriet*ur* omnis caro in co*n*spectu dei. Tu *autem domine*.  
 **R*esponsorium*** Deus in te speraui d*omi*ne no*n* co*n*fundar in et*er*nu*m*, in tua iusticia libera me. Et eri-  
 
 <a id="f153r"></a>
@@ -623,7 +623,7 @@ Ex ipso enim uos estis in *Christ*o ih*es*u qui factus nobis sapiencia*m* a deo 
 [ed.: A bird in the upper margin.]  
 tibi et anima mea quam redemisti. Du*m* defe*cerit*.  
 **L*e*c*ti*o t*er*cia**  
-Non enim iudicaui me scire aliquid int*er* uos nisi *Christu*m ih*esu*m et hunc crucifixum. Et ego in infirmitate et tremore multo fui int*er* uos. et sermo meus et p*re*dicatio mea no*n* in persuasilib*us* humane sapiencie u*er*bis, sed in ostensione spiritus *et* ueritatis [ed.: sic, for uirtutis]. ut fides n*ost*ra [ed.: sic, for uestra] no*n* sit in sapiencia hominu*m* sed in uirtute dei. Tu.  
+Non enim iudicaui me scire aliquid int*er* uos nisi *Christu*m ih*esu*m et hunc crucifixum. Et ego in infirmitate et tremore multo fui int*er* uos. et sermo meus et p*re*dicatio mea no*n* in persuasilib*us* humane sapiencie u*er*bis, sed in ostensione spiritus *et* ueritatis [ed.: sic, for uirtutis]. ut fides n*ost*ra [ed.: sic, for uestra] no*n* sit in sapiencia hominu*m* sed in uirtute dei. Tu *autem domine*.  
 **R*esponsorium*** Gaudebu*n*t labia mea du*m* cantauero tibi, et anima mea qua*m* redemisti d*omi*ne. **v*ersus*** Sed et lingua mea meditabit*ur* iusticia*m* tuam. Et anima mea.  
 
 *[Thursday lauds]*
@@ -723,7 +723,7 @@ Filij aute*m* israhel: ambulauerunt per siccum in medio eius.
 **a*ntiphona*** In et*er*nu*m* d*omi*n*u*s regnau*i*t *et* ult*ra*. **a*ntiphona*** In sanctis. **ps*almus*** Laudate do*minum*. **a*ntiphona*** Cantate d*omi*no ca*n*ticu*m* nouu*m*. [ed.: The first and third antiphons are in a later hand over erasures.]  
 **Cap*i*t*ulum*** Nox precessit dies aut*em*.  
 **ymn*us***  
-Lux ecce surgit aurea, pallens facilcat [ed.: sic, for facessat] cecitas, quo [ed.: sic, for que] nosmet in p*re*ceps diu errore traxit deuios.  
+Lux ecce surgit aurea, pallens faciscat [ed.: sic, for facessat] cecitas, quo [ed.: sic, for que] nosmet in p*re*ceps diu errore traxit deuios.  
 Hec lux [ed.: a red N has been painted for H] serenum co*n*ferat, purosq*ue* nos prestet sibi, nichil loquamur [ed.: subdolum omitted] uoluam*us* obscurum nichil.  
 Hic [ed.: sic, for Sic] tota decurrat dies, nec lingua mendax nec manus oculi nec  
 

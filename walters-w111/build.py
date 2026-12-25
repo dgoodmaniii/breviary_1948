@@ -56,6 +56,7 @@ def build(f):
         if l.startswith("#"): o += [l, ""]
         elif l.startswith("="):
             fo = l[1:]; num = 8 + (int(fo[:-1]) - 1) * 2 + (fo[-1] == "v")
+            num = {"101v": 210, "102r": 211, "102v": 209}.get(fo, num)  # misordered on the site
             o += ["", f'### Fol. {fo} ([scan]({SCAN % num})) {{#f{fo}}}', ""]
         elif l.startswith("%"): o += ["", f"*[{l[1:]}]*", ""]
         else: o.append(conv(l) + "  ")

@@ -161,6 +161,8 @@ def build(vol):
         if nums != list(range(nums[0], nums[0] + len(nums))):
             bad.append(f'{f.name}: page markers not consecutive: {nums}')
         done += len(nums)
+        plain = [PAGE.sub('', ANCHOR.sub('', b)).strip() for b in body]
+        bad += [f'{f.name}: printed twice running: {y[:60]}' for x, y in zip(plain, plain[1:]) if y and x == y]
         text = '\n\n'.join(b if b.startswith('<!--') else block(b) for b in body)
         text = ANCHOR.sub(r'[]{#\1}', LINK.sub(link, text))
 
@@ -168,7 +170,9 @@ def build(vol):
             a, b = pdf_of(pages, m.group(1))
             return f'<!-- brev_{name[0]}-{a}.pdf p. {b} = p. {m.group(1)} -->[]{{#pg-{m.group(1)}}}'
 
-        (out_dir / me).write_text(PAGE.sub(page, text) + '\n')
+        text = PAGE.sub(page, text)
+        bad += [f'{me}: broken page marker: {x.strip()}' for x in text.split('\n') if '⟦' in x or '⟧' in x]
+        (out_dir / me).write_text(text + '\n')
     for i in pending:
         if i in where:
             bad.append(f'pending.tsv: #{i} now exists, remove it from the list')

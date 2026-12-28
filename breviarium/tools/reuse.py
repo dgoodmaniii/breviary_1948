@@ -18,7 +18,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from build import expand
 
-STOP = re.compile(r'(⟦\d+⟧)?\s*(=|\{|℣|Ant[:>]|$)|\(\[|! ')
+STOP = re.compile(r'(⟦\d+⟧)?\s*(?:@[\w-]+@)?(=|\{|℣|Ant[:>]|$)|\(\[|! ')
 
 
 def body(blocks, ident):

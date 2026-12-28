@@ -918,8 +918,6 @@ Amen.
 
 ℣. Vox clamántis in desérto : Paráte viam Dómini. ℟. Rectas fácite sémitas ejus.
 
-℣. Vox clamántis in desérto : Paráte viam Dómini. ℟. Rectas fácite sémitas ejus.
-
 [Antiphona ad Benedictus ut in Proprio de Tempore.]{.rubric}
 
 [Expleto Cantico ac repetita Antiphona, dicuntur sequentes]{.rubric}
@@ -2052,8 +2050,6 @@ Deo Patri cum Fílio, \
 Sancto simul Paráclito, \
 In sæculórum sǽcula. \
 Amen.
-
-℣. Roráte, cæli, désuper, et nubes pluant justum. ℟. Aperiátur terra, et gérminet Salvatórem.
 
 ℣. Roráte, cæli, désuper, et nubes pluant justum. ℟. Aperiátur terra, et gérminet Salvatórem.
 

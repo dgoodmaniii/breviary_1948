@@ -1067,8 +1067,6 @@ Amen.
 
 ℣. Vox clamántis in desérto : Paráte viam Dómini. ℟. Rectas fácite sémitas ejus.
 
-℣. Vox clamántis in desérto : Paráte viam Dómini. ℟. Rectas fácite sémitas ejus.
-
 [Antiphona ad Benedictus ut in Proprio de Tempore.]{.rubric}
 
 [Expleto Cantico ac repetita Antiphona, dicuntur sequentes]{.rubric}

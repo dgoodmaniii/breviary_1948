@@ -1533,8 +1533,7 @@ Ant: @ant-dominica-alleluja-deduc-me@Allelúja, deduc me, Dómine, in sémitam m
 
 / ^R^ector potens, verax Deus,
 / Qui témperas rerum vices,
-⟦66⟧
-/ Splendóre mane illúminas,
+/ ⟦66⟧Splendóre mane illúminas,
 / Et ígnibus merídiem :
 
 / Exstíngue flammas lítium,

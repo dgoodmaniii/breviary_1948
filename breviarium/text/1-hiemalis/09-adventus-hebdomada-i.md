@@ -51,8 +51,7 @@ Intácta prodis víctima.
 
 Cujus potéstas glóriæ, \
 Noménque cum primum sonat, \
-20⟧ \
-Et cǽlites et ínferi \
+<!-- brev_1-9.pdf p. 9 = p. 320 -->[]{#pg-320}Et cǽlites et ínferi \
 Treménte curvántur genu.
 
 Te deprecámur últimæ \
@@ -65,8 +64,6 @@ Deo Patri cum Fílio, \
 Sancto simul Paráclito, \
 In sæculórum sǽcula. \
 Amen.
-
-℣. Roráte, cæli, désuper, et nubes pluant justum. ℟. Aperiátur terra, et gérminet Salvatórem.
 
 []{#versus-rorate-caeli-proprium}℣. Roráte, cæli, désuper, et nubes pluant justum. ℟. Aperiátur terra, et gérminet Salvatórem.
 
@@ -245,8 +242,6 @@ Deo Patri cum Fílio, \
 Sancto simul Paráclito, \
 In sæculórum sǽcula. \
 Amen.
-
-℣. Vox clamántis in desérto : Paráte viam Dómini. ℟. Rectas fácite sémitas ejus.
 
 []{#versus-vox-clamantis-proprium}℣. Vox clamántis in desérto : Paráte viam Dómini. ℟. Rectas fácite sémitas ejus.
 
@@ -626,8 +621,6 @@ Deo Patri cum Fílio, \
 Sancto simul Paráclito, \
 In sæculórum sǽcula. \
 Amen.
-
-℣. Roráte, cæli, désuper, et nubes pluant justum. ℟. Aperiátur terra, et gérminet Salvatórem.
 
 ℣. Roráte, cæli, désuper, et nubes pluant justum. ℟. Aperiátur terra, et gérminet Salvatórem.
 

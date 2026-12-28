@@ -1727,8 +1727,7 @@ Fiat cor meum immaculátum in justificatiónibus tuis, \* ut non confúndar.
 
 [R]{.lettrine}ector potens, verax Deus, \
 Qui témperas rerum vices, \
-6⟧ \
-Splendóre mane illúminas, \
+<!-- brev_1-4.pdf p. 5 = p. 66 -->[]{#pg-66}Splendóre mane illúminas, \
 Et ígnibus merídiem :
 
 Exstíngue flammas lítium, \

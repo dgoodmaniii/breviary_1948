@@ -58,13 +58,14 @@ def main():
     for f in sorted(src.glob('*.txt')):
         if f.resolve() != target.resolve():
             done += expand(f.stem, f.read_text(), taken, False).split('\n\n')
-    text = target.read_text()
+    text, errors = target.read_text(), []
     while (m := re.search(r'^%([%>]) (.*)$', text, re.M)):
         ident, *changes = [p.strip() for p in m[2].split(' | ')]
         here = expand(target.stem, text[:m.start()], set(taken), False).split('\n\n')
         new = run(src, ident) if m[1] == '>' else body(here, ident) or body(done, ident)
         if not new:
-            sys.exit(f'nothing under #{ident}')
+            errors.append(f'nothing under #{ident}')
+            new = '?'
         for c in changes:
             if '=>' in c:
                 old, repl = c.split('=>')
@@ -75,9 +76,12 @@ def main():
                 repl, old = repl[:-2], re.sub(r'^⟦\d+⟧\s?|~~$', '', old)
             old, repl = old.replace('\\n', '\n'), repl.replace('\\n', '\n')
             if new.count(old) != 1:
-                sys.exit(f'{m[1]} {ident}: "{old}" found {new.count(old)} times')
+                errors.append(f'{m[1]} {ident}: "{old}" found {new.count(old)} times')
+                continue
             new = new.replace(old, repl)
         text = text[:m.start()] + new + text[m.end():]
+    if errors:
+        sys.exit('\n'.join(errors))
     target.write_text(text)
 
 

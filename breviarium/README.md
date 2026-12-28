@@ -9,6 +9,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Ordinarium divini Officii](text/1-hiemalis/01-ordinarium.md) | 1–35 | done |
 | 1 Hiemalis | [Psalterium: Dominica](text/1-hiemalis/02-psalterium-dominica.md) | 36–78 | done |
 | 1 Hiemalis | [Psalterium: Feria secunda](text/1-hiemalis/03-psalterium-feria-ii.md) | 78–117 | done |
+| 1 Hiemalis | [Psalterium: Feria tertia](text/1-hiemalis/04-psalterium-feria-iii.md) | 117–155 | done |
 | 1 Hiemalis | everything else | iij–xcij, 117 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 

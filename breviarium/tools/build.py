@@ -131,6 +131,8 @@ def build(vol):
         source[f] = expand(f.stem, f.read_text(), taken)
     for f in files:
         t = source[f]
+        for ln in re.findall(r'^%[%>].*', t, re.M):
+            bad.append(f'{f.name}: reuse.py has not filled in "{ln[:60]}"')
         for i in ANCHOR.findall(t) + re.findall(r'^= .* #([\w-]+)$', t, re.M) + ['pg-' + p for p in PAGE.findall(t)]:
             if i in where:
                 bad.append(f'{f.name}: duplicate id {i}')

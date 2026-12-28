@@ -21,7 +21,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Proprium de Tempore: Vigil and Nativity of the Lord](text/1-hiemalis/13-nativitas-domini.md) | 381–405 | done |
 | 1 Hiemalis | [Proprium de Tempore: St Stephen, St John, Holy Innocents](text/1-hiemalis/14-stephanus-joannes-innocentes.md) | 406–426 | done |
 | 1 Hiemalis | [Proprium de Tempore: Sunday within the Octave, St Thomas, sixth day, St Silvester](text/1-hiemalis/15-infra-octavam-nativitatis.md) | 426–446 | done |
-| 1 Hiemalis | everything else | iij–xcij, 446 ff., [1]–[295] | to do |
+| 1 Hiemalis | [Proprium de Tempore: Circumcision of the Lord](text/1-hiemalis/16-in-circumcisione-domini.md) | 446–460 | done |
+| 1 Hiemalis | everything else | iij–xcij, 460 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

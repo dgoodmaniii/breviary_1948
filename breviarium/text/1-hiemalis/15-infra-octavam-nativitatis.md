@@ -347,7 +347,7 @@ Amen.
 [In I Nocturno]{#s-thomae-in-i-nocturno .nocturn}
 :::
 
-[Lectiones de Epistola B. Pauli ad Romanos hoc triduo appositæ, semper leguntur, in sua quæque die, cum Responsoriis de Dominica infra Octavam, sive fiat Officium de Sancto, sive de Dominica, sive de Octava Nativitatis; nisi tamen legendæ sint Lectiones propriæ aut de Communi cujusvis Festi occurrentis, juxta Rubricas, quo in casu Lectiones de Epistola ad <!-- brev_1-11.pdf p. 22 = p. 433 -->[]{#pg-433} Romanos ea die omittuntur. Lectiones tamen de Initio ejusdem Epistolæ hodie assignatæ, si impediantur ut supra, transferuntur in sequentem diem in qua primo de eadem Epistola secus legi deberet, non excluso ipso Festo Circumcisionis Domini,<!-- ref pending: #in-circumcisione-domini, p. 446 --> retentis tamen, hoc in casu, Responsoriis eidem Circumcisionis Festo assignatis.]{.rubric}
+[Lectiones de Epistola B. Pauli ad Romanos hoc triduo appositæ, semper leguntur, in sua quæque die, cum Responsoriis de Dominica infra Octavam, sive fiat Officium de Sancto, sive de Dominica, sive de Octava Nativitatis; nisi tamen legendæ sint Lectiones propriæ aut de Communi cujusvis Festi occurrentis, juxta Rubricas, quo in casu Lectiones de Epistola ad <!-- brev_1-11.pdf p. 22 = p. 433 -->[]{#pg-433} Romanos ea die omittuntur. Lectiones tamen de Initio ejusdem Epistolæ hodie assignatæ, si impediantur ut supra, transferuntur in sequentem diem in qua primo de eadem Epistola secus legi deberet, non excluso ipso [Festo Circumcisionis Domini,](16-in-circumcisione-domini.md#in-circumcisione-domini) retentis tamen, hoc in casu, Responsoriis eidem Circumcisionis Festo assignatis.]{.rubric}
 
 ::: heading
 [Incipit Epístola beáti Pauli Apóstoli ad Romános]{.source}
@@ -725,6 +725,6 @@ Amen.
 
 [C]{.lettrine}oncéde, quǽsumus, omnípotens Deus : ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum.
 
-[Vesperæ dicuntur de sequenti,<!-- ref pending: #in-circumcisione-domini, p. 446 --> sine Commemoratione.]{.rubric}
+[Vesperæ dicuntur [de sequenti,](16-in-circumcisione-domini.md#in-circumcisione-domini) sine Commemoratione.]{.rubric}
 
-[¶ Ubi tamen hoc vel aliud Festum sub ritu duplici I classis hac die recolatur, in II Vesperis Antiphonæ et Psalmi dicuntur [de Nativitate Domini 402,](13-nativitas-domini.md#in-nativitate-domini-in-ii-vesperis) et a Capitulo fit de Festo occurrenti, cum Commemoratione tantum sequentis Festi Circumcisionis.<!-- ref pending: #in-circumcisione-domini, p. 446 -->]{.rubric}
+[¶ Ubi tamen hoc vel aliud Festum sub ritu duplici I classis hac die recolatur, in II Vesperis Antiphonæ et Psalmi dicuntur [de Nativitate Domini 402,](13-nativitas-domini.md#in-nativitate-domini-in-ii-vesperis) et a Capitulo fit de Festo occurrenti, cum Commemoratione tantum sequentis Festi [Circumcisionis.](16-in-circumcisione-domini.md#in-circumcisione-domini)]{.rubric}

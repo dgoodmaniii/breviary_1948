@@ -1063,7 +1063,7 @@ Confitébor tibi quóniam exaudísti me : \* et factus es mihi in salútem.
 
 Confitémini Dómino quóniam bonus : \* quóniam in sǽculum misericórdia ejus.
 
-[¶ In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona, etiam ad Tertiam, Sextam et Nonam, ut in Proprio de Tempore; atque loco præcedentis]{.rubric} [[Ps. 117]{.rubric} Confitémini](#psalmus-117-dominica), [dicuntur sequentes [Ps. 92](#psalmus-92-dominica) et [99](#psalmus-99-dominica), qui in Laudibus locum non habuerunt :]{.rubric}
+[¶ In Dominicis [Septuagesimæ](28-hebdomada-septuagesimae.md#dominica-in-septuagesima-ad-primam), [Sexagesimæ](29-hebdomada-sexagesimae.md#dominica-in-sexagesima-ad-primam) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima-ad-primam), Antiphona, etiam ad Tertiam, Sextam et Nonam, ut in Proprio de Tempore; atque loco præcedentis]{.rubric} [[Ps. 117]{.rubric} Confitémini](#psalmus-117-dominica), [dicuntur sequentes [Ps. 92](#psalmus-92-dominica) et [99](#psalmus-99-dominica), qui in Laudibus locum non habuerunt :]{.rubric}
 
 ::: heading
 [Psalmus 92]{#psalmus-92-dominica .psalm}
@@ -2211,7 +2211,7 @@ Sed nos qui vívimus, benedícimus Dómino, \* ex hoc nunc et usque in sǽculum.
 [Per Annum]{.season}
 :::
 
-[In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ <!-- brev_1-4.pdf p. 13 = p. 74 -->[]{#pg-74} Capitulum ut in Proprio de Tempore; in Dominicis autem post Epiphaniam a die 14 Januarii ac deinceps ante Septuagesimam occurrentibus dicitur]{.rubric}
+[In Dominicis [Septuagesimæ](28-hebdomada-septuagesimae.md#dominica-in-septuagesima-ad-vesperas), [Sexagesimæ](29-hebdomada-sexagesimae.md#dominica-in-sexagesima-ad-vesperas) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima-ad-vesperas) <!-- brev_1-4.pdf p. 13 = p. 74 -->[]{#pg-74} Capitulum ut in Proprio de Tempore; in Dominicis autem post Epiphaniam a die 14 Januarii ac deinceps ante Septuagesimam occurrentibus dicitur]{.rubric}
 
 ::: heading
 [Capitulum]{#capitulum-benedictus-deus .capitulum} [2 Cor. 1, 3-4]{.citation}

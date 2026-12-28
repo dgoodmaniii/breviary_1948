@@ -1768,7 +1768,7 @@ Ant: Dóminus ædíficet nobis domum, et custódiat civitátem.
 
 ℣. Dirigátur, Dómine, orátio mea. ℟. Sicut incénsum in conspéctu tuo.
 
-{Feria III post Dominicam Septuagesimæ, Sexagesimæ et Quinquagesimæ Ant. ad Magnificat ut in Proprio de Tempore; alias}
+{Feria III post Dominicam [Septuagesimæ](#hebdomada-septuagesimae-feria-iii), [Sexagesimæ](#hebdomada-sexagesimae-feria-iii) et [Quinquagesimæ](#hebdomada-quinquagesimae-feria-iii) Ant. ad Magnificat ut in Proprio de Tempore; alias}
 
 {Ad Magnif.} Ant: Exsultávit * spíritus meus in Deo, salutári meo.
 

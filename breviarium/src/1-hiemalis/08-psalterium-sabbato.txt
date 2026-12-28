@@ -84,7 +84,7 @@
 / Regnans per omne sǽculum.
 / Amen.
 
-{¶ In Sabbato post Cineres, ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphonis ad Benedictus et Magnificat, in Proprio de Tempore exstantibus.}
+{¶ In [Sabbato post Cineres](#sabbato-post-cineres), ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphonis ad Benedictus et Magnificat, in Proprio de Tempore exstantibus.}
 
 = nocturn: In I Nocturno #sabbato-in-i-nocturno
 
@@ -1026,7 +1026,7 @@ Ant: Laudáte Dóminum secúndum multitúdinem magnitúdinis ejus.
 
 ℣. Repléti sumus mane misericórdia tua. ℟. Exsultávimus, et delectáti sumus.
 
-{Sabbato post Cineres Antiphona ad Benedictus ut in Proprio de Tempore; alias}
+{[Sabbato post Cineres](#sabbato-post-cineres) Antiphona ad Benedictus ut in Proprio de Tempore; alias}
 
 {Ad Bened.} Ant: Illúmina, Dómine, * sedéntes in ténebris et umbra mortis, et dírige pedes nostros in viam pacis.
 

@@ -1847,7 +1847,7 @@ Ant: Lætátus sum in his, quæ dicta sunt mihi.
 
 ℣. Dirigátur, Dómine, orátio mea. ℟. Sicut incénsum in conspéctu tuo.
 
-{A Feria II post Dominicam Septuagesimæ usque ad Feriam VI post Cineres inclusive, in singulis Feriis Ant. ad Magnificat, ut in Proprio de Tempore; in aliis vero Feriis per Annum, Ant. ad Magnificat dicitur quotidie de Feria currenti, ut in Psalterio hic et alibi apponitur.}
+{A Feria II post Dominicam [Septuagesimæ](#hebdomada-septuagesimae-feria-ii) usque ad [Feriam VI post Cineres](#feria-vi-post-cineres) inclusive, in singulis Feriis Ant. ad Magnificat, ut in Proprio de Tempore; in aliis vero Feriis per Annum, Ant. ad Magnificat dicitur quotidie de Feria currenti, ut in Psalterio hic et alibi apponitur.}
 
 {Ad Magnif.} Ant: Magníficat * † ánima mea Dóminum, quia respéxit Deus humilitátem meam.
 

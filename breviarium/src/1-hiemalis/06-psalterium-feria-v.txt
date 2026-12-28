@@ -80,7 +80,7 @@
 / Regnans per omne sǽculum.
 / Amen.
 
-{¶ In Feria V post Cineres, ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphonis ad Benedictus et Magnificat in Proprio de Tempore exstantibus.}
+{¶ In [Feria V post Cineres](#feria-v-post-cineres), ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphonis ad Benedictus et Magnificat in Proprio de Tempore exstantibus.}
 
 = nocturn: In I Nocturno #feria-quinta-in-i-nocturno
 
@@ -932,7 +932,7 @@ Ant: Laudáte Dóminum, qui sanat contrítos corde, et álligat contritiónes e�
 
 ℣. Repléti sumus mane misericórdia tua. ℟. Exsultávimus, et delectáti sumus.
 
-{Feria V post Cineres Ant. ad Benedictus ut in Proprio de Tempore; alias}
+{[Feria V post Cineres](#feria-v-post-cineres) Ant. ad Benedictus ut in Proprio de Tempore; alias}
 
 {Ad Bened.} Ant: In sanctitáte * serviámus Dómino, et liberábit nos ab inimícis nostris.
 
@@ -1847,7 +1847,7 @@ Ant: Confitébor nómini tuo, Dómine, super misericórdia et veritáte tua.
 
 ℣. Dirigátur, Dómine, orátio mea. ℟. Sicut incénsum in conspéctu tuo.
 
-{Feria V post Dominicam Septuagesimæ et Sexagesimæ ac Feria V post Cineres Antiphona ad Magnificat ut in Proprio de Tempore; alias}
+{Feria V post Dominicam [Septuagesimæ](#hebdomada-septuagesimae-feria-v) et [Sexagesimæ](#hebdomada-sexagesimae-feria-v) ac [Feria V post Cineres](#feria-v-post-cineres) Antiphona ad Magnificat ut in Proprio de Tempore; alias}
 
 {Ad Magnif.} Ant: Fecit Deus * poténtiam in bráchio suo : dispérsit supérbos mente cordis sui.
 

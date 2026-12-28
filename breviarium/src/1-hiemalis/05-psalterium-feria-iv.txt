@@ -82,7 +82,7 @@
 / Regnans per omne sǽculum.
 / Amen.
 
-{¶ In Feria IV Cinerum et in sequentibus Feriis usque ad Nonam Sabbati ante Dominicam I Quadragesimæ inclusive, ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphona ad Benedictus et Magnificat, in Proprio de Tempore exstantibus.}
+{¶ In [Feria IV Cinerum](#feria-iv-cinerum) et in sequentibus Feriis usque ad Nonam Sabbati ante Dominicam I Quadragesimæ inclusive, ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphona ad Benedictus et Magnificat, in Proprio de Tempore exstantibus.}
 
 = nocturn: In I Nocturno #feria-quarta-in-i-nocturno
 
@@ -954,7 +954,7 @@ Ant: Lauda, ánima mea, Dóminum, qui érigit elísos, et díligit justos.
 
 ℣. Repléti sumus mane misericórdia tua. ℟. Exsultávimus, et delectáti sumus.
 
-{Feria IV Cinerum Ant. ad Benedictus ut in Proprio de Tempore.}
+{[Feria IV Cinerum](#feria-iv-cinerum) Ant. ad Benedictus ut in Proprio de Tempore.}
 
 {Ad Bened.} Ant: De manu ómnium, * qui odérunt nos, liberávit nos Dóminus.
 
@@ -1919,7 +1919,7 @@ Ant: Elégit Dóminus Sion in habitatiónem sibi.
 
 ℣. Dirigátur, Dómine, orátio mea. ℟. Sicut incénsum in conspéctu tuo.
 
-{Feria IV post Dominicam Septuagesimæ et Sexagesimæ ac Feria IV Cinerum Antiphona ad Magnificat ut in Proprio de Tempore, alias}
+{Feria IV post Dominicam [Septuagesimæ](#hebdomada-septuagesimae-feria-iv) et [Sexagesimæ](#hebdomada-sexagesimae-feria-iv) ac [Feria IV Cinerum](#feria-iv-cinerum) Antiphona ad Magnificat ut in Proprio de Tempore, alias}
 
 {Ad Magnif.} Ant: Respéxit Dóminus * humilitátem meam, et fecit in me magna, qui potens est.
 

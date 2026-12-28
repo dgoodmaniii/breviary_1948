@@ -100,7 +100,7 @@ Cum Spíritu Paráclito \
 Regnans per omne sǽculum. \
 Amen.
 
-[¶ In Sabbato post Cineres, ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphonis ad Benedictus et Magnificat, in Proprio de Tempore exstantibus.]{.rubric}
+[¶ In [Sabbato post Cineres](30-hebdomada-quinquagesimae.md#sabbato-post-cineres), ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphonis ad Benedictus et Magnificat, in Proprio de Tempore exstantibus.]{.rubric}
 
 ::: heading
 [In I Nocturno]{#sabbato-in-i-nocturno .nocturn}
@@ -1122,7 +1122,7 @@ Amen.
 
 ℣. Repléti sumus mane misericórdia tua. ℟. Exsultávimus, et delectáti sumus.
 
-[Sabbato post Cineres Antiphona ad Benedictus ut in Proprio de Tempore; alias]{.rubric}
+[[Sabbato post Cineres](30-hebdomada-quinquagesimae.md#sabbato-post-cineres) Antiphona ad Benedictus ut in Proprio de Tempore; alias]{.rubric}
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Illúmina, Dómine, \* sedéntes in ténebris et umbra mortis, et dírige pedes nostros in viam pacis.
 

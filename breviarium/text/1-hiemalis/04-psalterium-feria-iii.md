@@ -2034,7 +2034,7 @@ Amen.
 
 ℣. Dirigátur, Dómine, orátio mea. ℟. Sicut incénsum in conspéctu tuo.
 
-[Feria III post Dominicam Septuagesimæ, Sexagesimæ et Quinquagesimæ Ant. ad Magnificat ut in Proprio de Tempore; alias]{.rubric}
+[Feria III post Dominicam [Septuagesimæ](28-hebdomada-septuagesimae.md#hebdomada-septuagesimae-feria-iii), [Sexagesimæ](29-hebdomada-sexagesimae.md#hebdomada-sexagesimae-feria-iii) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#hebdomada-quinquagesimae-feria-iii) Ant. ad Magnificat ut in Proprio de Tempore; alias]{.rubric}
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Exsultávit \* spíritus meus in Deo, salutári meo.
 

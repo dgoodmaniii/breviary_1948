@@ -98,7 +98,7 @@ Cum Spíritu Paráclito \
 Regnans per omne sǽculum. \
 Amen.
 
-[¶ In Feria IV Cinerum et in sequentibus Feriis usque ad Nonam Sabbati ante Dominicam I Quadragesimæ inclusive, ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphona ad Benedictus et Magnificat, in Proprio de Tempore exstantibus.]{.rubric}
+[¶ In [Feria IV Cinerum](30-hebdomada-quinquagesimae.md#feria-iv-cinerum) et in sequentibus Feriis usque ad Nonam Sabbati ante Dominicam I Quadragesimæ inclusive, ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphona ad Benedictus et Magnificat, in Proprio de Tempore exstantibus.]{.rubric}
 
 ::: heading
 [In I Nocturno]{#feria-quarta-in-i-nocturno .nocturn}
@@ -1056,7 +1056,7 @@ Amen.
 
 ℣. Repléti sumus mane misericórdia tua. ℟. Exsultávimus, et delectáti sumus.
 
-[Feria IV Cinerum Ant. ad Benedictus ut in Proprio de Tempore.]{.rubric}
+[[Feria IV Cinerum](30-hebdomada-quinquagesimae.md#feria-iv-cinerum) Ant. ad Benedictus ut in Proprio de Tempore.]{.rubric}
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} De manu ómnium, \* qui odérunt nos, liberávit nos Dóminus.
 
@@ -2193,7 +2193,7 @@ Amen.
 
 ℣. Dirigátur, Dómine, orátio mea. ℟. Sicut incénsum in conspéctu tuo.
 
-[Feria IV post Dominicam Septuagesimæ et Sexagesimæ ac Feria IV Cinerum Antiphona ad Magnificat ut in Proprio de Tempore, alias]{.rubric}
+[Feria IV post Dominicam [Septuagesimæ](28-hebdomada-septuagesimae.md#hebdomada-septuagesimae-feria-iv) et [Sexagesimæ](29-hebdomada-sexagesimae.md#hebdomada-sexagesimae-feria-iv) ac [Feria IV Cinerum](30-hebdomada-quinquagesimae.md#feria-iv-cinerum) Antiphona ad Magnificat ut in Proprio de Tempore, alias]{.rubric}
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Respéxit Dóminus \* humilitátem meam, et fecit in me magna, qui potens est.
 

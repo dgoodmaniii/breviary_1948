@@ -56,7 +56,7 @@ Amen.
 [In I Nocturno]{#dominica-in-sexagesima-in-i-nocturno .nocturn}
 :::
 
-[Sequentes Lectiones I Nocturni, si hac nocte dici non potuerint, ponuntur cum suis Responsoriis prima die infra hebdomadam, in qua dicendæ sint Lectiones de Scriptura occurrenti; quod servatur de Lectionibus et Responsoriis I Nocturni sequentis Dominicæ Quinquagesimæ.<!-- ref pending: #dominica-in-quinquagesima, p. 651 -->]{.rubric}
+[Sequentes Lectiones I Nocturni, si hac nocte dici non potuerint, ponuntur cum suis Responsoriis prima die infra hebdomadam, in qua dicendæ sint Lectiones de Scriptura occurrenti; quod servatur de Lectionibus et Responsoriis I Nocturni sequentis [Dominicæ Quinquagesimæ.](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima)]{.rubric}
 
 ::: heading
 [De libro Génesis]{.source}

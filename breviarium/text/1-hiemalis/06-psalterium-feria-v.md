@@ -96,7 +96,7 @@ Cum Spíritu Paráclito \
 Regnans per omne sǽculum. \
 Amen.
 
-[¶ In Feria V post Cineres, ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphonis ad Benedictus et Magnificat in Proprio de Tempore exstantibus.]{.rubric}
+[¶ In [Feria V post Cineres](30-hebdomada-quinquagesimae.md#feria-v-post-cineres), ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphonis ad Benedictus et Magnificat in Proprio de Tempore exstantibus.]{.rubric}
 
 ::: heading
 [In I Nocturno]{#feria-quinta-in-i-nocturno .nocturn}
@@ -1026,7 +1026,7 @@ Amen.
 
 ℣. Repléti sumus mane misericórdia tua. ℟. Exsultávimus, et delectáti sumus.
 
-[Feria V post Cineres Ant. ad Benedictus ut in Proprio de Tempore; alias]{.rubric}
+[[Feria V post Cineres](30-hebdomada-quinquagesimae.md#feria-v-post-cineres) Ant. ad Benedictus ut in Proprio de Tempore; alias]{.rubric}
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} In sanctitáte \* serviámus Dómino, et liberábit nos ab inimícis nostris.
 
@@ -2113,7 +2113,7 @@ Amen.
 
 ℣. Dirigátur, Dómine, orátio mea. ℟. Sicut incénsum in conspéctu tuo.
 
-[Feria V post Dominicam Septuagesimæ et Sexagesimæ ac Feria V post Cineres Antiphona ad Magnificat ut in Proprio de Tempore; alias]{.rubric}
+[Feria V post Dominicam [Septuagesimæ](28-hebdomada-septuagesimae.md#hebdomada-septuagesimae-feria-v) et [Sexagesimæ](29-hebdomada-sexagesimae.md#hebdomada-sexagesimae-feria-v) ac [Feria V post Cineres](30-hebdomada-quinquagesimae.md#feria-v-post-cineres) Antiphona ad Magnificat ut in Proprio de Tempore; alias]{.rubric}
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Fecit Deus \* poténtiam in bráchio suo : dispérsit supérbos mente cordis sui.
 

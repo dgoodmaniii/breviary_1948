@@ -2113,7 +2113,7 @@ Amen.
 
 ℣. Dirigátur, Dómine, orátio mea. ℟. Sicut incénsum in conspéctu tuo.
 
-[A Feria II post Dominicam Septuagesimæ usque ad Feriam VI post Cineres inclusive, in singulis Feriis Ant. ad Magnificat, ut in Proprio de Tempore; in aliis vero Feriis per Annum, Ant. ad Magnificat dicitur quotidie de Feria currenti, ut in Psalterio hic et alibi apponitur.]{.rubric}
+[A Feria II post Dominicam [Septuagesimæ](28-hebdomada-septuagesimae.md#hebdomada-septuagesimae-feria-ii) usque ad [Feriam VI post Cineres](30-hebdomada-quinquagesimae.md#feria-vi-post-cineres) inclusive, in singulis Feriis Ant. ad Magnificat, ut in Proprio de Tempore; in aliis vero Feriis per Annum, Ant. ad Magnificat dicitur quotidie de Feria currenti, ut in Psalterio hic et alibi apponitur.]{.rubric}
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Magníficat \* † ánima mea Dóminum, quia respéxit Deus humilitátem meam.
 

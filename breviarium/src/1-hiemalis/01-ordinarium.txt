@@ -407,7 +407,7 @@ In publica vero recitatione {Matutinum in Choro a Laudibus separari non potest.}
 
 = season: Per Annum
 
-{In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore, Hymnus et Versus [ut in Psalterio](#psalterium-dominica-ad-laudes).}
+{In Officio dominicali : In Dominicis [Septuagesimæ](#dominica-in-septuagesima-ad-laudes), [Sexagesimæ](#dominica-in-sexagesima-ad-laudes) et [Quinquagesimæ](#dominica-in-quinquagesima-ad-laudes), Capitulum ut in Proprio de Tempore, Hymnus et Versus [ut in Psalterio](#psalterium-dominica-ad-laudes).}
 
 {In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus [ut in Psalterio](#psalterium-dominica-ad-laudes).}
 
@@ -604,7 +604,7 @@ Orémus.
 
 = season: Per Annum
 
-{In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ Antiphona ut in Proprio de Tempore.}
+{In Officio dominicali : In Dominicis [Septuagesimæ](#dominica-in-septuagesima-ad-primam), [Sexagesimæ](#dominica-in-sexagesima-ad-primam) et [Quinquagesimæ](#dominica-in-quinquagesima-ad-primam) Antiphona ut in Proprio de Tempore.}
 
 {In Dominicis per Annum minoribus, extra Octavam ⟦15⟧ Nativitatis, Antiphona [ut in Psalterio](#psalterium-dominica-ad-primam).}
 
@@ -800,7 +800,7 @@ Orémus.
 
 = season: Per Annum
 
-{In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona et Capitulum ut in Proprio de Tempore.}
+{In Officio dominicali : In Dominicis [Septuagesimæ](#dominica-in-septuagesima-ad-tertiam), [Sexagesimæ](#dominica-in-sexagesima-ad-tertiam) et [Quinquagesimæ](#dominica-in-quinquagesima-ad-tertiam), Antiphona et Capitulum ut in Proprio de Tempore.}
 
 {In Dominicis per Annum minoribuc <!-- sic: for minoribus -->, extra Octavam Nativitatis, Antiphona [ut in Psalterio](#psalterium-dominica-ad-tertiam), et dicitur sequens}
 
@@ -890,7 +890,7 @@ Orémus.
 
 = season: Per Annum
 
-{In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona et Capitulum ut in Proprio de Tempore.}
+{In Officio dominicali : In Dominicis [Septuagesimæ](#dominica-in-septuagesima-ad-sextam), [Sexagesimæ](#dominica-in-sexagesima-ad-sextam) et [Quinquagesimæ](#dominica-in-quinquagesima-ad-sextam), Antiphona et Capitulum ut in Proprio de Tempore.}
 
 {In Dominicis per Annum minoribus, extra Octavam Nativitatis, Antiphona [ut in Psalterio](#psalterium-dominica-ad-sextam), et dicitur sequens}
 
@@ -978,7 +978,7 @@ Orémus.
 
 = season: Per Annum
 
-{In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona et Capitulum ut in Proprio de Tempore.}
+{In Officio dominicali : In Dominicis [Septuagesimæ](#dominica-in-septuagesima-ad-nonam), [Sexagesimæ](#dominica-in-sexagesima-ad-nonam) et [Quinquagesimæ](#dominica-in-quinquagesima-ad-nonam), Antiphona et Capitulum ut in Proprio de Tempore.}
 
 {In Dominicis per Annum minoribus, extra Octavam Nativitatis, Antiphona [ut in Psalterio](#psalterium-dominica-ad-nonam), et dicitur sequens}
 
@@ -1052,7 +1052,7 @@ Orémus.
 
 = season: Per Annum
 
-{In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore; Hymnus et Versus ad I Vesperas [e Sabbato](#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](#psalterium-dominica-ad-vesperas), ut in Psalterio.}
+{In Officio dominicali : In Dominicis [Septuagesimæ](#dominica-in-septuagesima-ad-vesperas), [Sexagesimæ](#dominica-in-sexagesima-ad-vesperas) et [Quinquagesimæ](#dominica-in-quinquagesima-ad-vesperas), Capitulum ut in Proprio de Tempore; Hymnus et Versus ad I Vesperas [e Sabbato](#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](#psalterium-dominica-ad-vesperas), ut in Psalterio.}
 
 {In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus ad I Vesperas [e Sabbato](#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](#psalterium-dominica-ad-vesperas), ut in Psalterio.}
 

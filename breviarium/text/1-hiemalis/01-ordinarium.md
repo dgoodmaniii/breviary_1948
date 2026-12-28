@@ -478,7 +478,7 @@ In publica vero recitatione [Matutinum in Choro a Laudibus separari non potest.]
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore, Hymnus et Versus [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-laudes).]{.rubric}
+[In Officio dominicali : In Dominicis [Septuagesimæ](28-hebdomada-septuagesimae.md#dominica-in-septuagesima-ad-laudes), [Sexagesimæ](29-hebdomada-sexagesimae.md#dominica-in-sexagesima-ad-laudes) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima-ad-laudes), Capitulum ut in Proprio de Tempore, Hymnus et Versus [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-laudes).]{.rubric}
 
 [In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-laudes).]{.rubric}
 
@@ -696,7 +696,7 @@ Amen.
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ Antiphona ut in Proprio de Tempore.]{.rubric}
+[In Officio dominicali : In Dominicis [Septuagesimæ](28-hebdomada-septuagesimae.md#dominica-in-septuagesima-ad-primam), [Sexagesimæ](29-hebdomada-sexagesimae.md#dominica-in-sexagesima-ad-primam) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima-ad-primam) Antiphona ut in Proprio de Tempore.]{.rubric}
 
 [In Dominicis per Annum minoribus, extra Octavam <!-- brev_1-3.pdf p. 4 = p. 15 -->[]{#pg-15} Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-primam).]{.rubric}
 
@@ -916,7 +916,7 @@ Amen.
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
+[In Officio dominicali : In Dominicis [Septuagesimæ](28-hebdomada-septuagesimae.md#dominica-in-septuagesima-ad-tertiam), [Sexagesimæ](29-hebdomada-sexagesimae.md#dominica-in-sexagesima-ad-tertiam) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima-ad-tertiam), Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
 
 [In Dominicis per Annum minoribuc <!-- sic: for minoribus -->, extra Octavam Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-tertiam), et dicitur sequens]{.rubric}
 
@@ -1020,7 +1020,7 @@ Amen.
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
+[In Officio dominicali : In Dominicis [Septuagesimæ](28-hebdomada-septuagesimae.md#dominica-in-septuagesima-ad-sextam), [Sexagesimæ](29-hebdomada-sexagesimae.md#dominica-in-sexagesima-ad-sextam) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima-ad-sextam), Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
 
 [In Dominicis per Annum minoribus, extra Octavam Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-sextam), et dicitur sequens]{.rubric}
 
@@ -1122,7 +1122,7 @@ Amen.
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
+[In Officio dominicali : In Dominicis [Septuagesimæ](28-hebdomada-septuagesimae.md#dominica-in-septuagesima-ad-nonam), [Sexagesimæ](29-hebdomada-sexagesimae.md#dominica-in-sexagesima-ad-nonam) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima-ad-nonam), Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
 
 [In Dominicis per Annum minoribus, extra Octavam Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-nonam), et dicitur sequens]{.rubric}
 
@@ -1208,7 +1208,7 @@ Orémus.
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore; Hymnus et Versus ad I Vesperas [e Sabbato](08-psalterium-sabbato.md#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
+[In Officio dominicali : In Dominicis [Septuagesimæ](28-hebdomada-septuagesimae.md#dominica-in-septuagesima-ad-vesperas), [Sexagesimæ](29-hebdomada-sexagesimae.md#dominica-in-sexagesima-ad-vesperas) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima-ad-vesperas), Capitulum ut in Proprio de Tempore; Hymnus et Versus ad I Vesperas [e Sabbato](08-psalterium-sabbato.md#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
 
 [In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus ad I Vesperas [e Sabbato](08-psalterium-sabbato.md#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
 

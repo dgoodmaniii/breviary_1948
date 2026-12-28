@@ -542,7 +542,7 @@ Servíle corpus índuit : \
 Ut carne carnem líberans, \
 Ne pérderet quos cóndidit.
 
-Castæ Paréntis víscera \
+Castæ paréntis víscera \
 Cæléstis intrat grátia : \
 Venter Puéllæ bájulat \
 Secréta, quæ non nóverat.
@@ -627,4 +627,4 @@ Amen.
 
 [[Completorium de Dominica.](02-psalterium-dominica.md#psalterium-dominica-ad-completorium)]{.rubric}
 
-[¶ Officium Dominicæ quæ vel a die 1 ad 6 Januarii occurrit, vel die 7 a supervenienti Dominica infra Octavam Epiphaniæ impeditur, fit in Vigilia ipsius Epiphaniæ, ut infra suo loco dicitur<!-- ref pending: #vigilia-epiphaniae, p. 485 --> : ipsa vero die Dominica fit Officium Sanctissimi Nominis Jesu, ut infra,<!-- ref pending: #sanctissimi-nominis-jesu, p. 460 --> nisi venerit in die 1, vel 6 aut 7 Januarii, quo in casu de Ssmo Nomine Jesu fit die 2 Januarii cum Commemoratione diei Octavæ S. Stephani,<!-- ref pending: #in-octava-s-stephani, p. 475 --> juxta Rubricas. Sicubi tamen in ipsa Dominica, quæ die 2, 3 aut 4 occurrat, celebretur Festum, quod Ssmo Nomini Jesu præferri debeat et non sit Domini, in eo, dummodo nulla facienda sit Commemoratio de ipso Domino, fit Commemoratio Dominicæ in utrisque Vesperis et Laudibus, per Antiphonas, Versus et Orationem [de Dominica infra Octavam Nativitatis 426,](15-infra-octavam-nativitatis.md#dominica-infra-octavam-nativitatis) de qua tamen non legitur ix Lectio : et de Ssmo Nomine Jesu, in casu, fit pariter Officium die 2 Januarii, vel sequenti, juxta Rubricas.]{.rubric}
+[¶ Officium Dominicæ quæ vel a die 1 ad 6 Januarii occurrit, vel die 7 a supervenienti Dominica infra Octavam Epiphaniæ impeditur, fit in Vigilia ipsius Epiphaniæ, ut infra suo loco dicitur<!-- ref pending: #vigilia-epiphaniae, p. 485 --> : ipsa vero die Dominica fit Officium Sanctissimi Nominis Jesu, [ut infra,](17-sanctissimi-nominis-jesu.md#sanctissimi-nominis-jesu) nisi venerit in die 1, vel 6 aut 7 Januarii, quo in casu de Ssmo Nomine Jesu fit die 2 Januarii cum Commemoratione diei Octavæ S. Stephani,<!-- ref pending: #in-octava-s-stephani, p. 475 --> juxta Rubricas. Sicubi tamen in ipsa Dominica, quæ die 2, 3 aut 4 occurrat, celebretur Festum, quod Ssmo Nomini Jesu præferri debeat et non sit Domini, in eo, dummodo nulla facienda sit Commemoratio de ipso Domino, fit Commemoratio Dominicæ in utrisque Vesperis et Laudibus, per Antiphonas, Versus et Orationem [de Dominica infra Octavam Nativitatis 426,](15-infra-octavam-nativitatis.md#dominica-infra-octavam-nativitatis) de qua tamen non legitur ix Lectio : et de Ssmo Nomine Jesu, in casu, fit pariter Officium die 2 Januarii, vel sequenti, juxta Rubricas.]{.rubric}

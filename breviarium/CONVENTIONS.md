@@ -4,7 +4,7 @@
 
 Everything is marked by meaning; there are no `#` headings.
 
-- **Headings** are spans in a `::: heading` block: `.part`, `.title`, `.hour`, `.nocturn`, `.day`, `.season` (Per Annum, Tempore Adventus), `.variant` (the case a text is for), `.lesson`, `.capitulum`, `.citation`, `.hymn`, `.canticle`, `.psalm`, `.oration`, `.antiphon`, `.absolution`, `.blessing`.
+- **Headings** are spans in a `::: heading` block: `.part`, `.title`, `.hour`, `.nocturn`, `.day`, `.season` (Per Annum, Tempore Adventus), `.variant` (the case a text is for), `.lesson`, `.capitulum`, `.citation`, `.hymn`, `.canticle`, `.psalm`, `.oration`, `.antiphon`, `.absolution`, `.blessing`, `.preces`, `.creed`, `.office` (In Officio feriali, In Festis novem Lectionum), `.section`, `.feast`.
 - **Rubrics** are `[…]{.rubric}`. Words printed in black inside a rubric (texts to be said) stay outside the span.
 - **Labels** in the text have their own class: `[Ant.]{.antiphon}`, `[Invitat.]{.invitatory}`, `[Bened.]{.blessing}`, `[br.]{.responsory}`, `[Ps. 94]{.psalm}`.
 - **Initials** are `[D]{.lettrine}ómine`. A boxed ornamental initial also names its picture: `[A]{.lettrine image="…/A.png"}`.
@@ -27,11 +27,16 @@ Everything is marked by meaning; there are no `#` headings.
 | `⟦12⟧` | printed page 12 begins |
 | `= hour: Ad Laudes #id` | heading line; ` ; ` separates two parts on one line |
 | `{…}` | rubric |
-| `{ant\|Ant.}` | label (`ant`, `inv`, `ps`, `ben`, `br`) |
+| `{ant\|Ant.}` | label (`ant`, `inv`, `ps`, `ben`, `br`, `abs`, `cap`, `hymn`, `ver`, `sea`) |
+| `Ant: text` | antiphon printed in full |
+| `Ant> words` | opening words of an antiphon; linked to the next `Ant:` that begins with them |
+| `%% id \| old=>new \| ⟦54⟧Words` | the text under `#id` again, with its differences and page turns (filled in by `reuse.py`) |
+| `%> FILE :: first :: last \| …` | the same, for a run of text in another file |
 | `^D^`, `^^A^` | initial; boxed ornamental initial |
 | `@id@` | anchor |
 | `[text](#id)` | cross-reference |
 | `/ line` | verse line |
+| `= psalm: Psalmus 17, i` | gets the id `psalmus-17-i` by itself; if the psalm is printed again, `psalmus-17-i-feria-ii`, and so on |
 | `! file \| class \| description` | picture |
 
 `build.py` stops with an error on an unknown or duplicate id, on page markers out of order, and on a missing picture.

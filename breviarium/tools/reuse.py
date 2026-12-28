@@ -5,7 +5,11 @@ reuse.py VOLUME-SRC-DIR FILE     (rewrites FILE)
 
 A line  %% id | old=>new | ⟦54⟧Words  is replaced by the text that stands under
 the heading #id: page marks and labels are dropped, each old=>new is applied, and
-each ⟦n⟧Words puts a page mark before those words. Every change must fit exactly once.
+each ⟦n⟧Words puts a page mark before those words. A mark within a
+sentence is written ⟦54⟧ words~~. Every change must fit exactly once.
+
+A line  %> FILE :: first words :: last words | changes  is replaced by the run of
+text from the first words to the last in the source file whose name contains FILE.
 """
 import re
 import sys
@@ -22,12 +26,30 @@ def body(blocks, ident):
         if b.lstrip('⟦0123456789⟧').startswith('=') and re.search(rf'#{re.escape(ident)}$', b, re.M):
             out = []
             for c in blocks[i + 1:]:
-                if STOP.match(c):
+                if re.fullmatch(r'⟦\d+⟧', c):
+                    continue
+                if STOP.match(c) and not (re.search(r'preces: ', b) and c[0] in '℣['):
                     break
                 c = re.sub(r'\s*⟦\d+⟧\s*(?=\n)|^⟦\d+⟧', '', c)
                 c = re.sub(r'\s*⟦\d+⟧\s*', ' ', c)
                 out.append(re.sub(r'@[\w-]+@', '', c))
             return '\n\n'.join(out)
+
+
+def unmark(t):
+    t = re.sub(r'\n⟦\d+⟧(?=\n)|⟦\d+⟧(?=\n\n)', '', t)
+    t = re.sub(r'(?<=\n)⟦\d+⟧|(?<=/ )⟦\d+⟧', '', t)
+    t = re.sub(r'\s*⟦\d+⟧\s*', ' ', t)
+    return re.sub(r'@[\w-]+@| #[\w-]+$', '', t, flags=re.M)
+
+
+def run(src, spec):
+    name, first, last = [p.strip().replace('\\n', '\n') for p in spec.split('::')]
+    t = unmark(next(f for f in sorted(src.glob('*.txt')) if name in f.name).read_text())
+    if first not in t:
+        sys.exit(f'{name}: "{first}" not found')
+    a = t.index(first)
+    return t[a:t.index(last, a) + len(last)]
 
 
 def main():
@@ -37,10 +59,10 @@ def main():
         if f.resolve() != target.resolve():
             done += expand(f.stem, f.read_text(), taken, False).split('\n\n')
     text = target.read_text()
-    while (m := re.search(r'^%% (.*)$', text, re.M)):
-        ident, *changes = [p.strip() for p in m[1].split(' | ')]
+    while (m := re.search(r'^%([%>]) (.*)$', text, re.M)):
+        ident, *changes = [p.strip() for p in m[2].split(' | ')]
         here = expand(target.stem, text[:m.start()], set(taken), False).split('\n\n')
-        new = body(here, ident) or body(done, ident)
+        new = run(src, ident) if m[1] == '>' else body(here, ident) or body(done, ident)
         if not new:
             sys.exit(f'nothing under #{ident}')
         for c in changes:
@@ -49,8 +71,11 @@ def main():
             else:
                 old = re.sub(r'^⟦\d+⟧\s?', '', c)
                 repl = c
+            if repl.endswith('~~'):
+                repl, old = repl[:-2], re.sub(r'^⟦\d+⟧\s?|~~$', '', old)
+            old, repl = old.replace('\\n', '\n'), repl.replace('\\n', '\n')
             if new.count(old) != 1:
-                sys.exit(f'#{ident}: "{old}" found {new.count(old)} times')
+                sys.exit(f'{m[1]} {ident}: "{old}" found {new.count(old)} times')
             new = new.replace(old, repl)
         text = text[:m.start()] + new + text[m.end():]
     target.write_text(text)

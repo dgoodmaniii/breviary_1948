@@ -174,9 +174,10 @@ def build(vol):
     return bad
 
 
-problems = []
-for v in sorted((ROOT / 'src').iterdir()):
-    if v.is_dir():
-        problems += build(v)
-print('\n'.join(problems) or 'no problems')
-sys.exit(bool(problems))
+if __name__ == '__main__':
+    problems = []
+    for v in sorted((ROOT / 'src').iterdir()):
+        if v.is_dir():
+            problems += build(v)
+    print('\n'.join(problems) or 'no problems')
+    sys.exit(bool(problems))

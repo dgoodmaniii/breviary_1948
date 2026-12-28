@@ -36,7 +36,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Proprium de Tempore: Septuagesima Sunday and its week](text/1-hiemalis/28-hebdomada-septuagesimae.md) | 619–636 | done |
 | 1 Hiemalis | [Proprium de Tempore: Sexagesima Sunday and its week](text/1-hiemalis/29-hebdomada-sexagesimae.md) | 636–651 | done |
 | 1 Hiemalis | [Proprium de Tempore: Quinquagesima Sunday, Ash Wednesday and the days after](text/1-hiemalis/30-hebdomada-quinquagesimae.md) | 651–668 | done |
-| 1 Hiemalis | everything else | iij–xcij, 669 ff., [1]–[295] | to do |
+| 1 Hiemalis | [Proprium Sanctorum: Rubrics, and the feasts of November (S. Silvester, S. Saturninus, S. Andrew)](text/1-hiemalis/31-festa-novembris.md) | 669–684 | done |
+| 1 Hiemalis | everything else | iij–xcij, 684 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

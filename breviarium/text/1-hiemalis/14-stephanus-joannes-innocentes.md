@@ -277,7 +277,7 @@ Amen.
 
 [Et fit Commemoratio sequentis et Octavæ Nativitatis, [ut infra.](#s-joannis-commemoratio)]{.rubric}
 
-[¶ De Octava S. Stephani,<!-- ref pending: #in-octava-s-stephani, p. 475 --> sicut et de Octavis S. Joannis<!-- ref pending: #in-octava-s-joannis, p. 478 --> et Ss. Innocentium,<!-- ref pending: #in-octava-ss-innocentium, p. 482 --> nil fit, nisi in ipsa die Octava, ut suis locis notatur.]{.rubric}
+[¶ De [Octava S. Stephani,](18-a-die-2-ad-5-januarii.md#in-octava-s-stephani) sicut et de Octavis [S. Joannis](18-a-die-2-ad-5-januarii.md#in-octava-s-joannis) et [Ss. Innocentium,](18-a-die-2-ad-5-januarii.md#in-octava-ss-innocentium) nil fit, nisi in ipsa die Octava, ut suis locis notatur.]{.rubric}
 
 <!-- brev_1-11.pdf p. 2 = p. 413 -->[]{#pg-413}
 

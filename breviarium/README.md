@@ -25,7 +25,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Proprium de Tempore: Most Holy Name of Jesus](text/1-hiemalis/17-sanctissimi-nominis-jesu.md) | 460–475 | done |
 | 1 Hiemalis | [Proprium de Tempore: 2–5 January, Octave days and Vigil of the Epiphany](text/1-hiemalis/18-a-die-2-ad-5-januarii.md) | 475–491 | done |
 | 1 Hiemalis | [Proprium de Tempore: Epiphany](text/1-hiemalis/19-in-epiphania-domini.md) | 492–511 | done |
-| 1 Hiemalis | everything else | iij–xcij, 511 ff., [1]–[295] | to do |
+| 1 Hiemalis | [Proprium de Tempore: Holy Family, Sunday within the Octave of the Epiphany](text/1-hiemalis/20-sanctae-familiae.md) | 511–528 | done |
+| 1 Hiemalis | everything else | iij–xcij, 528 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

@@ -910,6 +910,6 @@ Amen.
 
 [Infra Octavam Officium dicitur [ut in Festo,](#in-epiphania-domini) ut supra notatur, præter ea quæ pro singulis diebus assignantur propria.]{.rubric}
 
-[De Dominica infra Octavam non dicitur Officium, sed fit tantummodo Commemoratio <!-- brev_1-12.pdf p. 50 = p. 511 -->[]{#pg-511} in Festo Sanctæ Familiæ,<!-- ref pending: #sanctae-familiae, p. 511 --> tum si hoc in ipsa celebretur Dominica, tum si ob occursum diei Octavæ ipsum in diem Sabbati vel in proximiorem antecedentem Feriam anticipetur, ut infra notabitur.]{.rubric}
+[De Dominica infra Octavam non dicitur Officium, sed fit tantummodo Commemoratio <!-- brev_1-12.pdf p. 50 = p. 511 -->[]{#pg-511} [in Festo Sanctæ Familiæ,](20-sanctae-familiae.md#sanctae-familiae) tum si hoc in ipsa celebretur Dominica, tum si ob occursum diei Octavæ ipsum in diem Sabbati vel in proximiorem antecedentem Feriam anticipetur, ut infra notabitur.]{.rubric}
 
 [Post Dominicam vero, prima Feria, in qua fiat Officium de die infra Octavam, vel, si Dominica in diem 13 Januarii inciderit, in ipsius diei Octavæ Officio, Lectiones I Nocturni, omissis iis quæ supersint de Epistola ad Romanos, sumuntur de Epistola prima ad Corinthios, quæ inferius post diem Octavam apponuntur; et de ipsa legitur reliquis tum intra tum extra Octavam Feriis usque ad Sabbatum ante Dominicam sequentem inclusive.]{.rubric}

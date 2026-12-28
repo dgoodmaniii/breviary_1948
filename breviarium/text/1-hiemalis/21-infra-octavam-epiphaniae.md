@@ -792,4 +792,4 @@
 
 [Ad Laudes, per Horas, et ad Vesperas omnia dicuntur sicut [in die Epiphaniæ 505,](19-in-epiphania-domini.md#in-epiphania-domini-ad-laudes) excepta Oratione, quæ est]{.rubric} [Deus, cujus Unigénitus,](19-in-epiphania-domini.md#oratio-in-octava-epiphaniae) [ut ibidem habetur.]{.rubric}
 
-[Quando Octava Epiphaniæ venerit in Sabbato, in II Vesperis Octavæ fit Commemoratio Dominicæ II post Epiphaniam, ut infra. 566<!-- ref pending: #dominica-ii-post-epiphaniam, p. 566 -->]{.rubric}
+[Quando Octava Epiphaniæ venerit in Sabbato, in II Vesperis Octavæ fit Commemoratio [Dominicæ II post Epiphaniam, ut infra. 566](23-hebdomada-ii-post-epiphaniam.md#sabbato-ante-dominicam-ii-post-epiphaniam-ad-vesperas)]{.rubric}

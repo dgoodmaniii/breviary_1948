@@ -28,7 +28,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Proprium de Tempore: Holy Family, Sunday within the Octave of the Epiphany](text/1-hiemalis/20-sanctae-familiae.md) | 511–528 | done |
 | 1 Hiemalis | [Proprium de Tempore: 7–13 January, within and on the Octave day of the Epiphany](text/1-hiemalis/21-infra-octavam-epiphaniae.md) | 528–553 | done |
 | 1 Hiemalis | [Proprium de Tempore: Sunday I after the Epiphany and its week](text/1-hiemalis/22-hebdomada-i-post-epiphaniam.md) | 553–565 | done |
-| 1 Hiemalis | everything else | iij–xcij, 566 ff., [1]–[295] | to do |
+| 1 Hiemalis | [Proprium de Tempore: Sunday II after the Epiphany and its week](text/1-hiemalis/23-hebdomada-ii-post-epiphaniam.md) | 566–577 | done |
+| 1 Hiemalis | everything else | iij–xcij, 577 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

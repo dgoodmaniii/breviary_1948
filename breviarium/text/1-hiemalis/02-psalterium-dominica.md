@@ -2463,7 +2463,7 @@ Orémus.
 
 <!-- brev_1-4.pdf p. 17 = p. 78 -->[]{#pg-78}[Benedictio]{.blessing} Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus. ℟. Amen.
 
-[[Antiphona finalis B. M. V.]{.rubric}](#antiphonae-finales)
+[[Antiphona finalis B. M. V.]{.rubric}](01-ordinarium.md#antiphonae-finales)
 
 ℣. Divínum auxílium.
 

@@ -10,9 +10,9 @@
 [Simplex]{.rank}
 :::
 
-[Invitat.]{.invitatory} Hódie sciétis quia véniet Dóminus : \* Et mane vidébitis glóriam ejus. [Ps. 94]{.rubric} [Veníte. [3]{.rubric}](#psalmus-94)
+[Invitat.]{.invitatory} Hódie sciétis quia véniet Dóminus : \* Et mane vidébitis glóriam ejus. [Ps. 94]{.rubric} [Veníte. [3]{.rubric}](01-ordinarium.md#psalmus-94)
 
-[Hymnus]{.rubric} [Verbum supérnum, [ut in Psalterio. 36]{.rubric}](#dominica-hymnus-verbum-supernum)
+[Hymnus]{.rubric} [Verbum supérnum, [ut in Psalterio. 36]{.rubric}](02-psalterium-dominica.md#dominica-hymnus-verbum-supernum)
 
 [Antiphonæ et Psalmi de Feria occurrenti]{.rubric}
 
@@ -118,7 +118,7 @@ Amen.
 
 [Et dicitur per Horas diei.]{.rubric}
 
-[Ad Horas Psalmi [de Dominica;](02-psalterium-dominica.md#psalterium-dominica-ad-primam) sed ad Primam, loco]{.rubric} [[Psalmi 117]{.rubric} Confitémini,](#psalmus-117-dominica) [dicitur]{.rubric} [[Ps. 53]{.rubric} Deus, in nómine tuo. [55]{.rubric}](#psalmus-53) [Quod observatur in omnibus Officiis in quibus sequens ponitur Rubrica : Ad Horas Psalmi de Dominica, ad Primam tamen ut in Festis.]{.rubric}
+[Ad Horas Psalmi [de Dominica;](02-psalterium-dominica.md#psalterium-dominica-ad-primam) sed ad Primam, loco]{.rubric} [[Psalmi 117]{.rubric} Confitémini,](02-psalterium-dominica.md#psalmus-117-dominica) [dicitur]{.rubric} [[Ps. 53]{.rubric} Deus, in nómine tuo. [55]{.rubric}](02-psalterium-dominica.md#psalmus-53) [Quod observatur in omnibus Officiis in quibus sequens ponitur Rubrica : Ad Horas Psalmi de Dominica, ad Primam tamen ut in Festis.]{.rubric}
 
 [Ad absolutionem Capituli Lectio brevis]{.rubric} [Per quem accépimus, [ut infra ad Nonam.]{.rubric}](#vigilia-nativitatis-capitulum-ad-nonam)
 
@@ -164,7 +164,7 @@ Amen.
 
 ℟. [br.]{.responsory} Crástina \* Erit vobis salus. Crástina. ℣. Dicit Dóminus Deus exercítuum. Erit. Glória Patri. Crástina. ℣. Crástina die delébitur iníquitas terræ. ℟. Et regnábit super nos Salvátor mundi.
 
-[¶ Si Dominica a die 25 ad 28 Decembris inclusive occurrerit, ipsa die de ea nihil fit, sed ejus Officium post diem 28 transfertur, ut infra suo loco notatur.<!-- ref pending: #dominica-infra-octavam-nativitatis, p. 426 -->]{.rubric}
+[¶ Si Dominica a die 25 ad 28 Decembris inclusive occurrerit, ipsa die de ea nihil fit, sed ejus Officium post diem 28 transfertur, [ut infra suo loco notatur.](15-infra-octavam-nativitatis.md#dominica-infra-octavam-nativitatis)]{.rubric}
 
 ![Ornamental rule](../../images/1-10-23-t1.png){.tailpiece}
 
@@ -184,7 +184,7 @@ Amen.
 
 [Ant. 1]{.antiphon} Rex pacíficus \* magnificátus est, cujus vultum desíderat univérsa terra.
 
-[Psalmi [de Dominica 70,](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas) sed loco ultimi dicitur]{.rubric} [[Ps. 116]{.rubric} Laudáte Dóminum, omnes gentes. [89]{.rubric}](#psalmus-116)
+[Psalmi [de Dominica 70,](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas) sed loco ultimi dicitur]{.rubric} [[Ps. 116]{.rubric} Laudáte Dóminum, omnes gentes. [89]{.rubric}](03-psalterium-feria-ii.md#psalmus-116)
 
 [2]{.antiphon} Magnificátus est \* Rex pacíficus super omnes reges univérsæ terræ.
 
@@ -258,7 +258,7 @@ Amen.
 [AD MATUTINUM]{#in-nativitate-domini-ad-matutinum .hour}
 :::
 
-[Invitat.]{.invitatory} Christus natus est nobis : \* Veníte, adorémus. [Ps. 94]{.rubric} [Veníte, exsultémus. [3]{.rubric}](#psalmus-94)
+[Invitat.]{.invitatory} Christus natus est nobis : \* Veníte, adorémus. [Ps. 94]{.rubric} [Veníte, exsultémus. [3]{.rubric}](01-ordinarium.md#psalmus-94)
 
 [Hymnus]{.rubric} [Jesu, Redémptor ómnium. [385]{.rubric}](#hymnus-jesu-redemptor-omnium-nativitatis)
 
@@ -828,7 +828,7 @@ Judicábit orbem terrárum in justítia, \* et pópulos in æquitáte.
 
 [N]{.lettrine}e vile áliquid putáres quale consuevísti cogitáre, cum verba humána soléres audíre, audi quid cógites : Deus erat Verbum. Exeat nunc néscio quis infidélis Ariánus, et dicat quia Verbum Dei factum est. Quómodo potest fíeri, ut Verbum Dei factum sit, quando Deus per Verbum fecit ómnia? Si et Verbum Dei ipsum factum est; per quod áliud verbum factum est? Si hoc dicis, quia hoc est verbum Verbi, per quod factum est illud; ipsum dico ego únicum Fílium Dei. Si autem non dicis verbum Verbi, concéde non factum, per quod facta sunt ómnia. Non enim per seípsum fíeri pótuit, per quod facta sunt ómnia. Crede ergo Evangelístæ.
 
-[Deinde dicitur Hymnus]{.rubric} [Te Deum [8,]{.rubric}](#te-deum) [quo finito dicitur]{.rubric}
+[Deinde dicitur Hymnus]{.rubric} [Te Deum [8,]{.rubric}](01-ordinarium.md#te-deum) [quo finito dicitur]{.rubric}
 
 ℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.
 

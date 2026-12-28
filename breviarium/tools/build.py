@@ -12,7 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CLASS = dict(ant='antiphon', inv='invitatory', ps='psalm', ben='blessing', br='responsory', abs='absolution', cap='capitulum', hymn='hymn', ver='versicle', sea='season')
-LINK = re.compile(r'\[((?:[^\[\]])*)\]\(#([\w-]+)\)')
+# the text of a link may itself hold one level of brackets: a Commune page [29], or a span [355]{.rubric}
+LINK = re.compile(r'\[((?:[^\[\]]|\[[^\[\]]*\](?!\())*)\]\(#([\w-]+)\)')
 ANCHOR = re.compile(r'@([\w-]+)@ ?')
 PAGE = re.compile(r'⟦([^⟧]+)⟧')
 
@@ -172,6 +173,7 @@ def build(vol):
 
         text = PAGE.sub(page, text)
         bad += [f'{me}: broken page marker: {x.strip()}' for x in text.split('\n') if '⟦' in x or '⟧' in x]
+        bad += [f'{me}: link left unresolved: #{i}' for i in re.findall(r'\]\(#([\w-]+)\)', text) if where.get(i) != me]
         (out_dir / me).write_text(text + '\n')
     for i in pending:
         if i in where:

@@ -8,7 +8,7 @@
 [DUPLEX II CLASSIS CUM OCTAVA SIMPLICI]{.rank}
 :::
 
-[Omnia [de Communi unius Martyris [29]](#commune-unius-martyris) præter ea quæ hic habentur propria.]{.rubric}
+[Omnia de Communi unius Martyris [29]<!-- ref pending: #commune-unius-martyris, p. [29] --> præter ea quæ hic habentur propria.]{.rubric}
 
 []{#s-stephani-commemoratio}[Pro Commem. S. Stephani in [II Vesperis Nativitatis](13-nativitas-domini.md#in-nativitate-domini-in-ii-vesperis) :]{.rubric}
 
@@ -26,7 +26,7 @@
 [AD MATUTINUM]{#s-stephani-ad-matutinum .hour}
 :::
 
-[Invit.]{.invitatory} Christum natum, qui beátum hódie coronávit Stéphanum, \* Veníte, adorémus. [Ps. 94]{.rubric} [Veníte, exsultémus. [3]{.rubric}](#psalmus-94)
+[Invit.]{.invitatory} Christum natum, qui beátum hódie coronávit Stéphanum, \* Veníte, adorémus. [Ps. 94]{.rubric} [Veníte, exsultémus. [3]{.rubric}](01-ordinarium.md#psalmus-94)
 
 ::: heading
 [In I Nocturno]{.nocturn}
@@ -289,7 +289,7 @@ Amen.
 [DUPLEX II CLASSIS CUM OCTAVA SIMPLICI]{.rank}
 :::
 
-[Omnia [de Communi Apostolorum [3]](#commune-apostolorum), præter ea quæ hic habentur propria.]{.rubric}
+[Omnia de Communi Apostolorum [3]<!-- ref pending: #commune-apostolorum, p. [3] -->, præter ea quæ hic habentur propria.]{.rubric}
 
 []{#s-joannis-commemoratio}[Pro Commem. S. Joannis in [II Vesperis S. Stephani.](#s-stephani-in-ii-vesperis)]{.rubric}
 
@@ -564,7 +564,7 @@ Amen.
 [DUPLEX II CLASSIS CUM OCTAVA SIMPLICI]{.rank}
 :::
 
-[Omnia [de Communi plurimorum Martyrum [49]](#commune-plurimorum-martyrum), præter ea quæ hic habentur propria.]{.rubric}
+[Omnia de Communi plurimorum Martyrum [49]<!-- ref pending: #commune-plurimorum-martyrum, p. [49] -->, præter ea quæ hic habentur propria.]{.rubric}
 
 []{#ss-innocentium-commemoratio}[Pro Commem. Ss. Innocentium in [II Vesperis S. Joannis](#s-joannis-in-ii-vesperis) :]{.rubric}
 
@@ -594,7 +594,7 @@ Amen.
 [AD MATUTINUM]{#ss-innocentium-ad-matutinum .hour}
 :::
 
-[Invit.]{.invitatory} Regem Mártyrum Dóminum, \* Veníte, adorémus. [Ps. 94]{.rubric} [Veníte, exsultémus. [3]{.rubric}](#psalmus-94)
+[Invit.]{.invitatory} Regem Mártyrum Dóminum, \* Veníte, adorémus. [Ps. 94]{.rubric} [Veníte, exsultémus. [3]{.rubric}](01-ordinarium.md#psalmus-94)
 
 ::: heading
 [Hymnus]{#hymnus-audit-tyrannus-anxius .hymn}
@@ -827,10 +827,10 @@ Amen.
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Innocéntes pro Christo \* infántes occísi sunt, ab iníquo rege lacténtes interfécti sunt; ipsum sequúntur Agnum sine mácula, et dicunt semper : Glória tibi, Dómine.
 
-[Et fit Commemoratio sequentis Festi S. Thomæ Ep. et Mart., ut infra post Officium Dominicæ 432;<!-- ref pending: #s-thomae-commemoratio, p. 432 --> et Octavæ Nativitatis ibidem.<!-- ref pending: #s-thomae-commemoratio, p. 432 -->]{.rubric}
+[Et fit Commemoratio sequentis Festi S. Thomæ Ep. et Mart., [ut infra post Officium Dominicæ 432;](15-infra-octavam-nativitatis.md#s-thomae-commemoratio) et Octavæ Nativitatis [ibidem.](15-infra-octavam-nativitatis.md#commemoratio-octavae-nativitatis)]{.rubric}
 
-[¶ Si in Festo Nativitatis Domini, S. Stephani, S. Joannis Evangelistæ et Ss. Innocentium occurrat Dominica, ipsa die nihil fit de ea; sed integrum ejus Officium<!-- ref pending: #dominica-infra-octavam-nativitatis, p. 426 --> transfertur in diem 30, cum omnibus privilegiis etiam in concurrentia, ac si ipsa die 30 occurreret.]{.rubric}
+[¶ Si in Festo Nativitatis Domini, S. Stephani, S. Joannis Evangelistæ et Ss. Innocentium occurrat Dominica, ipsa die nihil fit de ea; sed [integrum ejus Officium](15-infra-octavam-nativitatis.md#dominica-infra-octavam-nativitatis) transfertur in diem 30, cum omnibus privilegiis etiam in concurrentia, ac si ipsa die 30 occurreret.]{.rubric}
 
-[Si vero Dominica incidat in Festum S. Thomæ aut S. Silvestri, ipsa die Officium fit de Dominica, cum Commemoratione Festi occurrentis et Octavæ Nativitatis : et die 30 Decembris fit Officium de VI die infra eamdem Octavam, ut suo loco notatur. 438<!-- ref pending: #dies-vi-infra-octavam-nativitatis, p. 438 -->]{.rubric}
+[Si vero Dominica incidat in Festum S. Thomæ aut S. Silvestri, ipsa die Officium fit de Dominica, cum Commemoratione Festi occurrentis et Octavæ Nativitatis : et die 30 Decembris fit Officium de VI die infra eamdem Octavam, [ut suo loco notatur. 438](15-infra-octavam-nativitatis.md#dies-vi-infra-octavam-nativitatis)]{.rubric}
 
 [Sicubi tamen die 30 Decembris celebretur Festum aliquod novem Lectionum, tunc Officium Dominicæ, ut supra transferendæ, ea die ponitur, qua Festum minus nobile in occurrentia a die 29 usque ad 31 Decembris secus peragendum foret, salvis Dominicæ juribus in concurrentia. Quod si omnia Festa, a die 29 usque <!-- brev_1-11.pdf p. 15 = p. 426 -->[]{#pg-426} ad 31 Decembris occurrentia, ritum Duplicem I aut II classis habeant, Commemoratio Dominicæ fiat in Festo ut supra minus nobili. In paritate nobilitatis Officium aut Commemoratio Dominicæ fiat in Festo prius occurrenti.]{.rubric}

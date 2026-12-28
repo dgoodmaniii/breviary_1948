@@ -486,7 +486,7 @@ Quis sápiens et custódiet hæc? \* et intélliget misericórdias Dómini?
 
 [Absolutio.]{.absolution} [A vínculis.](01-ordinarium.md#absolutio-a-vinculis)
 
-[Bened. 7]{.blessing} [Evangélica léctio.](01-ordinarium.md#benedictiones-iii-nocturni) [8]{.blessing} [In Festis Domini :]{.rubric} [Divínum auxílium.](01-ordinarium.md#benedictio-viii) <!-- brev_1-8.pdf p. 25 = p. 286 -->[]{#pg-286} [In Festis B. M. V. :]{.rubric} [Cujus festum cólimus, ipsa Virgo.](01-ordinarium.md#benedictio-viii) [In Festis Sanctorum :]{.rubric} [Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric} festum cólimus.](#benedictio-viii) [9]{.blessing} [Ad societátem.](01-ordinarium.md#benedictio-ix) [(]{.rubric}[Per evangélica dicta.](01-ordinarium.md#benedictio-ix)[)]{.rubric}
+[Bened. 7]{.blessing} [Evangélica léctio.](01-ordinarium.md#benedictiones-iii-nocturni) [8]{.blessing} [In Festis Domini :]{.rubric} [Divínum auxílium.](01-ordinarium.md#benedictio-viii) <!-- brev_1-8.pdf p. 25 = p. 286 -->[]{#pg-286} [In Festis B. M. V. :]{.rubric} [Cujus festum cólimus, ipsa Virgo.](01-ordinarium.md#benedictio-viii) [In Festis Sanctorum :]{.rubric} [Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric} festum cólimus.](01-ordinarium.md#benedictio-viii) [9]{.blessing} [Ad societátem.](01-ordinarium.md#benedictio-ix) [(]{.rubric}[Per evangélica dicta.](01-ordinarium.md#benedictio-ix)[)]{.rubric}
 
 ::: heading
 [In Officio trium Lectionum]{.office}
@@ -496,7 +496,7 @@ Quis sápiens et custódiet hæc? \* et intélliget misericórdias Dómini?
 
 [In Feriis :]{.rubric} [Bened. 1]{.blessing} [Evangélica](01-ordinarium.md#benedictiones-trium-lectionum) [vel]{.rubric} [Ille nos benedícat.](01-ordinarium.md#benedictiones-trium-lectionum) [2]{.blessing} [Divínum.](01-ordinarium.md#benedictiones-trium-lectionum) [3]{.blessing} [Ad societátem.](01-ordinarium.md#benedictiones-trium-lectionum)
 
-[In Octava simplici :]{.rubric} [Bened. 1]{.blessing} [Ille nos benedícat.](01-ordinarium.md#benedictiones-trium-lectionum) [2]{.blessing} [Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric}.](#benedictiones-trium-lectionum) [3]{.blessing} [Ad societátem.](01-ordinarium.md#benedictiones-trium-lectionum)
+[In Octava simplici :]{.rubric} [Bened. 1]{.blessing} [Ille nos benedícat.](01-ordinarium.md#benedictiones-trium-lectionum) [2]{.blessing} [Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric}.](01-ordinarium.md#benedictiones-trium-lectionum) [3]{.blessing} [Ad societátem.](01-ordinarium.md#benedictiones-trium-lectionum)
 
 ::: heading
 [In Officio sanctæ Mariæ in Sabbato]{#benedictiones-s-mariae-in-sabbato .office}
@@ -2388,7 +2388,7 @@ Orémus.
 
 [Benedictio]{.blessing} Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus. ℟. Amen.
 
-[[Antiphona finalis B. M. V.]{.rubric}](#antiphonae-finales)
+[[Antiphona finalis B. M. V.]{.rubric}](01-ordinarium.md#antiphonae-finales)
 
 ℣. Divínum auxílium.
 

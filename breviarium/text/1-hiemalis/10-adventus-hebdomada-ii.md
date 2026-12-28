@@ -294,7 +294,7 @@ Amen.
 
 ℟. Ecce ab Austro vénio, ego Dóminus, Deus vester, \* Visitáre vos in pace. ℣. Aspíciam vos, et créscere fáciam : multiplicabímini, et firmábo pactum meum vobíscum. — Visitáre. Glória Patri. Visitáre.
 
-℣. [Vox, [ut supra.]{.rubric}](#versus-vox-clamantis-proprium)
+℣. [Vox, [ut supra.]{.rubric}](09-adventus-hebdomada-i.md#versus-vox-clamantis-proprium)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Super te, \* Jerúsalem, oriétur Dóminus, et glória ejus in te vidébitur.
 
@@ -380,7 +380,7 @@ Amen.
 
 [Oratio]{.rubric} [Excita, [ut supra.]{.rubric}](#oratio-excita-domine-feria-iv)
 
-℣. [Roráte, [ut supra.]{.rubric}](#versus-rorate-caeli-proprium)
+℣. [Roráte, [ut supra.]{.rubric}](09-adventus-hebdomada-i.md#versus-rorate-caeli-proprium)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Qui post me véniet, \* ante me factus est : cujus non sum dignus calceaménta sólvere.
 

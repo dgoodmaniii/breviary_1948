@@ -434,7 +434,7 @@ Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : \* tunc 
 
 [Absolutio.]{.absolution} [A vínculis.](01-ordinarium.md#absolutio-a-vinculis)
 
-[Bened. 7]{.blessing} [Evangélica léctio.](01-ordinarium.md#benedictiones-iii-nocturni) [8]{.blessing} [In Festis Domini :]{.rubric} [Divínum auxílium.](01-ordinarium.md#benedictio-viii) [In Festis B. M. V. :]{.rubric} [Cujus festum cólimus, ipsa Virgo.](01-ordinarium.md#benedictio-viii) [In Festis Sanctorum :]{.rubric} [Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric} festum cólimus.](#benedictio-viii) [9]{.blessing} [Ad societátem.](01-ordinarium.md#benedictio-ix) [(]{.rubric}[Per evangélica dicta.](01-ordinarium.md#benedictio-ix)[)]{.rubric}
+[Bened. 7]{.blessing} [Evangélica léctio.](01-ordinarium.md#benedictiones-iii-nocturni) [8]{.blessing} [In Festis Domini :]{.rubric} [Divínum auxílium.](01-ordinarium.md#benedictio-viii) [In Festis B. M. V. :]{.rubric} [Cujus festum cólimus, ipsa Virgo.](01-ordinarium.md#benedictio-viii) [In Festis Sanctorum :]{.rubric} [Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric} festum cólimus.](01-ordinarium.md#benedictio-viii) [9]{.blessing} [Ad societátem.](01-ordinarium.md#benedictio-ix) [(]{.rubric}[Per evangélica dicta.](01-ordinarium.md#benedictio-ix)[)]{.rubric}
 
 <!-- brev_1-6.pdf p. 2 = p. 163 -->[]{#pg-163}
 
@@ -448,7 +448,7 @@ Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : \* tunc 
 
 [In Feriis sine Homilia :]{.rubric} [Bened. 1]{.blessing} [Ille nos benedícat.](01-ordinarium.md#benedictiones-trium-lectionum) [2]{.blessing} [Divínum.](01-ordinarium.md#benedictiones-trium-lectionum) [3]{.blessing} [Ad societátem.](01-ordinarium.md#benedictiones-trium-lectionum)
 
-[In Festis Sanctorum :]{.rubric} [Bened. 1]{.blessing} Ille nos benedícat, qui sine fine vivit et regnat. ℟. Amen. [2]{.blessing} [Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric}.](#benedictiones-trium-lectionum) [3]{.blessing} [Ad societátem.](01-ordinarium.md#benedictiones-trium-lectionum)
+[In Festis Sanctorum :]{.rubric} [Bened. 1]{.blessing} Ille nos benedícat, qui sine fine vivit et regnat. ℟. Amen. [2]{.blessing} [Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric}.](01-ordinarium.md#benedictiones-trium-lectionum) [3]{.blessing} [Ad societátem.](01-ordinarium.md#benedictiones-trium-lectionum)
 
 ::: heading
 [In III Nocturno]{#feria-quarta-in-iii-nocturno-ii .nocturn} [II]{.variant}
@@ -2377,7 +2377,7 @@ Orémus.
 
 [Benedictio]{.blessing} Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus. ℟. Amen.
 
-[[Antiphona finalis B. M. V.]{.rubric}](#antiphonae-finales)
+[[Antiphona finalis B. M. V.]{.rubric}](01-ordinarium.md#antiphonae-finales)
 
 ℣. Divínum auxílium.
 

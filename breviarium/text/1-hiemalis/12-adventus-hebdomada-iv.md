@@ -160,7 +160,7 @@ Amen.
 
 [Ad Bened.]{.rubric} []{#antiphona-ave-maria-dominica-iv}[Ant.]{.antiphon} Ave, María, \* grátia plena : Dóminus tecum : benedícta tu in muliéribus, allelúja.
 
-[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec., <!-- sic: for Dec.) --> Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](#antiphona-ecce-completa-sunt-sabbato)
+[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec., <!-- sic: for Dec.) --> Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](11-adventus-hebdomada-iii.md#antiphona-ecce-completa-sunt-sabbato)
 
 ::: heading
 [Oratio]{.oration}
@@ -214,7 +214,7 @@ Amen.
 
 [Psalmi de Dominica, [ut in Psalterio. 70](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas)]{.rubric}
 
-[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](#antiphonae-majores)
+[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](11-adventus-hebdomada-iii.md#antiphonae-majores)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-iv-adventus-feria-ii .day}
@@ -248,11 +248,11 @@ Amen.
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Dicit Dóminus : \* Pœniténtiam ágite : appropinquávit enim regnum cælórum, allelúja.
 
-[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec.) Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](#antiphona-ecce-completa-sunt-sabbato)
+[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec.) Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](11-adventus-hebdomada-iii.md#antiphona-ecce-completa-sunt-sabbato)
 
 [Oratio]{.rubric} [Excita [ut supra.]{.rubric}](#oratio-dominica-iv-adventus-ad-sextam)
 
-[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](#antiphonae-majores)
+[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](11-adventus-hebdomada-iii.md#antiphonae-majores)
 
 ::: heading
 [FERIA TERTIA]{#hebdomada-iv-adventus-feria-iii .day}
@@ -286,7 +286,7 @@ Amen.
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Consúrge, consúrge : \* indúere fortitúdinem, bráchium Dómini.
 
-[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec.) Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](#antiphona-ecce-completa-sunt-sabbato)
+[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec.) Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](11-adventus-hebdomada-iii.md#antiphona-ecce-completa-sunt-sabbato)
 
 ::: heading
 [Oratio]{.oration}
@@ -294,7 +294,7 @@ Amen.
 
 [E]{.lettrine}xcita, quǽsumus, Dómine, poténtiam tuam, et veni : et magna nobis <!-- brev_1-10.pdf p. 16 = p. 377 -->[]{#pg-377} virtúte succúrre; ut per auxílium grátiæ tuæ, quod nostra peccáta præpédiunt, indulgéntia tuæ propitiatiónis accéleret : Qui vivis.
 
-[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](#antiphonae-majores)
+[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](11-adventus-hebdomada-iii.md#antiphonae-majores)
 
 ::: heading
 [FERIA QUARTA]{#hebdomada-iv-adventus-feria-iv .day}
@@ -328,7 +328,7 @@ Amen.
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Ponam in Sion \* salútem, et in Jerúsalem glóriam meam, allelúja.
 
-[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec.) Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](#antiphona-ecce-completa-sunt-sabbato)
+[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec.) Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](11-adventus-hebdomada-iii.md#antiphona-ecce-completa-sunt-sabbato)
 
 ::: heading
 [Oratio]{#oratio-hebdomada-iv-adventus-feria-iv .oration}
@@ -336,7 +336,7 @@ Amen.
 
 [E]{.lettrine}xcita, quǽsumus, Dómine, poténtiam tuam, et veni : et magna nobis virtúte succúrre; ut per auxílium grátiæ tuæ, quod nostra peccáta præpédiunt, indulgéntia tuæ propitiatiónis accéleret : Qui vivis.
 
-[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](#antiphonae-majores)
+[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](11-adventus-hebdomada-iii.md#antiphonae-majores)
 
 ::: heading
 [FERIA QUINTA]{#hebdomada-iv-adventus-feria-v .day}
@@ -370,11 +370,11 @@ Amen.
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Consolámini, consolámini, \* pópule meus, dicit Dóminus, Deus vester.
 
-[Nisi (die 23 Dec.) dicenda sit Ant.]{.rubric} [Ecce compléta, [ut infra. 367]{.rubric}](#antiphona-ecce-completa-sunt-sabbato) <!-- sic: for ut supra -->
+[Nisi (die 23 Dec.) dicenda sit Ant.]{.rubric} [Ecce compléta, [ut infra. 367]{.rubric}](11-adventus-hebdomada-iii.md#antiphona-ecce-completa-sunt-sabbato) <!-- sic: for ut supra -->
 
 [Oratio]{.rubric} [Excita, [ut supra.]{.rubric}](#oratio-hebdomada-iv-adventus-feria-iv)
 
-[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](#antiphonae-majores)
+[Ad Magnif. Ant.]{.rubric} [O. [355]{.rubric}](11-adventus-hebdomada-iii.md#antiphonae-majores)
 
 ::: heading
 [FERIA SEXTA]{#hebdomada-iv-adventus-feria-vi .day}
@@ -424,9 +424,9 @@ Amen.
 
 [Ad Vesperas omnia ut in [Sabbato ante Dominicam IV Adventus. 368](11-adventus-hebdomada-iii.md#sabbato-ante-dominicam-iv-adventus-ad-vesperas)]{.rubric}
 
-[Ad Matutinum Invitatorium de Vigilia]{.rubric} [Hódie sciétis, [ut infra.]{.rubric}](#vigilia-nativitatis-ad-matutinum)
+[Ad Matutinum Invitatorium de Vigilia]{.rubric} [Hódie sciétis, [ut infra.]{.rubric}](13-nativitas-domini.md#vigilia-nativitatis-ad-matutinum)
 
-[Hymnus de Adventu]{.rubric} [Verbum supérnum, [ut in Psalterio. 36]{.rubric}](#dominica-hymnus-verbum-supernum)
+[Hymnus de Adventu]{.rubric} [Verbum supérnum, [ut in Psalterio. 36]{.rubric}](02-psalterium-dominica.md#dominica-hymnus-verbum-supernum)
 
 [Antiphonæ, Psalmi, ℣℣., Lectiones et ℟℟. in I et II Nocturno dicuntur [de Dominica IV Adventus. 369](#dominica-iv-adventus)]{.rubric}
 

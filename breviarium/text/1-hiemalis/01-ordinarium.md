@@ -124,7 +124,7 @@ Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc
 
 []{#invitatorium-prope-est-jam}[Invitat.]{.invitatory} Prope est jam Dóminus : \* Veníte, adorémus. [Ps. 94]{.psalm} [Veníte.](#psalmus-94)
 
-[In Vigilia Nativitatis Domini, etiam in Dominicam IV incidenti, Invitatorium ut in Proprio de Tempore<!-- ref pending: #vigilia-nativitatis-ad-matutinum, p. 381 -->.]{.rubric}
+[In Vigilia Nativitatis Domini, etiam in Dominicam IV incidenti, Invitatorium [ut in Proprio de Tempore](13-nativitas-domini.md#vigilia-nativitatis-ad-matutinum).]{.rubric}
 
 ::: heading
 [Hymnus]{#hymnus-verbum-supernum-prodiens .hymn}

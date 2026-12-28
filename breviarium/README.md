@@ -18,7 +18,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Proprium de Tempore: Advent, week II](text/1-hiemalis/10-adventus-hebdomada-ii.md) | 335–349 | done |
 | 1 Hiemalis | [Proprium de Tempore: Advent, week III, with the great O antiphons and Ember days](text/1-hiemalis/11-adventus-hebdomada-iii.md) | 349–368 | done |
 | 1 Hiemalis | [Proprium de Tempore: Advent, week IV](text/1-hiemalis/12-adventus-hebdomada-iv.md) | 369–381 | done |
-| 1 Hiemalis | everything else | iij–xcij, 381 ff., [1]–[295] | to do |
+| 1 Hiemalis | [Proprium de Tempore: Vigil and Nativity of the Lord](text/1-hiemalis/13-nativitas-domini.md) | 381–405 | done |
+| 1 Hiemalis | everything else | iij–xcij, 406 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

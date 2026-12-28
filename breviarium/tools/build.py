@@ -7,10 +7,11 @@ pending.tsv, if an id is defined twice, or if page markers are out of order.
 """
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CLASS = dict(ant='antiphon', inv='invitatory', ps='psalm', ben='blessing', br='responsory')
+CLASS = dict(ant='antiphon', inv='invitatory', ps='psalm', ben='blessing', br='responsory', abs='absolution', cap='capitulum', hymn='hymn', ver='versicle', sea='season')
 LINK = re.compile(r'\[((?:[^\[\]])*)\]\(#([\w-]+)\)')
 ANCHOR = re.compile(r'@([\w-]+)@ ?')
 PAGE = re.compile(r'⟦([^⟧]+)⟧')
@@ -24,6 +25,57 @@ def pdf_of(pages, label):
             k = (int(pdf) - 1) * 50 + int(pos) - 1 + int(m.group(1)) - int(first)
             return k // 50 + 1, k % 50 + 1
     raise SystemExit(f'no scan page known for p. {label}')
+
+
+def plain(t):
+    t = re.sub(r'<!--.*?-->|⟦[^⟧]*⟧|@[\w-]+@|\{[^{}]*\}', '', t).replace('æ', 'ae').replace('ǽ', 'ae').replace('œ', 'oe').replace('Æ', 'Ae')
+    t = ''.join(c for c in unicodedata.normalize('NFD', t) if not unicodedata.combining(c)).lower()
+    return re.findall(r'[a-z]+', t)
+
+
+def expand(name, text, taken, cues=True):
+    """Psalm ids, and links from an antiphon's opening words to its full text.
+
+    Ant: text    an antiphon        Ant> words    its opening words, printed before the psalm
+    """
+    code = re.sub(r'^\d+-(psalterium-)?', '', name)
+    blocks = re.split(r'\n\s*\n', text.strip())
+    for i, b in enumerate(blocks):
+        m = re.match(r'(⟦\d+⟧)?= (?:psalm: )Psalmus (\d+)(?:, (\w+))?', b)
+        if m and '#' not in b.split('\n')[0]:
+            ident = 'psalmus-' + m[2] + ('-' + m[3] if m[3] else '')
+            if ident in taken:
+                ident += '-' + code
+            k = 2
+            base = ident
+            while ident in taken:
+                ident, k = f'{base}-{k}', k + 1
+            first, *rest = b.split('\n')
+            blocks[i] = '\n'.join([f'{first} #{ident}', *rest])
+        taken.update(re.findall(r'#([\w-]+)$', blocks[i], re.M))
+    if not cues:
+        return '\n\n'.join(blocks)
+    n = 0
+    for i, b in enumerate(blocks):
+        m = re.search(r'Ant> (.*?)( †.*)?$', b, re.S)
+        if not m:
+            continue
+        cue = plain(m[1])
+        for j in range(i + 1, len(blocks)):
+            t = re.search(r'Ant: (.*)', blocks[j], re.S)
+            if t and plain(t[1])[:len(cue)] == cue:
+                break
+        else:
+            raise SystemExit(f'{name}: no antiphon for cue "{m[1]}"')
+        old = re.search(r'Ant: @([\w-]+)@', blocks[j])
+        if old:
+            ident = old[1]
+        else:
+            n += 1
+            ident = f'ant-{code}-{n}-' + '-'.join(cue[:3])
+            blocks[j] = blocks[j].replace('Ant: ', f'Ant: @{ident}@', 1)
+        blocks[i] = b[:m.start()] + f'{{ant|Ant.}} [{m[1]}](#{ident}){m[2] or ""}'
+    return re.sub(r'Ant: ', '{ant|Ant.} ', '\n\n'.join(blocks))
 
 
 def spans(s):
@@ -73,9 +125,12 @@ def build(vol):
             i, page, desc = ln.split('\t')
             pending[i] = (page, desc)
     files = sorted(vol.glob('*.txt'))
-    where, bad = {}, []
+    where, bad, taken = {}, [], set()
+    source = {}
     for f in files:
-        t = f.read_text()
+        source[f] = expand(f.stem, f.read_text(), taken)
+    for f in files:
+        t = source[f]
         for i in ANCHOR.findall(t) + re.findall(r'^= .* #([\w-]+)$', t, re.M) + ['pg-' + p for p in PAGE.findall(t)]:
             if i in where:
                 bad.append(f'{f.name}: duplicate id {i}')
@@ -98,7 +153,7 @@ def build(vol):
             bad.append(f'{f.name}: no target #{i} for "{text}"')
             return text
 
-        body = [b for b in re.split(r'\n\s*\n', f.read_text().strip())]
+        body = [b for b in re.split(r'\n\s*\n', source[f].strip())]
         labels = PAGE.findall('\n'.join(body))
         nums = [int(re.sub(r'\D', '', x)) for x in labels]
         if nums != list(range(nums[0], nums[0] + len(nums))):

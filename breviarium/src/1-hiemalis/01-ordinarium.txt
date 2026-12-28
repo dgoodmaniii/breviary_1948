@@ -173,11 +173,11 @@ Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc
 
 {Post quamlibet vero Lectionem, quæ Hymnum} [Te Deum](#te-deum) {immediate non præcedat, congruens dicitur Responsorium, et in fine ultimi Responsorii cujusque Nocturni additur Versus :} Glória Patri, et Fílio, et Spirítui Sancto, {et Responsorium ab Asterisco *, et quidem a secundo, si duo fuerint, repetitur.}
 
-= lesson: Pro ii Lectione
+= lesson: Pro ii Lectione #benedictio-ii
 
 {ben|Bened.} Unigénitus Dei Fílius nos benedícere et adjuváre dignétur. ℟. Amen.
 
-= lesson: Pro iii Lectione
+= lesson: Pro iii Lectione #benedictio-iii
 
 {ben|Bened.} Spíritus Sancti grátia illúminet sensus et corda nostra. ℟. Amen.
 
@@ -199,11 +199,11 @@ Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc
 
 {ben|Bened.} Deus Pater omnípotens sit nobis propítius et clemens. ℟. Amen.
 
-= lesson: Pro v Lectione
+= lesson: Pro v Lectione #benedictio-v
 
 {ben|Bened.} Christus perpétuæ det nobis gáudia vitæ. ℟. Amen.
 
-= lesson: Pro vi Lectione
+= lesson: Pro vi Lectione #benedictio-vi
 
 {ben|Bened.} Ignem sui amóris accéndat Deus in córdibus nostris. ℟. Amen.
 
@@ -227,7 +227,7 @@ Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc
 
 ⟦7⟧
 
-= lesson: Pro viii Lectione
+= lesson: Pro viii Lectione #benedictio-viii
 
 {In Festis Domini et in Dominicis :}
 
@@ -241,7 +241,7 @@ Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc
 
 {ben|Bened.} Cujus {(vel} Quorum {aut} Quarum{)} festum cólimus, ipse {(vel} ipsa {aut} ipsi {vel} ipsæ{)} intercédat {(vel} intercédant{)} pro nobis ad Dóminum. ℟. Amen.
 
-= lesson: Pro ix Lectione
+= lesson: Pro ix Lectione #benedictio-ix
 
 {ben|Bened.} Ad societátem cívium supernórum perdúcat nos Rex Angelórum. ℟. Amen.
 
@@ -494,7 +494,7 @@ Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.
 
 {¶ Hic Versus} Glória Patri {dicitur in fine omnium Canticorum, nisi aliter adnotetur.}
 
-{Expleto Cantico ac repetita Antiphona, si Preces non fuerint recitandæ, statim dicitur Versus} Dóminus vobíscum {cum Oratione et reliquis omnibus usque ad finem Horæ, [ut infra](#ordinarium-ad-laudes-oratio).}
+@ordinarium-ad-laudes-post-canticum@{Expleto Cantico ac repetita Antiphona, si Preces non fuerint recitandæ, statim dicitur Versus} Dóminus vobíscum {cum Oratione et reliquis omnibus usque ad finem Horæ, [ut infra](#ordinarium-ad-laudes-oratio).}
 
 {In Feriis vero Adventus, Quadragesimæ a die Cinerum, atque in omnibus Vigiliis præter quam Nativitatis Domini et Epiphaniæ, si fiat Officium de Feria aut Vigilia currenti, et quamvis in eo peragenda sit Commemoratio Duplicis aut Semiduplicis ad instar Simplicis redacti, post repetitam ad Benedictus Antiphonam dicuntur flexis genibus sequentes Preces quæ aliis temporibus omittuntur :}
 
@@ -1132,7 +1132,7 @@ Sicut locútus est ad patres nostros, * Abraham, et sémini ejus in sǽcula.
 
 [Glória Patri.](#gloria-patri-in-canticis)
 
-{Expleto Cantico ac repetita Antiphona, si Preces non fuerint recitandæ, statim dicitur Versus} Dóminus vobíscum {cum Oratione et reliquis omnibus usque ad finem Horæ, [ut infra](#ordinarium-ad-vesperas-oratio).}
+@ordinarium-ad-vesperas-post-canticum@{Expleto Cantico ac repetita Antiphona, si Preces non fuerint recitandæ, statim dicitur Versus} Dóminus vobíscum {cum Oratione et reliquis omnibus usque ad finem Horæ, [ut infra](#ordinarium-ad-vesperas-oratio).}
 
 {In Feriis vero Adventus, in Feria III post Dominicam Quinquagesimæ, si factum fuerit Officium de aliqua Vigilia, et in Feriis Quadragesimæ a die Cinerum, si fiat Officium de Feria currenti, et quamvis in eo peragenda sit Commemoratio Duplicis aut Semiduplicis ad instar Simplicis redacti, post repetitam ad Magnificat Antiphonam dicuntur flexis genibus sequentes Preces, quæ alias omittuntur :}
 

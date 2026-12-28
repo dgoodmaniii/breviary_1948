@@ -108,9 +108,9 @@ Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In omnibus Dominicis, extra Octavam Nativitatis, Invitatorium et Hymnus ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-matutinum, p. 36 -->.]{.rubric}
+[In Officio dominicali : In omnibus Dominicis, extra Octavam Nativitatis, Invitatorium et Hymnus [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-matutinum).]{.rubric}
 
-[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Invitatorium et Hymnus de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. 36 -->.]{.rubric}
+[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Invitatorium et Hymnus de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium).]{.rubric}
 
 ::: heading
 [Tempore Adventus]{#ordinarium-ad-matutinum-tempore-adventus .season}
@@ -203,13 +203,13 @@ Amen.
 [Post quamlibet vero Lectionem, quæ Hymnum]{.rubric} [Te Deum](#te-deum) [immediate non præcedat, congruens dicitur Responsorium, et in fine ultimi Responsorii cujusque Nocturni additur Versus :]{.rubric} Glória Patri, et Fílio, et Spirítui Sancto, [et Responsorium ab Asterisco \*, et quidem a secundo, si duo fuerint, repetitur.]{.rubric}
 
 ::: heading
-[Pro ii Lectione]{.lesson}
+[Pro ii Lectione]{#benedictio-ii .lesson}
 :::
 
 [Bened.]{.blessing} Unigénitus Dei Fílius nos benedícere et adjuváre dignétur. ℟. Amen.
 
 ::: heading
-[Pro iii Lectione]{.lesson}
+[Pro iii Lectione]{#benedictio-iii .lesson}
 :::
 
 [Bened.]{.blessing} Spíritus Sancti grátia illúminet sensus et corda nostra. ℟. Amen.
@@ -239,13 +239,13 @@ Amen.
 [Bened.]{.blessing} Deus Pater omnípotens sit nobis propítius et clemens. ℟. Amen.
 
 ::: heading
-[Pro v Lectione]{.lesson}
+[Pro v Lectione]{#benedictio-v .lesson}
 :::
 
 [Bened.]{.blessing} Christus perpétuæ det nobis gáudia vitæ. ℟. Amen.
 
 ::: heading
-[Pro vi Lectione]{.lesson}
+[Pro vi Lectione]{#benedictio-vi .lesson}
 :::
 
 [Bened.]{.blessing} Ignem sui amóris accéndat Deus in córdibus nostris. ℟. Amen.
@@ -277,7 +277,7 @@ Amen.
 <!-- brev_1-2.pdf p. 46 = p. 7 -->[]{#pg-7}
 
 ::: heading
-[Pro viii Lectione]{.lesson}
+[Pro viii Lectione]{#benedictio-viii .lesson}
 :::
 
 [In Festis Domini et in Dominicis :]{.rubric}
@@ -293,7 +293,7 @@ Amen.
 [Bened.]{.blessing} Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric} festum cólimus, ipse [(vel]{.rubric} ipsa [aut]{.rubric} ipsi [vel]{.rubric} ipsæ[)]{.rubric} intercédat [(vel]{.rubric} intercédant[)]{.rubric} pro nobis ad Dóminum. ℟. Amen.
 
 ::: heading
-[Pro ix Lectione]{.lesson}
+[Pro ix Lectione]{#benedictio-ix .lesson}
 :::
 
 [Bened.]{.blessing} Ad societátem cívium supernórum perdúcat nos Rex Angelórum. ℟. Amen.
@@ -478,11 +478,11 @@ In publica vero recitatione [Matutinum in Choro a Laudibus separari non potest.]
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore, Hymnus et Versus ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-laudes, p. 44 -->.]{.rubric}
+[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore, Hymnus et Versus [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-laudes).]{.rubric}
 
-[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-laudes, p. 44 -->.]{.rubric}
+[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-laudes).]{.rubric}
 
-[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Capitulum, Hymnus et Versus de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. 36 -->.]{.rubric}
+[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Capitulum, Hymnus et Versus de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium).]{.rubric}
 
 ::: heading
 [Tempore Adventus]{#ordinarium-ad-laudes-tempore-adventus .season}
@@ -574,7 +574,7 @@ Sicut erat in princípio, et nunc, et semper, \* et in sǽcula sæculórum. Amen
 
 [¶ Hic Versus]{.rubric} Glória Patri [dicitur in fine omnium Canticorum, nisi aliter adnotetur.]{.rubric}
 
-[Expleto Cantico ac repetita Antiphona, si Preces non fuerint recitandæ, statim dicitur Versus]{.rubric} Dóminus vobíscum [cum Oratione et reliquis omnibus usque ad finem Horæ, [ut infra](#ordinarium-ad-laudes-oratio).]{.rubric}
+[]{#ordinarium-ad-laudes-post-canticum}[Expleto Cantico ac repetita Antiphona, si Preces non fuerint recitandæ, statim dicitur Versus]{.rubric} Dóminus vobíscum [cum Oratione et reliquis omnibus usque ad finem Horæ, [ut infra](#ordinarium-ad-laudes-oratio).]{.rubric}
 
 [In Feriis vero Adventus, Quadragesimæ a die Cinerum, atque in omnibus Vigiliis præter quam Nativitatis Domini et Epiphaniæ, si fiat Officium de Feria aut Vigilia currenti, et quamvis in eo peragenda sit Commemoratio Duplicis aut Semiduplicis ad instar Simplicis redacti, post repetitam ad Benedictus Antiphonam dicuntur flexis genibus sequentes Preces quæ aliis temporibus omittuntur :]{.rubric}
 
@@ -698,9 +698,9 @@ Amen.
 
 [In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ Antiphona ut in Proprio de Tempore.]{.rubric}
 
-[In Dominicis per Annum minoribus, extra Octavam <!-- brev_1-3.pdf p. 4 = p. 15 -->[]{#pg-15} Nativitatis, Antiphona ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-primam, p. 52 -->.]{.rubric}
+[In Dominicis per Annum minoribus, extra Octavam <!-- brev_1-3.pdf p. 4 = p. 15 -->[]{#pg-15} Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-primam).]{.rubric}
 
-[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive Antiphona de Feria currenti ut in Psalterio<!-- ref pending: #psalterium, p. 36 -->.]{.rubric}
+[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive Antiphona de Feria currenti [ut in Psalterio](02-psalterium-dominica.md#psalterium).]{.rubric}
 
 ::: heading
 [Tempore Adventus]{#ordinarium-ad-primam-tempore-adventus .season}
@@ -918,7 +918,7 @@ Amen.
 
 [In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
 
-[In Dominicis per Annum minoribuc <!-- sic: for minoribus -->, extra Octavam Nativitatis, Antiphona ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-tertiam, p. 63 -->, et dicitur sequens]{.rubric}
+[In Dominicis per Annum minoribuc <!-- sic: for minoribus -->, extra Octavam Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-tertiam), et dicitur sequens]{.rubric}
 
 <!-- brev_1-3.pdf p. 10 = p. 21 -->[]{#pg-21}
 
@@ -932,7 +932,7 @@ Amen.
 
 ℟. [br.]{.responsory} Inclína cor meum, Deus, \* In testimónia tua. Inclína. ℣. Avérte óculos meos, ne vídeant vanitátem : in via tua vivífica me. In testimónia tua. Glória Patri. Inclína. ℣. Ego dixi : Dómine, miserére mei. ℟. Sana ánimam meam, quia peccávi tibi.
 
-[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Antiphona de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. 36 -->; et dicitur quotidie sequens]{.rubric}
+[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Antiphona de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium); et dicitur quotidie sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Jer. 17, 14]{.citation}
@@ -1022,7 +1022,7 @@ Amen.
 
 [In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
 
-[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Antiphona ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-sextam, p. 65 -->, et dicitur sequens]{.rubric}
+[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-sextam), et dicitur sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Gal. 6, 2]{.citation}
@@ -1034,7 +1034,7 @@ Amen.
 
 ℟. [br.]{.responsory} In ætérnum, Dómine, \* Pérmanet verbum tuum. In ætérnum. ℣. In sǽculum sǽculi véritas tua. Pérmanet. Glória Patri. In ætérnum. ℣. Dóminus regit me, et nihil <!-- brev_1-3.pdf p. 12 = p. 23 -->[]{#pg-23} mihi déerit. ℟. In loco páscuæ ibi me collocávit.
 
-[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Antiphona de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. 36 -->; et dicitur quotidie sequens]{.rubric}
+[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Antiphona de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium); et dicitur quotidie sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Rom. 13, 8]{.citation}
@@ -1124,7 +1124,7 @@ Amen.
 
 [In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
 
-[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Antiphona ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-nonam, p. 68 -->, et dicitur sequens]{.rubric}
+[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-nonam), et dicitur sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [1 Cor. 6, 20]{.citation}
@@ -1136,7 +1136,7 @@ Amen.
 
 ℟. [br.]{.responsory} Clamávi in toto corde meo : \* Exáudi me, Dómine. Clamávi. ℣. Justificatiónes tuas requíram. Exáudi. Glória Patri. Clamávi. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
 
-[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Antiphona de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. 36 -->; et dicitur quotidie sequens]{.rubric}
+[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Sabbatum sequens inclusive, Antiphona de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium); et dicitur quotidie sequens]{.rubric}
 
 ::: heading
 [Capit.]{.capitulum} [1 Petr. 1, 17-19]{.citation}
@@ -1208,11 +1208,11 @@ Orémus.
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore; Hymnus et Versus ad I Vesperas e Sabbato<!-- ref pending: #psalterium-sabbato-ad-vesperas, p. 312 -->, ad II Vesperas e Dominica<!-- ref pending: #psalterium-dominica-ad-vesperas, p. 70 -->, ut in Psalterio.]{.rubric}
+[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore; Hymnus et Versus ad I Vesperas e Sabbato<!-- ref pending: #psalterium-sabbato-ad-vesperas, p. 312 -->, ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
 
-[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus ad I Vesperas e Sabbato<!-- ref pending: #psalterium-sabbato-ad-vesperas, p. 312 -->, ad II Vesperas e Dominica<!-- ref pending: #psalterium-dominica-ad-vesperas, p. 70 -->, ut in Psalterio.]{.rubric}
+[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus ad I Vesperas e Sabbato<!-- ref pending: #psalterium-sabbato-ad-vesperas, p. 312 -->, ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
 
-[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Feriam VI sequentem inclusive, Capitulum, Hymnus et Versus de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. 36 -->.]{.rubric}
+[In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Feriam VI sequentem inclusive, Capitulum, Hymnus et Versus de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium).]{.rubric}
 
 ::: heading
 [Tempore Adventus]{#ordinarium-ad-vesperas-tempore-adventus .season}
@@ -1297,7 +1297,7 @@ Sicut locútus est ad patres nostros, \* Abraham, et sémini ejus in sǽcula.
 
 [Glória Patri.](#gloria-patri-in-canticis)
 
-[Expleto Cantico ac repetita Antiphona, si Preces non fuerint recitandæ, statim dicitur Versus]{.rubric} Dóminus vobíscum [cum Oratione et reliquis omnibus usque ad finem Horæ, [ut infra](#ordinarium-ad-vesperas-oratio).]{.rubric}
+[]{#ordinarium-ad-vesperas-post-canticum}[Expleto Cantico ac repetita Antiphona, si Preces non fuerint recitandæ, statim dicitur Versus]{.rubric} Dóminus vobíscum [cum Oratione et reliquis omnibus usque ad finem Horæ, [ut infra](#ordinarium-ad-vesperas-oratio).]{.rubric}
 
 [In Feriis vero Adventus, in Feria III post Dominicam Quinquagesimæ, si factum fuerit Officium de aliqua Vigilia, et in Feriis Quadragesimæ a die Cinerum, si fiat Officium de Feria currenti, et quamvis in eo peragenda sit Commemoratio Duplicis aut Semiduplicis ad instar Simplicis redacti, post repetitam ad Magnificat Antiphonam dicuntur flexis genibus sequentes Preces, quæ alias omittuntur :]{.rubric}
 

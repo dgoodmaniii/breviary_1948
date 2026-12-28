@@ -23,7 +23,7 @@
 
 = day: In Dominica III et IV :
 
-{inv|Invit.} Prope est jam Dóminus : * Veníte, adorémus.
+@invitatorium-prope-est-dominica@{inv|Invit.} Prope est jam Dóminus : * Veníte, adorémus.
 
 = day: In Vigilia Nativitatis Dom. :
 

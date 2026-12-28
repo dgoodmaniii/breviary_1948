@@ -34,7 +34,7 @@
 [In Dominica III et IV :]{.day}
 :::
 
-[Invit.]{.invitatory} Prope est jam Dóminus : \* Veníte, adorémus.
+[]{#invitatorium-prope-est-dominica}[Invit.]{.invitatory} Prope est jam Dóminus : \* Veníte, adorémus.
 
 ::: heading
 [In Vigilia Nativitatis Dom. :]{.day}

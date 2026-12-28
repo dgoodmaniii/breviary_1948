@@ -530,7 +530,7 @@ Amen.
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Ante me \* non est formátus Deus, et post me non erit : quia mihi curvábitur omne genu, et confitébitur omnis lingua.
 
 ::: heading
-[Ad Vesperas Dominicæ, nisi dicenda sit Ant. O<!-- ref pending: #antiphonae-majores, p. 355 --> :]{.variant}
+[Ad Vesperas Dominicæ, nisi dicenda sit Ant. [O](11-adventus-hebdomada-iii.md#antiphonae-majores) :]{.variant}
 :::
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Beáta es, María, \* quæ credidísti Dómino : perficiéntur in te, quæ dicta sunt tibi a Dómino, allelúja.

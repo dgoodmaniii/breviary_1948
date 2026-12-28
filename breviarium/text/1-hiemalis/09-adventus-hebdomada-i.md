@@ -305,7 +305,7 @@ Amen.
 
 [Ad Matutinum Invitatorium et Hymnus de Tempore Adventus, [ut in Ordinario;](01-ordinarium.md#ordinarium-ad-matutinum-tempore-adventus) Antiphonæ et Psalmi cum Versu Nocturni item de Tempore Adventus, ut in Psalterio : sumptis quidem in Feria IV tribus ultimis Antiphonis et Psalmis de 2 loco.]{.rubric}
 
-[Ad Laudes Psalmi de Feria 2 loco, usque ad diem 16 Decembris inclusive sub suis Antiphonis ut in Psalterio, a die autem 17 ad 23 sub Antiphonis propriis ut infra;<!-- ref pending: #antiphonae-a-die-17-decembris, p. 356 --> Capitulum, Hymnus et Versus de Tempore Adventus, [ut in Ordinario.](01-ordinarium.md#ordinarium-ad-laudes-tempore-adventus)]{.rubric}
+[Ad Laudes Psalmi de Feria 2 loco, usque ad diem 16 Decembris inclusive sub suis Antiphonis ut in Psalterio, a die autem 17 ad 23 sub Antiphonis propriis [ut infra;](11-adventus-hebdomada-iii.md#antiphonae-a-die-17-decembris) Capitulum, Hymnus et Versus de Tempore Adventus, [ut in Ordinario.](01-ordinarium.md#ordinarium-ad-laudes-tempore-adventus)]{.rubric}
 
 [Ad Horas Antiphonæ de propriis Laudibus, si habeantur, secus de Laudibus Dominicæ præcedentis; Psalmi ut in Psalterio, addito ad Primam quarto Psalmo, ut ibidem notatur. Et [ad Primam](01-ordinarium.md#ordinarium-ad-primam-tempore-adventus) in Responsorio brevi Versus et Lectio brevis, [ad Tertiam,](01-ordinarium.md#ordinarium-ad-tertiam-tempore-adventus) [Sextam](01-ordinarium.md#ordinarium-ad-sextam-tempore-adventus) et [Nonam](01-ordinarium.md#ordinarium-ad-nonam-tempore-adventus) Capitulum et Responsorium breve de Tempore Adventus, ut in Ordinario.]{.rubric}
 

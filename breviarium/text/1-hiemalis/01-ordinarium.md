@@ -1208,9 +1208,9 @@ Orémus.
 [Per Annum]{.season}
 :::
 
-[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore; Hymnus et Versus ad I Vesperas e Sabbato<!-- ref pending: #psalterium-sabbato-ad-vesperas, p. 312 -->, ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
+[In Officio dominicali : In Dominicis Septuagesimæ, Sexagesimæ et Quinquagesimæ, Capitulum ut in Proprio de Tempore; Hymnus et Versus ad I Vesperas [e Sabbato](08-psalterium-sabbato.md#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
 
-[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus ad I Vesperas e Sabbato<!-- ref pending: #psalterium-sabbato-ad-vesperas, p. 312 -->, ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
+[In Dominicis per Annum minoribus, extra Octavam Nativitatis, Capitulum, Hymnus et Versus ad I Vesperas [e Sabbato](08-psalterium-sabbato.md#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
 
 [In Officio feriali : In omnibus per Annum Feriis, et a Feria IV Cinerum usque ad Feriam VI sequentem inclusive, Capitulum, Hymnus et Versus de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium).]{.rubric}
 

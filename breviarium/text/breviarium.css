@@ -1,0 +1,10 @@
+/* pandoc -s -c ../breviarium.css FILE.md -o FILE.html */
+body{max-width:40em;margin:2em auto;font-family:"EB Garamond",Garamond,"Times New Roman",serif;font-size:1.15em;line-height:1.4}
+.rubric,.antiphon,.invitatory,.psalm,.blessing,.responsory,.citation,.absolution,.lesson,.capitulum,.hymn,.oration,.canticle{color:#a31515}
+.heading{text-align:center;margin:1.2em 0 .4em}
+.heading p{margin:.1em}
+.part{font-size:1.9em}.title,.hour{font-size:1.4em}.season,.variant,.nocturn,.day{font-weight:bold}
+.lettrine{color:#a31515;font-size:1.7em;line-height:1}
+.headpiece{display:block;margin:1em auto;width:100%}
+.tailpiece{display:block;margin:1em auto}
+figcaption{display:none}

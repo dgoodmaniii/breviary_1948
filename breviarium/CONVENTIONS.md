@@ -1,0 +1,41 @@
+# Conventions
+
+## Output markup
+
+Everything is marked by meaning; there are no `#` headings.
+
+- **Headings** are spans in a `::: heading` block: `.part`, `.title`, `.hour`, `.nocturn`, `.day`, `.season` (Per Annum, Tempore Adventus), `.variant` (the case a text is for), `.lesson`, `.capitulum`, `.citation`, `.hymn`, `.canticle`, `.psalm`, `.oration`, `.antiphon`, `.absolution`, `.blessing`.
+- **Rubrics** are `[…]{.rubric}`. Words printed in black inside a rubric (texts to be said) stay outside the span.
+- **Labels** in the text have their own class: `[Ant.]{.antiphon}`, `[Invitat.]{.invitatory}`, `[Bened.]{.blessing}`, `[br.]{.responsory}`, `[Ps. 94]{.psalm}`.
+- **Initials** are `[D]{.lettrine}ómine`. A boxed ornamental initial also names its picture: `[A]{.lettrine image="…/A.png"}`.
+- **Pictures** stand where they are printed: `![description](…){.headpiece}` or `{.tailpiece}`.
+- **Page starts** are invisible anchors `[]{#pg-12}`, after a comment naming the scan page.
+- Spelling, accents and the spaced colon are as printed. Misprints are kept, with a comment `<!-- sic: … -->`.
+- Running heads, signature marks and colour are not recorded.
+
+## Cross-references
+
+- Every reference links to the **text it refers to**, not to a page. That covers bare page numbers (`Ps. 94 Veníte. 3` links to `#psalmus-94`), cues printed in short (`Deus, in adjutórium.`) and `ut infra` / `ut supra`.
+- Ids are unique within a volume. Each volume's references stay in that volume, as in print.
+- A reference to a page not yet transcribed appears as plain text with `<!-- ref pending: #id, p. N -->`. It becomes a link by itself when its target is transcribed.
+- General directions with no single target ("ut in Proprio de Tempore", for whichever Sunday it is) are left unlinked.
+
+## Source notation (`src/`)
+
+| Source | Meaning |
+|---|---|
+| `⟦12⟧` | printed page 12 begins |
+| `= hour: Ad Laudes #id` | heading line; ` ; ` separates two parts on one line |
+| `{…}` | rubric |
+| `{ant\|Ant.}` | label (`ant`, `inv`, `ps`, `ben`, `br`) |
+| `^D^`, `^^A^` | initial; boxed ornamental initial |
+| `@id@` | anchor |
+| `[text](#id)` | cross-reference |
+| `/ line` | verse line |
+| `! file \| class \| description` | picture |
+
+`build.py` stops with an error on an unknown or duplicate id, on page markers out of order, and on a missing picture.
+
+## Pictures
+
+They are cut at the native 300 dpi of the scan and never enlarged or redrawn. Paper tone, show-through and specks are removed; the picture is straightened and trimmed to its ink. The boxed initials are one alphabet used about 1,675 times, so `images/initials/` holds one clean impression of each letter. Their letters in `images.tsv` were grouped by machine and are confirmed as each page is read.

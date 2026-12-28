@@ -1,0 +1,23 @@
+# Breviarium Romanum (Desclée, Tournai): Markdown transcription
+
+A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part), of the four-volume *Breviarium Romanum* (Pars Hiemalis, Verna, Æstiva, Autumnalis). The OCR layer is used only to find pages and to flag places to read again.
+
+## State of the work
+
+| Volume | Section | Printed pages | State |
+|---|---|---|---|
+| 1 Hiemalis | [Ordinarium divini Officii](text/1-hiemalis/01-ordinarium.md) | 1–35 | done |
+| 1 Hiemalis | everything else | iij–xcij, 36 ff., [1]–[295] | to do |
+| 2, 3, 4 | all | | to do |
+
+The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
+
+The pictures of all four volumes are already extracted (`images/`, listed by scan page in `images/images.tsv`). They are placed in the text as each page is transcribed.
+
+## Files
+
+- `text/`: the reading text, in Pandoc Markdown. **Generated; do not edit.** View it with, for example, `pandoc -s -c ../breviarium.css 01-ordinarium.md -o out.html`. GitHub shows the `{.class}` marks literally.
+- `src/`: the transcription itself, in a compact notation. Edit this, then run `python3 breviarium/tools/build.py`.
+- `src/*/pending.tsv`: link targets on pages not yet transcribed.
+- `CONVENTIONS.md`: markup and notation.
+- `tools/images.py`: cuts and cleans the pictures.

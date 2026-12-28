@@ -1,0 +1,2023 @@
+= day: FERIA QUINTA #psalterium-feria-quinta
+= hour: AD MATUTINUM #feria-quinta-ad-matutinum
+
+[Pater](#pater-noster), [Ave](#ave-maria) {et} [Credo.](#credo)
+
+℣. [Dómine, lábia mea.](#domine-labia-mea)
+
+℣. [Deus, in adjutórium.](#deus-in-adjutorium)
+
+= season: In Officio feriali Adventus
+= day: Infra hebdomadam I et II :
+
+{inv|Invit.} Regem ventúrum Dóminum, * Veníte, adorémus.
+
+= day: Infra hebdomadam III et IV :
+
+{inv|Invit.} Prope est jam Dóminus : * Veníte, adorémus.
+
+= day: In Vig. Nativitatis Domini :
+
+{inv|Invit.} Hódie sciétis, quia véniet Dóminus : * Et mane vidébitis glóriam ejus.
+
+= hymn: Hymnus
+
+/ ^V^erbum supérnum, pródiens
+/ E Patris ætérni sinu,
+/ Qui natus orbi súbvenis,
+/ Labénte cursu témporis :
+
+/ Illúmina nunc péctora,
+/ Tuóque amóre cóncrema;
+/ Ut cor cadúca déserens
+/ Cæli volúptas ímpleat.
+
+/ Ut, cum tribúnal Júdicis
+/ Damnábit igni nóxios,
+/ Et vos <!-- sic: for vox --> amíca débitum
+/ Vocábit ad cælum pios;
+
+/ Non esca flammárum nigros
+/ Volvámur inter túrbines,
+/ Vultu Dei sed cómpotes
+/ Cæli fruátur <!-- sic: for fruámur --> gáudiis.
+
+/ ⟦197⟧Patri, simúlque Fílio,
+/ Tibíque, Sancte Spíritus,
+/ Sicut fuit, sit júgiter
+/ Sæclum per omne glória.
+/ Amen.
+
+= season: Per Annum
+
+{inv|Invit.} Regem magnum Dóminum, * Veníte, adorémus. {ps|Ps. 94} [Veníte.](#psalmus-94)
+
+= hymn: Hymnus #hymnus-nox-atra-rerum-contegit
+
+/ ^N^ox atra rerum cóntegit
+/ Terræ colóres ómnium :
+/ Nos confiténtes póscimus
+/ Te, juste judex córdium :
+
+/ Ut áuferas piácula,
+/ Sordésque mentis ábluas :
+/ Donésque, Christe, grátiam,
+/ Ut arceántur crímina.
+
+/ Mens ecce torpet ímpia,
+/ Quam culpa mordet nóxia :
+/ Obscúra gestit tóllere,
+/ Et te, Redémptor, quǽrere.
+
+/ Repélle tu calíginem
+/ Intrínsecus quam máxime,
+/ Ut in beáto gáudeat
+/ Se collocári lúmine.
+
+/ Præsta, Pater piíssime,
+/ Patríque compar Unice,
+/ Cum Spíritu Paráclito
+/ Regnans per omne sǽculum.
+/ Amen.
+
+{¶ In Feria V post Cineres, ad Matutinum et ad alias Horas, omnia dicuntur ut per Annum; exceptis Antiphonis cum Psalmis et Cantico Laudum, e posteriori schemate sumendis, et Antiphonis ad Benedictus et Magnificat in Proprio de Tempore exstantibus.}
+
+= nocturn: In I Nocturno #feria-quinta-in-i-nocturno
+
+Ant: In Deo salutáre meum, * et glória mea : et spes mea in Deo est.
+
+= psalm: Psalmus 61
+
+^^N^onne Deo subjécta erit ánima mea? * ab ipso enim salutáre meum.
+
+Nam et ipse Deus meus, et salutáris meus : * suscéptor meus, non movébor ámplius.
+
+Quoúsque irrúitis in hóminem? * interfícitis univérsi vos : tamquam paríeti inclináto et macériæ depúlsæ?
+
+Verúmtamen prétium meum cogitavérunt repéllere, cucúrri in siti : * ore suo benedicébant, et corde suo maledicébant.
+
+Verúmtamen Deo subjécta esto, ánima mea : * quóniam ab ipso patiéntia mea.
+
+Quia ipse Deus meus, et salvátor meus : * adjútor meus, non emigrábo.
+
+In Deo salutáre meum, et glória mea : * Deus auxílii mei, et spes mea in Deo est.
+
+Speráte in eo, omnis congregátio pópuli, effúndite coram illo corda vestra : * ⟦198⟧ Deus adjútor noster in ætérnum.
+
+Verúmtamen vani fílii hóminum, mendáces fílii hóminum in statéris : * ut decípiant ipsi de vanitáte in idípsum.
+
+Nolíte speráre in iniquitáte, et rapínas nolíte concupíscere : * divítiæ si áffluant, nolíte cor appónere.
+
+Semel locútus est Deus, duo hæc audívi, quia potéstas Dei est, et tibi, Dómine, misericórdia : * quia tu reddes unicuíque juxta ópera sua.
+
+Ant: In Deo salutáre meum, et glória mea : et spes mea in Deo est.
+
+Ant: Vidéte ópera Dómini, * et audítam fácite vocem laudis ejus.
+
+= psalm: Psalmus 65, i
+
+^J^ubiláte Deo, omnis terra, psalmum dícite nómini ejus : * date glóriam laudi ejus.
+
+Dícite Deo : Quam terribília sunt ópera tua, Dómine! * in multitúdine virtútis tuæ mentiéntur tibi inimíci tui.
+
+Omnis terra adóret te, et psallat tibi : * psalmum dicat nómini tuo.
+
+Veníte, et vidéte ópera Dei : * terríbilis in consíliis super fílios hóminum.
+
+Qui convértit mare in áridam, in flúmine pertransíbunt pede : * ibi lætábimur in ipso.
+
+Qui dominántur in virtúte sua in ætérnum, óculi ejus super gentes respíciunt : * qui exásperant non exalténtur in semetípsis.
+
+Benedícite, gentes, Deum nostrum : * et audítam fácite vocem laudis ejus,
+
+Qui pósuit ánimam meam ad vitam : * et non dedit in commotiónem pedes meos.
+
+Quóniam probásti nos, Deus : * igne nos examinásti, sicut examinátur argéntum.
+
+Induxísti nos in láqueum, posuísti tribulatiónes in dorso nostro : * imposuísti hómines super cápita nostra.
+
+Transívimus per ignem et aquam : * et eduxísti nos in refrigérium.
+
+Ant: Vidéte ópera Dómini, et audítam fácite vocem laudis ejus.
+
+Ant: Audíte, omnes, * qui timétis Deum, quanta fecit ánimæ meæ.
+
+= psalm: Psalmus 65, ii
+
+^I^ntroíbo in domum tuam in holocáustis : * reddam tibi vota mea, quæ distinxérunt lábia mea.
+
+Et locútum est os meum, * in tribulatióne mea.
+
+Holocáusta medulláta ófferam tibi cum incénso ⟦199⟧ aríetum : * ófferam tibi boves cum hircis.
+
+Veníte, audíte, et narrábo, omnes, qui timétis Deum, * quanta fecit ánimæ meæ.
+
+Ad ipsum ore meo clamávi, * et exaltávi sub lingua mea.
+
+Iniquitátem si aspéxi in corde meo, * non exáudiet Dóminus.
+
+Proptérea exaudívit Deus, * et atténdit voci deprecatiónis meæ.
+
+Benedíctus Deus, * qui non amóvit oratiónem meam, et misericórdiam suam a me.
+
+Ant: Audíte, omnes, qui timétis Deum, quanta fecit ánimæ meæ.
+
+= office: In Festis novem Lectionum :
+
+℣. Non amóvit Dóminus oratiónem meam. ℟. Et misericórdiam suam a me.
+
+{abs|Absolutio.} [Exáudi, Dómine.](#absolutio-exaudi-domine)
+
+{ben|Bened. 1} [Benedictióne perpétua.](#benedictiones-i-nocturni) {ben|2} [Unigénitus Dei Fílius.](#benedictio-ii) {ben|3} [Spíritus Sancti grátia.](#benedictio-iii)
+
+= nocturn: In II Nocturno #feria-quinta-in-ii-nocturno
+
+Ant: Exsúrgat Deus, * † et dissipéntur inimíci ejus. ‡
+
+= psalm: Psalmus 67, i
+
+^^E^xsúrgat Deus, † et dissipéntur inimíci ejus, * ‡ et fúgiant qui odérunt eum, a fácie ejus.
+
+Sicut déficit fumus, defíciant : * sicut fluit cera a fácie ignis, sic péreant peccatóres a fácie Dei.
+
+Et justi epuléntur, et exsúltent in conspéctu Dei : * et delecténtur in lætítia.
+
+Cantáte Deo, psalmum dícite nómini ejus : * iter fácite ei, qui ascéndit super occásum : Dóminus nomen illi.
+
+Exsultáte in conspéctu ejus : * turbabúntur a fácie ejus, patris orphanórum, et júdicis viduárum.
+
+Deus in loco sancto suo : * Deus qui inhabitáre facit uníus moris in domo :
+
+Qui edúcit vinctos in fortitúdine, * simíliter eos, qui exásperant, qui hábitant in sepúlcris.
+
+Deus, cum egrederéris in conspéctu pópuli tui, * cum pertransíres in desérto :
+
+Terra mota est, étenim cæli distillavérunt a fácie Dei Sínaï, * a fácie Dei Israël.
+
+Plúviam voluntáriam segregábis, Deus, hereditáti tuæ : * et infirmáta est, tu vero perfecísti eam.
+
+Animália tua habitábunt in ea : * parásti in dulcédine tua páuperi, Deus.
+
+Ant: Exsúrgat Deus, et dissipéntur inimíci ejus.
+
+Ant: Deus noster, * Deus salvos faciéndi : et Dómini sunt éxitus mortis.
+
+⟦200⟧
+
+= psalm: Psalmus 67, ii
+
+^D^óminus dabit verbum evangelizántibus, * virtúte multa.
+
+Rex virtútum dilécti dilécti : * et speciéi domus divídere spólia.
+
+Si dormiátis inter médios cleros, pennæ colúmbæ deargentátæ, * et posterióra dorsi ejus in pallóre auri.
+
+Dum discérnit cæléstis reges super eam, nive dealbabúntur in Selmon : * mons Dei, mons pinguis.
+
+Mons coagulátus, mons pinguis : * ut quid suspicámini montes coagulátos?
+
+Mons, in quo beneplácitum est Deo habitáre in eo : * étenim Dóminus habitábit in finem.
+
+Currus Dei decem míllibus múltiplex, míllia lætántium : * Dóminus in eis in Sina in sancto.
+
+Ascendísti in altum, cepísti captivitátem : * accepísti dona in homínibus :
+
+Etenim non credéntes, * inhabitáre Dóminum Deum.
+
+Benedíctus Dóminus die quotídie : * prósperum iter fáciet nobis Deus salutárium nostrórum.
+
+Deus noster, Deus salvos faciéndi : * et Dómini Dómini éxitus mortis.
+
+Verúmtamen Deus confrínget cápita inimicórum suórum : * vérticem capílli perambulántium in delíctis suis.
+
+Dixit Dóminus : Ex Basan convértam, * convértam in profúndum maris :
+
+Ut intingátur pes tuus in sánguine : * lingua canum tuórum ex inimícis, ab ipso.
+
+Ant: Deus noster, Deus salvos faciéndi : et Dómini sunt éxitus mortis.
+
+Ant: In ecclésiis * benedícite Dómino Deo.
+
+= psalm: Psalmus 67, iii
+
+^V^idérunt ingréssus tuos, Deus, * ingréssus Dei mei : regis mei qui est in sancto.
+
+Prævenérunt príncipes conjúncti psalléntibus, * in médio juvenculárum tympanistriárum.
+
+In ecclésiis benedícite Deo Dómino, * de fóntibus Israël.
+
+Ibi Bénjamin adolescéntulus, * in mentis excéssu.
+
+Príncipes Juda, duces eórum : * príncipes Zábulon, príncipes Néphthali.
+
+Manda, Deus, virtúti tuæ : * confírma hoc, Deus, quod operátus es in nobis.
+
+A templo tuo in Jerúsalem, * tibi ófferent reges múnera.
+
+Increpa feras arúndinis, congregátio taurórum in vaccis populórum : * ut ⟦201⟧ exclúdant eos, qui probáti sunt argénto.
+
+Díssipa gentes, quæ bella volunt : vénient legáti ex Ægýpto : * Æthiópia prævéniet manus ejus Deo.
+
+Regna terræ, cantáte Deo : * psállite Dómino.
+
+Psállite Deo, qui ascéndit super cælum cæli, * ad Oriéntem.
+
+Ecce, dabit voci suæ vocem virtútis, date glóriam Deo super Israël, * magnificéntia ejus, et virtus ejus in núbibus.
+
+Mirábilis Deus in sanctis suis, Deus Israël ipse dabit virtútem, et fortitúdinem plebi suæ, * benedíctus Deus.
+
+Ant: In ecclésiis benedícite Dómino Deo.
+
+= office: In Festis novem Lectionum :
+
+℣. Mirábilis Deus in sanctis suis. ℟. Deus Israël dabit virtútem plebi tuæ. <!-- sic: plebi suæ in the psalm -->
+
+{abs|Absolutio.} [Ipsíus píetas et.](#absolutio-ipsius-pietas)
+
+{ben|Bened. 4} [Deus Pater omnípotens.](#benedictiones-ii-nocturni) {ben|5} [Christus perpétuæ.](#benedictio-v) {ben|6} [Ignem sui amóris.](#benedictio-vi)
+
+= nocturn: In III Nocturno #feria-quinta-in-iii-nocturno
+
+Ant: Salvum me fac, * † Deus : quóniam intravérunt aquæ usque ad ánimam meam. ‡
+
+= psalm: Psalmus 68, i
+
+^^S^alvum me fac, † Deus : * quóniam intravérunt aquæ usque ad ánimam meam. ‡
+
+Infíxus sum in limo profúndi : * et non est substántia.
+
+Veni in altitúdinem maris : * et tempéstas demérsit me.
+
+Laborávi clamans, raucæ factæ sunt fauces meæ : * defecérunt óculi mei, dum spero in Deum meum.
+
+Multiplicáti sunt super capíllos cápitis mei, * qui odérunt me gratis.
+
+Confortáti sunt qui persecúti sunt me inimíci mei injúste : * quæ non rápui, tunc exsolvébam.
+
+Deus, tu scis insipiéntiam meam : * et delícta mea a te non sunt abscóndita.
+
+Non erubéscant in me qui exspéctant te, Dómine, * Dómine virtútum.
+
+Non confundántur super me * qui quærunt te, Deus Israël.
+
+Quóniam propter te sustínui oppróbrium : * opéruit confúsio fáciem meam.
+
+Extráneus factus sum frátribus meis, * et peregrínus fíliis matris meæ.
+
+Quóniam zelus domus tuæ comédit me : * et oppróbria exprobrántium tibi cecidérunt super me.
+
+Et opérui in jejúnio ánimam meam : * et factum est in oppróbrium mihi.
+
+Et pósui vestiméntum meum cilícium : * et factus sum illis in parábolam.
+
+⟦202⟧Advérsum me loquebántur, qui sedébant in porta : * et in me psallébant qui bibébant vinum.
+
+Ego vero oratiónem meam ad te, Dómine : * tempus benepláciti, Deus.
+
+Ant: Salvum me fac, Deus : quóniam intravérunt aquæ usque ad ánimam meam.
+
+Ant: Propter inimícos meos * éripe me, Dómine.
+
+= psalm: Psalmus 68, ii
+
+^I^n multitúdine misericórdiæ tuæ exáudi me, * in veritáte salútis tuæ :
+
+Eripe me de luto, ut non infígar : * líbera me ab iis, qui odérunt me, et de profúndis aquárum.
+
+Non me demérgat tempéstas aquæ, neque absórbeat me profúndum : * neque úrgeat super me púteus os suum.
+
+Exáudi me, Dómine, quóniam benígna est misericórdia tua : * secúndum multitúdinem miseratiónum tuárum réspice in me.
+
+Et ne avértas fáciem tuam a púero tuo : * quóniam tríbulor, velóciter exáudi me.
+
+Inténde ánimæ meæ, et líbera eam : * propter inimícos meos éripe me.
+
+Tu scis impropérium meum, et confusiónem meam, * et reveréntiam meam.
+
+In conspéctu tuo sunt omnes qui tríbulant me, * impropérium exspectávit cor meum, et misériam.
+
+Et sustínui qui simul contristarétur, et non fuit : * et qui consolarétur, et non invéni.
+
+Et dedérunt in escam meam fel : * et in siti mea potavérunt me acéto.
+
+Fiat mensa eórum coram ipsis in láqueum, * et in retributiónes, et in scándalum.
+
+Obscuréntur óculi eórum ne vídeant : * et dorsum eórum semper incúrva.
+
+Effúnde super eos iram tuam : * et furor iræ tuæ comprehéndat eos.
+
+Fiat habitátio eórum desérta : * et in tabernáculis eórum non sit qui inhábitet.
+
+Quóniam quem tu percussísti, persecúti sunt : * et super dolórem vúlnerum meórum addidérunt.
+
+Appóne iniquitátem super iniquitátem eórum : * et non intrent in justítiam tuam.
+
+Deleántur de libro vivéntium : * et cum justis non scribántur.
+
+Ant: Propter inimícos meos éripe me, Dómine.
+
+Ant: Quǽrite Dóminum, * et vivet ánima vestra.
+
+⟦203⟧
+
+= psalm: Psalmus 68, iii
+
+^E^go sum pauper et dolens : * salus tua, Deus, suscépit me.
+
+Laudábo nomen Dei cum cántico : * et magnificábo eum in laude :
+
+Et placébit Deo super vítulum novéllum : * córnua producéntem et úngulas.
+
+Vídeant páuperes et læténtur : * quǽrite Deum, et vivet ánima vestra.
+
+Quóniam exaudívit páuperes Dóminus : * et vinctos suos non despéxit.
+
+Laudent illum cæli et terra, * mare, et ómnia reptília in eis.
+
+Quóniam Deus salvam fáciet Sion : * et ædificabúntur civitátes Juda.
+
+Et inhabitábunt ibi, * et hereditáte acquírent eam.
+
+Et semen servórum ejus possidébit eam, * et qui díligunt nomen ejus, habitábunt in ea.
+
+Ant: Quǽrite Dóminum, et vivet ánima vestra.
+
+{In feriali Officio per Annum et in Festis :} ℣. Laudábo nomen Dei cum cántico. ℟. Et magnificábo eum in laude.
+
+{In feriali Officio Adventus :} ℣. Ex Sion spécies decóris ejus. ℟. Deus noster maniféste véniet.
+
+{In Vig. Nativitatis Domini :} ℣. Hódie sciétis, quia véniet Dóminus. ℟. Et mane vidébitis glóriam ejus.
+
+= office: In Officio novem Lectionum
+
+{abs|Absolutio.} [A vínculis.](#absolutio-a-vinculis)
+
+{ben|Bened. 7} [Evangélica léctio.](#benedictiones-iii-nocturni) {ben|8} {In Festis Domini :} [Divínum auxílium.](#benedictio-viii) {In Festis B. M. V. :} [Cujus festum cólimus, ipsa Virgo.](#benedictio-viii) {In Festis Sanctorum :} [Cujus {(vel} Quorum {aut} Quarum{)} festum cólimus.](#benedictio-viii) {ben|9} [Ad societátem.](#benedictio-ix) {(}[Per evangélica dicta.](#benedictio-ix){)}
+
+= office: In Officio trium Lectionum
+
+{abs|Absolutio.} [Exáudi, Dómine.](#absolutio-exaudi-domine)
+
+{In Feriis cum Homilia :} {ben|Bened. 1} [Evangélica.](#benedictiones-trium-lectionum) {ben|2} [Divínum.](#benedictiones-trium-lectionum) {ben|3} [Ad societátem.](#benedictiones-trium-lectionum)
+
+{In Feriis sine Homilia :} {ben|Bened. 1} [Benedictióne.](#benedictiones-i-nocturni) {ben|2} [Unigénitus.](#benedictio-ii) {ben|3} [Spíritus Sancti.](#benedictio-iii)
+
+{In Festis Sanctorum :} {ben|Bened. 1} Ille nos benedícat, qui sine fine vivit et regnat. ℟. Amen. {ben|2} [Cujus {(vel} Quorum {aut} Quarum{)}.](#benedictiones-trium-lectionum) {ben|3} [Ad societátem.](#benedictiones-trium-lectionum)
+
+= hour: AD LAUDES I #feria-quinta-ad-laudes
+
+{_In Feriis per Annum, extra hebdomadas Septuagesimæ, Sexagesimæ et Quinquagesimæ ac Vigilias communes occurrentibus, atque in Festis quolibet anni tempore celebrandis._}
+
+{(}[Pater noster](#pater-noster) {et} [Ave.](#ave-maria){)}
+
+℣. [Deus, in adjutórium.](#deus-in-adjutorium)
+
+Ant: Jubiláte * in conspéctu regis Dómini.
+
+⟦204⟧
+
+= psalm: Psalmus 97
+
+^^C^antáte Dómino cánticum novum : * quia mirabília fecit.
+
+Salvávit sibi déxtera ejus : * et bráchium sanctum ejus.
+
+Notum fecit Dóminus salutáre suum : * in conspéctu géntium revelávit justítiam suam.
+
+Recordátus est misericórdiæ suæ, * et veritátis suæ dómui Israël.
+
+Vidérunt omnes términi terræ * salutáre Dei nostri.
+
+Jubiláte Deo, omnis terra : * cantáte, et exsultáte, et psállite.
+
+Psállite Dómino in cíthara, in cíthara et voce psalmi : * in tubis ductílibus, et voce tubæ córneæ.
+
+Jubiláte in conspéctu regis Dómini : * moveátur mare, et plenitúdo ejus : orbis terrárum, et qui hábitant in eo.
+
+Flúmina plaudent manu, simul montes exsultábunt a conspéctu Dómini : * quóniam venit judicáre terram.
+
+Judicábit orbem terrárum in justítia, * et pópulos in æquitáte.
+
+Ant: Jubiláte in conspéctu regis Dómini.
+
+Ant: Dómine, * † refúgium factus es nobis. ‡
+
+= psalm: Psalmus 89
+
+^D^ómine, † refúgium factus es nobis : * ‡ a generatióne in generatiónem.
+
+Priúsquam montes fíerent, aut formarétur terra et orbis : * a sǽculo et usque in sǽculum tu es, Deus.
+
+Ne avértas hóminem in humilitátem : * et dixísti : Convertímini, fílii hóminum.
+
+Quóniam mille anni ante óculos tuos, * tamquam dies hestérna, quæ prætériit.
+
+Et custódia in nocte, * quæ pro níhilo habéntur, eórum anni erunt.
+
+Mane sicut herba tránseat, mane flóreat, et tránseat : * véspere décidat, indúret et aréscat.
+
+Quia defécimus in ira tua, * et in furóre tuo turbáti sumus.
+
+Posuísti iniquitátes nostras in conspéctu tuo : * sǽculum nostrum in illuminatióne vultus tui.
+
+Quóniam omnes dies nostri defecérunt : * et in ira tua defécimus.
+
+Anni nostri sicut aránea meditabúntur : * dies annórum nostrórum in ipsis, septuagínta anni.
+
+Si autem in potentátibus octogínta anni : * et ámplius eórum, labor et dolor.
+
+⟦205⟧Quóniam supervénit mansuetúdo : * et corripiémur.
+
+Quis novit potestátem iræ tuæ : * et præ timóre tuo iram tuam dinumeráre?
+
+Déxteram tuam sic notam fac : * et erudítos corde in sapiéntia.
+
+Convértere, Dómine, úsquequo? * et deprecábilis esto super servos tuos.
+
+Repléti sumus mane misericórdia tua : * et exsultávimus, et delectáti sumus ómnibus diébus nostris.
+
+Lætáti sumus pro diébus, quibus nos humiliásti : * annis, quibus vídimus mala.
+
+Réspice in servos tuos, et in ópera tua : * et dírige fílios eórum.
+
+Et sit splendor Dómini, Dei nostri, super nos, et ópera mánuum nostrárum dírige super nos : * et opus mánuum nostrárum dírige.
+
+Ant: Dómine, refúgium factus es nobis.
+
+Ant: Dómine, * in cælo misericórdia tua.
+
+= psalm: Psalmus 35
+
+^D^ixit injústus ut delínquat in semetípso : * non est timor Dei ante óculos ejus.
+
+Quóniam dolóse egit in conspéctu ejus : * ut inveniátur iníquitas ejus ad ódium.
+
+Verba oris ejus iníquitas, et dolus : * nóluit intellígere ut bene ágeret.
+
+Iniquitátem meditátus est in cubíli suo : * ástitit omni viæ non bonæ, malítiam autem non odívit.
+
+Dómine, in cælo misericórdia tua : * et véritas tua usque ad nubes.
+
+Justítia tua sicut montes Dei : * judícia tua abýssus multa.
+
+Hómines, et juménta salvábis, Dómine : * quemádmodum multiplicásti misericórdiam tuam, Deus.
+
+Fílii autem hóminum, * in tégmine alárum tuárum sperábunt.
+
+Inebriabúntur ab ubertáte domus tuæ : * et torrénte voluptátis tuæ potábis eos.
+
+Quóniam apud te est fons vitæ : * et in lúmine tuo vidébimus lumen.
+
+Præténde misericórdiam tuam sciéntibus te, * et justítiam tuam his, qui recto sunt corde.
+
+Non véniat mihi pes supérbiæ : * et manus peccatóris non móveat me.
+
+Ibi cecidérunt qui operántur iniquitátem : * expúlsi sunt, nec potuérunt stare.
+
+Ant: Dómine, in cælo misericórdia tua.
+
+Ant: Pópulus meus, * ait Dóminus, bonis meis adimplébitur.
+
+⟦206⟧
+
+= canticle: Canticum Jeremiæ #canticum-jeremiae
+= citation: Jer. 31, 10-14
+
+^A^udíte verbum Dómini, gentes, * et annuntiáte in ínsulis, quæ procul sunt,
+
+Et dícite : Qui dispérsit Israël, congregábit eum : * et custódiet eum sicut pastor gregem suum.
+
+Redémit enim Dóminus Jacob, * et liberábit eum de manu potentióris.
+
+Et vénient, et laudábunt in monte Sion : * et cónfluent ad bona Dómini.
+
+Super fruménto, et vino, et óleo, * et fetu pécorum et armentórum :
+
+Erítque ánima eórum quasi hortus irríguus, * et ultra non esúrient.
+
+Tunc lætábitur virgo in choro, * júvenes et senes simul :
+
+Et convértam luctum eórum in gáudium, * et consolábor eos, et lætificábo a dolóre suo.
+
+Et inebriábo ánimam sacerdótum pinguédine : * et pópulus meus bonis meis adimplébitur.
+
+Ant: Pópulus meus, ait Dóminus, bonis meis adimplébitur.
+
+Ant: Deo nostro * jucúnda sit laudátio.
+
+= psalm: Psalmus 146
+
+^L^audáte Dóminum quóniam bonus est psalmus : * Deo nostro sit jucúnda, decóraque laudátio.
+
+Ædíficans Jerúsalem Dóminus : * dispersiónes Israélis congregábit.
+
+Qui sanat contrítos corde : * et álligat contritiónes eórum.
+
+Qui númerat multitúdinem stellárum : * et ómnibus eis nómina vocat.
+
+Magnus Dóminus noster, et magna virtus ejus : * et sapiéntiæ ejus non est númerus.
+
+Suscípiens mansuétos Dóminus : * humílians autem peccatóres usque ad terram.
+
+Præcínite Dómino in confessióne : * psállite Deo nostro in cíthara.
+
+Qui óperit cælum núbibus : * et parat terræ plúviam.
+
+Qui prodúcit in móntibus fœnum : * et herbam servitúti hóminum.
+
+Qui dat juméntis escam ipsórum : * et pullis corvórum invocántibus eum.
+
+Non in fortitúdine equi voluntátem habébit : * nec in tíbiis viri beneplácitum erit ei.
+
+Beneplácitum est Dómino super timéntes eum : * et in eis, qui sperant super misericórdia ejus.
+
+Ant: Deo nostro jucúnda sit laudátio.
+
+⟦207⟧
+
+= office: In Officio feriali
+
+= capitulum: Capit. ; citation: Rom. 13, 12-13
+
+^N^ox præcéssit, dies autem appropinquávit. Abjiciámus ergo ópera tenebrárum, et induámur arma lucis. Sicut in die honéste ambulémus.
+
+= hymn: Hymnus #hymnus-lux-ecce-surgit-aurea
+
+/ ^L^ux ecce surgit áurea,
+/ Pallens facéssat cǽcitas,
+/ Quæ nosmet in præceps diu
+/ Erróre traxit dévio.
+
+/ Hæc lux serénum cónferat,
+/ Purósque nos præstet sibi :
+/ Nihil loquámur súbdolum :
+/ Volvámus obscúrum nihil.
+
+/ Sic tota decúrrat dies,
+/ Ne lingua mendax, ne manus
+/ Oculíve peccent lúbrici,
+/ Ne noxa corpus ínquinet.
+
+/ Speculátor astat désuper,
+/ Qui nos diébus ómnibus,
+/ Actúsque nostros próspicit
+/ A luce prima in vésperum.
+
+/ Deo Patri sit glória,
+/ Ejúsque soli Fílio,
+/ Cum Spíritu Paráclito,
+/ Nunc et per omne sǽculum.
+/ Amen.
+
+℣. Repléti sumus mane misericórdia tua. ℟. Exsultávimus, et delectáti sumus.
+
+{Ad Bened.} Ant: In sanctitáte * serviámus Dómino, et liberábit nos ab inimícis nostris.
+
+{Reliqua [ut in Ordinario. 11](#ordinarium-ad-laudes-post-canticum)}
+
+= hour: AD LAUDES II #feria-quinta-ad-laudes-ii
+
+{_In Feriis Adventus, et in Feriis V post Dominicas Septuagesimæ, Sexagesimæ et Quinquagesimæ, necnon in Vigiliis communibus, quando fit Officium de Feria._}
+
+{(}[Pater noster](#pater-noster) {et} [Ave.](#ave-maria){)}
+
+℣. [Deus, in adjutórium.](#deus-in-adjutorium)
+
+Ant> Tibi soli peccávi.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant> De Sion.
+
+= psalm: Psalmus 50
+
+^^M^iserére mei, Deus, * secúndum magnam misericórdiam tuam.
+
+Et secúndum multitúdinem miseratiónum tuárum, * dele iniquitátem meam.
+
+Amplius lava me ab iniquitáte mea : * et a peccáto meo munda me.
+
+Quóniam iniquitátem meam ego cognósco : * et peccátum meum contra me est semper.
+
+Tibi soli peccávi, et malum coram te feci : * ut justificéris in sermónibus tuis, et vincas cum judicáris.
+
+Ecce enim, in iniquitátibus concéptus sum : * et ⟦208⟧ in peccátis concépit me mater mea.
+
+Ecce enim, veritátem dilexísti : * incérta et occúlta sapiéntiæ tuæ manifestásti mihi.
+
+Aspérges me hyssópo, et mundábor : * lavábis me, et super nivem dealbábor.
+
+Audítui meo dabis gáudium et lætítiam : * et exsultábunt ossa humiliáta.
+
+Avérte fáciem tuam a peccátis meis : * et omnes iniquitátes meas dele.
+
+Cor mundum crea in me, Deus : * et spíritum rectum ínnova in viscéribus meis.
+
+Ne projícias me a fácie tua : * et spíritum sanctum tuum ne áuferas a me.
+
+Redde mihi lætítiam salutáris tui : * et spíritu principáli confírma me.
+
+Docébo iníquos vias tuas : * et ímpii ad te converténtur.
+
+Líbera me de sanguínibus, Deus, Deus salútis meæ : * et exsultábit lingua mea justítiam tuam.
+
+Dómine, lábia mea apéries : * et os meum annuntiábit laudem tuam.
+
+Quóniam si voluísses sacrifícium, dedíssem útique : * holocáustis non delectáberis.
+
+Sacrifícium Deo spíritus contribulátus : * cor contrítum, et humiliátum, Deus, non despícies.
+
+Benígne fac, Dómine, in bona voluntáte tua Sion : * ut ædificéntur muri Jerúsalem.
+
+Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : * tunc impónent super altáre tuum vítulos.
+
+Ant: Tibi soli peccávi, Dómine : miserére mei.
+
+Ant> Convértere, Dómine.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant: De Sion véniet Dóminus omnípotens, ut salvum fáciat pópulum suum.
+
+{ant|Ant.} [Convértere, Dómine.](#feria-quinta-ant-convertere-aliquantulum)
+
+= psalm: Psalmus 89
+
+^D^ómine, refúgium factus es nobis : * a generatióne in generatiónem.
+
+Priúsquam montes fíerent, aut formarétur terra et orbis : * a sǽculo et usque in sǽculum tu es, Deus.
+
+Ne avértas hóminem in humilitátem : * et dixísti : Convertímini, fílii hóminum.
+
+Quóniam mille anni ante óculos tuos, * tamquam dies hestérna, quæ prætériit, <!-- sic: comma -->
+
+Et custódia in nocte, * quæ pro níhilo habéntur, eórum anni erunt.
+
+⟦209⟧Mane sicut herba tránseat, mane flóreat, et tránseat : * véspere décidat, indúret et aréscat.
+
+Quia defécimus in ira tua, * et in furóre tuo turbáti sumus.
+
+Posuísti iniquitátes nostras in conspéctu tuo : * sǽculum nostrum in illuminatióne vultus tui.
+
+Quóniam omnes dies nostri defecérunt : * et in ira tua defécimus.
+
+Anni nostri sicut aránea meditabúntur : * dies annórum nostrórum in ipsis, septuagínta anni.
+
+Si autem in potentátibus, octogínta anni : * et ámplius eórum, labor et dolor.
+
+Quóniam supervénit mansuetúdo : * et corripiémur.
+
+Quis novit potestátem iræ tuæ : * et præ timóre tuo iram tuam dinumeráre?
+
+Déxteram tuam sic notam fac : * et erudítos corde in sapiéntia.
+
+Convértere, Dómine, úsquequo? * et deprecábilis esto super servos tuos.
+
+Repléti sumus mane misericórdia tua : * et exsultávimus, et delectáti sumus ómnibus diébus nostris.
+
+Lætáti sumus pro diébus, quibus nos humiliásti : * annis, quibus vídimus mala.
+
+Réspice in servos tuos, et in ópera tua : * et dírige fílios eórum.
+
+Et sit splendor Dómini, Dei nostri, super nos, et ópera mánuum nostrárum dírige super nos : * et opus mánuum nostrárum dírige.
+
+Ant: Convértere, Dómine, et deprecábilis esto super servos tuos.
+
+Ant> Multiplicásti, Deus.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant: @feria-quinta-ant-convertere-aliquantulum@Convértere, Dómine, aliquántulum, et ne tardes veníre ad servos tuos.
+
+Ant> De Sion.
+
+= psalm: Psalmus 35
+
+^D^ixit injústus ut delínquat in semetípso : * non est timor Dei ante óculos ejus.
+
+Quóniam dolóse egit in conspéctu ejus : * ut inveniátur iníquitas ejus ad ódium.
+
+Verba oris ejus iníquitas, et dolus : * nóluit intellígere ut bene ágeret.
+
+Iniquitátem meditátus est in cubíli suo : * ástitit omni viæ non bonæ, malítiam autem non odívit.
+
+Dómine, in cælo misericórdia tua : * et véritas tua usque ad nubes.
+
+Justítia tua sicut montes Dei : * judícia tua abýssus multa.
+
+⟦210⟧Hómines, et juménta salvábis, Dómine : * quemádmodum multiplicásti misericórdiam tuam, Deus.
+
+Fílii autem hóminum, * in tégmine alárum tuárum sperábunt.
+
+Inebriabúntur ab ubertáte domus tuæ : * et torrénte voluptátis tuæ potábis eos.
+
+Quóniam apud te est fons vitæ : * et in lúmine tuo vidébimus lumen.
+
+Præténde misericórdiam tuam sciéntibus te, * et justítiam tuam his, qui recto sunt corde.
+
+Non véniat mihi pes supérbiæ : * et manus peccatóris non móveat me.
+
+Ibi cecidérunt qui operántur iniquitátem : * expúlsi sunt, nec potuérunt stare.
+
+Ant: Multiplicásti, Deus, misericórdiam tuam.
+
+Ant> Fortitúdo mea.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant: De Sion véniet, qui regnatúrus est Dóminus, Emmánuel magnum nomen ejus.
+
+Ant> Ecce Deus meus.
+
+= canticle: Canticum Moysis #canticum-moysis-exodi
+= citation: Exodi 15, 1-19
+
+^C^antémus Dómino : glorióse enim magnificátus est, * equum et ascensórem dejécit in mare.
+
+Fortitúdo mea, et laus mea Dóminus, * et factus est mihi in salútem :
+
+Iste Deus meus, et glorificábo eum : * Deus patris mei, et exaltábo eum.
+
+Dóminus quasi vir pugnátor, Omnípotens nomen ejus. * Currus Pharaónis et exércitum ejus projécit in mare.
+
+Elécti príncipes ejus submérsi sunt in Mari Rubro : * abýssi operuérunt eos, descendérunt in profúndum quasi lapis.
+
+Déxtera tua, Dómine, magnificáta est in fortitúdine : déxtera tua, Dómine, percússit inimícum. * Et in multitúdine glóriæ tuæ deposuísti adversários tuos :
+
+Misísti iram tuam, quæ devorávit eos sicut stípulam. * Et in spíritu furóris tui congregátæ sunt aquæ :
+
+Stetit unda fluens, * congregátæ sunt abýssi in médio mari.
+
+Dixit inimícus : Pérsequar et comprehéndam, * dívidam spólia, implébitur ánima mea :
+
+Evaginábo gládium meum, * interfíciet eos manus mea.
+
+Flavit spíritus tuus, et opéruit eos mare : * submérsi sunt quasi plumbum in aquis veheméntibus.
+
+⟦211⟧Quis símilis tui in fórtibus, Dómine? * quis símilis tui, magníficus in sanctitáte, terríbilis atque laudábilis, fáciens mirabília?
+
+Extendísti manum tuam, et devorávit eos terra. * Dux fuísti in misericórdia tua pópulo quem redemísti :
+
+Et portásti eum in fortitúdine tua, * ad habitáculum sanctum tuum.
+
+Ascendérunt pópuli, et iráti sunt : * dolóres obtinuérunt habitatóres Philísthiim.
+
+Tunc conturbáti sunt príncipes Edom, robústos Moab obtínuit tremor : * obriguérunt omnes habitatóres Chánaan.
+
+Irruat super eos formído et pavor, * in magnitúdine bráchii tui.
+
+Fiant immóbiles quasi lapis, donec pertránseat pópulus tuus, Dómine, * donec pertránseat pópulus tuus iste, quem possedísti.
+
+Introdúces eos, et plantábis in monte hereditátis tuæ, * firmíssimo habitáculo tuo quod operátus es, Dómine :
+
+Sanctuárium tuum, Dómine, quod firmavérunt manus tuæ. * Dóminus regnábit in ætérnum et ultra.
+
+Ingréssus est enim eques Phárao cum cúrribus et equítibus ejus in mare : * et redúxit super eos Dóminus aquas maris :
+
+Fílii autem Israël ambulavérunt per siccum * in médio ejus.
+
+Ant: Fortitúdo mea, et laus mea Dóminus : et factus est mihi in salútem.
+
+Ant> Laudáte. †
+
+{Fer. V ante Vig. Nat. Dom.} Ant: Ecce Deus meus, et honorábo eum : Deus patris mei, et exaltábo eum.
+
+Ant> Dóminus.
+
+= psalm: Psalmus 146
+
+^L^audáte † Dóminum quóniam bonus est psalmus : * Deo nostro sit jucúnda, decóraque laudátio.
+
+Ædíficans Jerúsalem Dóminus : * dispersiónes Israélis congregábit.
+
+Qui sanat contrítos corde : * et álligat contritiónes eórum.
+
+Qui númerat multitúdinem stellárum : * et ómnibus eis nómina vocat.
+
+Magnus Dóminus noster, et magna virtus ejus : * et sapiéntiæ ejus non est númerus.
+
+Suscípiens mansuétos Dóminus : * humílians autem peccatóres usque ad terram.
+
+Præcínite Dómino in confessióne : * psállite Deo nostro in cíthara.
+
+⟦212⟧Qui óperit cælum núbibus : * et parat terræ plúviam.
+
+Qui prodúcit in móntibus fœnum : * et herbam servitúti hóminum.
+
+Qui dat juméntis escam ipsórum : * et pullis corvórum invocántibus eum.
+
+Non in fortitúdine equi voluntátem habébit : * nec in tíbiis viri beneplácitum erit ei.
+
+Beneplácitum est Dómino super timéntes eum : * et in eis, qui sperant super misericórdia ejus.
+
+Ant: Laudáte Dóminum, qui sanat contrítos corde, et álligat contritiónes eórum.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant: Dóminus légifer noster, Dóminus Rex noster, ipse véniet, et salvábit nos.
+
+= season: In Adventu
+
+= capitulum: Capitulum ; citation: Is. 2, 3
+
+^V^eníte, et ascendámus ad montem Dómini, et ad domum Dei Jacob, et docébit nos vias suas, et ambulábimus in sémitis ejus : quia de Sion exíbit lex, et verbum Dómini de Jerúsalem.
+
+= hymn: Hymnus
+
+/ ^E^n clara vox redárguit
+/ Obscúra quæque, pérsonans :
+/ Procul fugéntur sómnia :
+/ Ab alto Jesus prómicat.
+
+/ Mens jam resúrgat, tórpida
+/ Non ámplius jacens humi :
+/ Sidus refúlget jam novum,
+/ Ut tollat omne nóxium.
+
+/ En, Agnus ad nos míttitur
+/ Laxáre gratis débitum :
+/ Omnes simul cum lácrimis
+/ Precémur indulgéntiam;
+
+/ Ut, cum secúndo fúlserit
+/ Metúque mundum cínxerit,
+/ Non pro reátu púniat,
+/ Sed nos pius tunc prótegat.
+
+/ Virtus, honor, laus, glória
+/ Deo Patri cum Fílio,
+/ Sancto simul Paráclito,
+/ In sæculórum sǽcula.
+/ Amen.
+
+℣. Vox clamántis in desérto : Paráte viam Dómini. ℟. Rectas fácite sémitas ejus.
+
+℣. Vox clamántis in desérto : Paráte viam Dómini. ℟. Rectas fácite sémitas ejus.
+
+{Antiphona ad Benedictus ut in Proprio de Tempore.}
+
+{Expleto Cantico ac repetita Antiphona, dicuntur sequentes}
+
+= preces: Preces feriales #feria-quinta-preces-ad-laudes
+
+^K^ýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+[Pater noster](#pater-noster), {quod dicitur a solo Hebdomadario totum clara voce, usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Ego dixi : Dómine, miserére mei. ⟦213⟧ ℟. Sana ánimam meam, quia peccávi tibi. ℣. Convértere, Dómine, úsquequo? ℟. Et deprecábilis esto super servos tuos. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Sacerdótes tui induántur justítiam. ℟. Et sancti tui exsúltent. ℣. Orémus pro beatíssimo Papa nostro {N.} ℟. Dóminus consérvet eum, et vivíficet eum, et beátum fáciat eum in terra, et non tradat eum in ánimam inimicórum ejus. ℣. Orémus et pro Antístite nostro {N.} ℟. Stet et pascat in fortitúdine tua, Dómine, in sublimitáte nóminis tui.
+
+℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, speránres <!-- sic: for sperántes --> in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+
+{Reliqua [ut in Ordinario. 12](#ordinarium-ad-laudes-oratio)}
+
+= season: Per Annum
+
+= capitulum: Capit. ; citation: Rom. 13, 12-13
+
+^N^ox præcéssit, dies autem appropinquávit. Abjiciámus ergo ópera tenebrárum, et induámur arma lucis. Sicut in die honéste ambulémus.
+
+= hymn: Hymnus
+
+/ ^L^ux ecce surgit áurea,
+/ Pallens facéssat cǽcitas,
+/ Quæ nosmet in præceps diu
+/ Erróre traxit dévio.
+
+/ Hæc lux serénum cónferat,
+/ Purósque nos præstet sibi :
+/ ⟦214⟧Nihil loquámur súbdolum :
+/ Volvámus obscúrum nihil.
+
+/ Sic tota decúrrat dies,
+/ Ne lingua mendax, ne manus
+/ Oculíve peccent lúbrici,
+/ Ne noxa corpus ínquinet, <!-- sic: comma -->
+
+/ Speculátor astat désuper,
+/ Qui nos diébus ómnibus,
+/ Actúsque nostros próspicit
+/ A luce prima in vésperum.
+
+/ Deo Patri sit glória,
+/ Ejúsque soli Fílio,
+/ Cum Spíritu Paráclito,
+/ Nunc et per omne sǽculum.
+/ Amen.
+
+℣. Repléti sumus mane misericórdia tua. ℟. Exsultávimus, et delectáti sumus.
+
+{Feria V post Cineres Ant. ad Benedictus ut in Proprio de Tempore; alias}
+
+{Ad Bened.} Ant: In sanctitáte * serviámus Dómino, et liberábit nos ab inimícis nostris.
+
+{Feria V post Cineres et in Vigiliis communibus Preces feriales [ut supra. 212](#feria-quinta-preces-ad-laudes)}
+
+{Reliqua [ut in Ordinario. 11](#ordinarium-ad-laudes-post-canticum)}
+
+= hour: AD PRIMAM #feria-quinta-ad-primam
+
+[Pater](#pater-noster), [Ave](#ave-maria) {et} [Credo.](#credo)
+
+℣. [Deus, in adjutórium.](#deus-in-adjutorium)
+
+= hymn: Hymnus
+
+/ ^J^am lucis orto sídere,
+/ Deum precémur súpplices,
+/ Ut in diúrnis áctibus
+/ Nos servet a nocéntibus.
+
+/ Linguam refrénans témperet,
+/ Ne litis horror ínsonet :
+/ Visum fovéndo cóntegat,
+/ Ne vanitátes háuriat.
+
+/ Sint pura cordis íntima,
+/ Absístat et vecórdia :
+/ Carnis terat supérbiam
+/ Potus cibíque párcitas.
+
+/ Ut, cum dies abscésserit
+/ Noctémque sors redúxerit,
+/ Mundi per abstinéntiam
+/ Ipsi canámus glóriam.
+
+/ * Deo Patri sit glória,
+/ Ejúsque soli Fílio,
+/ Cum Spíritu Paráclito,
+/ Nunc et per omne sǽculum.
+/ Amen.
+
+{Per Annum :} Ant> In loco páscuæ.
+
+= season: In Officio feriali Adventus
+
+{Feria V post Dominicam I :} Ant> In illa die.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant> De Sion.
+
+= psalm: Psalmus 22
+
+^^D^óminus regit me, et nihil mihi déerit : * in loco páscuæ ibi me collocávit.
+
+Super aquam refectiónis educávit me : * ánimam meam convértit.
+
+Dedúxit me super sémitas justítiæ, * propter nomen suum.
+
+Nam, et si ambulávero in médio umbræ mortis, non ⟦215⟧ timébo mala : * quóniam tu mecum es.
+
+Virga tua, et báculus tuus : * ipsa me consoláta sunt.
+
+Parásti in conspéctu meo mensam, * advérsus eos, qui tríbulant me.
+
+Impinguásti in óleo caput meum : * et calix meus inébrians quam præclárus est!
+
+Et misericórdia tua subsequétur me : * ómnibus diébus vitæ meæ :
+
+Et ut inhábitem in domo Dómini, * in longitúdinem diérum.
+
+= psalm: Psalmus 71, i
+
+^D^eus, judícium tuum regi da : * et justítiam tuam fílio regis :
+
+Judicáre pópulum tuum in justítia, * et páuperes tuos in judício.
+
+Suscípiant montes pacem pópulo : * et colles justítiam.
+
+Judicábit páuperes pópuli, et salvos fáciet fílios páuperum : * et humiliábit calumniatórem.
+
+Et permanébit cum sole, et ante lunam, * in generatióne et generatiónem.
+
+Descéndet sicut plúvia in vellus : * et sicut stillicídia stillántia super terram.
+
+Oriétur in diébus ejus justítia, et abundántia pacis : * donec auferátur luna.
+
+Et dominábitur a mari usque ad mare : * et a flúmine usque ad términos orbis terrárum.
+
+= psalm: Psalmus 71, ii
+
+^C^oram illo prócident Æthíopes : * et inimíci ejus terram lingent.
+
+Reges Tharsis, et ínsulæ múnera ófferent : * reges Arabum et Saba dona addúcent.
+
+Et adorábunt eum omnes reges terræ : * omnes gentes sérvient ei :
+
+Quia liberábit páuperem a poténte : * et páuperem, cui non erat adjútor.
+
+Parcet páuperi et ínopi : * et ánimas páuperum salvas fáciet.
+
+Ex usúris et iniquitáte rédimet ánimas eórum : * et honorábile nomen eórum coram illo.
+
+Et vivet, et dábitur ei de auro Arábiæ, et adorábunt de ipso semper : * tota die benedícent ei.
+
+Et erit firmaméntum in terra in summis móntium, superextollétur super Líbanum fructus ejus : * et florébunt de civitáte sicut fœnum terræ.
+
+Sit nomen ejus benedíctum in sǽcula : * ante solem pérmanet nomen ejus.
+
+Et benedicéntur in ipso omnes tribus terræ : * omnes gentes magnificábunt eum.
+
+⟦216⟧Benedíctus Dóminus, Deus Israël, * qui facit mirabília solus :
+
+Et benedíctum nomen majestátis ejus in ætérnum : * et replébitur majestáte ejus omnis terra : fiat, fiat.
+
+{¶ Quando ad Laudes dictus fuerit [Ps. 50](#psalmus-50-feria-v)} Miserére, {hic subjungitur sequens [Ps. 97](#psalmus-97-feria-v), qui in Laudibus locum non habuit.}
+
+= psalm: Psalmus 97
+
+^C^antáte Dómino cánticum novum : * quia mirabília fecit.
+
+Salvávit sibi déxtera ejus : * et bráchium sanctum ejus.
+
+Notum fecit Dóminus salutáre suum : * in conspéctu géntium revelávit justítiam suam.
+
+Recordátus est misericórdiæ suæ, * et veritátis suæ dómui Israël.
+
+Vidérunt omnes términi terræ * salutáre Dei nostri.
+
+Jubiláte Deo, omnis terra : * cantáte, et exsultáte, et psállite.
+
+Psállite Dómino in cíthara, in cíthara et voce psalmi : * in tubis ductílibus, et voce tubæ córneæ.
+
+Jubiláte in conspéctu regis Dómini : * moveátur mare, et plenitúdo ejus : orbis terrárum, et qui hábitant in eo.
+
+Flúmina plaudent manu, simul montes exsultábunt a conspéctu Dómini : * quóniam venit judicáre terram.
+
+Judicábit orbem terrárum in justítia, * et pópulos in æquitáte.
+
+{Secus vero, tribus Psalmis expletis, statim dicitur Ant.}
+
+{Per Annum :} Ant: In loco páscuæ, ibi Dóminus me collocávit.
+
+= season: In Officio feriali Adventus
+
+{Feria V post Dominicam I :} Ant: In illa die stillábunt montes dulcédinem, et colles fluent lac et mel, allelúja.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant: De Sion véniet Dóminus omnípotens, ut salvum fáciat pópulum suum.
+
+= office: In Officio Festi vel Octavæ :
+
+= capitulum: Capitulum ; citation: 1 Tim. 1, 17
+
+^R^egi sæculórum immortáli et invisíbili, soli Deo honor et glória in sǽcula sæculórum. Amen.
+
+℟. {br|br.} Christe, Fili Dei vivi, * Miserére nobis. Christe. ℣. _Qui sedes ad déxteram Patris._ Miserére nobis. Glória Patri. Christe. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum.
+
+= office: In omnibus autem Feriis et in Vigiliis communibus :
+
+= capitulum: Capitulum ; citation: Zach. 8, 19
+
+^P^acem et veritátem dilígite, ait Dóminus omnípotens.
+
+℟. {br|br.} Christe, Fili Dei vivi, * Miserére nobis. Christe. ℣. _Qui sedes ad déxteram Patris._ Miserére nobis. Glória Patri. Christe. ℣. Exsúrge, Christe, ⟦217⟧ ádjuva nos. ℟. Et líbera nos propter nomen tuum.
+
+{In Adventu, nisi alius in Festis fuerit assumendus :} ℣. [Qui ventúrus es in mundum.](#versus-qui-venturus-es)
+
+= preces: Preces dominicales et feriales ; rubric: (si dicendæ sint) #feria-quinta-preces-ad-primam
+
+^K^ýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+[Pater noster](#pater-noster) {secreto usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
+
+[Credo in Deum](#credo) {secreto usque ad} ℣. Carnis resurrectiónem. ℟. Vitam ætérnam. Amen. ℣. Et ego ad te, Dómine, clamávi. ℟. Et mane orátio mea prævéniet te. ℣. Repleátur os meum laude. ℟. Ut cantem glóriam tuam, tota die magnitúdinem tuam. ℣. Dómine, avérte fáciem tuam a peccátis meis. ℟. Et omnes iniquitátes meas dele. ℣. Cor mundum crea in me, Deus. ℟. Et spíritum rectum ínnova in viscéribus meis. ℣. Ne projícias me a fácie tua. ℟. Et spíritum sanctum tuum ne áuferas a me. ℣. Redde mihi lætítiam salutáris tui. ℟. Et spíritu principáli confírma me.
+
+= preces: In Precibus ferialibus tantum
+
+℣. Eripe me, Dómine, ab hómine malo. ℟. A viro iníquo éripe me. ℣. Eripe me de inimícis meis, Deus meus. ℟. Et ab insurgéntibus in me líbera me. ℣. Eripe me de operántibus iniquitátem. ℟. Et de viris sánguinum salva me. ℣. Sic psalmum dicam nómini tuo in sǽculum sǽculi. ℟. Ut reddam vota mea de die in diem. ℣. Exáudi nos, Deus, salutáris noster. ℟. Spes ómnium fínium terræ, et in mari longe. ℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. ℣. Sanctus Deus, Sanctus fortis, Sanctus immortális. ℟. Miserére nobis. ℣. Bénedic, ánima mea, Dómino. ℟. Et ómnia, quæ intra me sunt, nómini sancto ejus. ℣. Bénedic, ánima mea, Dómino. ℟. Et noli oblivísci omnes retributiónes ejus. ℣. Qui propitiátur ómnibus iniquitátibus tuis. ℟. Qui sanat omnes infirmitátes tuas. ℣. Qui rédimit de intéritu vitam tuam. ℟. Qui corónat te in misericórdia et miseratiónibus. ℣. Qui replet in bonis desidérium tuum. ℟. Renovábitur ut áquilæ juvéntus tua.
+
+= preces: In utrisque Precibus
+
+℣. Adjutórium nostrum in nómine Dómini. ℟. Qui fecit cælum et terram.
+
+⟦218⟧[Confíteor. Misereátur. Indulgéntiam.](#confessio-ad-primam)
+
+℣. Dignáre, Dómine, die isto. ℟. Sine peccáto nos custodíre. ℣. Miserére nostri, Dómine. ℟. Miserére nostri. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+
+℣. Dóminus vobíscum.
+
+Orémus.
+
+= oration: Oratio
+
+^D^ómine, Deus omnípotens, qui ad princípium hujus diéi nos perveníre fecísti : tua nos hódie salva virtúte; ut in hac die ad nullum declinémus peccátum, sed semper ad tuam justítiam faciéndam nostra procédant elóquia, dirigántur cogitatiónes et ópera. Per Dóminum. ℟. Amen.
+
+℣. Dóminus vobíscum.
+
+℣. Benedicámus Dómino.
+
+{Deinde in Choro legitur Martyrologium. Postea Hebdomadarius dicit :}
+
+℣. Pretiósa in conspéctu Dómini. ℟. Mors Sanctórum ejus.
+
+{Et absolute, sine} Orémus :
+
+= oration: Oratio
+
+^S^ancta María, et omnes Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum. ℟. Amen.
+
+℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. {Et dicitur ter; ultimo additur :} Glória Patri. Sicut erat.
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+[Pater noster](#pater-noster) {secreto usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Réspice in servos tuos, Dómine, et in ópera tua, et dírige fílios eórum. ℟. Et sit splendor Dómini, Dei nostri, super nos, et ópera mánuum nostrárum dírige super nos, et opus mánuum nostrárum dírige. ℣. Glória Patri. ℟. Sicut erat.
+
+Orémus.
+
+= oration: Oratio
+
+^D^irígere et sanctificáre, régere et gubernáre dignáre, Dómine Deus, Rex cæli et terræ, hódie corda et córpora nostra, sensus, sermónes et actus nostros in lege tua, et in opéribus mandatórum tuórum : ut hic, et in ætérnum, te auxiliánte, salvi et líberi esse mereámur, Salvátor mundi : Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
+
+℣. Jube, domne.
+
+⟦219⟧{ben|Bened.} Dies et actus nostros in sua pace dispónat Dóminus omnípotens. ℟. Amen.
+
+= office: In Officio feriali
+
+= season: Tempore Adventus
+
+^D^ómine, miserére nostri : te enim exspectávimus : esto bráchium nostrum in mane, et salus nostra in témpore tribulatiónis. [Tu autem.](#tu-autem-domine)
+
+= season: Per Annum
+
+^D^óminus autem dírigat corda et córpora nostra in caritáte Dei, et patiéntia Christi.
+
+= section: E Proprio de Tempore
+
+= feast: Pro Octava S. Stephani
+
+^P^ósitis autem génibus, clamávit voce magna, dicens : Dómine, ne státuas illis hoc peccátum. Et cum hoc dixísset, obdormívit in Dómino.
+
+= feast: Pro Octava S. Joannis
+
+^I^n médio Ecclésiæ apéruit os ejus, et implévit illum Dóminus spíritu sapiéntiæ et intelléctus, et stolam glóriæ índuit eum.
+
+= feast: Pro Oct. Ss. Innocentium
+
+^H^i empti sunt ex homínibus primítiæ Deo et Agno, et in ore ipsórum non est invéntum mendácium : sine mácula enim sunt ante thronum Dei.
+
+= section: E Proprio Sanctorum
+
+= feast: Pro Conceptione immac. B. Mariæ V.
+
+^S^ignum magnum appáruit in cælo : Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim.
+
+= feast: Pro S. Agnete et S. Agatha
+
+^L^audábit usque ad mortem ánima mea Dóminum, quóniam éruis sustinéntes te, et líberas eos de manu angústiæ, Dómine, Deus noster.
+
+= section: E Communi Sanctorum
+
+= feast: Pro Apostolis
+
+^I^bant Apóstoli gaudéntes a conspéctu concílii, quóniam digni hábiti sunt pro nómine Jesu contuméliam pati.
+
+= feast: Pro Martyre
+
+^J^ustus cor suum trádidit ad vigilándum dilúculo ad Dóminum, qui fecit illum, et in conspéctu Altíssimi deprecábitur.
+
+= feast: Pro pluribus Martyribus
+
+^F^ulgébunt justi, et tamquam scintíllæ in arundinéto discúrrent. Judicábunt natiónes, et dominabúntur pópulis : et regnábit Dóminus illórum in perpétuum.
+
+⟦220⟧
+
+= feast: Pro Conf. Pont.
+
+^F^ungi sacerdótio, et habére laudem in nómine ipsíus, et offérre illi incénsum dignum in odórem suavitátis.
+
+= feast: Pro Conf. non Pont.
+
+^J^ustum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei, et dedit illi sciéntiam sanctórum; honestávit illum in labóribus, et complévit labóres illíus.
+
+= feast: Pro Virgine Martyre
+
+^D^ómine, Deus meus, exaltásti super terram habitatiónem meam, et pro morte defluénte deprecáta sum. Invocávi Dóminum, Patrem Dómini mei, ut non derelínquat me in die tribulatiónis meæ, et in témpore superbórum sine adjutório.
+
+= feast: Pro Virgine non Martyre
+
+^O^ Quam pulchra est casta generátio cum claritáte! immortális est enim memória illíus : quóniam apud Deum nota est, et apud hómines.
+
+= feast: Pro Martyre tantum
+
+^L^audábit usque ad mortem ánima mea Dóminum, quóniam éruis sustinéntes te, et líberas eos de manu angústiæ, Dómine, Deus noster.
+
+= feast: Pro nec Virg. nec Mart.
+
+^M^últæ fíliæ congregavérunt divítias : tu supergréssa es univérsas. Fallax grátia, et vana est pulchritúdo : múlier timens Dóminum, ipsa laudábitur.
+
+= feast: Pro Dedicatione Ecclesiæ
+
+^E^t abstérget Deus omnem lácrimam ab óculis eórum : et mors ultra non erit, neque luctus, neque clamor, neque dolor erit ultra, quia prima abiérunt. Et dixit qui sedébat in throno : Ecce, nova fácio ómnia.
+
+= feast: In Officiis B. Mariæ V.
+
+^I^n platéis sicut cinnamómum et bálsamum aromatízans odórem dedi : quasi myrrha elécta dedi suavitátem odóris.
+
+℣. Adjutórium nostrum in nómine Dómini. ℟. Qui fecit cælum et terram.
+
+℣. Benedícite. ℟. Deus.
+
+{ben|Benedictio} Dóminus nos benedícat, et ab omni malo deféndat, et ad vitam perdúcat ætérnam. Et fidélium ánimæ per misericórdiam Dei requiéscant in pace. ℟. Amen.
+
+{Deinde dicitur tantum} [Pater noster](#pater-noster) {secreto, nisi sequatur alia Hora.}
+
+⟦221⟧
+
+= hour: AD TERTIAM #feria-quinta-ad-tertiam
+
+[Pater noster](#pater-noster) {et} [Ave.](#ave-maria)
+
+℣. [Deus, in adjutórium.](#deus-in-adjutorium)
+
+= hymn: Hymnus
+
+/ ^N^unc, Sancte, nobis, Spíritus,
+/ Unum Patri cum Fílio,
+/ Dignáre promptus íngeri
+/ Nostro refúsus péctori.
+
+/ Os, lingua, mens, sensus, vigor
+/ Confessiónem pérsonent,
+/ Flamméscat igne cáritas,
+/ Accéndat ardor próximos.
+
+/ * Præsta, Pater piíssime,
+/ Patríque compar Unice,
+/ Cum Spíritu Paráclito
+/ Regnans per omne sǽculum.
+/ Amen.
+
+{Per Annum :} Ant> Quam bonus. †
+
+= season: In Officio feriali Adventus
+
+{Feria V post Dominicam I :} Ant> Jucundáre.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant> Convértere, Dómine.
+
+= psalm: Psalmus 72, i
+
+^^Q^uam bonus † Israël Deus, * his qui recto sunt corde!
+
+Mei autem pæne moti sunt pedes : * pæne effúsi sunt gressus mei.
+
+Quia zelávi super iníquos, * pacem peccatórum videns.
+
+Quia non est respéctus morti eórum : * et firmaméntum in plaga eórum.
+
+In labóre hóminum non sunt, * et cum homínibus non flagellabúntur :
+
+Ideo ténuit eos supérbia, * opérti sunt iniquitáte et impietáte sua.
+
+Pródiit quasi ex ádipe iníquitas eórum : * transiérunt in afféctum cordis.
+
+Cogitavérunt, et locúti sunt nequítiam : * iniquitátem in excélso locúti sunt.
+
+Posuérunt in cælum os suum : * et lingua eórum transívit in terra.
+
+= psalm: Psalmus 72, ii
+
+^I^deo convertétur pópulus meus hic : * et dies pleni inveniéntur in eis.
+
+Et dixérunt : Quómodo scit Deus, * et si est sciéntia in excélso?
+
+Ecce, ipsi peccatóres, et abundántes in sǽculo, * obtinuérunt divítias.
+
+Et dixi : Ergo sine causa justificávi cor meum, * et lavi inter innocéntes manus meas :
+
+Et fui flagellátus tota die, * et castigátio mea in matutínis.
+
+Si dicébam : Narrábo sic : * ecce, natiónem filiórum tuórum reprobávi.
+
+Existimábam ut cognóscerem hoc, * labor est ante me :
+
+⟦222⟧Donec intrem in Sanctuárium Dei : * et intélligam in novíssimis eórum.
+
+= psalm: Psalmus 72, iii
+
+^V^erúmtamen propter dolos posuísti eis : * dejecísti eos dum allevaréntur.
+
+Quómodo facti sunt in desolatiónem, súbito defecérunt : * periérunt propter iniquitátem suam.
+
+Velut sómnium surgéntium, Dómine, * in civitáte tua imáginem ipsórum ad níhilum rédiges.
+
+Quia inflammátum est cor meum, et renes mei commutáti sunt : * et ego ad níhilum redáctus sum, et nescívi.
+
+Ut juméntum factus sum apud te : * et ego semper tecum.
+
+Tenuísti manum déxteram meam : et in voluntáte tua deduxísti me, * et cum glória suscepísti me.
+
+Quid enim mihi est in cælo? * et a te quid vólui super terram?
+
+Defécit caro mea, et cor meum : * Deus cordis mei, et pars mea Deus in ætérnum.
+
+Quia ecce, qui elóngant se a te, períbunt : * perdidísti omnes, qui fornicántur abs te.
+
+Mihi autem adhærére Deo bonum est : * pónere in Dómino Deo spem meam :
+
+Ut annúntiem omnes prædicatiónes tuas, * in portis fíliæ Sion.
+
+{Per Annum :} Ant: Quam bonus Israël Deus, his, qui recto sunt corde?
+
+= season: In Officio feriali Adventus
+
+{Feria V post Dominicam I :} Ant: Jucundáre, fília Sion, et exsúlta satis, fília Jerúsalem, allelúja.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant: Convértere, Dómine, aliquántulum, et ne tardes veníre ad servos tuos.
+
+= capitulum: Capitulum ; citation: Jer. 23, 5
+
+^E^cce, dies véniunt, dicit Dóminus, et suscitábo David germen justum : et regnábit rex, et sápiens erit : et fáciet judícium et justítiam in terra.
+
+℟. {br|br.} Veni ad liberándum nos, * Dómine, Deus virtútum. Veni. ℣. Osténde fáciem tuam, et salvi érimus. Dómine. Glória Patri. Veni. ℣. Timébunt gentes nomen tuum, Dómine. ℟. Et omnes reges terræ glóriam tuam.
+
+= preces: Preces feriales #feria-quinta-preces-ad-tertiam
+
+^K^ýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+[Pater noster](#pater-noster) {secreto usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Dómine, Deus virtútum, ⟦223⟧ convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+
+{Reliqua [ut in Ordinario. 22](#ordinarium-ad-tertiam-oratio)}
+
+= season: Per Annum
+
+= capitulum: Capitulum ; citation: Jer. 17, 14
+
+^S^ana me, Dómine, et sanábor : salvum me fac, et salvus ero : quóniam laus mea tu es.
+
+℟. {br|br.} Sana ánimam meam, * Quia peccávi tibi. Sana. ℣. Ego dixi : Dómine, miserére mei. Quia. Glória Patri. Sana. ℣. Adjútor meus esto, ne derelínquas me. ℟. Neque despícias me, Deus, salutáris meus.
+
+{Feria V post Cineres et in Vigiliis communibus Preces feriales, [ut supra. 222](#feria-quinta-preces-ad-tertiam)}
+
+{Reliqua [ut in Ordinario. 21](#ordinarium-ad-tertiam-oratio)}
+
+= hour: AD SEXTAM #feria-quinta-ad-sextam
+
+[Pater noster](#pater-noster) {et} [Ave.](#ave-maria)
+
+℣. [Deus, in adjutórium.](#deus-in-adjutorium)
+
+= hymn: Hymnus
+
+/ ^R^ector potens, verax Deus,
+/ Qui témperas rerum vices,
+/ Splendóre mane illúminas,
+/ Et ígnibus merídiem :
+
+/ Exstíngue flammas lítium,
+/ Aufer calórem nóxium,
+/ Confer salútem córporum,
+/ Verámque pacem córdium.
+
+/ * Præsta, Pater piíssime,
+/ Patríque compar Unice,
+/ Cum Spíritu Paráclito
+/ Regnans per omne sǽculum.
+/ Amen.
+
+{Per Annum :} Ant> Memor esto.
+
+= season: In Officio feriali Adventus
+
+{Feria V post Dominicam I :} Ant> Ecce Dóminus véniet.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant> De Sion.
+
+= psalm: Psalmus 73, i
+
+^^U^t quid, Deus, repulísti in finem : * irátus est furor tuus super oves páscuæ tuæ?
+
+Memor esto congregatiónis tuæ, * quam possedísti ab inítio.
+
+Redemísti virgam hereditátis tuæ : * mons Sion, in quo habitásti in eo.
+
+Leva manus tuas in supérbias eórum in finem : * quanta malignátus est inimícus in sancto!
+
+Et gloriáti sunt qui odérunt te : * in médio solemnitátis tuæ.
+
+Posuérunt signa sua, signa : * et non cognovérunt sicut in éxitu super summum.
+
+Quasi in silva lignórum secúribus excidérunt ⟦224⟧ jánuas ejus in idípsum : * in secúri et áscia dejecérunt eam.
+
+Incendérunt igni Sanctuárium tuum : * in terra polluérunt tabernáculum nóminis tui.
+
+Dixérunt in corde suo cognátio eórum simul : * Quiéscere faciámus omnes dies festos Dei a terra.
+
+Signa nostra non vídimus, jam non est prophéta : * et nos non cognóscet ámplius.
+
+= psalm: Psalmus 73, ii
+
+^U^squequo, Deus, improperábit inimícus : * irrítat adversárius nomen tuum in finem?
+
+Ut quid avértis manum tuam, et déxteram tuam, * de médio sinu tuo in finem?
+
+Deus autem Rex noster ante sǽcula : * operátus est salútem in médio terræ.
+
+Tu confirmásti in virtúte tua mare : * contribulásti cápita dracónum in aquis.
+
+Tu confregísti cápita dracónis : * dedísti eum escam pópulis Æthíopum.
+
+Tu dirupísti fontes, et torréntes : * tu siccásti flúvios Ethan.
+
+Tuus est dies, et tua est nox : * tu fabricátus es auróram et solem.
+
+Tu fecísti omnes términos terræ : * æstátem et ver tu plasmásti ea.
+
+= psalm: Psalmus 73, iii
+
+^M^emor esto hujus, inimícus improperávit Dómino : * et pópulus insípiens incitávit nomen tuum.
+
+Ne tradas béstiis ánimas confiténtes tibi, * et ánimas páuperum tuórum ne obliviscáris in finem.
+
+Réspice in testaméntum tuum : * quia repléti sunt, qui obscuráti sunt terræ dómibus iniquitátum.
+
+Ne avertátur húmilis factus confúsus : * pauper et inops laudábunt nomen tuum.
+
+Exsúrge, Deus, júdica causam tuam : * memor esto improperiórum tuórum, eórum quæ ab insipiénte sunt tota die.
+
+Ne obliviscáris voces inimicórum tuórum : * supérbia eórum, qui te odérunt, ascéndit semper.
+
+{Per Annum :} Ant: Memor esto congregatiónis tuæ, Dómine, quam possedísti ab inítio.
+
+= season: In Officio feriali Adventus
+
+{Feria V post Dominicam I :} Ant: Ecce Dóminus véniet, et omnes Sancti ejus cum eo : et erit in die illa lux magna, allelúja.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant: De Sion véniet, qui regnatúrus est Dóminus, ⟦225⟧ Emmánuel magnum nomen ejus.
+
+= capitulum: Capitulum ; citation: Jer. 23, 6
+
+^I^n diébus illis salvábitur Juda, et Israël habitábit confidénter : et hoc est nomen, quod vocábunt eum, Dóminus justus noster.
+
+℟. {br|br.} Osténde nobis, Dómine, * Misericórdiam tuam. Osténde. ℣. Et salutáre tuum da nobis. Misericórdiam tuam. Glória Patri. Osténde. ℣. Meménto nostri, Dómine, in beneplácito pópuli tui. ℟. Vísita nos in salutári tuo.
+
+= preces: Preces feriales #feria-quinta-preces-ad-sextam
+
+^K^ýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+[Pater noster](#pater-noster) {secreto usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+
+{Reliqua [ut in Ordinario. 23](#ordinarium-ad-sextam-oratio)}
+
+= season: Per Annum
+
+= capitulum: Capitulum ; citation: Rom. 13, 8
+
+^N^émini quidquam debeátis, nisi ut ínvicem diligátis : qui enim díligit próximum, legem implévit.
+
+℟. {br|br.} Benedícam Dóminum * In omni témpore. Benedícam. ℣. Semper laus ejus in ore meo. In omni. Glória Patri. Benedícam. ℣. Dóminus regit me, et nihil mihi déerit. ℟. In loco páscuæ ibi me collocávit.
+
+{Feria V post Cineres et in Vigiliis communibus Preces feriales, [ut supra.](#feria-quinta-preces-ad-sextam)}
+
+{Reliqua [ut in Ordinario. 23](#ordinarium-ad-sextam-oratio)}
+
+= hour: AD NONAM #feria-quinta-ad-nonam
+
+[Pater noster](#pater-noster) {et} [Ave.](#ave-maria)
+
+℣. [Deus, in adjutórium.](#deus-in-adjutorium)
+
+= hymn: Hymnus
+
+/ ^R^erum, Deus, tenax vigor,
+/ Immótus in te pérmanens,
+/ Lucis diúrnæ témpora
+/ Succéssibus detérminans :
+
+/ Largíre lumen véspere,
+/ Quo vita nusquam décidat,
+/ Sed prǽmium mortis sacræ
+/ Perénnis instet glória.
+
+/ * Præsta, Pater piíssime,
+/ Patríque compar Unice,
+/ Cum Spíritu Paráclito
+/ Regnans per omne sǽculum.
+/ Amen.
+
+{Per Annum :} Ant> Invocábimus.
+
+⟦226⟧
+
+= season: In Officio feriali Adventus
+
+{Feria V post Dominicam I :} Ant> Ecce, véniet.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant> Dóminus.
+
+= psalm: Psalmus 74
+
+^^C^onfitébimur tibi, Deus : * confitébimur, et invocábimus nomen tuum.
+
+Narrábimus mirabília tua : * cum accépero tempus, ego justítias judicábo.
+
+Liquefácta est terra, et omnes qui hábitant in ea : * ego confirmávi colúmnas ejus.
+
+Dixi iníquis : Nolíte iníque ágere : * et delinquéntibus : Nolíte exaltáre cornu :
+
+Nolíte extóllere in altum cornu vestrum : * nolíte loqui advérsus Deum iniquitátem.
+
+Quia neque ab Oriénte, neque ab Occidénte, neque a desértis móntibus : * quóniam Deus judex est.
+
+Hunc humíliat, et hunc exáltat : * quia calix in manu Dómini vini meri plenus misto.
+
+Et inclinávit ex hoc in hoc : verúmtamen fæx ejus non est exinaníta : * bibent omnes peccatóres terræ.
+
+Ego autem annuntiábo in sǽculum : * cantábo Deo Jacob.
+
+Et ómnia córnua peccatórum confríngam : * et exaltabúntur córnua justi.
+
+= psalm: Psalmus 75, i
+
+^N^otus in Judǽa Deus : * in Israël magnum nomen ejus.
+
+Et factus est in pace locus ejus : * et habitátio ejus in Sion.
+
+Ibi confrégit poténtias árcuum, * scutum, gládium, et bellum.
+
+Illúminans tu mirabíliter a móntibus ætérnis : * turbáti sunt omnes insipiéntes corde.
+
+Dormiérunt somnum suum : * et nihil invenérunt omnes viri divitiárum in mánibus suis.
+
+Ab increpatióne tua, Deus Jacob, * dormitavérunt qui ascendérunt equos.
+
+= psalm: Psalmus 75, ii
+
+^T^u terríbilis es, et quis resístet tibi? * ex tunc ira tua.
+
+De cælo audítum fecísti judícium : * terra trémuit et quiévit.
+
+Cum exsúrgeret in judícium Deus, * ut salvos fáceret omnes mansuétos terræ.
+
+Quóniam cogitátio hóminis confitébitur tibi : * et relíquiæ cogitatiónis diem festum agent tibi.
+
+Vovéte, et réddite Dómino, Deo vestro : * omnes, ⟦227⟧ qui in circúitu ejus affértis múnera.
+
+Terríbili et ei qui aufert spíritum príncipum, * terríbili apud reges terræ.
+
+{Per Annum :} Ant: Invocábimus nomen tuum, Dómine : narrábimus mirabília tua.
+
+= season: In Officio feriali Adventus
+
+{Feria V post Dominicam I :} Ant: Ecce, véniet Prophéta magnus, et ipse renovábit Jerúsalem, allelúja.
+
+{Fer. V ante Vig. Nat. Dom. :} Ant: Dóminus légifer noster, Dóminus Rex noster, ipse véniet, et salvábit nos.
+
+= capitulum: Capitulum ; citation: Is. 14, 1
+
+^P^rope est ut véniat tempus ejus, et dies ejus non elongabúntur : miserébitur enim Dóminus Jacob, et Israël salvábitur.
+
+℟. {br|br.} Super te, Jerúsalem, * Oriétur Dóminus. Super te. ℣. Et glória ejus in te vidébitur. Oriétur Dóminus. Glória Patri. Super te. ℣. Veni, Dómine, et noli tardáre. ℟. Reláxa facínora plebi tuæ.
+
+= preces: Preces feriales #feria-quinta-preces-ad-nonam
+
+^K^ýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+[Pater noster](#pater-noster) {secreto usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+
+{Reliqua [ut in Ordinario. 25](#ordinarium-ad-nonam-oratio)}
+
+= season: Per Annum
+
+= capitulum: Capit. ; citation: 1 Petri 1, 17-19
+
+^I^n timóre incolátus vestri témpore conversámini : sciéntes quod non corruptibílibus auro vel argénto redémpti estis, sed pretióso sánguine quasi Agni immaculáti Christi.
+
+℟. {br|br.} Rédime me, Dómine, * Et miserére mei. Rédime. ℣. Pes enim meus stetit in via recta. Et miserére mei. Glória Patri. Rédime. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
+
+{Feria V post Cineres et in Vigiliis communibus Preces feriales, [ut supra.](#feria-quinta-preces-ad-nonam)}
+
+{Reliqua [ut in Ordinario. 25](#ordinarium-ad-nonam-oratio)}
+
+= hour: AD VESPERAS #feria-quinta-ad-vesperas
+
+[Pater noster](#pater-noster) {et} [Ave.](#ave-maria)
+
+℣. [Deus, in adjutórium.](#deus-in-adjutorium)
+
+Ant: Ecce, quam bonum * † et quam jucúndum, habitáre fratres in unum. ‡
+
+⟦228⟧
+
+= psalm: Psalmus 132
+
+^^E^cce, quam bonum † et quam jucúndum, * habitáre fratres in unum : ‡
+
+Sicut unguéntum in cápite, * quod descéndit in barbam, barbam Aaron.
+
+Quod descéndit in oram vestiménti ejus : * sicut ros Hermon, qui descéndit in montem Sion.
+
+Quóniam illic mandávit Dóminus benedictiónem, * et vitam usque in sǽculum.
+
+Ant: Ecce, quam bonum et quam jucúndum, habitáre fratres in unum!
+
+Ant: Confitémini Dómino * † quóniam in ætérnum misericórdia ejus.
+
+= psalm: Psalmus 135, i
+
+^C^onfitémini Dómino † quóniam bonus : * quóniam in ætérnum misericórdia ejus.
+
+Confitémini Deo deórum : * quóniam in ætérnum misericórdia ejus.
+
+Confitémini Dómino dominórum : * quóniam in ætérnum misericórdia ejus.
+
+Qui facit mirabília magna solus : * quóniam in ætérnum misericórdia ejus.
+
+Qui fecit cælos in intelléctu : * quóniam in ætérnum misericórdia ejus.
+
+Qui firmávit terram super aquas : * quóniam in ætérnum misericórdia ejus.
+
+Qui fecit luminária magna : * quóniam in ætérnum misericórdia ejus.
+
+Solem in potestátem diéi : * quóniam in ætérnum misericórdia ejus.
+
+Lunam, et stellas in potestátem noctis : * quóniam in ætérnum misericórdia ejus.
+
+Ant: Confitémini Dómino quóniam in ætérnum misericórdia ejus.
+
+Ant: Confitémini Dómino, * quia in humilitáte nostra memor fuit nostri.
+
+= psalm: Psalmus 135, ii
+
+^Q^ui percússit Ægýptum cum primogénitis eórum : * quóniam in ætérnum misericórdia ejus.
+
+Qui edúxit Israël de médio eórum : * quóniam in ætérnum misericórdia ejus.
+
+In manu poténti, et bráchio excélso : * quóniam in ætérnum misericórdia ejus.
+
+Qui divísit Mare Rubrum in divisiónes : * quóniam in ætérnum misericórdia ejus.
+
+Et edúxit Israël per médium ejus : * quóniam in ætérnum misericórdia ejus.
+
+Et excússit Pharaónem, et virtútem ejus in Mari ⟦229⟧ Rubro : * quóniam in ætérnum misericórdia ejus.
+
+Qui tradúxit pópulum suum per desértum : * quóniam in ætérnum misericórdia ejus.
+
+Qui percússit reges magnos : * quóniam in ætérnum misericórdia ejus.
+
+Et occídit reges fortes : * quóniam in ætérnum misericórdia ejus.
+
+Sehon, regem Amorrhæórum : * quóniam in ætérnum misericórdia ejus.
+
+Et Og, regem Basan : * quóniam in ætérnum misericórdia ejus.
+
+Et dedit terram eórum hereditátem : * quóniam in ætérnum misericórdia ejus.
+
+Hereditátem Israël, servo suo : * quóniam in ætérnum misericórdia ejus.
+
+Quia in humilitáte nostra memor fuit nostri : * quóniam in ætérnum misericórdia ejus.
+
+Et redémit nos ab inimícis nostris : * quóniam in ætérnum misericórdia ejus.
+
+Qui dat escam omni carni : * quóniam in ætérnum misericórdia ejus.
+
+Confitémini Deo cæli : * quóniam in ætérnum misericórdia ejus.
+
+Confitémini Dómino dominórum : * quóniam in ætérnum misericórdia ejus.
+
+Ant: Confitémini Dómino, quia in humilitáte nostra memor fuit nostri.
+
+Ant: Adhǽreat lingua mea * fáucibus meis, si non memínero tui, Jerúsalem.
+
+= psalm: Psalmus 136
+
+^S^uper flúmina Babylónis, illic sédimus et flévimus : * cum recordarémur Sion :
+
+In salícibus in médio ejus, * suspéndimus órgana nostra.
+
+Quia illic interrogavérunt nos, qui captívos duxérunt nos, * verba cantiónum :
+
+Et qui abduxérunt nos : * Hymnum cantáte nobis de cánticis Sion.
+
+Quómodo cantábimus cánticum Dómini : * in terra aliéna?
+
+Si oblítus fúero tui, Jerúsalem, * oblivióni detur déxtera mea.
+
+Adhǽreat lingua mea fáucibus meis, * si non memínero tui :
+
+Si non proposúero Jerúsalem, * in princípio lætítiæ meæ.
+
+Memor esto, Dómine, filiórum Edom, * in die Jerúsalem :
+
+Qui dicunt : Exinaníte, exinaníte : * usque ad fundaméntum in ea.
+
+Fília Babylónis mísera : * beátus, qui retríbuet tibi ⟦230⟧ retributiónem tuam, quam retribuísti nobis.
+
+Beátus, qui tenébit, * et allídet párvulos tuos ad petram.
+
+Ant: Adhǽreat lingua mea fáucibus meis, si non memínero tui, Jerúsalem.
+
+Ant: Confitébor * † nómini tuo, Dómine, super misericórdia et veritáte tua.
+
+= psalm: Psalmus 137
+
+^C^onfitébor † tibi, Dómine, in toto corde meo : * quóniam audísti verba oris mei.
+
+In conspéctu Angelórum psallam tibi : * adorábo ad templum sanctum tuum, et confitébor nómini tuo.
+
+Super misericórdia tua, et veritáte tua : * quóniam magnificásti super omne, nomen sanctum tuum.
+
+In quacúmque die invocávero te, exáudi me : * multiplicábis in ánima mea virtútem.
+
+Confiteántur tibi, Dómine, omnes reges terræ : * quia audiérunt ómnia verba oris tui :
+
+Et cantent in viis Dómini : * quóniam magna est glória Dómini.
+
+Quóniam excélsus Dóminus, et humília réspicit : * et alta a longe cognóscit.
+
+Si ambulávero in médio tribulatiónis, vivificábis me : * et super iram inimicórum meórum extendísti manum tuam, et salvum me fecit déxtera tua.
+
+Dóminus retríbuet pro me : * Dómine, misericórdia tua in sǽculum : ópera mánuum tuárum ne despícias.
+
+Ant: Confitébor nómini tuo, Dómine, super misericórdia et veritáte tua.
+
+= season: In Officio feriali Adventus
+
+= capitulum: Capitulum ; citation: Gen. 49, 10
+
+^N^on auferétur sceptrum de Juda, et dux de fémore ejus, donec véniat qui mitténdus est : et ipse erit exspectátio géntium.
+
+= hymn: Hymnus
+
+/ ^C^reátor alme síderum,
+/ Ætérna lux credéntium,
+/ Jesu, Redémptor ómnium,
+/ Inténde votis súpplicum.
+
+/ Qui dǽmonis ne fráudibus
+/ Períret orbis, ímpetu
+/ Amóris actus, lánguidi
+/ Mundi medéla factus es.
+
+/ Commúne qui mundi nefas
+/ Ut expiáres, ad Crucem
+/ E Vírginis sacrário
+/ Intácta prodis víctima.
+
+/ Cujus potéstas glóriæ,
+/ Noménque cum primum sonat,
+/ Et cǽlites et ínferi
+/ Treménte curvántur genu.
+
+/ Te deprecántur <!-- sic: for deprecámur --> últimæ
+/ Magnum diéi Júdicem,
+/ ⟦231⟧Armis supérnæ grátiæ
+/ Defénde nos ab ómnibus. <!-- sic: for hóstibus -->
+
+/ Virtus, honor, laus, glória
+/ Deo Patri cum Fílio,
+/ Sancto simul Paráclito,
+/ In sæculórum sǽcula.
+/ Amen.
+
+℣. Roráte, cæli, désuper, et nubes pluant justum. ℟. Aperiátur terra, et gérminet Salvatórem.
+
+℣. Roráte, cæli, désuper, et nubes pluant justum. ℟. Aperiátur terra, et gérminet Salvatórem.
+
+{Antiphona ad Magnificat ut in Proprio de Tempore.}
+
+{Expleto Cantico ac repetita Antiphona, dicuntur sequentes}
+
+= preces: Preces feriales #feria-quinta-preces-ad-vesperas
+
+^K^ýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+[Pater noster](#pater-noster), {quod dicitur a solo Hebdomadario totum clara voce, usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Ego dixi : Dómine, miserére mei. ℟. Sana ánimam meam, quia peccávi tibi. ℣. Convértere, Dómine, úsquequo? ℟. Et deprecábilis esto super servos tuos. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Sacerdótes tui induántur justítiam. ℟. Et sancti tui exsúltent. ℣. Orémus pro beatíssimo Papa nostro {N.} ℟. Dóminus consérvet eum, et vivíficet eum, et beátum fáciat eum in terra, et non tradat eum in ánimam inimicórum ejus. ℣. Orémus et pro Antístite nostro {N.} ℟. Stet et pascat in fortitúdine tua, Dómine, in sublimitáte nóminis tui.
+
+℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, sperántes in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte ⟦232⟧ nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+
+{Reliqua [ut in Ordinario. 27](#ordinarium-ad-vesperas-oratio)}
+
+= season: Per Annum
+
+= capitulum: Capitulum ; citation: 2 Cor. 1, 3-4
+
+^B^enedíctus Deus, et Pater Dómini nostri Jesu Christi, Pater misericordiárum, et Deus totíus consolatiónis, qui consolátur nos in omni tribulatióne nostra.
+
+= hymn: Hymnus #hymnus-magnae-deus-potentiae
+
+/ ^M^agnæ Deus poténtiæ,
+/ Qui fértili natos aqua
+/ Partim relínquis gúrgiti,
+/ Partim levas in áëra.
+
+/ Demérsa lymphis ímprimens,
+/ Subvécta cælis érigens :
+/ Ut stirpe ab una pródita,
+/ Divérsa répleant loca :
+
+/ Largíre cunctis sérvulis,
+/ Quos mundat unda Sánguinis,
+/ Nescíre lapsus críminum,
+/ Nec ferre mortis tǽdium.
+
+/ Ut culpa nullum déprimat :
+/ Nullum éfferat jactántia :
+/ Elísa mens ne cóncidat :
+/ Eláta mens ne córruat.
+
+/ Præsta, Pater piíssime,
+/ Patríque compar Unice,
+/ Cum Spíritu Paráclito
+/ Regnans per omne sǽculum.
+/ Amen.
+
+℣. Dirigátur, Dómine, orátio mea. ℟. Sicut incénsum in conspéctu tuo.
+
+{Feria V post Dominicam Septuagesimæ et Sexagesimæ ac Feria V post Cineres Antiphona ad Magnificat ut in Proprio de Tempore; alias}
+
+{Ad Magnif.} Ant: Fecit Deus * poténtiam in bráchio suo : dispérsit supérbos mente cordis sui.
+
+{Preces feriales, si dicendæ, [ut supra. 231](#feria-quinta-preces-ad-vesperas)}
+
+{Reliqua [ut in Ordinario. 27](#ordinarium-ad-vesperas-oratio)}
+
+= hour: AD COMPLETORIUM #feria-quinta-ad-completorium
+
+℣. Jube, domne.
+
+{ben|Bened.} Noctem quiétam, et finem perféctum concédat nobis Dóminus omnípotens. ℟. Amen.
+
+= lesson: Lectio br. ; citation: 1 Petri 5, 8-9
+
+^F^ratres : Sóbrii estóte, et vigiláte : quia adversárius vester diábolus tamquam leo rúgiens círcuit, quærens quem dévoret : cui resístite fortes in fide. Tu autem, Dómine. ℟. Deo grátias.
+
+℣. Adjutórium nostrum in nómine Dómini. ℟. Qui fecit cælum et terram.
+
+[Pater noster](#pater-noster), {quod dicitur totum secreto.}
+
+[Confíteor. Misereátur. Indulgéntiam.](#confessio-ad-completorium)
+
+⟦233⟧℣. Convérte nos, Deus, salutáris noster. ℟. Et avérte iram tuam a nobis.
+
+℣. [Deus, in adjutórium.](#deus-in-adjutorium)
+
+Ant> Adjútor meus.
+
+= psalm: Psalmus 69
+
+^^D^eus, in adjutórium meum inténde : * Dómine, ad adjuvándum me festína.
+
+Confundántur et revereántur, * qui quærunt ánimam meam.
+
+Avertántur retrórsum, et erubéscant, * qui volunt mihi mala.
+
+Avertántur statim erubescéntes, * qui dicunt mihi : Euge, euge.
+
+Exsúltent et læténtur in te omnes qui quærunt te, * et dicant semper : Magnificétur Dóminus : qui díligunt salutáre tuum.
+
+Ego vero egénus, et pauper sum : * Deus, ádjuva me.
+
+Adjútor meus, et liberátor meus es tu : * Dómine, ne moréris.
+
+= psalm: Psalmus 70, i
+
+^I^n te, Dómine, sperávi, non confúndar in ætérnum : * in justítia tua líbera me, et éripe me.
+
+Inclína ad me aurem tuam, * et salva me.
+
+Esto mihi in Deum protectórem, et in locum munítum : * ut salvum me fácias.
+
+Quóniam firmaméntum meum, * et refúgium meum es tu.
+
+Deus meus, éripe me de manu peccatóris, * et de manu contra legem agéntis et iníqui :
+
+Quóniam tu es patiéntia mea, Dómine : * Dómine, spes mea a juventúte mea.
+
+In te confirmátus sum ex útero : * de ventre matris meæ tu es protéctor meus.
+
+In te cantátio mea semper : * tamquam prodígium factus sum multis : et tu adjútor fortis.
+
+Repleátur os meum laude, ut cantem glóriam tuam : * tota die magnitúdinem tuam.
+
+Ne projícias me in témpore senectútis : * cum defécerit virtus mea, ne derelínquas me.
+
+Quia dixérunt inimíci mei mihi : * et qui custodiébant ánimam meam, consílium fecérunt in unum,
+
+Dicéntes : Deus derelíquit eum, persequímini, et comprehéndite eum : * quia non est qui erípiat.
+
+Deus, ne elongéris a me : * Deus meus, in auxílium meum réspice.
+
+= psalm: Psalmus 70, ii
+
+^C^onfundántur, et defíciant detrahéntes ánimæ meæ : * operiántur ⟦234⟧ confusióne, et pudóre qui quærunt mala mihi.
+
+Ego autem semper sperábo : * et adjíciam super omnem laudem tuam.
+
+Os meum annuntiábit justítiam tuam : * tota die salutáre tuum.
+
+Quóniam non cognóvi litteratúram, introíbo in poténtias Dómini : * Dómine, memorábor justítiæ tuæ solíus.
+
+Deus, docuísti me a juventúte mea : * et usque nunc pronuntiábo mirabília tua.
+
+Et usque in senéctam et sénium : * Deus, ne derelínquas me.
+
+Donec annúntiem bráchium tuum * generatióni omni, quæ ventúra est :
+
+Poténtiam tuam, et justítiam tuam, Deus, usque in altíssima, quæ fecísti magnália : * Deus, quis símilis tibi?
+
+Quantas ostendísti mihi tribulatiónes multas et malas : et convérsus vivificásti me : * et de abýssis terræ íterum reduxísti me :
+
+Multiplicásti magnificéntiam tuam : * et convérsus consolátus es me.
+
+Nam et ego confitébor tibi in vasis psalmi veritátem tuam : * Deus, psallam tibi in cíthara, Sanctus Israël.
+
+Exsultábunt lábia mea cum cantávero tibi : * et ánima mea, quam redemísti.
+
+Sed et lingua mea tota die meditábitur justítiam tuam : * cum confúsi et revériti fúerint, qui quærunt mala mihi.
+
+Ant: Adjútor meus, et liberátor meus esto, Dómine.
+
+= hymn: Hymnus
+
+/ ^T^e lucis ante términum,
+/ Rerum Creátor, póscimus,
+/ Ut pro tua cleméntia
+/ Sis præsul et custódia.
+
+/ Procul recédant sómnia,
+/ Et nóctium phantásmata;
+/ Hostémque nostrum cómprime,
+/ Ne polluántur córpora.
+
+/ * Præsta, Pater piíssime,
+/ Patríque compar Unice,
+/ Cum Spíritu Paráclito
+/ Regnans per omne sǽculum.
+/ Amen.
+
+= capitulum: Capitulum ; citation: Jer. 14, 9
+
+^T^u autem in nobis es, Dómine, et nomen sanctum tuum invocátum est super nos : ne derelínquas nos, Dómine, Deus noster.
+
+℟. {br|br.} In manus tuas, Dómine, * Comméndo spíritum meum. In manus. ℣. Redemísti nos, Dómine, Deus veritátis. Comméndo. Glória Patri. In manus. ℣. Custódi nos, Dómine, ut pupíllam óculi. ⟦235⟧ ℟. Sub umbra alárum tuárum prótege nos.
+
+Ant> Salva nos.
+
+= canticle: Canticum Simeonis
+= citation: Luc. 2, 29-32
+
+^N^unc dimíttis servum tuum, Dómine, * secúndum verbum tuum in pace :
+
+Quia vidérunt óculi mei * salutáre tuum,
+
+Quod parásti * ante fáciem ómnium populórum,
+
+Lumen ad revelatiónem géntium, * et glóriam plebis tuæ Israël.
+
+Ant: Salva nos, Dómine, vigilántes, custódi nos dormiéntes; ut vigilémus cum Christo, et requiescámus in pace.
+
+= preces: Preces ; rubric: (si dicendæ sint)
+
+^K^ýrie, eléison. Christe, eléison. Kýrie, eléison.
+
+[Pater noster](#pater-noster) {secreto usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
+
+[Credo in Deum](#credo) {secreto usque ad} ℣. Carnis resurrectiónem. ℟. Vitam ætérnam. Amen. ℣. Benedíctus es, Dómine, Deus patrum nostrórum. ℟. Et laudábilis et gloriósus in sǽcula. ℣. Benedicámus Patrem et Fílium cum Sancto Spíritu. ℟. Laudémus, et superexaltémus eum in sǽcula. ℣. Benedíctus es, Dómine, in firmaménto cæli. ℟. Et laudábilis, et gloriósus, et superexaltátus in sǽcula. ℣. Benedícat et custódiat nos omnípotens et miséricors Dóminus. ℟. Amen. ℣. Dignáre, Dómine, nocte ista. ℟. Sine peccáto nos custodíre. ℣. Miserére nostri, Dómine. ℟. Miserére nostri. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+
+℣. Dóminus vobíscum.
+
+Orémus.
+
+= oration: Oratio
+
+^V^ísita, quǽsumus, Dómine, habitatiónem istam, et omnes insídias inimíci ab ea longe repélle : Angeli tui sancti hábitent in ea, qui nos in pace custódiant; et benedíctio tua sit super nos semper. Per Dóminum. ℟. Amen.
+
+℣. Dóminus vobíscum.
+
+℣. Benedicámus Dómino.
+
+{ben|Benedictio} Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus. ℟. Amen.
+
+[{Antiphona finalis beatæ Mariæ Virginis.}](#antiphonae-finales)
+
+℣. Divínum auxílium.
+
+[Pater noster](#pater-noster), [Ave María](#ave-maria) {et} [Credo.](#credo)

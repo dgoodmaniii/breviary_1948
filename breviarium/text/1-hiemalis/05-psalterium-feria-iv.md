@@ -2373,7 +2373,7 @@ Orémus.
 [Oratio]{.oration}
 :::
 
-[V]{.lettrine}ísita, quǽsumus, Dómine, habitatiónem istam, et omnes insídias inimíci ab ea longe repélle : Angeli tui sancti hábitent in ea, qui nos in pace custódiant; et benedíctio tua sit super nos semper. Per Dóminum nostrum. ℟. Amen.
+[V]{.lettrine}ísita, quǽsumus, Dómine, habitatiónem istam, et omnes insídias inimíci ab ea longe repélle : Angeli tui sancti hábitent in ea, qui nos in pace custódiant; et benedíctio tua sit super nos semper. Per Dóminum. ℟. Amen.
 
 ℣. Dóminus vobíscum.
 

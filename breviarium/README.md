@@ -11,7 +11,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Psalterium: Feria secunda](text/1-hiemalis/03-psalterium-feria-ii.md) | 78–117 | done |
 | 1 Hiemalis | [Psalterium: Feria tertia](text/1-hiemalis/04-psalterium-feria-iii.md) | 117–155 | done |
 | 1 Hiemalis | [Psalterium: Feria quarta](text/1-hiemalis/05-psalterium-feria-iv.md) | 155–196 | done |
-| 1 Hiemalis | everything else | iij–xcij, 196 ff., [1]–[295] | to do |
+| 1 Hiemalis | [Psalterium: Feria quinta](text/1-hiemalis/06-psalterium-feria-v.md) | 196–235 | done |
+| 1 Hiemalis | everything else | iij–xcij, 236 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

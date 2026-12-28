@@ -15,7 +15,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Psalterium: Feria sexta](text/1-hiemalis/07-psalterium-feria-vi.md) | 236–277 | done |
 | 1 Hiemalis | [Psalterium: Sabbato](text/1-hiemalis/08-psalterium-sabbato.md) | 278–318 | done |
 | 1 Hiemalis | [Proprium de Tempore: Advent, week I](text/1-hiemalis/09-adventus-hebdomada-i.md) | 319–335 | done |
-| 1 Hiemalis | everything else | iij–xcij, 335 ff., [1]–[295] | to do |
+| 1 Hiemalis | [Proprium de Tempore: Advent, week II](text/1-hiemalis/10-adventus-hebdomada-ii.md) | 335–349 | done |
+| 1 Hiemalis | everything else | iij–xcij, 349 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

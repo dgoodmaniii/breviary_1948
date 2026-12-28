@@ -830,4 +830,4 @@ Amen.
 
 ℟. [br.]{.responsory} Vidérunt omnes fines terræ, \* Allelúja, allelúja. Vidérunt. ℣. Salutáre Dei nostri. Allelúja, allelúja. Glória Patri. Vidérunt. ℣. Verbum caro factum est, allelúja. ℟. Et habitávit in nobis, allelúja.
 
-[Vesperæ de Epiphania,<!-- ref pending: #in-epiphania-domini, p. 492 --> sine Commemoratione.]{.rubric}
+[[Vesperæ de Epiphania,](19-in-epiphania-domini.md#in-epiphania-domini) sine Commemoratione.]{.rubric}

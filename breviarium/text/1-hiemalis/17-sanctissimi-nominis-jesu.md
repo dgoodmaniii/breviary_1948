@@ -660,7 +660,7 @@ Amen.
 [IN II VESPERIS]{#sanctissimi-nominis-jesu-in-ii-vesperis .hour}
 :::
 
-[¶ Quando hoc Festum celebratur die 5 Januarii, Vesperæ dicuntur de sequenti Festo Epiphaniæ,<!-- ref pending: #in-epiphania-domini, p. 492 --> cum Commemoratione præcedentis.]{.rubric}
+[¶ Quando hoc Festum celebratur die 5 Januarii, Vesperæ dicuntur de sequenti [Festo Epiphaniæ,](19-in-epiphania-domini.md#in-epiphania-domini) cum Commemoratione præcedentis.]{.rubric}
 
 [Omnia [ut in I Vesperis 460,](#sanctissimi-nominis-jesu-in-i-vesperis) præter]{.rubric}
 

@@ -1362,7 +1362,7 @@ Orémus.
 [In Vigilia Nativitatis Domini Lectio br. []{.rubric}Per quem,[ ut infra.](#lectio-brevis-in-vigilia-nativitatis)]{.rubric}
 
 ::: heading
-[Per Annum]{.season}
+[Per Annum]{#lectio-brevis-per-annum .season}
 :::
 
 [D]{.lettrine}óminus autem dírigat corda et córpora nostra in caritáte Dei, et patiéntia Christi.

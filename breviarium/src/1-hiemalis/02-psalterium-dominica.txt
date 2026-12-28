@@ -19,7 +19,7 @@
 = season: In Adventu
 = day: In Dominica I et II :
 
-{inv|Invit.} Regem ventúrum Dóminum, * Veníte, adorémus.
+@invitatorium-regem-venturum-dominica@{inv|Invit.} Regem ventúrum Dóminum, * Veníte, adorémus.
 
 = day: In Dominica III et IV :
 

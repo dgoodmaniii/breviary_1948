@@ -28,7 +28,7 @@
 [In Dominica I et II :]{.day}
 :::
 
-[Invit.]{.invitatory} Regem ventúrum Dóminum, \* Veníte, adorémus.
+[]{#invitatorium-regem-venturum-dominica}[Invit.]{.invitatory} Regem ventúrum Dóminum, \* Veníte, adorémus.
 
 ::: heading
 [In Dominica III et IV :]{.day}

@@ -4,7 +4,7 @@
 
 Everything is marked by meaning; there are no `#` headings.
 
-- **Headings** are spans in a `::: heading` block: `.part`, `.title`, `.hour`, `.nocturn`, `.day`, `.season` (Per Annum, Tempore Adventus), `.variant` (the case a text is for), `.lesson`, `.capitulum`, `.citation`, `.hymn`, `.canticle`, `.psalm`, `.oration`, `.antiphon`, `.absolution`, `.blessing`, `.preces`, `.creed`, `.office` (In Officio feriali, In Festis novem Lectionum), `.section`, `.feast`.
+- **Headings** are spans in a `::: heading` block: `.part`, `.title`, `.hour`, `.nocturn`, `.day`, `.season` (Per Annum, Tempore Adventus), `.variant` (the case a text is for), `.lesson`, `.capitulum`, `.citation`, `.hymn`, `.canticle`, `.psalm`, `.oration`, `.antiphon`, `.absolution`, `.blessing`, `.preces`, `.creed`, `.office` (In Officio feriali, In Festis novem Lectionum), `.section`, `.feast`, `.rank` (I classis, Semiduplex), `.source` (the book or author a lesson is read from).
 - **Rubrics** are `[…]{.rubric}`. Words printed in black inside a rubric (texts to be said) stay outside the span.
 - **Labels** in the text have their own class: `[Ant.]{.antiphon}`, `[Invitat.]{.invitatory}`, `[Bened.]{.blessing}`, `[br.]{.responsory}`, `[Ps. 94]{.psalm}`.
 - **Initials** are `[D]{.lettrine}ómine`. A boxed ornamental initial also names its picture: `[A]{.lettrine image="…/A.png"}`.

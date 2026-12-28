@@ -2150,7 +2150,7 @@ Laudatiónem Dómini loquétur os meum : \* et benedícat omnis caro nómini san
 [In Adventu]{.season}
 :::
 
-[Capitulum, Hymnus]{.rubric} Creátor alme<!-- ref pending: #hymnus-creator-alme-siderum-proprium, p. 319 --> [et Versus]{.rubric} Roráte,<!-- ref pending: #versus-rorate-caeli-proprium, p. 320 --> [ut in Proprio de Tempore.]{.rubric}
+[Capitulum, Hymnus]{.rubric} [Creátor alme](09-adventus-hebdomada-i.md#hymnus-creator-alme-siderum-proprium) [et Versus]{.rubric} [Roráte,](09-adventus-hebdomada-i.md#versus-rorate-caeli-proprium) [ut in Proprio de Tempore.]{.rubric}
 
 ::: heading
 [Per Annum]{.season}

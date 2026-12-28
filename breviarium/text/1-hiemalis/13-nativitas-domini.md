@@ -1109,7 +1109,7 @@ Inimícos ejus índuam confusióne : \* super ipsum autem efflorébit sanctific�
 
 [Ant.]{.antiphon} De fructu ventris tui ponam super sedem tuam.
 
-[]{#psalmi-per-octavam-nativitatis}[¶ Psalmi præcedentes cum suis Antiphonis dicuntur, per totam Octavam Nativitatis, in Vesperis cujuslibet Officii, præterquam in Circumcisione Domini; a Capitulo autem fit de Officio præcedenti, cum Commemoratione sequentis, nisi hoc sit nobilius, quo in casu a Capitulo fit de sequenti, cum Commemoratione præcedentis, si hæc agenda sit juxta Rubricas, exceptis tamen II Vesperis S. Stephani, quæ dicuntur ut infra. 412<!-- ref pending: #s-stephani-in-ii-vesperis, p. 412 -->]{.rubric}
+[]{#psalmi-per-octavam-nativitatis}[¶ Psalmi præcedentes cum suis Antiphonis dicuntur, per totam Octavam Nativitatis, in Vesperis cujuslibet Officii, præterquam in Circumcisione Domini; a Capitulo autem fit de Officio præcedenti, cum Commemoratione sequentis, nisi hoc sit nobilius, quo in casu a Capitulo fit de sequenti, cum Commemoratione præcedentis, si hæc agenda sit juxta Rubricas, exceptis tamen II Vesperis S. Stephani, quæ dicuntur [ut infra. 412](14-stephanus-joannes-innocentes.md#s-stephani-in-ii-vesperis)]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Hebr. 1, 1-2]{.citation}
@@ -1167,7 +1167,7 @@ Amen.
 
 [C]{.lettrine}oncéde, quǽsumus, omnípotens Deus : ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum.
 
-[Et fit Commemoratio sequentis, ut infra.<!-- ref pending: #s-stephani-commemoratio, p. 406 -->]{.rubric}
+[Et fit Commemoratio sequentis, [ut infra.](14-stephanus-joannes-innocentes.md#s-stephani-commemoratio)]{.rubric}
 
 [[Completorium de Dominica.](02-psalterium-dominica.md#psalterium-dominica-ad-completorium)]{.rubric}
 

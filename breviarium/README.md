@@ -191,6 +191,11 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [In Assumptione B. Mariæ V. (15 Augusti)](text/3-aestiva/41-in-assumptione.md) | 887–896 | done |
 | 3 Æstiva | [In Assumptione B. Mariæ V.: novum Officium (inserted booklet of 1951)](text/3-aestiva/42-in-assumptione-novum-officium.md) | 1–24 of the booklet | done |
 | 3 Æstiva | [Festa Augusti V (16–20 Augusti)](text/3-aestiva/43-festa-augusti-v.md) | 896–915 | done |
+| 3 Æstiva | [Festa Augusti VI (21–22 Augusti)](text/3-aestiva/44-festa-augusti-vi.md) | 915–923 | done |
+| 3 Æstiva | [Die 22 Augusti: Festum Immaculati Cordis B. Mariæ Virginis (inserted booklet of 1945)](text/3-aestiva/45-immaculati-cordis-b-mariae-virginis.md) | 1–7 of the booklet | done |
+| 3 Æstiva | [Festa Augusti VII (23–27 Augusti)](text/3-aestiva/46-festa-augusti-vii.md) | 924–937 | done |
+| 3 Æstiva | [Festa Augusti VIII (28–29 Augusti)](text/3-aestiva/47-festa-augusti-viii.md) | 937–949 | done |
+| 3 Æstiva | [Festa Augusti IX (30–31 Augusti); Festa Septembris (1–2 Septembris)](text/3-aestiva/48-festa-augusti-ix-et-septembris.md) | 949–959 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

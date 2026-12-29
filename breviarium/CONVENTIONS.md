@@ -29,6 +29,7 @@ Everything is marked by meaning; there are no `#` headings.
 |---|---|
 | `⟦12⟧` | printed page 12 begins |
 | `⟦C12⟧`, `⟦C28-3⟧` | printed page [12], [28³] begins: the pages numbered in brackets, from the Commune Sanctorum on (`#pg-C12`, `#pg-C28-3`); `C33-4` in volume 2 is the unnumbered title page after [33³], which the book itself cites as [33] |
+| `⟦A12⟧`, `⟦H3⟧` | volume 3 only: page 12 of the inserted booklet with the new Office of the Assumption, page 3 of that of the Immaculate Heart, each with its own numbering (`#pg-A12`, `#pg-H3`) |
 | `⟦xxiv⟧` | page of the front matter, numbered in roman (`#pg-xxiv`) |
 | `= hour: Ad Laudes #id` | heading line; ` ; ` separates two parts on one line |
 | `{…}` | rubric |

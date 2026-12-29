@@ -88,7 +88,7 @@ Te Deum laudámus.
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi Festorum B. Mariæ Virginis [174], præter [Lectiones II Nocturni, ut infra](#in-dedicatione-s-mariae-ad-nives-lectio-iv).]{.rubric}
+[Omnia de Communi Festorum B. Mariæ Virginis [174]<!-- ref pending: #commune-festorum-b-mariae-virginis, p. ? -->, præter [Lectiones II Nocturni, ut infra](#in-dedicatione-s-mariae-ad-nives-lectio-iv).]{.rubric}
 
 ℣. Dignáre me laudáre te, Virgo sacráta. ℟. Da mihi virtútem contra hostes tuos.
 

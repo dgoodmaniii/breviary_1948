@@ -6,7 +6,7 @@
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi Festorum B. Mariæ V. [174], præter ea quæ hic habentur propria.]{.rubric}
+[Omnia de Communi Festorum B. Mariæ V. [174], præter ea quæ hic habentur propria.]{.rubric}<!-- ref pending: #commune-festorum-b-mariae-virginis, p. ? -->
 
 ℣. Dignáre me laudáre te, Virgo sacráta. ℟. Da mihi virtútem contra hostes tuos.
 

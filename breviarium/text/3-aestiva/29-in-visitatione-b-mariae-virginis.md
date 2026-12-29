@@ -8,7 +8,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Festorum B. Mariæ Virginis [174], præter ea quæ hic habentur propria.]{.rubric}
+[Omnia de Communi Festorum B. Mariæ Virginis [174], præter ea quæ hic habentur propria.]{.rubric}<!-- ref pending: #commune-festorum-b-mariae-virginis, p. ? -->
 
 ::: heading
 [IN I VESPERIS]{#in-visitatione-b-mariae-virginis-in-i-vesperis .hour}

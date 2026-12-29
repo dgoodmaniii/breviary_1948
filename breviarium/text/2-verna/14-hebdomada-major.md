@@ -498,6 +498,6 @@ Laudet univérsitas. Amen.
 [Oratio]{.oration}
 :::
 
-[R]{.lettrine}espice, quǽsumus, Dómine, super hanc famíliam tuam, pro qua Dóminus noster Jesus Christus non dubitávit mánibus tradi nocéntium, et crucis subíre torméntum : Qui tecum vivit et regnat.
+[R]{.lettrine}éspice, quǽsumus, Dómine, super hanc famíliam tuam, pro qua Dóminus noster Jesus Christus non dubitávit mánibus tradi nocéntium, et crucis subíre torméntum : Qui tecum vivit et regnat.
 
 ![Ornamental rule](../../images/2-09-49-t1.png){.tailpiece}

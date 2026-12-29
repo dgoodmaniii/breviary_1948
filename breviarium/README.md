@@ -90,6 +90,9 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Hebdomada IV in Quadragesima](text/2-verna/12-quadragesimae-hebdomada-iv.md) | 398–416 | done |
 | 2 Verna | [Hebdomada Passionis](text/2-verna/13-hebdomada-passionis.md) | 417–435 | done |
 | 2 Verna | [Hebdomada major: Dominica in Palmis ad Feriam IV](text/2-verna/14-hebdomada-major.md) | 436–449 | done |
+| 2 Verna | [Feria V in Cœna Domini](text/2-verna/15-feria-v-in-coena-domini.md) | 450–470 | done |
+| 2 Verna | [Feria VI in Parasceve](text/2-verna/16-feria-vi-in-parasceve.md) | 471–485 | done |
+| 2 Verna | [Sabbato sancto](text/2-verna/17-sabbato-sancto.md) | 486–499 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

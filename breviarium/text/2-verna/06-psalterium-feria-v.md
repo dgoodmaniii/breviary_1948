@@ -1084,7 +1084,7 @@ Beneplácitum est Dómino super timéntes eum : \* et in eis, qui sperant super 
 
 [Feria V in Cœna Domini]{.rubric} [Ant.]{.antiphon} Oblátus est quia ipse vóluit, et peccáta nostra ipse portávit.
 
-[Reliqua ut infra in Feria V in Cœna Domini.<!-- ref pending: #feria-v-in-coena-domini, p. 451 -->]{.rubric}
+[Reliqua [ut infra in Feria V in Cœna Domini.](15-feria-v-in-coena-domini.md#feria-v-in-coena-domini)]{.rubric}
 
 ::: heading
 [Tempore Quadragesimæ]{.season}

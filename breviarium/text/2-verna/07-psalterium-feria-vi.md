@@ -1060,7 +1060,7 @@ Non fecit táliter omni natióni : \* et judícia sua non manifestávit eis.
 
 [Feria VI in Parasceve]{.rubric} [Ant.]{.antiphon} Meménto mei, Dómine, dum véneris in regnum tuum.
 
-[Reliqua ut infra in Feria VI in Parasceve.<!-- ref pending: #feria-vi-in-parasceve, p. 470 -->]{.rubric}
+[Reliqua [ut infra in Feria VI in Parasceve.](16-feria-vi-in-parasceve.md#feria-vi-in-parasceve)]{.rubric}
 
 ::: heading
 [Tempore Quadragesimæ]{.season}

@@ -1128,7 +1128,7 @@ Laudáte eum in cýmbalis benesonántibus : laudáte eum in cýmbalis jubilatió
 
 [Sabbato sancto]{.rubric} [Ant.]{.antiphon} O vos omnes, qui transítis per viam, atténdite et vidéte, si est dolor sicut dolor meus.
 
-[Reliqua ut infra in Sabbato sancto.<!-- ref pending: #sabbato-sancto, p. 491 -->]{.rubric}
+[Reliqua [ut infra in Sabbato sancto.](17-sabbato-sancto.md#sabbato-sancto)]{.rubric}
 
 <!-- brev_2-7.pdf p. 15 = p. 315 -->[]{#pg-315}
 

@@ -156,6 +156,9 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Psalterium: Feria V](text/3-aestiva/06-psalterium-feria-v.md) | 167–201 | done |
 | 3 Æstiva | [Psalterium: Feria VI](text/3-aestiva/07-psalterium-feria-vi.md) | 201–238 | done |
 | 3 Æstiva | [Psalterium: Sabbato](text/3-aestiva/08-psalterium-sabbato.md) | 238–274 | done |
+| 3 Æstiva | [Dominica I post Pentecosten: In Festo Ss. Trinitatis; Feriæ II–IV](text/3-aestiva/09-in-festo-ss-trinitatis.md) | 275–293 | done |
+| 3 Æstiva | [In Festo Ss. Corporis Christi](text/3-aestiva/10-in-festo-ss-corporis-christi.md) | 294–310 | done |
+| 3 Æstiva | [Infra Octavam et in Octava Ss. Corporis Christi; Dominica II post Pentecosten](text/3-aestiva/11-infra-octavam-ss-corporis-christi.md) | 310–343 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

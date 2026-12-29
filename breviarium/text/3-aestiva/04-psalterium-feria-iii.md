@@ -632,7 +632,7 @@ Amen.
 [Ant.]{.antiphon} [Dele iniquitátem meam.](#ant-feria-iii-1-dele-iniquitatem-meam)
 
 ::: heading
-[Psalmus 50]{#psalmus-50 .psalm}
+[Psalmus 50]{#psalmus-50-feria-iii .psalm}
 :::
 
 [M]{.lettrine image="../../images/initials/M.png"}iserére mei, Deus, \* secúndum magnam misericórdiam tuam.
@@ -963,7 +963,7 @@ Innocéntes et recti adhæsérunt mihi : \* quia sustínui te.
 
 Líbera, Deus, Israël, \* ex ómnibus tribulatiónibus suis.
 
-[¶ Quando ad Laudes dictus fuerit Ps. 50<!-- ref pending: #psalmus-50-feria-iii, p. ? -->]{.rubric} Miserére, [hic subjungitur seq. [Ps. 95](#psalmus-95-feria-iii), qui in Laudibus locum non habuit.]{.rubric}
+[¶ Quando ad Laudes dictus fuerit [Ps. 50](#psalmus-50-feria-iii)]{.rubric} Miserére, [hic subjungitur seq. [Ps. 95](#psalmus-95-feria-iii), qui in Laudibus locum non habuit.]{.rubric}
 
 ::: heading
 [Psalmus 95]{#psalmus-95-feria-iii .psalm}

@@ -329,7 +329,7 @@ Sacrifícium laudis honorificábit me : \* et illic iter, quo osténdam illi sal
 [Ant.]{.antiphon} Acceptábis sacrifícium \* justítiæ super altáre tuum, Dómine.
 
 ::: heading
-[Psalmus 50]{#psalmus-50-feria-iv .psalm}
+[Psalmus 50]{#psalmus-50 .psalm}
 :::
 
 [M]{.lettrine}iserére mei, Deus, \* secúndum magnam misericórdiam tuam.

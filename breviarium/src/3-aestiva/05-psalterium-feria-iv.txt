@@ -624,7 +624,7 @@ Ant: Laudábo Deum meum in vita mea.
 
 Ant> Amplius lava me.
 
-= psalm: Psalmus 50
+= psalm: Psalmus 50 #psalmus-50-feria-iv-2
 
 ^^M^iserére mei, Deus, * secúndum magnam misericórdiam tuam.
 

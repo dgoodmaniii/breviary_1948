@@ -571,7 +571,7 @@ Ant: Laudáte nomen Dómini, qui statis in domo Dómini.
 
 Ant> Dele iniquitátem meam.
 
-= psalm: Psalmus 50
+= psalm: Psalmus 50 #psalmus-50-feria-iii
 
 ^^M^iserére mei, Deus, * secúndum magnam misericórdiam tuam.
 

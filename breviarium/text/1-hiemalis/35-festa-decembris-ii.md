@@ -537,7 +537,7 @@ Amen.
 
 [E]{.lettrine}usébius, natióne Sardus, Románæ urbis lector, post Vercellénsis epíscopus, advérsus Arianísmum sic viríliter dimicávit, ut ejus invícta fides Libérium summum Pontíficem ad vitæ solátium erígeret. Pro ejúsdem fídei cathólicæ confessióne a Constántio príncipe Scythópolim missus fuit, ubi famem, sitim, vérbera divérsaque supplícia est perpéssus. Inde in Cappadóciam relegátus, exsílii rigóres tulit usque ad mortem ipsíus Constántii, post quam ad ecclésiam suam revérti permíssus est. Tunc lúgubres vestes Itália mutávit; ubi postquam Psalmórum ómnium expurgátos a se commentários Orígenis édidit, Eusebiíque Cæsareénsis, quos vérterat de Græco in Latínum; ad immarcescíbilem glóriæ corónam tantis ærúmnis proméritam, sub Valentiniáno et Valénte Vercéllis migrávit ad Dóminum.
 
-Te Deum.
+[Te Deum.](01-ordinarium.md#te-deum)
 
 [In III Nocturno Homilia in Ev.]{.rubric} Si quis vult,<!-- ref pending: #homilia-si-quis-vult, p. [44] --> [de Communi unius Mart. 2 loco. [44]<!-- ref pending: #homilia-si-quis-vult, p. [44] -->]{.rubric}
 

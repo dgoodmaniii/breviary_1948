@@ -628,7 +628,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 [P]{.lettrine}risca, nóbilis virgo Romána, trédecim annos nata, Cláudio imperatóre, christiánæ fídei accusáta, ejúsdem jussu ducta ad Appóllinis templum, ut idólis immoláret, cum rem detestarétur, cólaphis cæsa, in cárcerem tráditur : atque inde emíssa, cum in fídei constántia perseveráret, affécta verbéribus, ferventíque ádipe delibúta, rursus in cárcerem inclúditur. Post tríduum in amphitheátrum prodúcta, leóni objícitur; qui suæ feritátis oblítus, humíliter se ad ejus pedes abjécit. Quæ póstea in ergástulo tríduum inédia afflícta, in equúleo suspénditur, et úngulis férreis excarnificáta in rogum injícitur, unde étiam mirabíliter evásit incólumis. Dénique extra Urbem cápite abscísso, virginitátis palmam <!-- brev_1-18.pdf p. 10 = p. 771 -->[]{#pg-771} martýrii coróna cumulávit. Cujus corpus via Ostiénsi, décimo ab Urbe milliário, a Christiánis décimo quinto Kaléndas Februárii sepelítur.
 
-Te Deum.
+[Te Deum.](01-ordinarium.md#te-deum)
 
 ::: heading
 [AD LAUDES]{#in-cathedra-s-petri-romae-ad-laudes .hour}

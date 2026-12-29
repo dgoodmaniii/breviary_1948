@@ -274,7 +274,7 @@ Quóniam tu, Dómine, singuláriter in spe \* constituísti me.
 
 [V]{.lettrine}erba mea áuribus pércipe, Dómine, \* intéllige clamórem meum.
 
-Inténde voci oratiónis meæ, \* Rex meus et Deus meus.
+Inténde voci oratiónis meæ : \* Rex meus et Deus meus.
 
 Quóniam ad te orábo : \* Dómine, mane exáudies vocem meam.
 

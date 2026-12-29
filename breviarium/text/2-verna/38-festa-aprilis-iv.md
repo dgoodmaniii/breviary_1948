@@ -431,3 +431,5 @@
 [D]{.lettrine}a, quǽsumus, omnípotens Deus : ut, qui beátæ Catharínæ Vírginis tuæ natalítia cólimus; et ánnua solemnitáte lætémur, et tantæ virtútis proficiámus exémplo. Per Dóminum.
 
 [Vesperæ de Ss. Apostolis Philippo et Jacobo]{.rubric} [[ut infra. 901]{.rubric}](41-festa-maji-i.md#ss-philippi-et-jacobi) [Commemoratio præcedentis.]{.rubric}
+
+![Ornamental rule](../../images/2-18-21-t1.png){.tailpiece}

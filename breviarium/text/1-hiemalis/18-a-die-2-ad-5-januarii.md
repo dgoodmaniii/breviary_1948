@@ -601,7 +601,7 @@ Amen.
 
 []{#s-telesphori-in-i-vesperis}[Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #commune-unius-martyris, p. [29] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#commune-unius-martyris)
 
 ::: heading
 [Oratio]{#oratio-s-telesphori .oration}
@@ -790,7 +790,7 @@ Amen.
 
 []{#s-telesphori-ad-laudes}[Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #commune-unius-martyris, p. [29] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#commune-unius-martyris)
 
 ::: heading
 [Oratio]{.oration}

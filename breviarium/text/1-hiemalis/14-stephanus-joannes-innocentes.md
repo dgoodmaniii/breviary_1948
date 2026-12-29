@@ -8,7 +8,7 @@
 [DUPLEX II CLASSIS CUM OCTAVA SIMPLICI]{.rank}
 :::
 
-[Omnia de Communi unius Martyris [29]<!-- ref pending: #commune-unius-martyris, p. [29] --> præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi unius Martyris [29]](45-commune-unius-martyris.md#commune-unius-martyris) præter ea quæ hic habentur propria.]{.rubric}
 
 []{#s-stephani-commemoratio}[Pro Commem. S. Stephani in [II Vesperis Nativitatis](13-nativitas-domini.md#in-nativitate-domini-in-ii-vesperis) :]{.rubric}
 

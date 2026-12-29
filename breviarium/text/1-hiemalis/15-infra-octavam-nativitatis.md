@@ -319,11 +319,11 @@ Amen.
 [Duplex]{.rank}
 :::
 
-[Ad omnes Horas, præterquam ad Vesperas, Antiphonæ et Psalmi, et ad Matutinum etiam Versus, de Feria currenti, [ut in Psalterio;](02-psalterium-dominica.md#psalterium) reliqua de Communi unius Martyris [29]<!-- ref pending: #commune-unius-martyris, p. [29] --> præter sequentia :]{.rubric}
+[Ad omnes Horas, præterquam ad Vesperas, Antiphonæ et Psalmi, et ad Matutinum etiam Versus, de Feria currenti, [ut in Psalterio;](02-psalterium-dominica.md#psalterium) reliqua [de Communi unius Martyris [29]](45-commune-unius-martyris.md#commune-unius-martyris) præter sequentia :]{.rubric}
 
 []{#s-thomae-commemoratio}[Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #commune-unius-martyris, p. [29] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#commune-unius-martyris)
 
 ::: heading
 [Oratio]{#oratio-s-thomae-cantuariensis .oration}
@@ -455,7 +455,7 @@ Amen.
 [AD LAUDES]{#s-thomae-ad-laudes .hour}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #commune-unius-martyris, p. [29] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#commune-unius-martyris)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -477,9 +477,9 @@ Amen.
 
 [C]{.lettrine}oncéde, quǽsumus, omnípotens Deus : ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum.
 
-[]{#s-thomae-ad-vesperas}[Ad Vesperas Antiphonæ et Psalmi dicuntur [de Nativitate 402,](13-nativitas-domini.md#in-nativitate-domini-in-ii-vesperis) Capitulum et reliqua de Communi. [30]<!-- ref pending: #commune-unius-martyris-in-i-vesperis, p. [30] -->]{.rubric}
+[]{#s-thomae-ad-vesperas}[Ad Vesperas Antiphonæ et Psalmi dicuntur [de Nativitate 402,](13-nativitas-domini.md#in-nativitate-domini-in-ii-vesperis) Capitulum et reliqua [de Communi. [30]](45-commune-unius-martyris.md#commune-unius-martyris-capitulum)]{.rubric}
 
-℣. Justus ut palma.<!-- ref pending: #commune-unius-martyris, p. [29] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#commune-unius-martyris)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Qui vult veníre post me, \* ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
@@ -697,7 +697,7 @@ Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Evang.]{.rubric} Venit Jesus, [de Comm. unius aut plurium Summorum Pontificum. [28¹]<!-- ref pending: #commune-summorum-pontificum, p. [28¹] -->]{.rubric}
+[In III Nocturno Homilia in Evang.]{.rubric} Venit Jesus, [de [Comm. unius aut plurium Summorum Pontificum. [28¹]](45-commune-unius-martyris.md#commune-summorum-pontificum)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-silvestri-ad-laudes .hour}

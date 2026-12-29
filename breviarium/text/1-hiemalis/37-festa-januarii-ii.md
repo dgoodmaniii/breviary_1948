@@ -912,15 +912,15 @@ Amen.
 
 [S. Timothei]{#s-timothei .feast} [Episcopi et Martyris]{.rubric}
 
-[Duplex [29]<!-- ref pending: #commune-unius-martyris, p. [29] -->]{.rank}
+[Duplex [[29]](45-commune-unius-martyris.md#commune-unius-martyris)]{.rank}
 :::
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. [30] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#versus-gloria-et-honore)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Iste Sanctus \* pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
 ::: heading
-[Oratio]{#oratio-s-timothei .oration} [C 1<!-- ref pending: #commune-unius-martyris-oratio-1, p. [29] -->]{.oration}
+[Oratio]{#oratio-s-timothei .oration} [[C 1](45-commune-unius-martyris.md#commune-unius-martyris-oratio-1)]{.oration}
 :::
 
 [I]{.lettrine}nfirmitátem nostram réspice, omnípotens Deus : et, quia pondus própriæ actiónis gravat, beáti Timóthei Mártyris tui atque Pontíficis intercéssio gloriósa nos prótegat. Per Dóminum.
@@ -969,13 +969,13 @@ Amen.
 
 ℟. Stola jucunditátis índuit eum Dóminus : \* Et corónam pulchritúdinis pósuit super caput ejus. ℣. Cibávit illum Dóminus pane vitæ et intelléctus : et aqua sapiéntiæ salutáris potávit illum. — Et. Glória Patri. Et.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Si quis venit,<!-- ref pending: #homilia-si-quis-venit, p. [39] --> [de Communi unius Mart. 1 loco. [39]<!-- ref pending: #homilia-si-quis-venit, p. [39] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Si quis venit,](45-commune-unius-martyris.md#homilia-si-quis-venit) [[de Communi unius Mart. 1 loco. [39]](45-commune-unius-martyris.md#homilia-si-quis-venit)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-timothei-ad-laudes .hour}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 

@@ -70,7 +70,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [Ant.]{.antiphon} Qui vult veníre post me, ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -682,20 +682,20 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [S. Polycarpi]{#s-polycarpi .feast} [Episcopi et Martyris]{.rubric}
 
-[Duplex [29]<!-- ref pending: #commune-unius-martyris, p. [29] -->]{.rank}
+[Duplex [[29]](45-commune-unius-martyris.md#commune-unius-martyris)]{.rank}
 :::
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. [30] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
-[Oratio]{.oration} [C 2<!-- ref pending: #commune-unius-martyris-oratio-2, p. [29] -->]{.oration}
+[Oratio]{.oration} [[C 2](45-commune-unius-martyris.md#commune-unius-martyris-oratio-2)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos beáti Polycárpi Mártyris tui atque Pontíficis ánnua solemnitáte lætíficas : concéde propítius; ut, cujus natalítia cólimus, de ejúsdem étiam protectióne gaudeámus. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} A Miléto.<!-- ref pending: #lectiones-a-mileto, p. [32] --> [[32]<!-- ref pending: #lectiones-a-mileto, p. [32] -->]{.rubric}
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [A Miléto.](45-commune-unius-martyris.md#lectiones-a-mileto) [[[32]](45-commune-unius-martyris.md#lectiones-a-mileto)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-polycarpi-in-ii-nocturno .nocturn}
@@ -735,7 +735,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 ℟. Stola jucunditátis índuit eum Dóminus : \* Et corónam pulchritúdinis pósuit super caput ejus. ℣. Cibávit illum Dóminus pane vitæ et intelléctus : et aqua sapiéntiæ salutáris potávit illum. — Et. Glória Patri. Et corónam.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Nihil est opértum,<!-- ref pending: #homilia-nihil-est-opertum, p. [47] --> [de Communi unius Martyris 4 loco. [47]<!-- ref pending: #homilia-nihil-est-opertum, p. [47] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Nihil est opértum,](45-commune-unius-martyris.md#homilia-nihil-est-opertum) [[de Communi unius Martyris 4 loco. [47]](45-commune-unius-martyris.md#homilia-nihil-est-opertum)]{.rubric}
 
 <!-- brev_1-19.pdf p. 4 = p. 815 -->[]{#pg-815}
 
@@ -743,7 +743,7 @@ Per univérsa æternitátis sǽcula. Amen.
 [AD LAUDES]{#s-polycarpi-ad-laudes .hour}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -777,7 +777,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [Ant.]{.antiphon} Qui vult veníre post me, ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Oratio]{.rubric} [Deus qui, [ut supra.]{.rubric}](#oratio-s-polycarpi)
 

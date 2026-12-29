@@ -26,7 +26,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. [30] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{.oration}
@@ -102,7 +102,7 @@
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -656,9 +656,9 @@
 
 ℟. Iste est, qui ante Deum magnas virtútes operátus est, et omnis terra doctrína ejus repléta est : \* Ipse intercédat pro peccátis ómnium populórum. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Ipse. Glória Patri. Ipse.
 
-[In III Nocturno Homilia in Evang.]{.rubric} Venit Jesus<!-- ref pending: #homilia-venit-jesus, p. [28¹] --> [de Communi unius aut plurium Summorum Pontificum [28¹].<!-- ref pending: #homilia-venit-jesus, p. [28¹] -->]{.rubric}
+[In III Nocturno Homilia in Evang.]{.rubric} [Venit Jesus](45-commune-unius-martyris.md#homilia-venit-jesus) [[de Communi unius aut plurium Summorum Pontificum [28¹].](45-commune-unius-martyris.md#homilia-venit-jesus)]{.rubric}
 
-℟. [viii]{.rubric} In médio.<!-- ref pending: #responsorium-in-medio-summorum-pontificum, p. [28³] --> [[28³]<!-- ref pending: #responsorium-in-medio-summorum-pontificum, p. [28³] -->]{.rubric}
+℟. [viii]{.rubric} [In médio.](45-commune-unius-martyris.md#responsorium-in-medio-summorum-pontificum) [[[28³]](45-commune-unius-martyris.md#responsorium-in-medio-summorum-pontificum)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 

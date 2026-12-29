@@ -98,7 +98,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis <!-- brev_1-17.pdf p. 9 = p. 720 -->[]{#pg-720} impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. [30] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-melchiadis .oration}
@@ -180,7 +180,7 @@
 
 [Ad Laudes, post Commemorationem Feriæ, fit Commemoratio S. Melchiadis Papæ et Mart :]{.rubric} <!-- sic: no full stop after Mart -->
 
-[Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam. ℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+[Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam. ℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -262,7 +262,7 @@
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus,<!-- ref pending: #homilia-venit-jesus, p. [28¹] --> [de Communi unius aut plurium Summorum Pontificum. [28¹]<!-- ref pending: #homilia-venit-jesus, p. [28¹] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Venit Jesus,](45-commune-unius-martyris.md#homilia-venit-jesus) [[de Communi unius aut plurium Summorum Pontificum. [28¹]](45-commune-unius-martyris.md#homilia-venit-jesus)]{.rubric}
 
 ::: heading
 [Ad Laudes]{#s-damasi-ad-laudes .hour}

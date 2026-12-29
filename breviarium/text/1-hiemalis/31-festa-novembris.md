@@ -62,7 +62,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. [30] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{.oration}
@@ -78,7 +78,7 @@
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Vesperæ de sequenti.]{.rubric}
 

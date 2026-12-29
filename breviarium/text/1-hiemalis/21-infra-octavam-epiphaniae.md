@@ -594,7 +594,7 @@
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #commune-unius-martyris, p. [29] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#commune-unius-martyris)
 
 ::: heading
 [Oratio]{.oration}

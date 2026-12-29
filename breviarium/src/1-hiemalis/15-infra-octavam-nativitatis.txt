@@ -375,7 +375,7 @@ Ant: Glória in excélsis Deo, et in terra pax homínibus bonæ voluntátis, all
 
 ^C^oncéde, quǽsumus, omnípotens Deus : ut nos Unigéniti tui nova per carnem Natívitas líberet; quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum.
 
-@s-thomae-ad-vesperas@{Ad Vesperas Antiphonæ et Psalmi dicuntur [de Nativitate 402,](#in-nativitate-domini-in-ii-vesperis) Capitulum et reliqua [de Communi. [30]](#commune-unius-martyris-in-i-vesperis)}
+@s-thomae-ad-vesperas@{Ad Vesperas Antiphonæ et Psalmi dicuntur [de Nativitate 402,](#in-nativitate-domini-in-ii-vesperis) Capitulum et reliqua [de Communi. [30]](#commune-unius-martyris-capitulum)}
 
 ℣. [Justus ut palma.](#commune-unius-martyris)
 

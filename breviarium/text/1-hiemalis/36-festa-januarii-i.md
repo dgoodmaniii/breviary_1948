@@ -28,7 +28,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. [30] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-felicis .oration}
@@ -112,7 +112,7 @@
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -261,12 +261,12 @@
 
 [S. Marcelli I]{#s-marcelli-i .feast} [Papæ et Martyris]{.rubric}
 
-[Semiduplex [29]<!-- ref pending: #commune-unius-martyris, p. [29] -->]{.rank}
+[Semiduplex [[29]](45-commune-unius-martyris.md#commune-unius-martyris)]{.rank}
 :::
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. [30] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{.oration}
@@ -314,15 +314,15 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus,<!-- ref pending: #homilia-venit-jesus, p. [28¹] --> [de Communi unius aut plurium Summorum Pontificum. [28¹]<!-- ref pending: #homilia-venit-jesus, p. [28¹] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Venit Jesus,](45-commune-unius-martyris.md#homilia-venit-jesus) [[de Communi unius aut plurium Summorum Pontificum. [28¹]](45-commune-unius-martyris.md#homilia-venit-jesus)]{.rubric}
 
-℟. [viii]{.rubric} Dómine, prævenísti.<!-- ref pending: #responsorium-domine-praevenisti-summorum-pontificum, p. [28³] --> [[28³]<!-- ref pending: #responsorium-domine-praevenisti-summorum-pontificum, p. [28³] -->]{.rubric}
+℟. [viii]{.rubric} [Dómine, prævenísti.](45-commune-unius-martyris.md#responsorium-domine-praevenisti-summorum-pontificum) [[[28³]](45-commune-unius-martyris.md#responsorium-domine-praevenisti-summorum-pontificum)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-marcelli-i-ad-laudes .hour}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -352,7 +352,7 @@
 
 [Ant.]{.antiphon} Qui vult veníre post me, ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Oratio]{.rubric} [Preces, [ut supra.]{.rubric}](#oratio-s-marcelli)
 
@@ -734,7 +734,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. [30] -->
+℣. [Glória et honóre.](45-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-canuti .oration}
@@ -764,7 +764,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. [41] -->
+℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Oratio]{.rubric} [Deus qui, [ut supra. 772]{.rubric}](#oratio-s-canuti)
 

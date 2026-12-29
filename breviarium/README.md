@@ -101,6 +101,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Dominica V post Pascha et Rogationes](text/2-verna/23-dominica-v-post-pascha.md) | 588–599 | done |
 | 2 Verna | [In Ascensione Domini cum Feria VI et Sabbato infra Octavam](text/2-verna/24-in-ascensione-domini.md) | 600–622 | done |
 | 2 Verna | [Dominica infra Octavam Ascensionis usque ad Feriam VI post Octavam](text/2-verna/25-dominica-infra-octavam-ascensionis.md) | 622–650 | done |
+| 2 Verna | [Vigilia Pentecostes, Dominica Pentecostes cum Octava](text/2-verna/26-dominica-pentecostes.md) | 650–681 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

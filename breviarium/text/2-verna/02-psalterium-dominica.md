@@ -768,7 +768,7 @@ Illumináre his, qui in ténebris, et in umbra mortis sedent : \* ad dirigéndos
 
 [Reliqua [ut in Ordinario. 13](01-ordinarium.md#ordinarium-ad-laudes-post-canticum)]{.rubric}
 
-<!-- brev_2-2.pdf p. 3 = p. 53 -->[]{#pg-53}[Psalmi cum Cantico de Dominica superius appositi dicuntur etiam, sub Antiphonis Officio diei congruentibus, in [Dominica infra Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#dominica-infra-octavam-ascensionis-ad-matutinum), in [feria VI post Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#feria-vi-post-octavam-ascensionis-ad-matutinum), in Vigilia Pentecostes<!-- ref pending: #vigilia-pentecostes-ad-matutinum, p. 651 -->, in Duplicibus I vel II classis, in Festis novem Lectionum Domini, B. Mariæ Virginis, Angelorum, S. Joannis Baptistæ, S. Joseph, Apostolorum, Evangelistarum, itemque in quolibet Festo novem Lectionum proprias Antiphonas ad Laudes habenti, quando de eis persolvitur Officium.]{.rubric}
+<!-- brev_2-2.pdf p. 3 = p. 53 -->[]{#pg-53}[Psalmi cum Cantico de Dominica superius appositi dicuntur etiam, sub Antiphonis Officio diei congruentibus, in [Dominica infra Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#dominica-infra-octavam-ascensionis-ad-matutinum), in [feria VI post Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#feria-vi-post-octavam-ascensionis-ad-matutinum), in [Vigilia Pentecostes](26-dominica-pentecostes.md#vigilia-pentecostes-ad-matutinum), in Duplicibus I vel II classis, in Festis novem Lectionum Domini, B. Mariæ Virginis, Angelorum, S. Joannis Baptistæ, S. Joseph, Apostolorum, Evangelistarum, itemque in quolibet Festo novem Lectionum proprias Antiphonas ad Laudes habenti, quando de eis persolvitur Officium.]{.rubric}
 
 ::: heading
 [AD LAUDES II]{#psalterium-dominica-ad-laudes-ii .hour}
@@ -1115,7 +1115,7 @@ Confitébor tibi quóniam exaudísti me : \* et factus es mihi in salútem.
 
 Confitémini Dómino quóniam bonus : \* quóniam in sǽculum misericórdia ejus.
 
-[¶ In ultimo triduo Majoris Hebdomadæ, in [Dominica infra Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#dominica-infra-octavam-ascensionis-ad-matutinum), in [Feria VI post Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#feria-vi-post-octavam-ascensionis-ad-matutinum), in Vigilia Pentecostes<!-- ref pending: #vigilia-pentecostes-ad-matutinum, p. 651 -->, in Duplicibus I vel II classis, in Festis novem Lectionum Domini, beatæ Mariæ Virginis, Angelorum, sancti Joannis Baptistæ, sancti Joseph, Apostolorum, Evangelistarum, et per Octavas privilegiatas; si de eis fiat Officium, ad Primam, Tertiam, Sextam et Nonam dicuntur Psalmi de Dominica, sub Antiphonis Officio diei congruentibus, nisi aliter suo loco notetur; sed ad Primam, loco]{.rubric} [[Psalmi 117]{.rubric} Confitémini](#psalmus-117-dominica), [in ipsa etiam die Dominica, semper dicitur]{.rubric}
+[¶ In ultimo triduo Majoris Hebdomadæ, in [Dominica infra Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#dominica-infra-octavam-ascensionis-ad-matutinum), in [Feria VI post Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#feria-vi-post-octavam-ascensionis-ad-matutinum), in [Vigilia Pentecostes](26-dominica-pentecostes.md#vigilia-pentecostes-ad-matutinum), in Duplicibus I vel II classis, in Festis novem Lectionum Domini, beatæ Mariæ Virginis, Angelorum, sancti Joannis Baptistæ, sancti Joseph, Apostolorum, Evangelistarum, et per Octavas privilegiatas; si de eis fiat Officium, ad Primam, Tertiam, Sextam et Nonam dicuntur Psalmi de Dominica, sub Antiphonis Officio diei congruentibus, nisi aliter suo loco notetur; sed ad Primam, loco]{.rubric} [[Psalmi 117]{.rubric} Confitémini](#psalmus-117-dominica), [in ipsa etiam die Dominica, semper dicitur]{.rubric}
 
 ::: heading
 [Psalmus 53]{#psalmus-53 .psalm}
@@ -1505,7 +1505,7 @@ Cum Spíritu Paráclito \
 Regnans per omne sǽculum. \
 Amen.
 
-[¶ In Festo et per Octavam Pentecostes, loco præcedentis, dicitur Hymnus]{.rubric} Veni Creátor<!-- ref pending: #hymnus-veni-creator-spiritus, p. 663 -->, [ut in Proprio de Tempore.]{.rubric}
+[¶ In Festo et per Octavam Pentecostes, loco præcedentis, dicitur Hymnus]{.rubric} [Veni Creátor](26-dominica-pentecostes.md#hymnus-veni-creator-spiritus), [ut in Proprio de Tempore.]{.rubric}
 
 <!-- brev_2-2.pdf p. 16 = p. 66 -->[]{#pg-66}[Extra Tempus Paschale : Ant. ut in Proprio de Tempore.]{.rubric}
 

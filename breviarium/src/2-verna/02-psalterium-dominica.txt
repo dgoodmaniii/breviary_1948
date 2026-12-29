@@ -20,7 +20,7 @@
 
 = season: Tempore Quadragesimæ
 
-{inv|Invit.} Non sit vobis vanum mane súrgere ante lucem : * Quia promísit Dóminus corónam vigilántibus. {ps|Ps. 94} [Veníte. 3](#psalmus-94)
+@dominica-invitatorium-non-sit-vobis@{inv|Invit.} Non sit vobis vanum mane súrgere ante lucem : * Quia promísit Dóminus corónam vigilántibus. {ps|Ps. 94} [Veníte. 3](#psalmus-94)
 
 = hymn: Hymnus #dominica-hymnus-ex-more-docti
 
@@ -74,7 +74,7 @@
 
 = season: Tempore Passionis
 
-{inv|Invit.} Hódie, si vocem Dómini audiéritis, * Nolíte obduráre corda vestra. {ps|Ps. 94} [Veníte. 3](#psalmus-94)
+@dominica-invitatorium-hodie-si-vocem@{inv|Invit.} Hódie, si vocem Dómini audiéritis, * Nolíte obduráre corda vestra. {ps|Ps. 94} [Veníte. 3](#psalmus-94)
 
 {In quarto Psalmi versu non dicitur :} Hódie, si vocem ejus audiéritis, nolíte obduráre corda vestra; {sed, post repetitum a Choro Invitatorium, statim subjungitur :} Sicut in exacerbatióne.
 

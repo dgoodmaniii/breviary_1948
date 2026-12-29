@@ -30,7 +30,7 @@
 [Tempore Quadragesimæ]{.season}
 :::
 
-[Invit.]{.invitatory} Non sit vobis vanum mane súrgere ante lucem : \* Quia promísit Dóminus corónam vigilántibus. [Ps. 94]{.psalm} [Veníte. 3](01-ordinarium.md#psalmus-94)
+[]{#dominica-invitatorium-non-sit-vobis}[Invit.]{.invitatory} Non sit vobis vanum mane súrgere ante lucem : \* Quia promísit Dóminus corónam vigilántibus. [Ps. 94]{.psalm} [Veníte. 3](01-ordinarium.md#psalmus-94)
 
 ::: heading
 [Hymnus]{#dominica-hymnus-ex-more-docti .hymn}
@@ -85,7 +85,7 @@ Amen.
 [Tempore Passionis]{.season}
 :::
 
-[Invit.]{.invitatory} Hódie, si vocem Dómini audiéritis, \* Nolíte obduráre corda vestra. [Ps. 94]{.psalm} [Veníte. 3](01-ordinarium.md#psalmus-94)
+[]{#dominica-invitatorium-hodie-si-vocem}[Invit.]{.invitatory} Hódie, si vocem Dómini audiéritis, \* Nolíte obduráre corda vestra. [Ps. 94]{.psalm} [Veníte. 3](01-ordinarium.md#psalmus-94)
 
 [In quarto Psalmi versu non dicitur :]{.rubric} Hódie, si vocem ejus audiéritis, nolíte obduráre corda vestra; [sed, post repetitum a Choro Invitatorium, statim subjungitur :]{.rubric} Sicut in exacerbatióne.
 

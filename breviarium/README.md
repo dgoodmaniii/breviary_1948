@@ -84,6 +84,12 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Psalterium: Feria V](text/2-verna/06-psalterium-feria-v.md) | 211–253 | done |
 | 2 Verna | [Psalterium: Feria VI](text/2-verna/07-psalterium-feria-vi.md) | 253–295 | done |
 | 2 Verna | [Psalterium: Sabbato](text/2-verna/08-psalterium-sabbato.md) | 296–338 | done |
+| 2 Verna | [Hebdomada I in Quadragesima](text/2-verna/09-quadragesimae-hebdomada-i.md) | 339–360 | done |
+| 2 Verna | [Hebdomada II in Quadragesima](text/2-verna/10-quadragesimae-hebdomada-ii.md) | 360–378 | done |
+| 2 Verna | [Hebdomada III in Quadragesima](text/2-verna/11-quadragesimae-hebdomada-iii.md) | 378–398 | done |
+| 2 Verna | [Hebdomada IV in Quadragesima](text/2-verna/12-quadragesimae-hebdomada-iv.md) | 398–416 | done |
+| 2 Verna | [Hebdomada Passionis](text/2-verna/13-hebdomada-passionis.md) | 417–435 | done |
+| 2 Verna | [Hebdomada major: Dominica in Palmis ad Feriam IV](text/2-verna/14-hebdomada-major.md) | 436–449 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

@@ -702,7 +702,7 @@ Sempitérna sit beátæ \
 Trinitáti glória, \
 Æqua Patri, Filióque; \
 Par decus Paráclito : \
-Uníus Triníque nomen \
+Unius Triníque nomen \
 Laudet univérsitas. Amen.
 
 []{#versus-eripe-me}℣. Eripe me de inimícis meis, Deus meus. ℟. Et ab insurgéntibus in me líbera me.

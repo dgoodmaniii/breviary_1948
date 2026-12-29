@@ -893,7 +893,7 @@ Amen.
 
 ℟. Afferéntur Regi vírgines post eam, próximæ ejus \* Afferéntur tibi in lætítia et exsultatióne. [(T. P.]{.rubric} Allelúja.[)]{.rubric} ℣. Spécie tua et pulchritúdine tua inténde, próspere procéde, et regna. — Afferéntur. Glória Patri. Afferéntur.
 
-[In III Nocturno Homilia in Evangelium]{.rubric} Símile est regnum cælórum thesáuro,<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. C154 --> [ut infra in Communi non Virginum [154],<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. C154 --> cum Responsoriis pro Virgine ibi notatis.]{.rubric}
+[In III Nocturno Homilia in Evangelium]{.rubric} [Símile est regnum cælórum thesáuro,](59-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) [ut infra [in Communi non Virginum [154],](59-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) cum Responsoriis pro Virgine ibi notatis.]{.rubric}
 
 ::: heading
 [III ALIA HOMILIA]{#commune-virginum-iii-alia-homilia .variant}

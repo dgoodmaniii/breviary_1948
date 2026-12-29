@@ -3,7 +3,7 @@
 
 [S. Monicæ]{#s-monicae .feast} [Viduæ]{.rubric}
 
-[Duplex [149]<!-- ref pending: #commune-non-virginum, p. C149 -->]{.rank}
+[Duplex [[149]](59-commune-non-virginum.md#commune-non-virginum)]{.rank}
 :::
 
 [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.

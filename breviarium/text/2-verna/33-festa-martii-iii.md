@@ -12,7 +12,7 @@
 [IN I VESPERIS]{#in-annuntiatione-b-mariae-virginis-in-i-vesperis .hour}
 :::
 
-[[Añæ et Capitulum de Laudibus 784;]{.rubric}](#in-annuntiatione-b-mariae-virginis-ad-laudes) [Hymnus]{.rubric} Ave, maris stella, [de Communi. [197]]{.rubric}<!-- ref pending: #commune-b-m-v-hymnus-ave-maris-stella, p. C197 -->
+[[Añæ et Capitulum de Laudibus 784;]{.rubric}](#in-annuntiatione-b-mariae-virginis-ad-laudes) [[Hymnus]{.rubric} Ave, maris stella, [de Communi. [197]]{.rubric}](61-commune-festorum-b-mariae-virginis.md#commune-b-m-v-hymnus-ave-maris-stella)
 
 ℣. Ave, María, grátia plena. [(T. P.]{.rubric} Allelúja.[)]{.rubric} ℟. Dóminus tecum. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
@@ -276,7 +276,7 @@ In sempitérna sǽcula. Amen.
 [IN II VESPERIS]{#in-annuntiatione-b-mariae-virginis-in-ii-vesperis .hour}
 :::
 
-[[Añæ et Capitulum de Laudibus 784;]{.rubric}](#in-annuntiatione-b-mariae-virginis-ad-laudes) [Hymnus]{.rubric} Ave, maris stella, [de Communi. [197]]{.rubric}<!-- ref pending: #commune-b-m-v-hymnus-ave-maris-stella, p. C197 -->
+[[Añæ et Capitulum de Laudibus 784;]{.rubric}](#in-annuntiatione-b-mariae-virginis-ad-laudes) [[Hymnus]{.rubric} Ave, maris stella, [de Communi. [197]]{.rubric}](61-commune-festorum-b-mariae-virginis.md#commune-b-m-v-hymnus-ave-maris-stella)
 
 ℣. Ave, María, grátia plena. [(T. P.]{.rubric} Allelúja.[)]{.rubric} ℟. Dóminus tecum. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 

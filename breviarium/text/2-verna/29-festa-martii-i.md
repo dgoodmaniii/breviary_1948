@@ -109,7 +109,7 @@
 
 [Ss. Perpetuæ et Felicitatis]{#ss-perpetuae-et-felicitatis .feast} [Martyrum]{.rubric}
 
-[Duplex [149]<!-- ref pending: #commune-non-virginum, p. C149 -->]{.rank}
+[Duplex [[149]](59-commune-non-virginum.md#commune-non-virginum)]{.rank}
 :::
 
 [Ad Magnif. in utrisque Vesp. et ad Bened. in Laud. (de Communi) :]{.rubric}
@@ -119,7 +119,7 @@
   [Ant.]{.antiphon} Istárum est enim \* regnum cælórum, quæ <!-- brev_2-15.pdf p. 24 = p. 724 -->[]{#pg-724} contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
 ::: heading
-[Oratio]{#oratio-ss-perpetuae-et-felicitatis .oration} [C 3<!-- ref pending: #commune-non-virginum-oratio-3, p. C150 -->]{.oration}
+[Oratio]{#oratio-ss-perpetuae-et-felicitatis .oration} [[C 3](59-commune-non-virginum.md#commune-non-virginum-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}a nobis, quǽsumus, Dómine, Deus noster, sanctárum Mártyrum tuárum Perpétuæ et Felicitátis palmas incessábili devotióne venerári : ut, quas digna mente non póssumus celebráre, humílibus saltem frequentémus obséquiis. Per Dóminum.
@@ -162,7 +162,7 @@
 
 ℟. Fallax grátia, et vana est pulchritúdo : \* Múlier timens Deum, ipsa laudábitur. ℣. Date ei de fructu mánuum suárum, et laudent eam in portis ópera ejus. — Múlier. Glória Patri. Múlier.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile est,<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. C154 --> [de Communi non Virginum. [154]<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. C154 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile est,](59-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) [[de Communi non Virginum. [154]](59-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 
@@ -367,7 +367,7 @@
 
 [S. Franciscæ Romanæ]{#s-franciscae-romanae .feast} [Viduæ]{.rubric}
 
-[Duplex [149]<!-- ref pending: #commune-non-virginum, p. C149 -->]{.rank}
+[Duplex [[149]](59-commune-non-virginum.md#commune-non-virginum)]{.rank}
 :::
 
 ℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
@@ -418,7 +418,7 @@
 
 ℟. Fallax grátia, et vana est pulchritúdo : \* Múlier timens Deum, ipsa laudábitur. ℣. Date ei de fructu mánuum suárum, et laudent eam in portis ópera ejus. — Múlier. Glória Patri. Múlier.
 
-[In III Nocturno Homilia in Evangelium]{.rubric} Símile est regnum cælórum,<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. C154 --> [de Communi non Virginum. [154]<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. C154 -->]{.rubric}
+[In III Nocturno Homilia in Evangelium]{.rubric} [Símile est regnum cælórum,](59-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) [[de Communi non Virginum. [154]](59-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 

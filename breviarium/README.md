@@ -134,6 +134,9 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Commune Sanctorum: Confessoris Pontificis; Doctorum](text/2-verna/56-commune-confessoris-pontificis.md) | [84]–[111] | done |
 | 2 Verna | [Commune Sanctorum: Confessoris non Pontificis; Abbatum](text/2-verna/57-commune-confessoris-non-pontificis.md) | [111]–[129] | done |
 | 2 Verna | [Commune Sanctorum: Virginum](text/2-verna/58-commune-virginum.md) | [129]–[149] | done |
+| 2 Verna | [Commune Sanctorum: non Virginum](text/2-verna/59-commune-non-virginum.md) | [149]–[159] | done |
+| 2 Verna | [Commune Sanctorum: Dedicationis Ecclesiæ](text/2-verna/60-commune-dedicationis-ecclesiae.md) | [160]–[194] | done |
+| 2 Verna | [Commune Sanctorum: Festorum B. Mariæ Virginis](text/2-verna/61-commune-festorum-b-mariae-virginis.md) | [195]–[211] | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

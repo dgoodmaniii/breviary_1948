@@ -5,7 +5,7 @@
 
 [S. Margaritæ]{#s-margaritae-reginae .feast} [Reginæ, Viduæ]{.rubric}
 
-[Semiduplex [149]<!-- ref pending: #commune-non-virginum, p. C149 -->]{.rank}
+[Semiduplex [[149]](59-commune-non-virginum.md#commune-non-virginum)]{.rank}
 :::
 
 ℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
@@ -58,7 +58,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile est regnum cælórum,<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. C154 --> [de Communi non Virg. [154]<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. C154 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile est regnum cælórum,](59-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) [[de Communi non Virg. [154]](59-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-margaritae-reginae-ad-laudes .hour}

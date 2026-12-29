@@ -278,7 +278,7 @@
 [IN I VESPERIS]{#in-apparitione-b-m-v-in-i-vesperis .hour}
 :::
 
-[Añæ et Capit. [de Laudibus.](#in-apparitione-b-m-v-ad-laudes) Psalmi et Hymnus]{.rubric} Ave maris stella,<!-- ref pending: #commune-b-m-v-hymnus-ave-maris-stella, p. C197 --> [de Communi.]{.rubric}
+[Añæ et Capit. [de Laudibus.](#in-apparitione-b-m-v-ad-laudes) Psalmi et Hymnus]{.rubric} [Ave maris stella,](61-commune-festorum-b-mariae-virginis.md#commune-b-m-v-hymnus-ave-maris-stella) [de Communi.]{.rubric}
 
 [Si hoc Festum careat II Vesperis, tunc sumitur Hymnus proprius]{.rubric} [Omnis expértem, [iisdem II Vesperis assignatus. 698]{.rubric}](#hymnus-omnis-expertem)
 

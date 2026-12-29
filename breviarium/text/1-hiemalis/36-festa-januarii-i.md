@@ -127,7 +127,7 @@
 
 [S. Pauli]{#s-pauli-primi-eremitae .feast} [primi Eremitæ, Confess.]{.rubric}
 
-[Duplex {(}[m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus){)} [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex {(}[m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus){)} [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -135,7 +135,7 @@
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-confessoris-non-pontificis-oratio-1, p. [95] -->]{.oration}
+[Oratio]{.oration} [[C 1](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos beáti Pauli Confessóris tui ánnua solemnitáte lætíficas : concéde propítius; ut, cujus natalítia cólimus, étiam actiónes imitémur. Per Dóminum.
@@ -157,7 +157,7 @@
 <!-- brev_1-17.pdf p. 46 = p. 757 -->[]{#pg-757}
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-confessoris-non-pontificis-oratio-4, p. [95] --> <!-- sic: C 1, for C 4 as on p. 762 -->]{.oration}
+[Oratio]{.oration} [[C 1](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4) <!-- sic: C 1, for C 4 as on p. 762 -->]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Mauri Abbátis comméndet : ut quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
@@ -204,7 +204,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Evangelium]{.rubric} Confíteor tibi,<!-- ref pending: #homilia-confiteor-tibi, p. [108] --> [de Comm. Abbatum 2 loco. [108]<!-- ref pending: #homilia-confiteor-tibi, p. [108] -->]{.rubric}
+[In III Nocturno Homilia in Evangelium]{.rubric} [Confíteor tibi,](48-commune-confessoris-non-pontificis.md#homilia-confiteor-tibi) [[de Comm. Abbatum 2 loco. [108]](48-commune-confessoris-non-pontificis.md#homilia-confiteor-tibi)]{.rubric}
 
 ::: heading
 [Pro S. Mauro Abbate]{#s-mauri .variant}
@@ -227,7 +227,7 @@
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-confessoris-non-pontificis-oratio-1, p. [95] -->]{.oration}
+[Oratio]{.oration} [[C 1](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos beáti Pauli Confessóris tui ánnua solemnitáte lætíficas : concéde propítius; ut, cujus natalítia cólimus, étiam actiónes imitémur. Per Dóminum.
@@ -339,11 +339,11 @@
 
 [S. Antonii]{#s-antonii-abbatis .feast} [Abbatis]{.rubric}
 
-[Duplex [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ::: heading
-[Oratio]{.oration} [C 4<!-- ref pending: #commune-confessoris-non-pontificis-oratio-4, p. [95] -->]{.oration}
+[Oratio]{.oration} [[C 4](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4)]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Antónii Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
@@ -396,7 +396,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi vestri præcíncti,<!-- ref pending: #homilia-sint-lumbi, p. [98] --> [de Communi Conf. non Pont. 1 loco. [98]<!-- ref pending: #homilia-sint-lumbi, p. [98] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Sint lumbi vestri præcíncti,](48-commune-confessoris-non-pontificis.md#homilia-sint-lumbi) [[de Communi Conf. non Pont. 1 loco. [98]](48-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-antonii-abbatis-ad-laudes .hour}
@@ -407,7 +407,7 @@
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
 ::: heading
-[Oratio]{.oration} [C 4<!-- ref pending: #commune-confessoris-non-pontificis-oratio-4, p. [95] -->]{.oration}
+[Oratio]{.oration} [[C 4](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4)]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Antónii Abbátis comméndet : ut, quod nostris méritis non valémus, ejus <!-- brev_1-18.pdf p. 4 = p. 765 -->[]{#pg-765} patrocínio assequámur. Per Dóminum.

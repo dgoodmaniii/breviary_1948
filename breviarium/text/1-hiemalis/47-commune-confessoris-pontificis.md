@@ -855,7 +855,7 @@ Amen.
 [Commune Doctorum]{#commune-doctorum .section}
 :::
 
-[Omnia de Communi [Confessoris aut Pontificis [69]](#commune-confessoris-pontificis) aut non Pontificis [94],<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] --> juxta qualitatem Festi, præter sequentia :]{.rubric}
+[Omnia de Communi [Confessoris aut Pontificis [69]](#commune-confessoris-pontificis) [aut non Pontificis [94],](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis) juxta qualitatem Festi, præter sequentia :]{.rubric}
 
 [Ad Magnif. in utrisque Vesp.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte [N.]{.rubric}, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
@@ -865,7 +865,7 @@ Amen.
 
 [D]{.lettrine}eus, qui pópulo tuo ætérnæ salútis beátum [N.]{.rubric} minístrum tribuísti : præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.
 
-[Si vero agenda sit Commemoratio alterius Doctoris, Antiphona in utrisque Vesperis et Oratio sumuntur de respectivo Communi [Confessoris aut Pontificis](#commune-confessoris-pontificis) aut non Pontificis,<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] --> pro qualitate Festi.]{.rubric}
+[Si vero agenda sit Commemoratio alterius Doctoris, Antiphona in utrisque Vesperis et Oratio sumuntur de respectivo Communi [Confessoris aut Pontificis](#commune-confessoris-pontificis) [aut non Pontificis,](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis) pro qualitate Festi.]{.rubric}
 
 ::: heading
 [In I Nocturno]{#commune-doctorum-in-i-nocturno .nocturn}

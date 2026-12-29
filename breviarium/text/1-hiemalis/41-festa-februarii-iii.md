@@ -657,7 +657,7 @@ Amen.
 
 [Ss. septem Fundatorum Ord. Servorum B. M. V.]{#ss-septem-fundatorum .feast} [Confessorum]{.rubric}
 
-[Duplex [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ::: heading
@@ -769,7 +769,7 @@ Témporis ævo. Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Ecce nos relíquimus,<!-- ref pending: #homilia-ecce-nos-reliquimus, p. [107] --> [de Comm. Abbatum 1 loco. [107]<!-- ref pending: #homilia-ecce-nos-reliquimus, p. [107] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Ecce nos relíquimus,](48-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus) [[de Comm. Abbatum 1 loco. [107]](48-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ.]{.rubric}
 

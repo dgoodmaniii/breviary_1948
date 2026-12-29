@@ -493,7 +493,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 [S. Gabrielis a Virgine Perdolente]{#s-gabrielis-a-virgine-perdolente .feast} [Confessoris]{.rubric}
 
-[Duplex [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ::: heading
@@ -512,7 +512,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 [Et, in Quadragesima, fit Commemoratio Feriæ.]{.rubric}
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Justus si morte,<!-- ref pending: #lectiones-justus-si-morte, p. [102] --> [2 loco. [102]<!-- ref pending: #lectiones-justus-si-morte, p. [102] -->]{.rubric}
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [Justus si morte,](48-commune-confessoris-non-pontificis.md#lectiones-justus-si-morte) [[2 loco. [102]](48-commune-confessoris-non-pontificis.md#lectiones-justus-si-morte)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-gabrielis-a-virgine-perdolente-in-ii-nocturno .nocturn}

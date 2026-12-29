@@ -886,7 +886,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [S. Petri Nolasci]{#s-petri-nolasci .feast} [Conf.]{.rubric}
 
-[Duplex ([m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex ([m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -959,7 +959,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére,<!-- ref pending: #homilia-nolite-timere, p. [105] --> [de Communi Conf. non Pontif. 2 loco. [105]<!-- ref pending: #homilia-nolite-timere, p. [105] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Nolíte timére,](48-commune-confessoris-non-pontificis.md#homilia-nolite-timere) [[de Communi Conf. non Pontif. 2 loco. [105]](48-commune-confessoris-non-pontificis.md#homilia-nolite-timere)]{.rubric}
 
 ::: heading
 [Pro S. Agnete secundo]{#s-agnetis-secundo .variant}
@@ -1261,7 +1261,7 @@ Quo clemens ánimos beas. Amen.
 
 [S. Joannis Bosco]{#s-joannis-bosco .feast} [Conf.]{.rubric}
 
-[Duplex [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)

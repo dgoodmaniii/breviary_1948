@@ -87,7 +87,7 @@
 ::: heading
 [Die 3 Decembris]{.day}
 
-[S. Francisci Xaverii]{#s-francisci-xaverii .feast} [Confessoris [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rubric}
+[S. Francisci Xaverii]{#s-francisci-xaverii .feast} [Confessoris [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex majus]{.rank}
 :::
@@ -355,7 +355,7 @@
 ℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
-[Oratio]{.oration} [C 4<!-- ref pending: #commune-confessoris-non-pontificis-oratio-4, p. [95] -->]{.oration}
+[Oratio]{.oration} [[C 4](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4)]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Sabbæ Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.

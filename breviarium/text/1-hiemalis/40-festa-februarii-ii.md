@@ -734,7 +734,7 @@ Amen.
 
 [S. Romualdi]{#s-romualdi .feast} [Abbatis]{.rubric}
 
-[Duplex ([m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex ([m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -742,7 +742,7 @@ Amen.
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
 ::: heading
-[Oratio]{.oration} [C 4<!-- ref pending: #commune-confessoris-non-pontificis-oratio-4, p. [95] -->]{.oration}
+[Oratio]{.oration} [[C 4](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4)]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Romuáldi Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
@@ -801,7 +801,7 @@ Amen.
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Ecce nos relíquimus,<!-- ref pending: #homilia-ecce-nos-reliquimus, p. [107] --> [de Comm. Abbatum 1 loco. [107]<!-- ref pending: #homilia-ecce-nos-reliquimus, p. [107] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Ecce nos relíquimus,](48-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus) [[de Comm. Abbatum 1 loco. [107]](48-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ.]{.rubric}
 
@@ -814,7 +814,7 @@ Amen.
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
 ::: heading
-[Oratio]{#oratio-s-romualdi .oration} [C 4<!-- ref pending: #commune-confessoris-non-pontificis-oratio-4, p. [95] -->]{.oration}
+[Oratio]{#oratio-s-romualdi .oration} [[C 4](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4)]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Romuáldi Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
@@ -828,7 +828,7 @@ Amen.
 
 [S. Joannis de Matha]{#s-joannis-de-matha .feast} [Confessoris]{.rubric}
 
-[Duplex ([m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex ([m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -893,7 +893,7 @@ Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi vestri,<!-- ref pending: #homilia-sint-lumbi, p. [98] --> [de Communi Confessoris non Pont. 1 loco. [98]<!-- ref pending: #homilia-sint-lumbi, p. [98] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Sint lumbi vestri,](48-commune-confessoris-non-pontificis.md#homilia-sint-lumbi) [[de Communi Confessoris non Pont. 1 loco. [98]](48-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ.]{.rubric}
 

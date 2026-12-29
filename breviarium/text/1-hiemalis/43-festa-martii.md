@@ -7,7 +7,7 @@
 
 [S. Casimiri]{#s-casimiri .feast} [Confessoris]{.rubric}
 
-[Semiduplex [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Semiduplex [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
@@ -34,7 +34,7 @@
 
 [G]{.lettrine}regem tuum, Pastor ætérne, placátus inténde : et per beátum <!-- brev_1-21.pdf p. 12 = p. 923 -->[]{#pg-923} Lúcium Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastórem. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Justus si morte,<!-- ref pending: #lectiones-justus-si-morte, p. [102] --> [2 loco. [102]<!-- ref pending: #lectiones-justus-si-morte, p. [102] -->]{.rubric}
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [Justus si morte,](48-commune-confessoris-non-pontificis.md#lectiones-justus-si-morte) [[2 loco. [102]](48-commune-confessoris-non-pontificis.md#lectiones-justus-si-morte)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-casimiri-in-ii-nocturno .nocturn}
@@ -76,7 +76,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi vestri,<!-- ref pending: #homilia-sint-lumbi, p. [98] --> [de Communi Conf. non Pont. 1 loco. [98]<!-- ref pending: #homilia-sint-lumbi, p. [98] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Sint lumbi vestri,](48-commune-confessoris-non-pontificis.md#homilia-sint-lumbi) [[de Communi Conf. non Pont. 1 loco. [98]](48-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes et in II Vesperis.]{.rubric}
 
@@ -207,7 +207,7 @@
 
 [S. Thomæ de Aquino]{#s-thomae-de-aquino .feast} [Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -299,7 +299,7 @@
 
 [S. Joannis de Deo]{#s-joannis-de-deo .feast} [Conf.]{.rubric}
 
-[Duplex [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)

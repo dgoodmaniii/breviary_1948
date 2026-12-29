@@ -788,7 +788,7 @@ Amen.
 ::: heading
 [Die 23 Januarii]{.day}
 
-[S. Raymundi de Peñafort]{#s-raymundi-de-penafort .feast} [Confessoris [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rubric}
+[S. Raymundi de Peñafort]{#s-raymundi-de-penafort .feast} [Confessoris [[94]](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Semiduplex ([m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
@@ -863,7 +863,7 @@ Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi,<!-- ref pending: #homilia-sint-lumbi, p. [98] --> [de Communi Conf. non Pont. 1 loco. [98]<!-- ref pending: #homilia-sint-lumbi, p. [98] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Sint lumbi,](48-commune-confessoris-non-pontificis.md#homilia-sint-lumbi) [[de Communi Conf. non Pont. 1 loco. [98]](48-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)]{.rubric}
 
 ::: heading
 [Pro S. Emerentiana Virg. et Mart.]{#s-emerentianae .variant}

@@ -890,4 +890,4 @@
 
 [D]{.lettrine}eus, cujus providéntia in sui dispositióne non fállitur : te súpplices exorámus; ut nóxia cuncta submóveas, et ómnia nobis profutúra concédas. Per Dóminum.
 
-[Si tamen Dominica sequens a die 29 Julii ad 4 Augusti occurrat, sumuntur Antiphona et Lectiones]{.rubric} [Dominicæ et hebdomadæ I Augusti 485,]{.rubric}<!-- ref pending: #dominica-i-augusti, p. ? --> [omissis aliis de Libris Regum; quod item servatur in sequentibus hebdomadis.]{.rubric}
+[Si tamen Dominica sequens a die 29 Julii ad 4 Augusti occurrat, sumuntur Antiphona et Lectiones]{.rubric} [[Dominicæ et hebdomadæ I Augusti 485,]{.rubric}](17-dominicae-i-iii-augusti.md#dominica-i-augusti) [omissis aliis de Libris Regum; quod item servatur in sequentibus hebdomadis.]{.rubric}

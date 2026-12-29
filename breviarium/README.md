@@ -111,6 +111,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [In Annuntiatione B. Mariæ Virginis, S. Joannis Damasceni, S. Joannis a Capistrano](text/2-verna/33-festa-martii-iii.md) | 779–795 | done |
 | 2 Verna | [Septem Dolorum B. Mariæ Virginis](text/2-verna/34-septem-dolorum-b-mariae-virginis.md) | 795–812 | done |
 | 2 Verna | [Festa Aprilis, a die 2 ad 11](text/2-verna/35-festa-aprilis-i.md) | 812–828 | done |
+| 2 Verna | [Festa Aprilis, a die 13 ad 17](text/2-verna/36-festa-aprilis-ii.md) | 828–842 | done |
+| 2 Verna | [Festa Aprilis, a die 21 ad 26](text/2-verna/37-festa-aprilis-iii.md) | 842–856 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

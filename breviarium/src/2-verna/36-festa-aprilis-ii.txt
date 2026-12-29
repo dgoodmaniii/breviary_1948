@@ -1,0 +1,432 @@
+= day: Die 13 Aprilis #dies-13-aprilis
+= feast: S. Hermenegildi ; rubric: Mart. #s-hermenegildi
+= rank: Semiduplex [[33]](#commune-unius-martyris) vel [[74]](#commune-martyrum-tempore-paschali)
+= hour: IN I VESPERIS #s-hermenegildi-in-i-vesperis
+= variant: Extra Tempus Paschale
+
+= capitulum: Capitulum ; citation: Jac. 1, 12
+
+^B^eátus vir, qui suffert tentatiónem : quóniam cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se.
+
+= season: Tempore Paschali
+
+= capitulum: Capitulum ; citation: Sap. 5, 1
+
+^S^tabunt justi in magna constántia advérsus eos qui se angustiavérunt, et qui abstulérunt labóres eórum.
+
+⟦829⟧
+
+= hymn: Hymnus #hymnus-regali-solio
+
+/ ^R^egáli sólio fortis Ibériæ,
+/ Hermenegílde, jubar, glória Mártyrum,
+/ Christi quos amor almis
+/ Cæli cœ́tibus ínserit.
+
+/ ^U^t perstas pátiens, pollícitum Deo
+/ Servans obséquium! quo pótius tibi
+/ Nil propónis, et arces
+/ Cautus nóxia, quæ placent.
+
+/ ^U^t motus cóhibes, pábula qui parant
+/ Surgéntis vítii, non dúbios agens
+/ Per vestígia gressus,
+/ Quo veri via dírigit!
+
+/ ^S^it rerum Dómino jugis honor Patri,
+/ Et Natum célebrent ora precántium,
+/ Divinúmque suprémis
+/ Flamen láudibus éfferant. Amen.
+
+{¶ Hymnus præcedens dicitur etiam in II Vesperis, quando integræ sint recitandæ.}
+
+= variant: Extra Tempus Paschale
+
+℣. [Glória et honóre.](#versus-gloria-et-honore)
+
+{Ad Magnif.} Ant: Iste Sanctus * pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
+
+= season: Tempore Paschali
+
+℣. [Sancti et justi.](#versus-sancti-et-justi)
+
+{Ad Magnif.} Ant: Lux perpétua * lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
+
+= oration: Oratio #oratio-s-hermenegildi
+
+^D^eus, qui beátum Hermenegíldum Mártyrem tuum cælésti regno terrénum postpónere docuísti : da, quǽsumus, nobis; ejus exémplo cadúca despícere, atque ætérna sectári. Per Dóminum.
+
+{Et, in Quadragesima, fit Commemoratio Feriæ.}
+
+= hour: AD MATUTINUM #s-hermenegildi-ad-matutinum
+= variant: Extra Tempus Paschale
+
+{inv|Invitat.} Regem Mártyrum Dóminum, * Veníte, adorémus.
+
+= season: Tempore Paschali
+
+{inv|Invitat.} Exsúltent in Dómino Sancti, * Allelúja.
+
+{Ps. 94} [Veníte, exsultémus. {3}](#psalmus-94)
+
+{Hymnus} [Regáli sólio, {ut supra.}](#hymnus-regali-solio)
+
+{In I Nocturno Tempore Quadragesimæ, et si Tempore Paschali dicendæ non sint de Scriptura occurrenti, Lectiones} [Fratres : Debitóres,](#lectiones-fratres-debitores) {de Communi plurimorum Martyrum extra Tempus Paschale, cum Responsoriis de Communi unius Martyris pro temporis qualitate [ibi notatis. [57]](#lectiones-fratres-debitores)}
+
+⟦830⟧
+
+= nocturn: In II Nocturno #s-hermenegildi-in-ii-nocturno
+
+= source: Ex libro Dialogórum sancti Gregórii Papæ
+= citation: Liber 3, cap. 31
+
+= lesson: Lectio iv
+
+^^H^ermenegíldus rex, Leovigíldi regis Visigothórum fílius, ab Ariána hǽresi ad fidem cathólicam viro reverendíssimo Leándro Hispalénsi epíscopo, dudum mihi in amicítiis familiáriter juncto, prædicánte, convérsus est. Quem pater Ariánus, ut ad eámdem hǽresim redíret, et prǽmiis suadére et minis terrére conátus est. Cumque ille constantíssime respondéret, numquam se veram fidem posse relínquere, quam semel agnovísset; irátus pater eum privávit regno, rebúsque exspoliávit ómnibus. Cumque nec sic virtútem mentis illíus emollíre valuísset, in arcta illum custódia conclúdens, collum manúsque illíus ferro ligávit. Cœpit ítaque Hermenegíldus rex júvenis terrénum regnum despícere, et forti desidério cæléste quærens, in cilíciis vinculátus jacens, omnipoténti Deo ad confortándum se preces effúndere; tantóque sublímius glóriam transeúntis mundi despícere, quanto et religátus agnóverat nihil fuísse, quod potúerit auférri.
+
+= season: In Quadragesima
+
+℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : * Et dedit illi claritátem ætérnam. ℣. Descendítque cum illo in fóveam, et in vínculis non derelíquit eum. — Et.
+
+= season: Tempore Paschali
+
+℟. Lux perpétua lucébit Sanctis tuis, Dómine, * Et ætérnitas témporum, allelúja, allelúja. ℣. Lætítia sempitérna erit super cápita eórum : gáudium et exsultatiónem obtinébunt. — Et.
+
+= lesson: Lectio v
+
+^S^uperveniénte autem Paschális festivitátis die, intempéstæ noctis siléntio, ad eum pérfidus pater Ariánum epíscopum misit, ut ex ejus manu sacrílegæ consecratiónis communiónem percíperet, atque per hoc ad patris grátiam redíre mererétur. Sed vir Deo déditus, Ariáno epíscopo veniénti exprobrávit, ut débuit, ejúsque a se perfídiam dignis increpatiónibus répulit : quia, etsi extérius jacébat ligátus, apud se tamen in magno mentis cúlmine ⟦831⟧ stabat secúrus. Ad se ítaque revérso epíscopo, Ariánus pater infrémuit, statímque suos apparitóres misit, qui constantíssimum Confessórem Dei illic, ubi jacébat, occíderent; quod et factum est. Nam mox ut ingréssi sunt, secúrim cérebro ejus infigéntes, vitam córporis abstulérunt; hocque in eo valuérunt perímere, quod ipsum quoque, qui perémptus est, in se constíterat despexísse. Sed pro ostendénda vera ejus glória, supérna quoque non defuére mirácula. Nam cœpit in noctúrno siléntio psalmódiæ cantus ad corpus ejúsdem Regis et Mártyris audíri : atque ídeo veráciter Regis, quia et Mártyris.
+
+= season: In Quadragesima
+
+℟. Desidérium ánimæ ejus tribuísti ei, Dómine, * Et voluntáte labiórum ejus non fraudásti eum. ℣. Quóniam prævenísti eum in benedictiónibus dulcédinis, posuísti in cápite ejus corónam de lápide pretióso. — Et.
+
+= season: Tempore Paschali
+
+℟. In servis suis, allelúja, * Consolábitur Deus, allelúja. ℣. Judicábit Dóminus pópulum suum, et in servis suis. — Consolábitur.
+
+= lesson: Lectio vi
+
+^Q^uidam étiam ferunt, quod illic noctúrno témpore accénsæ lámpades apparébant; unde et factum est, quátenus corpus illíus, ut vidélicet Mártyris, jure a cunctis fidélibus venerári debuísset. Pater vero pérfidus et parricída, commótus pœniténtia, hoc fecísse se dóluit, nec tamen usque ad obtinéndam salútem pœnítuit. Nam quia vera esset cathólica fides agnóvit, sed gentis suæ timóre pertérritus, ad hanc perveníre non méruit. Qui, obórta ægritúdine, ad extréma perdúctus est, et Leándro epíscopo, quem prius veheménter afflíxerat, Reccarédum regem fílium suum, quem in sua hǽresi relinquébat, commendáre curávit, ut in ipso quoque tália fáceret, quália et in fratre suis exhortatiónibus fecísset. Qua commendatióne expléta, defúnctus est. Post ejus mortem Reccarédus rex non patrem pérfidum, sed fratrem Mártyrem sequens, ab Ariánæ hæréseos pravitáte convérsus est, totámque Visigothórum gentem ita ad veram perdúxit fidem, ut nullum in suo regno militáre permítteret, qui regni Dei ⟦832⟧ hostis exsístere per hæréticam pravitátem non timéret. Nec mirum quod veræ fídei prædicátor factus est, qui frater est Mártyris; cujus hunc quoque mérita ádjuvant, ut ad omnipoténtis Dei grémium tam multos redúcat.
+
+= season: In Quadragesima
+
+℟. Stola jucunditátis índuit eum Dóminus : * Et corónam pulchritúdinis pósuit super caput ejus. ℣. Cibávit illum Dóminus pane vitæ et intelléctus : et aqua sapiéntiæ salutáris potávit illum. — Et. Glória Patri. Et.
+
+= season: Tempore Paschali
+
+℟. Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus * In die solemnitátis et lætítiæ, allelúja. ℣. Quóniam confortávit seras portárum tuárum, benedíxit fílios tuos in te. — In. Glória Patri. In.
+
+= variant: Pro hoc Festo simplificato
+
+= source: Ex libro Dialogórum sancti Gregórii Papæ
+= citation: Liber 3, cap. 31
+
+= lesson: Lectio ix
+
+^H^ermenegíldus rex, Leovigíldi regis Visigothórum fílius, ab Ariána hǽresi ad fidem cathólicam viro reverendíssimo Leándro Hispalénsi epíscopo, dudum mihi in amicítiis familiáriter juncto, prædicánte, convérsus est. Quem pater Ariánus, ut ad eámdem hǽresim redíret, et prǽmiis suadére, et minis terrére conátus est. Cumque ille constantíssime respondéret, numquam se veram fidem posse relínquere, quam semel agnovísset : irátus pater eum privávit regno, rebúsque exspoliávit ómnibus; et in arcta illum custódia conclúdens, collum manúsque illíus ferro ligávit. Cœpit ítaque Hermenegíldus rex júvenis terrénum regnum despícere, et forti desidério cæléste quærens, in cilíciis vinculátus jacens, omnipoténti Deo ad confortándum se preces effúndere. Superveniénte autem Paschális festivitátis die, intempéstæ noctis siléntio ad eum pérfidus pater Ariánum epíscopum misit, ut ex ejus manu sacrílegæ consecratiónis communiónem percíperet, atque per hoc ad patris grátiam redíre mererétur. Sed vir Deo déditus, Ariáno epíscopo veniénti exprobrávit, ut débuit, ejúsque a se perfídiam dignis increpatiónibus répulit. Ad se ⟦833⟧ ítaque revérso epíscopo, Ariánus pater infrémuit, statímque suos apparitóres misit, qui constantíssimum Confessórem Dei illic, ubi jacébat, occidérunt.
+
+[Te Deum laudámus.](#te-deum)
+
+{In III Nocturno, etiam Tempore Paschali, Homilia in Ev.} [Si quis venit](#homilia-si-quis-venit) {de Communi unius Martyris extra Tempus Paschale 1 loco, cum Responsoriis pro temporis qualitate [ibi notatis. [44]](#homilia-si-quis-venit)}
+
+{In Quadragesima ix Lectio de Homilia Feriæ.}
+
+= hour: AD LAUDES #s-hermenegildi-ad-laudes
+= variant: Extra Tempus Paschale
+
+= capitulum: Capitulum ; citation: Jac. 1, 12
+
+^B^eátus vir, qui suffert tentatiónem : quóniam cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se.
+
+= season: Tempore Paschali
+
+= capitulum: Capitulum ; citation: Sap. 5, 1
+
+^S^tabunt justi in magna constántia advérsus eos qui se angustiavérunt, et qui abstulérunt labóres eórum.
+
+= hymn: Hymnus #hymnus-nullis-te-genitor
+
+/ ^N^ullis te génitor blandítiis trahit,
+/ Non vitæ cáperis dívitis ótio,
+/ Gemmarúmve nitóre,
+/ Regnandíve cupídine.
+
+/ ^D^iris non ácies te gládii minis,
+/ Nec terret périmens carníficis furor :
+/ Nam mansúra cadúcis
+/ Præfers gáudia cǽlitum.
+
+/ ^N^unc nos e Súperum prótege sédibus
+/ Clemens, atque preces, dum cánimus tua
+/ Quæsítam nece palmam,
+/ Pronis áuribus éxcipe.
+
+/ ^S^it rerum Dómino jugis honor Patri,
+/ Et Natum célebrent ora precántium,
+/ Divinúmque suprémis
+/ Flamen láudibus éfferant. Amen.
+
+= variant: Extra Tempus Paschale
+
+℣. Justus ut palma florébit. ℟. Sicut cedrus Líbani multiplicábitur.
+
+{Ad Bened.} Ant: Qui odit * ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
+
+= season: Tempore Paschali
+
+℣. Pretiósa in conspéctu Dómini, allelúja. ℟. Mors Sanctórum ejus, allelúja.
+
+{Ad Bened.} Ant: Fíliæ Jerúsalem, * veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
+
+⟦834⟧
+
+= oration: Oratio
+
+^D^eus, qui beátum Hermenegíldum Mártyrem tuum cælésti regno terrénum postpónere docuísti : da, quǽsumus, nobis; ejus exémplo cadúca despícere, atque ætérna sectári. Per Dóminum.
+
+{Et, in Quadragesima, fit Commemoratio Feriæ.}
+
+{Vesperæ de sequenti, Commemoratio præcedentis, in Quadragesima Feriæ, ac Ss. Tiburtii, Valeriani et Maximi Martyrum.}
+
+= day: Die 14 Aprilis #dies-14-aprilis
+= feast: S. Justini ; rubric: Martyris #s-justini
+= rank: Duplex [[33]](#commune-unius-martyris) vel [[74]](#commune-martyrum-tempore-paschali)
+
+℣. [Sancti et justi.](#versus-sancti-et-justi)
+
+{Ad Magnif.} Ant: Lux perpétua * lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
+
+= oration: Oratio
+
+^D^eus, qui per stultítiam crucis eminéntem Jesu Christi sciéntiam beátum Justínum Mártyrem mirabíliter docuísti : ejus nobis intercessióne concéde; ut, errórum circumventióne depúlsa, fídei firmitátem consequámur. Per eúmdem Dóminum.
+
+{Et fit Commemoratio præcedentis :}
+
+= variant: Extra Tempus Paschale
+
+Ant: Qui vult veníre post me, ábneget semetípsum, et tollat crucem suam, et sequátur me.
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+= season: Tempore Paschali
+
+Ant: Sancti et justi, in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
+
+℣. [Pretiósa in conspéctu.](#versus-pretiosa)
+
+{Oratio} [Deus, qui beátum, {ut supra.}](#oratio-s-hermenegildi)
+
+{Deinde, post Commemorationem Feriæ in Quadragesima, Commemoratio Ss. Tiburtii, Valeriani et Maximi Martyrum :}
+
+= variant: Extra Tempus Paschale
+
+Ant: Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
+
+℣. [Lætámini in Dómino.](#versus-laetamini-in-domino)
+
+= season: Tempore Paschali
+
+Ant: Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
+
+℣. Lux perpétua lucébit Sanctis tuis, Dómine, allelúja. ℟. Et ætérnitas témporum, allelúja.
+
+⟦835⟧
+
+= oration: Oratio #oratio-ss-tiburtii-valeriani-et-maximi
+
+^P^ræsta, quǽsumus, omnípotens Deus : ut, qui sanctórum Mártyrum tuórum Tibúrtii, Valeriáni et Máximi solémnia cólimus; eórum étiam virtútes imitémur. Per Dóminum.
+
+{In I Nocturno Tempore Quadragesimæ, et si Tempore Paschali dicendæ non sint de Scriptura occurrenti, Lectiones} [Fratres : Debitóres,](#lectiones-fratres-debitores) {de Communi plurimorum Martyrum extra Tempus Paschale, cum Responsoriis de Communi unius Martyris pro temporis qualitate [ibi notatis. [57]](#lectiones-fratres-debitores)}
+
+= nocturn: In II Nocturno #s-justini-in-ii-nocturno
+
+= lesson: Lectio iv
+
+^^J^ustínus, Prisci fílius, ex Græco génere Fláviæ Neápolis in Sýria Palæstína natus, adolescéntiam in litterárum ómnium stúdiis transégit. Vir factus ádeo philosophíæ amóre corréptus est, ut ad veritátem assequéndam, quotquot áderant philosophórum sectis nomen déderit, eórumque præcépta scrutátus sit. Cum in his fallácem tantum sapiéntiam errorémque reperísset, supérna illustratióne per senem quemdam ignótum aspectúque venerábilem edúctus, veræ christiánæ fídei philosophíam ampléxus est. Hinc sacræ Scriptúræ libros diu noctúque præ mánibus habens, ita ex eórum meditatióne divínus ignis in ánima ejus exársit, ut ea qua pollébat eruditiónis vi, eminéntem Jesu Christi sciéntiam adéptus, plúrima conscrípserit volúmina ad christiánam fidem exponéndam magísque propagándam.
+
+= season: In Quadragesima
+
+℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : * Et dedit illi claritátem ætérnam. ℣. Descendítque cum illo in fóveam, et in vínculis non derelíquit eum. — Et.
+
+= season: Tempore Paschali
+
+℟. Lux perpétua lucébit Sanctis tuis, Dómine, * Et ætérnitas témporum, allelúja, allelúja. ℣. Lætítia sempitérna erit super cápita eórum : gáudium et exsultatiónem obtinébunt. — Et.
+
+= lesson: Lectio v
+
+^I^nter præclaríssima Justíni ópera binæ éminent fídei christiánæ apologíæ, quas cum coram senátu, imperatóribus Antoníno Pio ejúsque fíliis nec non Marco Antoníno Vero et Lúcio Aurélio Cómmodo Christi ásseclas sævíssime ⟦836⟧ divexántibus, porrexísset, eamdémque fidem disputándo strénue propugnásset, obtínuit ut a Christianórum cæde público príncipum edícto temperátum fúerit. Verum Justíno haud párcitum est. Nam Crescéntis Cýnici, cujus vitam et mores nefários redargúerat, insídiis accusátus, a satellítibus comprehénsus est. Addúctus autem ad Romæ prǽsidem nómine Rústicum, cum hic ab eo quæsivísset quænam essent Christianórum præcépta, hanc bonam confessiónem coram multis téstibus conféssus est : Rectum dogma, quod nos christiáni hómines cum pietáte servámus, hoc est : ut Deum unum existimémus factórem atque creatórem ómnium quæ vidéntur, quæque corpóreis óculis non cernúntur; et Dóminum Jesum Christum Dei Fílium confiteámur, olim a prophétis prænuntiátum, qui et humáni géneris judex ventúrus est.
+
+= season: In Quadragesima
+
+℟. Desidérium ánimæ ejus tribuísti ei, Dómine. * Et voluntáte labiórum ejus non fraudásti eum. ℣. Quóniam prævenísti eum in benedictiónibus dulcédinis, posuísti in cápite ejus corónam de lápide pretióso. — Et.
+
+= season: Tempore Paschali
+
+℟. In servis suis, allelúja. * Consolábitur Deus, allelúja. ℣. Judicábit Dóminus pópulum suum, et in servis suis. — Consolábitur.
+
+= lesson: Lectio vi
+
+^Q^uóniam Justínus in prima sua apología palam exposúerat quómodo Christiáni convenírent ad sacra celebránda, et quænam fúerint sacri hujus convéntus mystéria, ad repelléndas ethnicórum calúmnias; exquisívit ab eo præses, in quonam loco conveníret ipse et céteri hujus Urbis Christifidéles. Justínus autem réticens convéntuum loca, ne sancta et fratres próderet cánibus, domicílium tantum suum indicávit, ubi manére et discípulos excólere solébat penes célebrem títulum Pastóris in ǽdibus Pudéntis. Demum præses optiónem ei dedit vel ut diis sacrificáret, vel per totum corpus flagéllis cædi perférret. Cum invíctus fídei vindex asséreret se in votis semper habuísse cruciátus pérpeti propter Dóminum Jesum Christum, a quo magnam in cælis mercédem cónsequi exspectábat, præses in ⟦837⟧ eum capitálem senténtiam pronuntiávit. Itaque mirábilis philósophus Deum colláudans, post vérbera, fuso pro Christo sánguine, glorióso martýrio coronátus est. Quidam vero fidéles clam illíus sustulérunt corpus, et in loco idóneo condidérunt. Leo décimus tértius Póntifex máximus ejúsdem Offícium et Missam ab univérsa Ecclésia celebrári præcépit.
+
+= season: In Quadragesima
+
+℟. Stola jucunditátis índuit eum Dóminus : * Et corónam pulchritúdinis pósuit super caput ejus. ℣. Cibávit illum Dóminus pane vitæ et intelléctus : et aqua sapiéntiæ salutáris potávit illum. — Et. Glória Patri. Et.
+
+= season: Tempore Paschali
+
+℟. Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus * In die solemnitátis et lætítiæ, allelúja. ℣. Quóniam confortávit seras portárum tuárum, benedíxit fílios tuos in te. — In. Glória Patri. In.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^J^ustínus, Prisci fílius, ex Græco génere Fláviæ Neápolis in Sýria Palæstína natus, ádeo philosophíæ amóre corréptus est, ut ad veritátem assequéndam, quotquot áderant, philosophórum sectis nomen déderit. In quibus tamen cum fallácem tantum sapiéntiam reperísset, supérna illustratióne edóctus, christiánæ fídei philosophíam ampléxus est. Hinc sacræ Scriptúræ libros diu noctúque versans, ibíque eminéntem Jesu Christi sciéntiam adéptus, plura conscrípsit ad christiánam fidem exponéndam magísque propagándam; quæ inter binæ præstant pro fide christiána apologíæ. Quas cum imperatóribus Antoníno Pio ejúsque fíliis porrexísset, et fidem disputándo strénue propugnásset, obtínuit ut a Christianórum cæde público príncipum edícto temperarétur. Ipse tamen Crescéntis Cýnici, cujus et ímpios mores redargúerat, insídiis accusátus, a satellítibus captus est; et ad Rústicum præféctum addúctus, cum in confessióne fídei strénue permanéret, cápitis damnátus, glorióso martýrio coronátus occúbuit.
+
+[Te Deum laudámus.](#te-deum)
+
+⟦838⟧
+
+= nocturn: In III Nocturno #s-justini-in-iii-nocturno
+
+= source: Léctio sancti Evangélii secúndum Lucam
+
+= lesson: Lectio vii ; citation: Cap. 12, 2-8
+
+^I^n illo témpore : Dixit Jesus discípulis suis : Nihil opértum est, quod non revelétur : neque abscónditum, quod non sciátur. Et réliqua.
+
+= source: Homilía sancti Joánnis Chrysóstomi
+= citation: Homilia in cap. 10 Matth. v. 26 et sequ.
+
+^^N^ihil est opértum quod non revelábitur, nec occúltum quod non sciétur. Quod autem dicit, hujúsmodi est : Súfficit quidem vobis ad consolatiónem, si ego Magíster et Dóminus consors sim conviciórum. Si vero adhuc dolétis hæc audiéntes, illud quoque ánimo reputáte, vos non multum póstea ab hac suspicióne liberátum iri. Cur enim id ægre fertis? quia præstigiatóres et deceptóres vos vocant? At páululum exspectáte, et servatóres benefactorésque orbis vos prædicábunt omnes. At enim tempus illa ómnia, quæ subobscúra erant, revelábit, et illórum calúmniam déteget, virtutémque vestram conspícuam reddet. Cum enim ex rebus ipsis comprobabímini salvatóres esse et benéfici, et omni virtúte conspícui, illórum dictis hómines non atténdent, sed rei veritáti; ac illi quidem sycophántæ, mendáces, malédici, vos vero ipso sole splendidióres deprehendémini. Multum quippe témporis spátium vos notos reddet, prædicábit, et tuba clariórem emíttet vocem, vestrǽque virtútis testes univérsos hómines exhibébit. Ne ítaque ea, quæ nunc dicúntur, vos dejíciant, sed spes futurórum bonórum érigat. Non possunt enim ea, quæ ad vos spectant, occultári.
+
+= season: In Quadragesima
+
+℟. Coróna áurea super caput ejus, * Expréssa signo sanctitátis, glória honóris, et opus fortitúdinis. ℣. Quóniam prævenísti eum in benedictiónibus dulcédinis, posuísti in cápite ejus corónam de lápide pretióso. — Expréssa.
+
+= season: Tempore Paschali
+
+℟. Ego sum vitis vera, et vos pálmites : * Qui manet in me, et ego in eo, hic fert fructum multum, allelúja, allelúja. ℣. Sicut diléxit me Pater, et ego diléxi vos. — Qui.
+
+{Feria III et VI infra hebdomadam I et II post Octavam ⟦839⟧ Paschæ, quoties in I Nocturno Lectiones fuerint de Scriptura occurrenti cum suis Responsoriis de Tempore, loco præcedentis Responsorii dicitur sequens}
+
+℟. Tristítia vestra, allelúja, * Convertétur in gáudium, allelúja, allelúja. ℣. Mundus autem gaudébit, vos vero contristabímini, sed tristítia vestra. — Convertétur.
+
+= lesson: Lectio viii
+
+^D^eínde, postquam illos omni angóre, timóre et sollicitúdine liberávit, et probris ómnibus superióres réddidit, demum illos opportúne de libertáte prædicándi allóquitur; nam dicit : Quod dico vobis in ténebris, dícite in lúmine; et quod in aure audítis, prædicáte super tecta. Quamquam non erant ténebræ, cum hæc díceret neque ad aurem loquebátur : sed hæc hyperbólice dicta sunt. Quia enim solos alloquebátur, et in parvo Palæstínæ ángulo, ídeo dicit, In ténebris et In aure; hunc loquéndi modum cómparans cum loquéndi fidúcia, qua illos póstea instructúrus erat. Ne in una, duábus tribúsque civitátibus, sed per totum orbem prædicáte, terram maréque peragrántes, habitátam, non habitátam; ac tyránnis, pópulis, philósophis, rhetóribus cum magna fidúcia ómnia dícite. Ideo dixit super tecta et in lúmine; sine ullo subterfúgio, et cum omni libertáte.
+
+= season: In Quadragesima
+
+℟. Hic est vere Martyr, qui pro Christi nómine sánguinem suum fudit : * Qui minas júdicum non tímuit, nec terrénæ dignitátis glóriam quæsívit, sed ad cæléstia regna pervénit. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei. — Qui. Glória Patri. Qui.
+
+= season: Tempore Paschali
+
+℟. Cándidi facti sunt Nazarǽi ejus, allelúja : splendórem Deo dedérunt, allelúja : * Et sicut lac coaguláti sunt, allelúja, allelúja. ℣. Candidióres nive, nitidióres lacte, rubicundióres ébore antíquo, sapphíro pulchrióres. — Et. Glória Patri. Et.
+
+{In Quadragesima ix Lectio de Homilia Feriæ; extra Quadragesimam :}
+
+= variant: Pro Ss. Tiburtio, Valeriano et Maximo Mm.
+
+= lesson: Lectio ix
+
+^V^aleriánus Románus, nóbili génere ortus, Alexándro Sevéro imperatóre, hortátu beátæ Cæcíliæ Vírginis, quam sibi ⟦840⟧ pari nobilitáte uxórem despónderat, una cum Tibúrtio fratre a sancto Urbáno Papa baptizátur. Quos ubi præféctus Urbis Almáchius christiános esse cognóvit, et, património paupéribus distribúto, Christianórum córpora sepelíre; accersítos gráviter reprehéndit : atque ubi Christum Deum constánter confiténtes, deos autem dæmoniórum inánia simulácra prædicántes videt, virgis cædi jubet. Sed cum verbéribus cogi non possent, ut Jovis simulácrum veneraréntur, immo fortes in fídei veritáte permanérent, ad quartum ab Urbe lápidem secúri feriúntur. Quorum virtútem admirátus Máximus præfécti cubiculárius, qui eos ad supplícium perdúxerat, christiánum se esse proféssus est, cum multis prætérea præfécti minístris : qui paulo post plumbátis contúsi, omnes ex diáboli minístris, Christi Dómini Mártyres evasérunt.
+
+[Te Deum laudámus.](#te-deum)
+
+{Si autem ix Lectio alicujus Officii commemorati non sit dicenda, erit sequens}
+
+= lesson: Lectio ix
+
+^D^eínde, postquam illórum eréxit ánimos, rursum perícula prædícit, illórum mentem érigens, omnibúsque sublimióres reddens. Quid enim ait? Nolíte timére eos qui occídunt corpus, ánimam autem non possunt occídere. Viden, quómodo illos ómnibus superióres reddat, non curas modo, non maledícta, perícula, insídias, sed étiam mortem ómnium terribilíssimam contémnere docens? Neque simplíciter mortem, sed étiam violéntam? Neque dixit, Occidémini; sed cum magnificéntia congruénte totum declarávit : Nolíte timére, dicens, ab iis qui occídunt corpus, ánimam autem non possunt occídere, sed pótius timéte eum qui potest et ánimam et corpus pérdere in gehénnam; in contrárium vertens sermónem, uti semper facit. Quid enim sibi vult? Timétis mortem, ideóque ad prædicándum segnióres estis? Sed hac de causa pótius prædicáte, quia mortem timétis; illud enim vere vos a morte erípiet. Nam etiámsi vos interemptúri sunt, meliórem tamen partem non superábunt, etiámsi id totis víribus conéntur. Ideo non dixit : Animam autem non occídunt : sed Non possunt occídere. Nam etiámsi velint, non superábunt. Itaque ⟦841⟧ si supplícium times, illud longe grávius time. Viden, quómodo non promíttat se illos a morte liberatúrum esse, sed mori permíttit, majóra largitúrus quam si id non permítteret? Longe enim majus est suadére ut mors spernátur, quam a morte erúere.
+
+[Te Deum laudámus.](#te-deum)
+
+= hour: AD LAUDES #s-justini-ad-laudes
+= variant: Extra Tempus Paschale
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+{Ad Bened.} Ant: Qui odit * ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
+
+= season: Tempore Paschali
+
+℣. [Pretiósa in conspéctu.](#versus-pretiosa)
+
+{Ad Bened.} Ant: Fíliæ Jerúsalem, * veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
+
+= oration: Oratio #oratio-s-justini
+
+^D^eus, qui per stultítiam crucis eminéntem Jesu Christi sciéntiam beátum Justínum Mártyrem mirabíliter docuísti : ejus nobis intercessióne concéde; ut, errórum circumventióne depúlsa, fídei firmitátem consequámur. Per eúmdem Dóminum.
+
+{Post Commemorationem Feriæ in Quadragesima, fit Commemoratio Ss. Mm. :}
+
+= variant: Extra Tempus Paschale
+
+Ant: Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
+
+℣. [Exsultábunt Sancti.](#versus-exsultabunt-sancti)
+
+= season: Tempore Paschali
+
+Ant: Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
+
+℣. [Sancti et justi.](#versus-sancti-et-justi)
+
+= oration: Oratio
+
+^P^ræsta, quǽsumus, omnípotens Deus : ut, qui sanctórum Mártyrum tuórum Tibúrtii, Valeriáni et Máximi solémnia cólimus; eórum étiam virtútes imitémur. Per Dóminum.
+
+= hour: IN II VESPERIS #s-justini-in-ii-vesperis
+= variant: Extra Tempus Paschale
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+{Ad Magnif.} Ant: Qui vult veníre post me, * ábneget semetípsum, et tollat crucem suam, et sequátur me.
+
+= season: Tempore Paschali
+
+℣. [Pretiósa in conspéctu.](#versus-pretiosa)
+
+{Ad Magnif.} Ant: Sancti et justi, * in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
+
+{Et, in Quadragesima, fit Commemoratio Feriæ.}
+
+⟦842⟧
+
+= day: Die 17 Aprilis #dies-17-aprilis
+= feast: S. Aniceti ; rubric: Papæ et Martyris #s-aniceti
+= rank: Simplex [[74]](#commune-martyrum-tempore-paschali)
+= variant: Extra Tempus Paschale
+
+Ant: Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
+
+℣. [Glória et honóre.](#versus-gloria-et-honore)
+
+= season: Tempore Paschali
+
+℣. [Sancti et justi.](#versus-sancti-et-justi)
+
+{Ad Magnif.} Ant: Lux perpétua * lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
+
+= oration: Oratio #oratio-s-aniceti
+
+^G^regem tuum, Pastor ætérne, placátus inténde : et per beátum Anicétum Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastórem. Per Dóminum.
+
+= lesson: Lectio iii
+
+^A^nicétus Syrus, imperatóre Marco Aurélio Antoníno, prǽfuit Ecclésiæ. Decrévit ne clérici comam nutrírent. Quínquies mense Decémbri ordinávit presbýteros decem et septem, diáconos quátuor, epíscopos per divérsa loca novem. Vixit in pontificátu annos octo, menses octo, dies vigínti quátuor. Propter Christi fidem martýrio coronátus, sepúltus est via Appia in cœmetério, quod póstea Callísti appellátum est, décimo quinto Kaléndas Majas.
+
+[Te Deum laudámus.](#te-deum)
+
+= hour: Ad laudes #s-aniceti-ad-laudes
+= variant: Extra Tempus Paschale
+
+Ant: Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+= season: Tempore Paschali
+
+℣. [Pretiósa in conspéctu.](#versus-pretiosa)
+
+{Ad Bened.} Ant: Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.

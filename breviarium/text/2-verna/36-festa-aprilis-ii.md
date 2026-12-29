@@ -3,7 +3,7 @@
 
 [S. Hermenegildi]{#s-hermenegildi .feast} [Mart.]{.rubric}
 
-[Semiduplex [33]<!-- ref pending: #commune-unius-martyris, p. C34 --> vel [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
+[Semiduplex [[33]](53-commune-unius-martyris.md#commune-unius-martyris) vel [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
 
 [IN I VESPERIS]{#s-hermenegildi-in-i-vesperis .hour}
 
@@ -58,7 +58,7 @@ Flamen láudibus éfferant. Amen.
 [Extra Tempus Paschale]{.variant}
 :::
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. C34 -->
+℣. [Glória et honóre.](53-commune-unius-martyris.md#versus-gloria-et-honore)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Iste Sanctus \* pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
@@ -182,7 +182,7 @@ Flamen láudibus éfferant. Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno, etiam Tempore Paschali, Homilia in Ev.]{.rubric} Si quis venit<!-- ref pending: #homilia-si-quis-venit, p. C44 --> [de Communi unius Martyris extra Tempus Paschale 1 loco, cum Responsoriis pro temporis qualitate ibi notatis. [44]<!-- ref pending: #homilia-si-quis-venit, p. C44 -->]{.rubric}
+[In III Nocturno, etiam Tempore Paschali, Homilia in Ev.]{.rubric} [Si quis venit](53-commune-unius-martyris.md#homilia-si-quis-venit) [de Communi unius Martyris extra Tempus Paschale 1 loco, cum Responsoriis pro temporis qualitate [ibi notatis. [44]](53-commune-unius-martyris.md#homilia-si-quis-venit)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ.]{.rubric}
 
@@ -265,7 +265,7 @@ Flamen láudibus éfferant. Amen.
 
 [S. Justini]{#s-justini .feast} [Martyris]{.rubric}
 
-[Duplex [33]<!-- ref pending: #commune-unius-martyris, p. C34 --> vel [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
+[Duplex [[33]](53-commune-unius-martyris.md#commune-unius-martyris) vel [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
 :::
 
 ℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
@@ -286,7 +286,7 @@ Flamen láudibus éfferant. Amen.
 
 [Ant.]{.antiphon} Qui vult veníre post me, ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. C34 -->
+℣. [Justus ut palma.](53-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Tempore Paschali]{.season}
@@ -484,7 +484,7 @@ Flamen láudibus éfferant. Amen.
 [Extra Tempus Paschale]{.variant}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. C34 -->
+℣. [Justus ut palma.](53-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -532,7 +532,7 @@ Flamen láudibus éfferant. Amen.
 [Extra Tempus Paschale]{.variant}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. C34 -->
+℣. [Justus ut palma.](53-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Qui vult veníre post me, \* ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
@@ -560,7 +560,7 @@ Flamen láudibus éfferant. Amen.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. C34 -->
+℣. [Glória et honóre.](53-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Tempore Paschali]{.season}
@@ -592,7 +592,7 @@ Flamen láudibus éfferant. Amen.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. C34 -->
+℣. [Justus ut palma.](53-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Tempore Paschali]{.season}

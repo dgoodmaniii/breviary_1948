@@ -128,6 +128,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Proper of Saints: Feasts of June (2–9 June)](text/2-verna/50-festa-junii-i.md) | 1020–1032 | done |
 | 2 Verna | [Proper of Saints: Feasts of June (10–19 June)](text/2-verna/51-festa-junii-ii.md) | 1033–1044 | done |
 | 2 Verna | [Commune Sanctorum: Commune Apostolorum et Evangelistarum](text/2-verna/52-commune-apostolorum.md) | [1]–[33] | done |
+| 2 Verna | [Commune Sanctorum: Summorum Pontificum, unius Martyris extra Tempus Paschale](text/2-verna/53-commune-unius-martyris.md) | [33]–[53] | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

@@ -908,7 +908,7 @@ Exémpla patrum súbsequi. Amen.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. C34 -->
+℣. [Glória et honóre.](53-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{.oration}
@@ -922,7 +922,7 @@ Exémpla patrum súbsequi. Amen.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. C34 -->
+℣. [Justus ut palma.](53-commune-unius-martyris.md#versus-justus-ut-palma)
 
 <!-- brev_2-15.pdf p. 5 = p. 705 -->[]{#pg-705}
 
@@ -970,10 +970,10 @@ Exémpla patrum súbsequi. Amen.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. C34 -->
+℣. [Glória et honóre.](53-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-unius-martyris-oratio-1, p. C34 -->]{.oration}
+[Oratio]{.oration} [[C 1](53-commune-unius-martyris.md#commune-unius-martyris-oratio-1)]{.oration}
 :::
 
 [I]{.lettrine}nfirmitátem nostram réspice, omnípotens Deus : et, quia pondus própriæ actiónis gravat, beáti Simeónis Mártyris tui atque Pontíficis intercéssio gloriósa nos prótegat. Per Dóminum.
@@ -984,7 +984,7 @@ Exémpla patrum súbsequi. Amen.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. C34 -->
+℣. [Justus ut palma.](53-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Die 22 Februarii]{.day}

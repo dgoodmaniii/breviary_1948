@@ -152,7 +152,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus,<!-- ref pending: #homilia-venit-jesus, p. C33 --> [de Comm. unius vel plurium Summorum Pontificum. [33¹]<!-- ref pending: #homilia-venit-jesus, p. C33 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Venit Jesus,](53-commune-unius-martyris.md#homilia-venit-jesus) [[de Comm. unius vel plurium Summorum Pontificum. [33¹]](53-commune-unius-martyris.md#homilia-venit-jesus)]{.rubric}
 
 <!-- brev_2-17.pdf p. 48 = p. 848 -->[]{#pg-848}
 
@@ -438,7 +438,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus,<!-- ref pending: #homilia-venit-jesus, p. C33 --> [de Communi unius vel plurium Summorum Pontificum. [33¹]<!-- ref pending: #homilia-venit-jesus, p. C33 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Venit Jesus,](53-commune-unius-martyris.md#homilia-venit-jesus) [[de Communi unius vel plurium Summorum Pontificum. [33¹]](53-commune-unius-martyris.md#homilia-venit-jesus)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#ss-cleti-et-marcellini-ad-laudes .hour}

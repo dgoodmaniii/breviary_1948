@@ -182,7 +182,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Noct. Homilia in Ev.]{.rubric} Venit Jesus,<!-- ref pending: #homilia-venit-jesus, p. C33 --> [de Comm. unius vel plurium Summorum Pontificum. [33¹]<!-- ref pending: #homilia-venit-jesus, p. C33 -->]{.rubric}
+[In III Noct. Homilia in Ev.]{.rubric} [Venit Jesus,](53-commune-unius-martyris.md#homilia-venit-jesus) [[de Comm. unius vel plurium Summorum Pontificum. [33¹]](53-commune-unius-martyris.md#homilia-venit-jesus)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 

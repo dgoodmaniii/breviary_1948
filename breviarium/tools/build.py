@@ -20,6 +20,8 @@ PAGE = re.compile(r'⟦([^⟧]+)⟧')
 
 def printed(label):
     """C12 -> [12], C28-3 -> [28³]: the pages numbered in brackets from the Commune on."""
+    if label == 'C33-4':
+        return '[33⁴] (not numbered in print)'
     m = re.fullmatch(r'C(\d+)(?:-(\d))?', label)
     return f"[{m.group(1)}{'⁰¹²³⁴⁵⁶⁷⁸⁹'[int(m.group(2))] if m.group(2) else ''}]" if m else label
 

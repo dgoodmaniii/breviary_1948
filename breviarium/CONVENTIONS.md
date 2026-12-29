@@ -28,7 +28,7 @@ Everything is marked by meaning; there are no `#` headings.
 | Source | Meaning |
 |---|---|
 | `⟦12⟧` | printed page 12 begins |
-| `⟦C12⟧`, `⟦C28-3⟧` | printed page [12], [28³] begins: the pages numbered in brackets, from the Commune Sanctorum on (`#pg-C12`, `#pg-C28-3`) |
+| `⟦C12⟧`, `⟦C28-3⟧` | printed page [12], [28³] begins: the pages numbered in brackets, from the Commune Sanctorum on (`#pg-C12`, `#pg-C28-3`); `C33-4` in volume 2 is the unnumbered title page after [33³], which the book itself cites as [33] |
 | `⟦xxiv⟧` | page of the front matter, numbered in roman (`#pg-xxiv`) |
 | `= hour: Ad Laudes #id` | heading line; ` ; ` separates two parts on one line |
 | `{…}` | rubric |

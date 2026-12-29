@@ -70,7 +70,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus,<!-- ref pending: #homilia-venit-jesus, p. C33 --> [de Communi unius vel plurium Summorum Pontificum. [33¹]<!-- ref pending: #homilia-venit-jesus, p. C33 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Venit Jesus,](53-commune-unius-martyris.md#homilia-venit-jesus) [[de Communi unius vel plurium Summorum Pontificum. [33¹]](53-commune-unius-martyris.md#homilia-venit-jesus)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ, alias]{.rubric}
 

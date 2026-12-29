@@ -281,7 +281,7 @@ Amen.
 [In Festis]{.variant}
 :::
 
-[In Officio cujuslibet Festi vel Octavæ, ac sanctæ Mariæ in Sabbato, Invitatorium et Hymnus ut in Proprio vel Communi; in Dominica autem infra Octavam Ascensionis<!-- ref pending: #dominica-infra-octavam-ascensionis-ad-matutinum, p. 621 --> et in Feria VI post Octavam Ascensionis<!-- ref pending: #feria-vi-post-octavam-ascensionis-ad-matutinum, p. 648 -->, si de eis fiat Officium, atque in Vigilia Pentecostes<!-- ref pending: #vigilia-pentecostes-ad-matutinum, p. 651 -->, Invitatorium et Hymnus ut in Proprio de Tempore. Quæ norma ad reliquas item Horas erit observanda pro illis Officii partibus, quæ juxta Rubricas ex Ordinario vel Psalterio non fuerint in Festis desumendæ.]{.rubric}
+[In Officio cujuslibet Festi vel Octavæ, ac sanctæ Mariæ in Sabbato, Invitatorium et Hymnus ut in Proprio vel Communi; in [Dominica autem infra Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#dominica-infra-octavam-ascensionis-ad-matutinum) et in [Feria VI post Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#feria-vi-post-octavam-ascensionis-ad-matutinum), si de eis fiat Officium, atque in Vigilia Pentecostes<!-- ref pending: #vigilia-pentecostes-ad-matutinum, p. 651 -->, Invitatorium et Hymnus ut in Proprio de Tempore. Quæ norma ad reliquas item Horas erit observanda pro illis Officii partibus, quæ juxta Rubricas ex Ordinario vel Psalterio non fuerint in Festis desumendæ.]{.rubric}
 
 ::: heading
 [In Officio novem Lectionum]{#officium-novem-lectionum .variant}

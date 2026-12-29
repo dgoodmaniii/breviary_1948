@@ -91,7 +91,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}

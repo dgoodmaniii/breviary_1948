@@ -41,7 +41,7 @@
 ℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
-[Oratio]{.oration} [C 4<!-- ref pending: #commune-confessoris-non-pontificis-oratio-4, p. C112 -->]{.oration}
+[Oratio]{.oration} [[C 4](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4)]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus Dómine, beáti Romuáldi Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
@@ -112,7 +112,7 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{.oration}
@@ -172,7 +172,7 @@
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}
@@ -187,10 +187,10 @@
 
 [S. Scholasticæ]{#s-scholasticae .feast} [Virg.]{.rubric}
 
-[Duplex [129]<!-- ref pending: #commune-virginum, p. C129 -->]{.rank}
+[Duplex [[129]](58-commune-virginum.md#commune-virginum)]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -242,7 +242,7 @@
 
 ℟. Afferéntur Regi vírgines post eam, próximæ ejus \* Afferéntur tibi in lætítia et exsultatióne. ℣. Spécie tua et pulchritúdine tua inténde, próspere procéde, et regna. — Afferéntur tibi. Glória Patri. Afferéntur tibi.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum,<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. C141 --> [de Communi Virginum 1 loco. [141]<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. C141 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile erit regnum cælórum,](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum) [[de Communi Virginum 1 loco. [141]](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 
@@ -250,7 +250,7 @@
 [AD LAUDES]{#s-scholasticae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -298,7 +298,7 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}
@@ -647,7 +647,7 @@ Amen.
 
 [Ss. septem Fundatorum Ordinis Servorum B. M. V.]{#ss-septem-fundatorum .feast} [Confessorum]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ::: heading
@@ -745,7 +745,7 @@ Témporis ævo. Amen.
 
 ℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : \* Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
 
-[In III Nocturno Homilia in Evangelium]{.rubric} Ecce nos relíquimus,<!-- ref pending: #homilia-ecce-nos-reliquimus, p. C125 --> [de Communi Abbatum 1 loco. [125]<!-- ref pending: #homilia-ecce-nos-reliquimus, p. C125 -->]{.rubric}
+[In III Nocturno Homilia in Evangelium]{.rubric} [Ecce nos relíquimus,](57-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus) [[de Communi Abbatum 1 loco. [125]](57-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 

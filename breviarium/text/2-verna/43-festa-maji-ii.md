@@ -8,7 +8,7 @@
 
 [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-monicae .oration}
@@ -102,7 +102,7 @@
 [AD LAUDES]{#s-monicae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Date ei \* de fructu mánuum <!-- brev_2-19.pdf p. 31 = p. 931 -->[]{#pg-931} suárum, et laudent eam in portis ópera ejus, allelúja.
 
@@ -136,7 +136,7 @@
 
 [Ant.]{.antiphon} Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem, et panem otiósa non comédit, allelúja.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Oratio]{.rubric} [Deus, mæréntium, [ut supra.]{.rubric}](#oratio-s-monicae-ad-laudes)
 

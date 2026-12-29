@@ -7,7 +7,7 @@
 
 [S. Casimiri]{#s-casimiri .feast} [Confessoris]{.rubric}
 
-[Semiduplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Semiduplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -34,7 +34,7 @@
 
 [G]{.lettrine}regem tuum, Pastor ætérne, placátus inténde, et per beátum Lúcium Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastórem. Per Dóminum.
 
-<!-- brev_2-15.pdf p. 22 = p. 722 -->[]{#pg-722} [In I Nocturno Lectiones]{.rubric} Justus si morte,<!-- ref pending: #lectiones-justus-si-morte, p. C120 --> [de Communi Conf. non Pont. 2 loco. [120]<!-- ref pending: #lectiones-justus-si-morte, p. C120 -->]{.rubric}
+<!-- brev_2-15.pdf p. 22 = p. 722 -->[]{#pg-722} [In I Nocturno Lectiones]{.rubric} [Justus si morte,](57-commune-confessoris-non-pontificis.md#lectiones-justus-si-morte) [[de Communi Conf. non Pont. 2 loco. [120]](57-commune-confessoris-non-pontificis.md#lectiones-justus-si-morte)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-casimiri-in-ii-nocturno .nocturn}
@@ -64,7 +64,7 @@
 
 ℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : \* Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi vestri,<!-- ref pending: #homilia-sint-lumbi, p. C116 --> [de Communi Confessoris non Pontificis 1 loco. [116]<!-- ref pending: #homilia-sint-lumbi, p. C116 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Sint lumbi vestri,](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi) [[de Communi Confessoris non Pontificis 1 loco. [116]](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 
@@ -132,7 +132,7 @@
 
 [Invit.]{.invitatory} Laudémus Deum nostrum \* In confessióne beatárum Perpétuæ et Felicitátis. [Ps. 94]{.rubric} [Veníte, exsultémus. [3]{.rubric}](01-ordinarium.md#psalmus-94)
 
-[In I Nocturno Lectiones]{.rubric} Confitébor,<!-- ref pending: #lectiones-confitebor-2, p. C145 --> [de Communi Virg. 2 loco. [145]<!-- ref pending: #lectiones-confitebor-2, p. C145 -->]{.rubric}
+[In I Nocturno Lectiones]{.rubric} [Confitébor,](58-commune-virginum.md#lectiones-confitebor-2) [[de Communi Virg. 2 loco. [145]](58-commune-virginum.md#lectiones-confitebor-2)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#ss-perpetuae-et-felicitatis-in-ii-nocturno .nocturn}
@@ -185,7 +185,7 @@
 
 [S. Thomæ de Aquino]{#s-thomae-de-aquino .feast} [Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -259,7 +259,7 @@
 
 [S. Joannis de Deo]{#s-joannis-de-deo .feast} [Conf.]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -370,7 +370,7 @@
 [Duplex [149]<!-- ref pending: #commune-non-virginum, p. C149 -->]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -428,7 +428,7 @@
 [AD LAUDES]{#s-franciscae-romanae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Date ei \* de fructu mánuum suárum, et laudent eam in portis ópera ejus.
 
@@ -444,7 +444,7 @@
 [IN II VESPERIS]{#s-franciscae-romanae-in-ii-vesperis .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Manum suam \* apéruit ínopi, et palmas suas exténdit ad páuperem, et panem otiósa non comédit.
 

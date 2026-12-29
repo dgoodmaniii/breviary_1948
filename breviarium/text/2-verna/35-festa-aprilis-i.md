@@ -5,7 +5,7 @@
 
 [S. Francisci de Paula]{#s-francisci-de-paula .feast} [Conf.]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -60,7 +60,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére,<!-- ref pending: #homilia-nolite-timere, p. C123 --> [de Comm. Conf. non Pont. 2 loco. [123]<!-- ref pending: #homilia-nolite-timere, p. C123 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Nolíte timére,](57-commune-confessoris-non-pontificis.md#homilia-nolite-timere) [[de Comm. Conf. non Pont. 2 loco. [123]](57-commune-confessoris-non-pontificis.md#homilia-nolite-timere)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ.]{.rubric}
 
@@ -219,7 +219,7 @@
 
 [S. Vincentii Ferrerii]{#s-vincentii-ferrerii .feast} [Conf.]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -290,7 +290,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi,<!-- ref pending: #homilia-sint-lumbi, p. C116 --> [de Comm. Conf. non Pont. 1 loco. [116]<!-- ref pending: #homilia-sint-lumbi, p. C116 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Sint lumbi,](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi) [[de Comm. Conf. non Pont. 1 loco. [116]](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ.]{.rubric}
 

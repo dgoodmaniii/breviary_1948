@@ -169,7 +169,7 @@
 ::: heading
 [Die 15 Maji]{#dies-15-maji .day}
 
-[S. Joannis Baptistæ de la Salle]{#s-joannis-baptistae-de-la-salle .feast} [Confessoris [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rubric}
+[S. Joannis Baptistæ de la Salle]{#s-joannis-baptistae-de-la-salle .feast} [Confessoris [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::

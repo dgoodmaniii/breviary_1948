@@ -179,7 +179,7 @@
 
 [S. Gabrielis a Virgine Perdolente]{#s-gabrielis-a-virgine-perdolente .feast} [Confessoris]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ::: heading
@@ -198,7 +198,7 @@
 
 [Et fit Commemoratio Feriæ.]{.rubric}
 
-[In I Nocturno Lectiones]{.rubric} Justus si morte,<!-- ref pending: #lectiones-justus-si-morte, p. C120 --> [de Communi Conf. non Pont. 2 loco. [120]<!-- ref pending: #lectiones-justus-si-morte, p. C120 -->]{.rubric}
+[In I Nocturno Lectiones]{.rubric} [Justus si morte,](57-commune-confessoris-non-pontificis.md#lectiones-justus-si-morte) [[de Communi Conf. non Pont. 2 loco. [120]](57-commune-confessoris-non-pontificis.md#lectiones-justus-si-morte)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-gabrielis-a-virgine-perdolente-in-ii-nocturno .nocturn}

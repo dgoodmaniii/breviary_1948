@@ -8,7 +8,7 @@
 [Semiduplex [149]<!-- ref pending: #commune-non-virginum, p. C149 -->]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.
 
@@ -64,7 +64,7 @@
 [AD LAUDES]{#s-margaritae-reginae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} <!-- sic: for Ad Bened. --> Date ei \* de fructu mánuum suárum, et laudent eam in portis ópera ejus, allelúja.
 
@@ -100,7 +100,7 @@
 
 [Ant.]{.antiphon} Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem, et panem otiósa non comédit, allelúja.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Oratio]{.rubric} [Deus qui beátam, [ut supra.]{.rubric}](#oratio-s-margaritae-reginae-ad-laudes)
 
@@ -484,7 +484,7 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-julianae-de-falconeriis .oration}
@@ -514,7 +514,7 @@
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}

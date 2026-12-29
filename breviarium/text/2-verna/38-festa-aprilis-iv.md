@@ -3,7 +3,7 @@
 
 [S. Petri Canisii]{#s-petri-canisii .feast} [Confessoris et Ecclesiæ Doctoris]{.rubric}
 
-[Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -133,7 +133,7 @@
 
 [S. Pauli a Cruce]{#s-pauli-a-cruce .feast}
 
-[Confessoris [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank} [Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
+[Confessoris [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank} [Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
 ::: heading
@@ -349,10 +349,10 @@
 
 [S. Catharinæ Senensis]{#s-catharinae-senensis .feast}
 
-[Virginis]{.rank} [Duplex [129]<!-- ref pending: #commune-virginum, p. C129 -->]{.rank}
+[Virginis]{.rank} [Duplex [[129]](58-commune-virginum.md#commune-virginum)]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.
 
@@ -412,7 +412,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum,<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. C141 --> [de Communi Virginum 1 loco. [141]<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. C141 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile erit regnum cælórum,](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum) [[de Communi Virginum 1 loco. [141]](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 
@@ -420,7 +420,7 @@
 [AD LAUDES]{#s-catharinae-senensis-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.
 

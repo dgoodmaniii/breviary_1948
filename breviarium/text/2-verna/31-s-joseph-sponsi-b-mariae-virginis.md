@@ -693,7 +693,7 @@ Gratum prómere cánticum. Amen.
 
 [S. Benedicti]{#s-benedicti .feast} [Abbatis]{.rubric}
 
-[Duplex majus [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex majus [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -701,7 +701,7 @@ Gratum prómere cánticum. Amen.
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
 ::: heading
-[Oratio]{.oration} [C 4<!-- ref pending: #commune-confessoris-non-pontificis-oratio-4, p. C112 -->]{.oration}
+[Oratio]{.oration} [[C 4](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4)]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Benedícti Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
@@ -740,7 +740,7 @@ Gratum prómere cánticum. Amen.
 
 ℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : \* Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Ecce nos relíquimus,<!-- ref pending: #homilia-ecce-nos-reliquimus, p. C125 --> [de Comm. Abbatum 1 loco. [125]<!-- ref pending: #homilia-ecce-nos-reliquimus, p. C125 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Ecce nos relíquimus,](57-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus) [[de Comm. Abbatum 1 loco. [125]](57-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 
@@ -753,7 +753,7 @@ Gratum prómere cánticum. Amen.
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
 ::: heading
-[Oratio]{.oration} [C 4<!-- ref pending: #commune-confessoris-non-pontificis-oratio-4, p. C112 -->]{.oration}
+[Oratio]{.oration} [[C 4](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4)]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Benedícti Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.

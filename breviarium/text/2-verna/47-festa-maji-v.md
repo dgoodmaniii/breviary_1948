@@ -5,7 +5,7 @@
 
 [S. Paschalis Baylon]{#s-paschalis-baylon .feast} [Conf.]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -66,7 +66,7 @@
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi,<!-- ref pending: #homilia-sint-lumbi, p. C116 --> [de Communi Conf. non Pont. 1 loco. [116]<!-- ref pending: #homilia-sint-lumbi, p. C116 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Sint lumbi,](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi) [[de Communi Conf. non Pont. 1 loco. [116]](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 
@@ -362,7 +362,7 @@ Amen.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja <!-- sic: full stop wanting -->
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-pudentianae .oration}
@@ -454,9 +454,9 @@ Amen.
 
 [Ad Laudes post Com. Feriæ in Feria II Rogat. et in Vigilia Ascens. fit Commem. S. Pudentianæ Virg. :]{.rubric}
 
-[Ant.]{.antiphon} Símile est. [[143]]{.rubric}<!-- ref pending: #commune-virginum-ad-laudes, p. C143 -->
+[Ant.]{.antiphon} [Símile est. [[143]]{.rubric}](58-commune-virginum.md#commune-virginum-ad-laudes)
 
-℣. Diffúsa est.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}
@@ -485,7 +485,7 @@ Amen.
 
 [S. Bernardini Senensis]{#s-bernardini-senensis .feast} [Confessoris]{.rubric}
 
-[Semiduplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Semiduplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram, allelúja.
@@ -538,7 +538,7 @@ Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Ecce nos relíquimus,<!-- ref pending: #homilia-ecce-nos-reliquimus, p. C125 --> [de Comm. Abbatum 1 loco. [125]<!-- ref pending: #homilia-ecce-nos-reliquimus, p. C125 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Ecce nos relíquimus,](57-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus) [[de Comm. Abbatum 1 loco. [125]](57-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 

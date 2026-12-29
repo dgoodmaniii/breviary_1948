@@ -132,6 +132,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Commune Sanctorum: plurimorum Martyrum extra Tempus Paschale](text/2-verna/54-commune-plurimorum-martyrum.md) | [53]–[74] | done |
 | 2 Verna | [Commune Sanctorum: unius aut plurimorum Martyrum Tempore Paschali](text/2-verna/55-commune-martyrum-tempore-paschali.md) | [74]–[84] | done |
 | 2 Verna | [Commune Sanctorum: Confessoris Pontificis; Doctorum](text/2-verna/56-commune-confessoris-pontificis.md) | [84]–[111] | done |
+| 2 Verna | [Commune Sanctorum: Confessoris non Pontificis; Abbatum](text/2-verna/57-commune-confessoris-non-pontificis.md) | [111]–[129] | done |
+| 2 Verna | [Commune Sanctorum: Virginum](text/2-verna/58-commune-virginum.md) | [129]–[149] | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

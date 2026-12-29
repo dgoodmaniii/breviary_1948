@@ -35,7 +35,7 @@
 
 [S. Francisci Caracciolo]{#s-francisci-caracciolo .feast} [Confessoris]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -88,7 +88,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi,<!-- ref pending: #homilia-sint-lumbi, p. C116 --> [de Communi Conf. non Pont. 1 loco. [116]<!-- ref pending: #homilia-sint-lumbi, p. C116 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Sint lumbi,](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi) [[de Communi Conf. non Pont. 1 loco. [116]](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-francisci-caracciolo-ad-laudes .hour}

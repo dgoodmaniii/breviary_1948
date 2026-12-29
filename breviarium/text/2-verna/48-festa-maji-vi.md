@@ -119,7 +119,7 @@
 
 [S. Philippi Nerii]{#s-philippi-nerii .feast} [Conf.]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
@@ -194,7 +194,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Evangelium]{.rubric} Sint lumbi vestri,<!-- ref pending: #homilia-sint-lumbi, p. C116 --> [de Communi Confessoris non Pontificis 1 loco. [116]<!-- ref pending: #homilia-sint-lumbi, p. C116 -->]{.rubric}
+[In III Nocturno Homilia in Evangelium]{.rubric} [Sint lumbi vestri,](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi) [[de Communi Confessoris non Pontificis 1 loco. [116]](57-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ, alias]{.rubric}
 
@@ -245,7 +245,7 @@
 
 [S. Bedæ Venerabilis]{#s-bedae-venerabilis .feast} [Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [[111]](57-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rank}
 :::
 
 ℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)

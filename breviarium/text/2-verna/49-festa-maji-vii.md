@@ -3,12 +3,12 @@
 
 [S. Mariæ Magdalenæ de Pazzis]{#s-mariae-magdalenae-de-pazzis .feast} [Virginis]{.rubric}
 
-[Semiduplex [129]<!-- ref pending: #commune-virginum, p. C129 -->]{.rank}
+[Semiduplex [[129]](58-commune-virginum.md#commune-virginum)]{.rank}
 :::
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-mariae-magdalenae-de-pazzis .oration}
@@ -58,7 +58,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Hocturno <!-- sic: for Nocturno --> Homilia in Ev.]{.rubric} Símile erit regnum cælórum decem virgínibus,<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. C141 --> [de Communi Virg. 1 loco. [141]<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. C141 -->]{.rubric}
+[In III Hocturno <!-- sic: for Nocturno --> Homilia in Ev.]{.rubric} [Símile erit regnum cælórum decem virgínibus,](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum) [[de Communi Virg. 1 loco. [141]](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 
@@ -66,7 +66,7 @@
 [AD LAUDES]{#s-mariae-magdalenae-de-pazzis-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.
 
@@ -80,7 +80,7 @@
 [IN II VESPERIS]{#s-mariae-magdalenae-de-pazzis-in-ii-vesperis .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.
 
@@ -125,10 +125,10 @@
 
 [S. Angelæ Mericiæ]{#s-angelae-mericiae .feast} [Virginis]{.rubric}
 
-[Duplex [129]<!-- ref pending: #commune-virginum, p. C129 -->]{.rank}
+[Duplex [[129]](58-commune-virginum.md#commune-virginum)]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.
 
@@ -142,10 +142,10 @@
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
-[Oratio]{#oratio-s-petronillae .oration} [C 3<!-- ref pending: #commune-virginum-oratio-3, p. C130 -->]{.oration}
+[Oratio]{#oratio-s-petronillae .oration} [[C 3](58-commune-virginum.md#commune-virginum-oratio-3)]{.oration}
 :::
 
 [E]{.lettrine}xáudi nos, Deus, salutáris noster : ut, sicut de beátæ Petroníllæ Vírginis tuæ festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu. Per Dóminum.
@@ -192,7 +192,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum decem virgínibus,<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. C141 --> [de Communi Virg. 1 loco. [141]<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. C141 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile erit regnum cælórum decem virgínibus,](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum) [[de Communi Virg. 1 loco. [141]](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 
@@ -200,7 +200,7 @@
 [AD LAUDES]{#s-angelae-mericiae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam, allelúja.
 
@@ -214,10 +214,10 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. C130 -->
+℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
 ::: heading
-[Oratio]{.oration} [C 3<!-- ref pending: #commune-virginum-oratio-3, p. C130 -->]{.oration}
+[Oratio]{.oration} [[C 3](58-commune-virginum.md#commune-virginum-oratio-3)]{.oration}
 :::
 
 [E]{.lettrine}xáudi nos, Deus, salutáris noster : ut, sicut de beátæ Petroníllæ Vírginis tuæ festivitáte gaudémus; ita piæ devotiónis erudiámur afféctu. Per Dóminum.
@@ -226,7 +226,7 @@
 [IN II VESPERIS]{#s-angelae-mericiae-in-ii-vesperis .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. C130 -->
+℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe <!-- brev_2-21.pdf p. 20 = p. 1020 -->[]{#pg-1020} corónam, quam tibi Dóminus præparávit in ætérnum, allelúja.
 

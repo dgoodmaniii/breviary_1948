@@ -113,6 +113,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Festa Aprilis, a die 2 ad 11](text/2-verna/35-festa-aprilis-i.md) | 812–828 | done |
 | 2 Verna | [Festa Aprilis, a die 13 ad 17](text/2-verna/36-festa-aprilis-ii.md) | 828–842 | done |
 | 2 Verna | [Festa Aprilis, a die 21 ad 26](text/2-verna/37-festa-aprilis-iii.md) | 842–856 | done |
+| 2 Verna | [Festa Aprilis, a die 27 ad 30](text/2-verna/38-festa-aprilis-iv.md) | 856–871 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

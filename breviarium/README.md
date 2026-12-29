@@ -76,7 +76,13 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Preces ante et post Missam](text/1-hiemalis/62-preces-ante-et-post-missam.md) | [266]–[284] | done |
 | 1 Hiemalis | [Litaniæ; Consecratio Sacratissimo Cordi Jesu](text/1-hiemalis/63-litaniae-et-consecratio-ss-cordi-jesu.md) | [285]–[291] | done |
 | 1 Hiemalis | [Benedictiones variæ; Formulæ brevissimæ](text/1-hiemalis/64-benedictiones-variae-et-formulae-brevissimae.md) | [291]–[295] | done |
-| 2, 3, 4 | all | | to do |
+| 2 Verna | [Ordinarium divini Officii](text/2-verna/01-ordinarium.md) | 1–40 | done |
+| 2 Verna | [Psalterium: Dominica](text/2-verna/02-psalterium-dominica.md) | 41–80 | done |
+| 2 Verna | [Psalterium: Feria II](text/2-verna/03-psalterium-feria-ii.md) | 80–123 | done |
+| 2 Verna | [Psalterium: Feria III](text/2-verna/04-psalterium-feria-iii.md) | 123–165 | done |
+| 2 Verna | [Psalterium: Feria IV](text/2-verna/05-psalterium-feria-iv.md) | 166–210 | done |
+| 2 Verna | the rest | | to do |
+| 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
 

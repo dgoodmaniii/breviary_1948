@@ -281,7 +281,7 @@ Amen.
 [In Festis]{.variant}
 :::
 
-[In Officio cujuslibet Festi vel Octavæ, ac sanctæ Mariæ in Sabbato, Invitatorium et Hymnus ut in Proprio vel Communi; in Dominica autem infra Octavam Ascensionis et in Feria VI post Octavam Ascensionis, si de eis fiat Officium, atque in Vigilia Pentecostes, Invitatorium et Hymnus ut in Proprio de Tempore. Quæ norma ad reliquas item Horas erit observanda pro illis Officii partibus, quæ juxta Rubricas ex Ordinario vel Psalterio non fuerint in Festis desumendæ.]{.rubric}
+[In Officio cujuslibet Festi vel Octavæ, ac sanctæ Mariæ in Sabbato, Invitatorium et Hymnus ut in Proprio vel Communi; in Dominica autem infra Octavam Ascensionis<!-- ref pending: #dominica-infra-octavam-ascensionis-ad-matutinum, p. 621 --> et in Feria VI post Octavam Ascensionis<!-- ref pending: #feria-vi-post-octavam-ascensionis-ad-matutinum, p. 648 -->, si de eis fiat Officium, atque in Vigilia Pentecostes<!-- ref pending: #vigilia-pentecostes-ad-matutinum, p. 651 -->, Invitatorium et Hymnus ut in Proprio de Tempore. Quæ norma ad reliquas item Horas erit observanda pro illis Officii partibus, quæ juxta Rubricas ex Ordinario vel Psalterio non fuerint in Festis desumendæ.]{.rubric}
 
 ::: heading
 [In Officio novem Lectionum]{#officium-novem-lectionum .variant}
@@ -485,7 +485,7 @@ Amen.
 
 [3 Bened.]{.blessing} Ad societátem cívium supernórum perdúcat nos Rex Angelórum. ℟. Amen.
 
-[In Officio de sancta Maria in Sabbato Absolutio et Benedictiones, quæ ibidem ponuntur.]{.rubric}
+[In Officio de sancta Maria in Sabbato<!-- ref pending: #officium-s-mariae-in-sabbato, p. C215 --> Absolutio et Benedictiones, quæ ibidem ponuntur.]{.rubric}
 
 [Post ultimam Lectionem, in omnibus Dominicis Temporis Paschalis, in Festis cujusvis ritus, per omnes Octavas, et in Officio sanctæ Mariæ in Sabbato, dicitur Hymnus Ambrosianus. A Dominica autem I Quadragesimæ usque ad Sabbatum sanctum inclusive, non dicitur nisi in Festis; a Paschate vero usque ad Pentecosten inclusive, dicitur etiam in feriali Officio, excepta Feria II Rogationum. Quando vero Hymnus prædictus omittitur, ejus loco dicitur IX aut III Responsorium.]{.rubric}
 
@@ -950,7 +950,7 @@ Amen.
 [Tempore Paschali]{#ordinarium-ad-primam-tempore-paschali .season}
 :::
 
-[In Officio Dominicali et feriali, a Dominica in Albis usque ad Vigiliam Ascensionis, in Officio autem de Sanctis usque ad Feriam VI post Octavam Ascensionis inclusive, Antiphona]{.rubric} Allelúja, [etiam ad Tertiam, Sextam, Nonam et Completorium, ut in Psalterio pro singulis Feriis apponitur.]{.rubric}
+[In Officio Dominicali et feriali, a Dominica in Albis usque ad Vigiliam Ascensionis, in Officio autem de Sanctis usque ad Feriam VI post Octavam Ascensionis inclusive, Antiphona]{.rubric} Allelúja, [etiam ad Tertiam, Sextam, Nonam et Completorium, ut [in Psalterio](02-psalterium-dominica.md#psalterium) pro singulis Feriis apponitur.]{.rubric}
 
 [Post enuntiatam Antiphonam dicuntur tres Psalmi Officio diei congruentes.]{.rubric}
 
@@ -1170,7 +1170,7 @@ Cum Spíritu Paráclito \
 Regnans per omne sǽculum. \
 Amen.
 
-[¶ In Festo Pentecostes et per Octavam, loco præcedentis, dicitur Hymnus]{.rubric} Veni, Creátor Spíritus, [ut in Proprio de Tempore.]{.rubric}
+[¶ In Festo Pentecostes et per Octavam, loco præcedentis, dicitur Hymnus]{.rubric} Veni, Creátor Spíritus<!-- ref pending: #hymnus-veni-creator-spiritus, p. 663 -->, [ut in Proprio de Tempore.]{.rubric}
 
 [Expleto Hymno, conveniens dicitur Antiphona usque ad Asteriscum \*, et tres Psalmi, prouti Officium occurrens requirit; atque Psalmis absolutis, integra repetitur Antiphona.]{.rubric}
 

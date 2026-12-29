@@ -137,10 +137,21 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Commune Sanctorum: non Virginum](text/2-verna/59-commune-non-virginum.md) | [149]–[159] | done |
 | 2 Verna | [Commune Sanctorum: Dedicationis Ecclesiæ](text/2-verna/60-commune-dedicationis-ecclesiae.md) | [160]–[194] | done |
 | 2 Verna | [Commune Sanctorum: Festorum B. Mariæ Virginis](text/2-verna/61-commune-festorum-b-mariae-virginis.md) | [195]–[211] | done |
+| 2 Verna | [Officium S. Mariæ in Sabbato](text/2-verna/62-officium-s-mariae-in-sabbato.md) | [211]–[216] | done |
+| 2 Verna | [Officium Parvum B. Mariæ Virginis](text/2-verna/63-officium-parvum-b-mariae-virginis.md) | [216]–[225] | done |
+| 2 Verna | [Officium Defunctorum](text/2-verna/64-officium-defunctorum.md) | [226]–[250] | done |
+| 2 Verna | [Psalmi Graduales](text/2-verna/65-psalmi-graduales.md) | [251]–[252] | done |
+| 2 Verna | [Septem Psalmi Pænitentiales cum Litaniis](text/2-verna/66-septem-psalmi-paenitentiales.md) | [252]–[263] | done |
+| 2 Verna | [Ordo Commendationis animæ](text/2-verna/67-ordo-commendationis-animae.md) | [263]–[270] ([269] missing from the scan) | done |
+| 2 Verna | [Benedictio mensæ](text/2-verna/68-benedictio-mensae.md) | [271]–[274] | done |
+| 2 Verna | [Itinerarium](text/2-verna/69-itinerarium.md) | [274]–[275] | done |
+| 2 Verna | [Preces ante et post Missam](text/2-verna/70-preces-ante-et-post-missam.md) | [276]–[294] | done |
+| 2 Verna | [Litaniæ; Consecratio Ss. Cordi Jesu](text/2-verna/71-litaniae-et-consecratio-ss-cordi-jesu.md) | [295]–[301] | done |
+| 2 Verna | [Benedictiones variæ; Formulæ brevissimæ](text/2-verna/72-benedictiones-variae-et-formulae-brevissimae.md) | [301]–[305] | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 
-The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
+The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
 
 One table departs from the print: the *Tabella temporaria Festorum mobilium* (p. xxij) now gives 2027–2057. The printed years, 1942–1974, are in `src/1-hiemalis/tabella-temporaria-1942-1974.tsv`.
 

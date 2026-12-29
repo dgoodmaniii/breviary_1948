@@ -1,3 +1,5 @@
+<!-- brev_2-25.pdf p. 8 = p. [160] -->[]{#pg-C160}
+
 ::: heading
 [Commune Dedicationis Ecclesiæ]{#commune-dedicationis-ecclesiae .section}
 :::

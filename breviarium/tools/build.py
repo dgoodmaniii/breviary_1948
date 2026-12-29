@@ -184,7 +184,9 @@ def build(vol):
         body = [b for b in re.split(r'\n\s*\n', source[f].strip())]
         labels = PAGE.findall('\n'.join(body))
         nums = [(a - 1) * 50 + b for a, b in (pdf_of(pages, x) for x in labels)]
-        if nums != list(range(nums[0], nums[0] + len(nums))):
+        # one page may be scanned twice, so consecutive printed numbers also pass
+        pnos = [int(re.search(r'\d+$', x)[0]) if re.search(r'\d+$', x) else -9 for x in labels]
+        if any(b - a != 1 and q - p != 1 for a, b, p, q in zip(nums, nums[1:], pnos, pnos[1:])):
             bad.append(f'{f.name}: page markers not consecutive: {labels}')
         done += len(nums)
         plain = [PAGE.sub('', ANCHOR.sub('', b)).strip() for b in body]

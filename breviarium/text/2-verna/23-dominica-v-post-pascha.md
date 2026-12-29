@@ -279,7 +279,7 @@ Amen.
 
 [Hæc Oratio dicitur, hodie tantum, ad Laudes et per Horas; ad Vesperas autem hujus Feriæ et ad omnes Horas in duabus Feriis sequentibus, dicitur [Oratio Dominicæ præcedentis :]{.rubric} Deus, a quo bona, [ut infra](#oratio-deus-a-quo-bona-cuncta-feria-ii-in-rogationibus).]{.rubric}
 
-[Hoc triduo qui non intersunt Processioni Rogationum, privatim post Laudes dicant Litanias cum suis Precibus et Orationibus [258]<!-- ref pending: #litaniae-sanctorum, p. C258 --> sine Psalmis Pœnitentialibus.]{.rubric}
+[Hoc triduo qui non intersunt Processioni Rogationum, privatim post Laudes dicant [Litanias cum suis Precibus et Orationibus [258]](66-septem-psalmi-paenitentiales.md#litaniae-sanctorum) sine Psalmis Pœnitentialibus.]{.rubric}
 
 ::: heading
 [AD VESPERAS]{#feria-ii-in-rogationibus-ad-vesperas .hour}

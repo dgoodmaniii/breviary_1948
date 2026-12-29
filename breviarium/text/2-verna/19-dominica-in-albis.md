@@ -449,7 +449,7 @@ Amen.
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Venérunt ad monuméntum \* María Magdaléne, et áltera María, vidére sepúlcrum, allelúja.
 
-[Ad Vesperas, nisi sequenti die persolvendum sit Officium de Festo novem Lectionum, aut de qualibet Octava, a Capitulo fit de sancta Maria<!-- ref pending: #officium-s-mariae-in-sabbato, p. C215 -->, et de ea dicitur Officium in Sabbato sequenti. Quod item servatur in reliquis Sabbatis similiter non impeditis, usque ad Sabbatum infra Hebdomadam IV post Octavam Paschæ inclusive.]{.rubric}
+[Ad Vesperas, nisi sequenti die persolvendum sit Officium de Festo novem Lectionum, aut de qualibet Octava, a Capitulo fit de [sancta Maria](62-officium-s-mariae-in-sabbato.md#officium-s-mariae-in-sabbato), et de ea dicitur Officium in Sabbato sequenti. Quod item servatur in reliquis Sabbatis similiter non impeditis, usque ad Sabbatum infra Hebdomadam IV post Octavam Paschæ inclusive.]{.rubric}
 
 <!-- brev_2-11.pdf p. 38 = p. 538 -->[]{#pg-538}
 

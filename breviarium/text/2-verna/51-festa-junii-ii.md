@@ -529,3 +529,5 @@
 ℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Oratio]{.rubric} [Deus, qui nos, [ut supra.]{.rubric}](#oratio-ss-gervasii-et-protasii)
+
+![Ornamental rule](../../images/2-21-44-t1.png){.tailpiece}

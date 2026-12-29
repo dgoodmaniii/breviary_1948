@@ -1,0 +1,238 @@
+= office: Officium Sanctæ Mariæ in Sabbato #officium-s-mariae-in-sabbato
+= rank: Simplex
+
+{Omnibus Sabbatis, extra Tempus Quadragesimæ et Passionis, nisi agendum fuerit de aliquo Festo duplici, etiam translato, aut semiduplici, vel de Octava aut Vigilia occurrenti, fit Officium de sancta Maria, in quo, sumptis Antiphonis et Psalmis de Feria VI et Sabbato} ⟦C212⟧ {occurrentibus, reliqua dicuntur ut infra.}
+
+= hour: IN VESPERIS #officium-s-mariae-in-sabbato-in-vesperis
+
+{[Añæ et Psalmi ut supra. 287](#feria-sexta-ad-vesperas)}
+
+= capitulum: Capitulum ; citation: Eccli. 24, 14
+
+^A^b inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.
+
+{Prima stropha sequentis Hymni dicitur flexis genibus.}
+
+= hymn: Hymnus #officium-s-mariae-in-sabbato-hymnus-ave-maris-stella
+
+/ ^A^ve, maris stella,
+/ Dei Mater alma,
+/ Atque semper Virgo,
+/ Felix cæli porta.
+
+/ Sumens illud Ave
+/ Gabriélis ore,
+/ Funda nos in pace,
+/ Mutans Hevæ nomen.
+
+/ Solve vincla reis,
+/ Profer lumen cæcis,
+/ Mala nostra pelle,
+/ Bona cuncta posce.
+
+/ Monstra te esse matrem,
+/ Sumat per te preces,
+/ Qui pro nobis natus
+/ Tulit esse tuus.
+
+/ Virgo singuláris,
+/ Inter omnes mitis,
+/ Nos, culpis solútos,
+/ Mites fac et castos.
+
+/ Vitam præsta puram,
+/ Iter para tutum,
+/ Ut, vidéntes Jesum,
+/ Semper collætémur.
+
+/ Sit laus Deo Patri,
+/ Summo Christo decus,
+/ Spirítui Sancto,
+/ Tribus honor unus. Amen.
+
+℣. Diffúsa est grátia in lábiis tuis. {(T. P.} Allelúja.{)} ℟. Proptérea benedíxit te Deus in ætérnum. {(T. P.} Allelúja.{)}
+
+{¶ Si tamen præcedens Versus dictus jam fuerit in Officio de Communi Virginum vel non Virginum, tunc dicatur sequens}
+
+℣. Benedícta tu in muliéribus. {(T. P.} Allelúja.{)} ℟. Et benedíctus fructus ventris tui. {(T. P.} Allelúja.{)}
+
+{Ad Magnif.} Ant: Regína cæli, * lætáre, allelúja; quia quem meruísti portáre, allelúja, resurréxit, sicut dixit, allelúja : ora pro nobis Deum, allelúja.
+
+= oration: Oratio
+
+^C^oncéde nos fámulos tuos, quǽsumus, Dómine Deus, perpétua mentis et córporis sanitáte gaudére : et, gloriósa beátæ Maríæ semper Vírginis intercessióne, a præsénti liberári tristítia et ætérna pérfrui lætítia. Per Dóminum.
+
+{[Commemoratio de Cruce, ut infra ad Laudes. [214]](#officium-s-mariae-in-sabbato-commemoratio-de-cruce)}
+
+{Ad Completorium et ad omnes Horas usque ad Nonam inclusive, in fine Hymnorum dicitur :}
+
+/ Jesu, tibi sit glória,
+/ Qui natus es de Vírgine,
+/ ⟦C213⟧Cum Patre, et almo Spíritu,
+/ In sempitérna sǽcula.
+/ Amen.
+
+= hour: AD MATUTINUM #officium-s-mariae-in-sabbato-ad-matutinum
+
+{inv|Invit.} Ave, María, grátia plena; * Dóminus tecum, allelúja. {Ps. 94} [Veníte, exsultémus.](#psalmus-94)
+
+= hymn: Hymnus #officium-s-mariae-in-sabbato-hymnus-quem-terra
+
+/ ^Q^uem terra, pontus, sídera
+/ Colunt, adórant, prǽdicant,
+/ Trinam regéntem máchinam,
+/ Claustrum Maríæ bájulat.
+
+/ Cui luna, sol et ómnia
+/ Desérviunt per témpora,
+/ Perfúsa cæli grátia,
+/ Gestant puéllæ víscera.
+
+/ Beáta Mater múnere,
+/ Cujus, supérnus Artifex
+/ Mundum pugíllo cóntinens,
+/ Ventris sub arca clausus est.
+
+/ Beáta cæli núntio,
+/ Fecúnda Sancto Spíritu,
+/ Desiderátus géntibus
+/ Cujus per alvum fusus est.
+
+/ Jesu, tibi sit glória,
+/ Qui natus es de Vírgine,
+/ Cum Patre, et almo Spíritu,
+/ In sempitérna sǽcula.
+/ Amen.
+
+{In Nocturno [Antiphonæ, Psalmi et Versus de Sabbato. 297](#sabbato-ad-matutinum)}
+
+{Deinde} [Pater noster](#pater-noster) {secreto usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
+
+= blessing: Absolutio
+
+^P^récibus et méritis beátæ Maríæ semper Vírginis et ómnium Sanctórum, perdúcat nos Dóminus ad regna cælórum. ℟. Amen.
+
+℣. Jube, domne.
+
+{Pro I Lect.} {ben|Bened.} Nos cum prole pia benedícat Virgo María. ℟. Amen.
+
+{Lectio I et II dicuntur de Scriptura occurrenti, cum suis Responsoriis de Tempore; [Lectio vero III erit una ex inferius [215]-[216] positis,](#officium-s-mariae-in-sabbato-lectiones) juxta ordinem mensium.}
+
+{Pro II Lect.} {ben|Bened.} Ipsa Virgo vírginum intercédat pro nobis ad Dóminum. ℟. Amen.
+
+{Per III Lect.} <!-- sic: Per for Pro --> {ben|Bened.} Per Vírginem matrem concédat nobis Dóminus salútem et pacem. ℟. Amen.
+
+{Post III Lectionem dicitur Hymnus} [Te Deum.](#te-deum)
+
+= hour: AD LAUDES #officium-s-mariae-in-sabbato-ad-laudes
+
+{[Antiphonæ cum Psalmis de Sabbato 1 loco. 305](#sabbato-ad-laudes)}
+
+= capitulum: Capitulum ; citation: Eccli. 24, 14 #officium-s-mariae-in-sabbato-capitulum
+
+^A^b inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.
+
+⟦C214⟧
+
+= hymn: Hymnus #officium-s-mariae-in-sabbato-hymnus-o-gloriosa-virginum
+
+/ ^O^ gloriósa vírginum,
+/ Sublímis inter sídera,
+/ Qui te creávit, párvulum
+/ Lacténte nutris úbere.
+
+/ Quod Heva tristis ábstulit,
+/ Tu reddis almo gérmine :
+/ Intrent ut astra flébiles,
+/ Cæli reclúdis cárdines.
+
+/ Tu Regis alti jánua
+/ Et aula lucis fúlgida :
+/ Vitam datam per Vírginem,
+/ Gentes redémptæ, pláudite.
+
+/ Jesu, tibi sit glória,
+/ Qui natus es de Vírgine,
+/ Cum Patre, et almo Spíritu,
+/ In sempitérna sǽcula.
+/ Amen.
+
+℣. Benedícta tu in muliéribus. {(T. P.} Allelúja.{)} ℟. Et benedíctus fructus ventris tui. {(T. P.} Allelúja.{)}
+
+{Ad Bened.} Ant: Regína cæli, * lætáre, allelúja; quia quem meruísti portáre, allelúja, resurréxit, sicut dixit, allelúja : ora pro nobis Deum, allelúja.
+
+= oration: Oratio #officium-s-mariae-in-sabbato-oratio
+
+^C^oncéde nos fámulos tuos, quǽsumus, Dómine Deus, perpétua mentis et córporis sanitáte gaudére : et, gloriósa beátæ Maríæ semper Vírginis intercessióne, a præsénti liberári tristítia et ætérna pérfrui lætítia. Per Dóminum.
+
+= title: Commemoratio de Cruce #officium-s-mariae-in-sabbato-commemoratio-de-cruce
+
+Ant: Crucifíxus surréxit a mórtuis, et redémit nos, allelúja, allelúja.
+
+℣. Dícite in natiónibus, allelúja. ℟. Quia Dóminus regnávit a ligno, allelúja.
+
+Orémus.
+
+= oration: Oratio
+
+^D^eus, qui pro nobis Fílium tuum Crucis patíbulum subíre voluísti, ut inimíci a nobis expélleres potestátem : concéde nobis, fámulis tuis; ut resurrectiónis grátiam consequámur. Per eúmdem Dóminum. ℟. Amen.
+
+{Ad Primam in ℟. br.} ℣. Qui natus es de María Vírgine, {et ad absolutionem Capituli Lectio brevis} [In platéis, {ut infra ad Nonam.}](#officium-s-mariae-in-sabbato-capitulum-ad-nonam)
+
+= hour: AD TERTIAM #officium-s-mariae-in-sabbato-ad-tertiam
+
+= capitulum: Capitulum ; citation: Eccli. 24, 14
+
+^A^b inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.
+
+℟. {br|br.} Spécie tua et pulchritúdine tua, * Allelúja, allelúja. Spécie. ℣. Inténde, próspere procéde, et regna. Allelúja, allelúja. Glória Patri. Spécie.
+
+℣. Adjuvábit eam Deus vultu suo, allelúja. ℟. Deus ⟦C215⟧ in médio ejus, non commovébitur, allelúja.
+
+{Oratio} [Concéde. {[214]}](#officium-s-mariae-in-sabbato-oratio)
+
+= hour: AD SEXTAM #officium-s-mariae-in-sabbato-ad-sextam
+
+= capitulum: Capit. ; citation: Eccli. 24, 15-16
+
+^E^t sic in Sion firmáta sum, et in civitáte sanctificáta simíliter requiévi, et in Jerúsalem potéstas mea. Et radicávi in pópulo honorificáto, et in parte Dei mei heréditas illíus, et in plenitúdine sanctórum deténtio mea.
+
+℟. {br|br.} Adjuvábit eam Deus vultu suo, * Allelúja, allelúja. Adjuvábit. ℣. Deus in médio ejus, non commovébitur. Allelúja, allelúja. Glória Patri. Adjuvábit.
+
+℣. Elégit eam Deus, et præelégit eam, allelúja. ℟. In tabernáculo suo habitáre facit eam, allelúja.
+
+= hour: AD NONAM #officium-s-mariae-in-sabbato-ad-nonam
+
+= capitulum: Capit. ; citation: Eccli. 24, 19-20 #officium-s-mariae-in-sabbato-capitulum-ad-nonam
+
+^I^n platéis sicut cinnamómum et bálsamum aromatízans odórem dedi : quasi myrrha elécta dedi suavitátem odóris.
+
+℟. {br|br.} Elégit eam Deus, et præelégit eam, * Allelúja, allelúja. Elégit. ℣. In tabernáculo suo habitáre facit eam. Allelúja, allelúja. Glória Patri. Elégit.
+
+℣. Diffúsa est grátia in lábiis tuis, allelúja. ℟. Proptérea benedíxit te Deus in ætérnum, allelúja.
+
+{Post Nonam terminatur Officium sanctæ Mariæ in Sabbato.}
+
+@officium-s-mariae-in-sabbato-lectiones@{Lectiones sequentes dicuntur singulis mensibus in Officio sanctæ Mariæ in Sabbato, ordine subscripto.}
+
+= title: Mense Aprilis #officium-s-mariae-in-sabbato-mense-aprilis
+= source: De Expositióne sancti Hierónymi Presbýteri in Ezechiélem Prophétam
+= citation: Liber 13, in cap. 44
+
+= lesson: Lectio iii
+
+^P^orta hæc clausa erit, et non aperiétur. Pulchre quidam portam clausam, per quam solus Dóminus, Deus Israël, ingréditur, et dux cui porta clausa est, Maríam Vírginem intélligunt, quæ et ante partum et post partum virgo permánsit. Etenim témpore, quo Angelus loquebátur : Spíritus Sanctus véniet super te, et virtus Altíssimi obumbrábit te : quod autem nascétur ex te Sanctum, vocábitur Fílius Dei; et quando natus est, virgo permánsit ætérna; ad confundéndos eos, qui arbitrántur eam post nativitátem Salvatóris habuísse de Joseph fílios, ex occasióne fratrum ejus, qui vocántur in Evangélio.
+
+[Te Deum laudámus.](#te-deum)
+
+⟦C216⟧
+
+= title: Mense Majo #officium-s-mariae-in-sabbato-mense-majo
+= source: Ex Tractátu sancti Augustíni Epíscopi de Sýmbolo ad Catechúmenos
+= citation: Liber 3, cap. 4, in fine
+
+= lesson: Lectio iii
+
+^P^er féminam mors, per féminam vita : per Hevam intéritus, per Maríam salus. Illa, corrúpta, secúta est seductórem : hæc, íntegra, péperit Salvatórem. Illa póculum a serpénte propinátum libénter accépit et viro trádidit, ex quo simul mereréntur occídi : hæc, grátia cælésti désuper infúsa, vitam prótulit, per quam caro mórtua possit resuscitári. Quis est qui hæc operátus est, nisi Vírginis Fílius et vírginum Sponsus, qui áttulit Matri fecunditátem, sed non ábstulit integritátem?
+
+[Te Deum.](#te-deum)

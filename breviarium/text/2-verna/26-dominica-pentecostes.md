@@ -911,6 +911,8 @@ In sæculórum sǽcula.
 
 [Infra Octavam omnia dicuntur ut in Festo, præter ea, quæ singulis diebus assignantur propria.]{.rubric}
 
+![Ornamental rule](../../images/2-14-19-t1.png){.tailpiece}
+
 <!-- brev_2-14.pdf p. 20 = p. 670 -->[]{#pg-670}
 
 ::: heading
@@ -1294,3 +1296,5 @@ Te Deum laudámus.
 [Post Nonam terminatur Officium de Octava, et, celebrata Missa, explicit Tempus Paschale.]{.rubric}
 
 [Vesperæ de sequenti Festo sanctissimæ Trinitatis, Commemoratio Dominicæ I post Pentecosten.]{.rubric}
+
+![Ornamental rule](../../images/2-14-31-t1.png){.tailpiece}

@@ -370,7 +370,7 @@
 
 [D]{.lettrine}eus, qui beátum Marcum Evangelístam tuum evangélicæ prædicatiónis grátia sublimásti : tríbue, quǽsumus; ejus nos semper et eruditióne profícere, et oratióne deféndi. Per Dóminum.
 
-[Hodie qui non intersunt Processioni Litaniarum, dicant illas privatim post Laudes cum suis Precibus et Orationibus [258]<!-- ref pending: #litaniae-sanctorum, p. C258 --> sine Psalmis Pœnitentialibus, etiam si hoc Festum transferatur in aliam diem.]{.rubric}
+[Hodie qui non intersunt Processioni Litaniarum, dicant illas privatim post Laudes [cum suis Precibus et Orationibus [258]](66-septem-psalmi-paenitentiales.md#litaniae-sanctorum) sine Psalmis Pœnitentialibus, etiam si hoc Festum transferatur in aliam diem.]{.rubric}
 
 [Si Litaniæ majores occurrant in die Paschæ, transferantur in Feriam III sequentem.]{.rubric}
 

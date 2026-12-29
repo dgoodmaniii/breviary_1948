@@ -1,4 +1,6 @@
-⟦C195⟧= section: Commune Festorum B. Mariæ Virg. #commune-festorum-b-mariae-virginis
+⟦C195⟧
+
+= section: Commune Festorum B. Mariæ Virg. #commune-festorum-b-mariae-virginis
 
 = hour: IN I VESPERIS #commune-festorum-b-mariae-virginis-in-i-vesperis
 

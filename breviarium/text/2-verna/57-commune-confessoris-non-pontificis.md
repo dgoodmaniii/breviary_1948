@@ -552,6 +552,8 @@ Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
+![Ornamental rule](../../images/2-24-22-t1.png){.tailpiece}
+
 <!-- brev_2-24.pdf p. 23 = p. [125] -->[]{#pg-C125}
 
 ::: heading

@@ -485,7 +485,7 @@ Amen.
 
 [3 Bened.]{.blessing} Ad societátem cívium supernórum perdúcat nos Rex Angelórum. ℟. Amen.
 
-[In Officio de sancta Maria in Sabbato<!-- ref pending: #officium-s-mariae-in-sabbato, p. C215 --> Absolutio et Benedictiones, quæ ibidem ponuntur.]{.rubric}
+[In [Officio de sancta Maria in Sabbato](62-officium-s-mariae-in-sabbato.md#officium-s-mariae-in-sabbato) Absolutio et Benedictiones, quæ ibidem ponuntur.]{.rubric}
 
 [Post ultimam Lectionem, in omnibus Dominicis Temporis Paschalis, in Festis cujusvis ritus, per omnes Octavas, et in Officio sanctæ Mariæ in Sabbato, dicitur Hymnus Ambrosianus. A Dominica autem I Quadragesimæ usque ad Sabbatum sanctum inclusive, non dicitur nisi in Festis; a Paschate vero usque ad Pentecosten inclusive, dicitur etiam in feriali Officio, excepta Feria II Rogationum. Quando vero Hymnus prædictus omittitur, ejus loco dicitur IX aut III Responsorium.]{.rubric}
 

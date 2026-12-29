@@ -1,4 +1,8 @@
-<!-- brev_2-25.pdf p. 43 = p. [195] -->[]{#pg-C195}= section: Commune Festorum B. Mariæ Virg. #commune-festorum-b-mariae-virginis
+<!-- brev_2-25.pdf p. 43 = p. [195] -->[]{#pg-C195}
+
+::: heading
+[Commune Festorum B. Mariæ Virg.]{#commune-festorum-b-mariae-virginis .section}
+:::
 
 ::: heading
 [IN I VESPERIS]{#commune-festorum-b-mariae-virginis-in-i-vesperis .hour}

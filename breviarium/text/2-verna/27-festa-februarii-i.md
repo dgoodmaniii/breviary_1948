@@ -1,3 +1,5 @@
+<!-- brev_2-14.pdf p. 32 = p. 682 -->[]{#pg-682}
+
 ::: heading
 [Proprium Sanctorum]{#proprium-sanctorum .part}
 :::
@@ -272,7 +274,7 @@
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi Festorum B. M. V. [195]<!-- ref pending: #commune-festorum-b-mariae-virginis, p. C195 -->,  præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Festorum B. M. V. [195]](61-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis),  præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#in-apparitione-b-m-v-in-i-vesperis .hour}

@@ -593,7 +593,7 @@ Amen.
 [IN II VESPERIS]{#s-agathae-in-ii-vesperis .hour}
 :::
 
-[Antiphonæ [de Laudibus 860;](#s-agathae-ad-laudes) Psalmi ut in Communi Dedicationis Ecclesiæ. [140]<!-- ref pending: #commune-dedicationis-ecclesiae-in-i-vesperis, p. [140] -->]{.rubric}
+[Antiphonæ [de Laudibus 860;](#s-agathae-ad-laudes) Psalmi [ut in Communi Dedicationis Ecclesiæ. [140]](51-commune-dedicationis-ecclesiae.md#commune-dedicationis-ecclesiae-in-i-vesperis)]{.rubric}
 
 [A Capitulo fit de sequenti, Commemoratio præcedentis, in Quadragesima Feriæ, ac [S. Dorotheæ Virg. et Mart., ut infra.](#commemoratio-s-dorotheae)]{.rubric}
 

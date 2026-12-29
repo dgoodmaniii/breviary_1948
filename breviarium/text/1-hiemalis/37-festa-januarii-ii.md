@@ -697,7 +697,7 @@ Amen.
 
 [Antiphonæ, Capitulum et Hymnus [de Laudibus. 788](#s-agnetis-ad-laudes)]{.rubric}
 
-[Psalmi [de Dominica 70,](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas) sed loco ultimi]{.rubric} [[Ps. 147]{.rubric} Lauda, Jerúsalem [247;]{.rubric}](07-psalterium-feria-vi.md#psalmus-147) [(vel omnes Psalmi de Communi Dedicationis Ecclesiæ. [140]<!-- ref pending: #commune-dedicationis-ecclesiae-in-i-vesperis, p. [140] -->]{.rubric}
+[Psalmi [de Dominica 70,](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas) sed loco ultimi]{.rubric} [[Ps. 147]{.rubric} Lauda, Jerúsalem [247;]{.rubric}](07-psalterium-feria-vi.md#psalmus-147) [(vel omnes [Psalmi de Communi Dedicationis Ecclesiæ. [140]](51-commune-dedicationis-ecclesiae.md#commune-dedicationis-ecclesiae-in-i-vesperis)]{.rubric}
 
 ℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 

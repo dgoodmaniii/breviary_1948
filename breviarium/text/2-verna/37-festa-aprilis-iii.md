@@ -306,7 +306,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Evangelistarum Tempore Paschali [28]<!-- ref pending: #commune-evangelistarum-tempore-paschali, p. C28 --> et [4]<!-- ref pending: #commune-apostolorum-tempore-paschali-in-i-vesperis, p. C4 -->, præter ea, quæ hic habentur propria.]{.rubric}
+[Omnia de Communi Evangelistarum Tempore Paschali [[28]](52-commune-apostolorum.md#commune-evangelistarum-tempore-paschali) et [[4]](52-commune-apostolorum.md#commune-apostolorum-tempore-paschali-in-i-vesperis), præter ea, quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [Oratio]{.oration}
@@ -322,7 +322,7 @@
 
 [Oratio]{.rubric} [Deus, qui beátum Fidélem, [ut supra.]{.rubric}](#oratio-s-fidelis-a-sigmaringa)
 
-[In I Nocturno Lectiones]{.rubric} Et factum est,<!-- ref pending: #lectiones-et-factum-est, p. C28 --> [de Communi Evangelistarum. [28]<!-- ref pending: #lectiones-et-factum-est, p. C28 -->]{.rubric}
+[In I Nocturno Lectiones]{.rubric} [Et factum est,](52-commune-apostolorum.md#lectiones-et-factum-est) [[de Communi Evangelistarum. [28]](52-commune-apostolorum.md#lectiones-et-factum-est)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-marci-in-ii-nocturno .nocturn}
@@ -362,7 +362,7 @@
 
 <!-- brev_2-18.pdf p. 4 = p. 854 -->[]{#pg-854}
 
-[In III Nocturno Homilia in Ev.]{.rubric} Designávit Dóminus,<!-- ref pending: #homilia-designavit-dominus, p. C31 --> [de Communi Evangelistar. [31]<!-- ref pending: #homilia-designavit-dominus, p. C31 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Designávit Dóminus,](52-commune-apostolorum.md#homilia-designavit-dominus) [[de Communi Evangelistar. [31]](52-commune-apostolorum.md#homilia-designavit-dominus)]{.rubric}
 
 ::: heading
 [Oratio]{#oratio-s-marci .oration}

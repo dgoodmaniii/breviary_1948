@@ -82,7 +82,7 @@ m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. C86 --
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [2],<!-- ref pending: #commune-apostolorum, p. C2 --> præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Apostolorum [2],](52-commune-apostolorum.md#commune-apostolorum) præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [Oratio]{.oration}
@@ -132,7 +132,7 @@ m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. C86 --
 
 ℟. Dum stetéritis ante reges et prǽsides, nolíte cogitáre quómodo aut quid loquámini. \* Dábitur enim vobis in illa hora quid loquámini. ℣. Non enim vos estis qui loquímini; sed Spíritus Patris vestri, qui lóquitur in vobis. — Dábitur. Glória Patri. Dábitur.
 
-[In II Nocturno Lectiones]{.rubric} Fundaménta.<!-- ref pending: #lectiones-fundamenta, p. C25 --> [de Communi Apostolorum 2 loco, cum suis ℟℟. [25]<!-- ref pending: #lectiones-fundamenta, p. C25 -->]{.rubric}
+[In II Nocturno Lectiones]{.rubric} [Fundaménta.](52-commune-apostolorum.md#lectiones-fundamenta) [[de Communi Apostolorum 2 loco, cum suis ℟℟. [25]](52-commune-apostolorum.md#lectiones-fundamenta)]{.rubric}
 
 ::: heading
 [In III Nocturno]{#s-matthiae-in-iii-nocturno .nocturn}

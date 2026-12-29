@@ -84,7 +84,7 @@
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi Apostolorum Tempore Paschali [4],<!-- ref pending: #commune-apostolorum-tempore-paschali, p. C4 --> præter Orationem et Lectiones, ut infra.]{.rubric}
+[Omnia [de Communi Apostolorum Tempore Paschali [4],](52-commune-apostolorum.md#commune-apostolorum-tempore-paschali) præter Orationem et Lectiones, ut infra.]{.rubric}
 
 ℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
 

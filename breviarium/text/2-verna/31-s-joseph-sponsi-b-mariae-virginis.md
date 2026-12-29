@@ -10,7 +10,7 @@
 
 [Ant. 1]{.antiphon} Jacob autem \* génuit Joseph, virum Maríæ, de qua natus est Jesus, qui vocátur Christus. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
-[Psalmi ut in Vesperis de Comm. Apostolorum Tempore Paschali. [4]]{.rubric}<!-- ref pending: #commune-apostolorum-tempore-paschali-in-i-vesperis, p. C4 -->
+[[Psalmi ut in Vesperis de Comm. Apostolorum Tempore Paschali. [4]]{.rubric}](52-commune-apostolorum.md#commune-apostolorum-tempore-paschali-in-i-vesperis)
 
 [2]{.antiphon} Missus est \* Angelus Gábriel a Deo ad Vírginem desponsátam viro, cui nomen erat Joseph, de domo David : et nomen Vírginis María. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
@@ -649,7 +649,7 @@ Omne per ævum. Amen.
 [IN II VESPERIS]{#s-joseph-sponsi-b-mariae-virginis-in-ii-vesperis .hour}
 :::
 
-[[Antiphonæ et Capitulum de Laudibus 758;]{.rubric}](#s-joseph-sponsi-b-mariae-virginis-ad-laudes) [Psalmi ut in I Vesperis de Comm. Apostolorum Tempore Paschali. [4]]{.rubric}<!-- ref pending: #commune-apostolorum-tempore-paschali-in-i-vesperis, p. C4 -->
+[[Antiphonæ et Capitulum de Laudibus 758;]{.rubric}](#s-joseph-sponsi-b-mariae-virginis-ad-laudes) [[Psalmi ut in I Vesperis de Comm. Apostolorum Tempore Paschali. [4]]{.rubric}](52-commune-apostolorum.md#commune-apostolorum-tempore-paschali-in-i-vesperis)
 
 ::: heading
 [Hymnus]{.hymn}

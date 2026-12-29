@@ -208,7 +208,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Designávit Dóminus,<!-- ref pending: #homilia-designavit-dominus, p. C31 --> [de Communi Evang., cum Responsoriis de Communi Conf. non Pont. ibi notatis. [31]<!-- ref pending: #homilia-designavit-dominus, p. C31 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Designávit Dóminus,](52-commune-apostolorum.md#homilia-designavit-dominus) [de Communi Evang., cum Responsoriis de Communi Conf. non Pont. [ibi notatis. [31]](52-commune-apostolorum.md#homilia-designavit-dominus)]{.rubric}
 
 [Feria II Rogationum ix Lectio de Homilia Feriæ, alias]{.rubric}
 

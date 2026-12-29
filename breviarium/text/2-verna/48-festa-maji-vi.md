@@ -470,7 +470,7 @@
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Designávit Dóminus,<!-- ref pending: #homilia-designavit-dominus, p. C31 --> [de Communi Evang. Tempore Paschali, cum Responsoriis de Communi Conf. Pont. ibi notatis. [31]<!-- ref pending: #homilia-designavit-dominus, p. C31 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Designávit Dóminus,](52-commune-apostolorum.md#homilia-designavit-dominus) [[de Communi Evang. Tempore Paschali, cum Responsoriis de Communi Conf. Pont. ibi notatis. [31]](52-commune-apostolorum.md#homilia-designavit-dominus)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 

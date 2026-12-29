@@ -10,7 +10,7 @@
 
 [Ant. 1]{.antiphon} Stetit Angelus \* juxta aram templi, habens thuríbulum áureum in manu sua, allelúja.
 
-[Psalmi ut in I Vesperis de Communi App. T. P. [4],<!-- ref pending: #commune-apostolorum-tempore-paschali-in-i-vesperis, p. C4 --> vel, si II Vesperæ de hoc Festo non sint dicendæ, loco ultimi]{.rubric} [[Ps. 116]{.rubric} Laudáte Dóminum, omnes gentes,](03-psalterium-feria-ii.md#psalmus-116-feria-ii) [[Ps. 137]{.rubric} Confitébor tibi, Dómine, [ut infra.]{.rubric}](#in-apparitione-s-michaelis-psalmus-137)
+[Psalmi [ut in I Vesperis de Communi App. T. P. [4],](52-commune-apostolorum.md#commune-apostolorum-tempore-paschali-in-i-vesperis) vel, si II Vesperæ de hoc Festo non sint dicendæ, loco ultimi]{.rubric} [[Ps. 116]{.rubric} Laudáte Dóminum, omnes gentes,](03-psalterium-feria-ii.md#psalmus-116-feria-ii) [[Ps. 137]{.rubric} Confitébor tibi, Dómine, [ut infra.]{.rubric}](#in-apparitione-s-michaelis-psalmus-137)
 
 [2]{.antiphon} Dum præliarétur \* Míchaël Archángelus cum dracóne, audíta est vox dicéntium : Salus Deo nostro, allelúja.
 

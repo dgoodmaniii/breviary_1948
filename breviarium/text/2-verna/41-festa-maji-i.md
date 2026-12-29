@@ -10,7 +10,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Apostolorum Tempore Paschali [4],<!-- ref pending: #commune-apostolorum-tempore-paschali, p. C4 --> præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Apostolorum Tempore Paschali [4],](52-commune-apostolorum.md#commune-apostolorum-tempore-paschali) præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#ss-philippi-et-jacobi-in-i-vesperis .hour}
@@ -329,7 +329,7 @@ In sempitérna sǽcula. Amen.
 [IN II VESPERIS]{#ss-philippi-et-jacobi-in-ii-vesperis .hour}
 :::
 
-[[Antiphonæ de Laudibus;]{.rubric}](#ss-philippi-et-jacobi-ad-laudes) [Psalmi, Capitulum et Hymnus ut in II Vesperis de Communi Tempore Paschali. [21]]{.rubric}<!-- ref pending: #commune-apostolorum-tempore-paschali-in-ii-vesperis, p. C21 -->
+[[Antiphonæ de Laudibus;]{.rubric}](#ss-philippi-et-jacobi-ad-laudes) [[Psalmi, Capitulum et Hymnus ut in II Vesperis de Communi Tempore Paschali. [21]]{.rubric}](52-commune-apostolorum.md#commune-apostolorum-tempore-paschali-in-ii-vesperis)
 
 [℣. Pretiósa, [ut supra.]{.rubric}](#ss-philippi-et-jacobi-versus-pretiosa)
 

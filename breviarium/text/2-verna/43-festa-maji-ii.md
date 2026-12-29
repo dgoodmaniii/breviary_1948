@@ -212,7 +212,7 @@
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi App. Tempore Paschali [4],<!-- ref pending: #commune-apostolorum-tempore-paschali, p. C4 --> præter ea, quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi App. Tempore Paschali [4],](52-commune-apostolorum.md#commune-apostolorum-tempore-paschali) præter ea, quæ hic habentur propria.]{.rubric}
 
 ℣. Sancti et justi, in Dómino gaudéte, allelúja. ℟. Vos elégit Deus in hereditátem sibi, allelúja.
 

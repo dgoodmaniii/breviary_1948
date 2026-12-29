@@ -86,10 +86,10 @@ Reísque dele crímina.
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Athanási, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
-[Oratio]{.oration} [C 2<!-- ref pending: #commune-confessoris-pontificis-oratio-2, p. C86 -->]{.oration}
+[Oratio]{.oration} [[C 2](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis-oratio-2)]{.oration}
 :::
 
 [E]{.lettrine}xáudi, quǽsumus, Dómine, preces nostras, quas in beáti Athanásii Confessóris tui atque Pontíficis solemnitáte deférimus : et, qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólve peccátis. Per Dóminum.

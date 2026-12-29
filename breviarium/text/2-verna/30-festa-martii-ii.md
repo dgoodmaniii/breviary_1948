@@ -3,10 +3,10 @@
 
 [S. Patricii]{#s-patricii .feast} [Episcopi et Confessoris]{.rubric}
 
-[Duplex [84]<!-- ref pending: #commune-confessoris-pontificis, p. C84 -->]{.rank}
+[Duplex [[84]](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sacérdos et Póntifex, \* et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
@@ -46,7 +46,7 @@
 
 ℟. Iste est, qui ante Deum magnas virtútes operátus est, et omnis terra doctrína ejus repléta est : \* Ipse intercédat pro peccátis ómnium populórum. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Ipse. Glória Patri. Ipse.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Homo péregre,<!-- ref pending: #homilia-homo-peregre, p. C96 --> [de Communi Conf. Pont. 1 loco. [96]<!-- ref pending: #homilia-homo-peregre, p. C96 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Homo péregre,](56-commune-confessoris-pontificis.md#homilia-homo-peregre) [[de Communi Conf. Pont. 1 loco. [96]](56-commune-confessoris-pontificis.md#homilia-homo-peregre)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 
@@ -54,7 +54,7 @@
 [AD LAUDES]{#s-patricii-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -73,10 +73,10 @@
 
 [S. Cyrilli]{#s-cyrilli-episcopi-hierosolymitani .feast} [Ep. Hierosolymitani, Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex [84]<!-- ref pending: #commune-confessoris-pontificis, p. C84 -->]{.rank}
+[Duplex [[84]](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Cyrílle, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
@@ -90,13 +90,13 @@
 
 [Ant.]{.antiphon} Amávit eum Dóminus, et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Oratio]{.rubric} [Deus, qui, [ut supra.]{.rubric}](#oratio-s-patricii)
 
 [Deinde Commemoratio Feriæ.]{.rubric}
 
-[In I Nocturno Lectiones]{.rubric} Sapiéntiam,<!-- ref pending: #lectiones-sapientiam, p. C104 --> [de Communi Doctorum. [104]<!-- ref pending: #lectiones-sapientiam, p. C104 -->]{.rubric}
+[In I Nocturno Lectiones]{.rubric} [Sapiéntiam,](56-commune-confessoris-pontificis.md#lectiones-sapientiam) [[de Communi Doctorum. [104]](56-commune-confessoris-pontificis.md#lectiones-sapientiam)]{.rubric}
 
 <!-- brev_2-15.pdf p. 44 = p. 744 -->[]{#pg-744}
 
@@ -168,7 +168,7 @@
 [AD LAUDES]{#s-cyrilli-episcopi-hierosolymitani-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 

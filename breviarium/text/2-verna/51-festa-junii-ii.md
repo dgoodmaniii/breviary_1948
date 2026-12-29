@@ -258,7 +258,7 @@
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram, allelúja.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-joannis-a-s-facundo .oration}
@@ -286,7 +286,7 @@
 
 [Ant.]{.antiphon} Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te <!-- brev_2-21.pdf p. 41 = p. 1041 -->[]{#pg-1041} constítuam, intra in gáudium Dómini tui, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Oratio]{.rubric} [Deus, auctor, [ut supra. 1040]{.rubric}](#oratio-s-joannis-a-s-facundo)
 
@@ -306,7 +306,7 @@
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Oratio]{.rubric} [Deus, auctor pacis, [ut supra. 1040]{.rubric}](#oratio-s-joannis-a-s-facundo)
 
@@ -322,7 +322,7 @@
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram, allelúja.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-antonii-de-padua .oration}
@@ -336,7 +336,7 @@
 
 [Ant.]{.antiphon} Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [IN II VESPERIS]{#s-antonii-de-padua-in-ii-vesperis .hour}
@@ -344,7 +344,7 @@
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Die 14 Junii]{#dies-14-junii .day}
@@ -358,12 +358,12 @@
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Basíli, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 <!-- brev_2-21.pdf p. 42 = p. 1042 -->[]{#pg-1042}
 
 ::: heading
-[Oratio]{#oratio-s-basilii-magni .oration} [C 2<!-- ref pending: #commune-confessoris-pontificis-oratio-2, p. C86 -->]{.oration}
+[Oratio]{#oratio-s-basilii-magni .oration} [[C 2](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis-oratio-2)]{.oration}
 :::
 
 [E]{.lettrine}xáudi, quǽsumus, Dómine, preces nostras, quas in beáti Basilíi Confessóris tui atque Pontíficis solemnitáte deférimus : et, qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólve peccátis. Per Dóminum.
@@ -374,7 +374,7 @@
 
 [Ant.]{.antiphon} Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [IN II VESPERIS]{#s-basilii-magni-in-ii-vesperis .hour}
@@ -382,7 +382,7 @@
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Basíli, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Die 15 Junii]{#dies-15-junii .day}
@@ -424,7 +424,7 @@
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Ephræm, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-ephraem-syri .oration}
@@ -452,7 +452,7 @@
 
 [Ant.]{.antiphon} Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Oratio]{.rubric} [Deus, qui Ecclésiam, [ut supra. 1042]{.rubric}](#oratio-s-ephraem-syri)
 
@@ -470,7 +470,7 @@
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Ephræm, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Die 19 Junii]{#dies-19-junii .day}

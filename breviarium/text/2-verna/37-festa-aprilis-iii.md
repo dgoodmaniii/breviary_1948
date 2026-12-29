@@ -3,22 +3,22 @@
 
 [S. Anselmi]{#s-anselmi .feast} [Ep., Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex [84]<!-- ref pending: #commune-confessoris-pontificis, p. C84 -->]{.rank}
+[Duplex [[84]](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Ansélme, divínæ legis amátor, deprecáre pro nobis Fílium Dei. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
 <!-- brev_2-17.pdf p. 43 = p. 843 -->[]{#pg-843}
 
 ::: heading
-[Oratio]{.oration} [C 3<!-- ref pending: #commune-confessoris-pontificis-oratio-3, p. C86 -->]{.oration}
+[Oratio]{.oration} [[C 3](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui pópulo tuo ætérnæ salútis beátum Ansélmum minístrum tribuísti : præsta, quǽsumus; ut quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[104]]{.rubric}<!-- ref pending: #lectiones-sapientiam, p. C104 -->
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [Sapiéntiam. [[104]]{.rubric}](56-commune-confessoris-pontificis.md#lectiones-sapientiam)
 
 ::: heading
 [In II Nocturno]{#s-anselmi-in-ii-nocturno .nocturn}
@@ -60,18 +60,18 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Vos estis sal terræ,<!-- ref pending: #homilia-vos-estis-sal-terrae-2, p. C108 --> [de Comm. Doctor. 2 loco. [108]<!-- ref pending: #homilia-vos-estis-sal-terrae-2, p. C108 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Vos estis sal terræ,](56-commune-confessoris-pontificis.md#homilia-vos-estis-sal-terrae-2) [[de Comm. Doctor. 2 loco. [108]](56-commune-confessoris-pontificis.md#homilia-vos-estis-sal-terrae-2)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-anselmi-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus, allelúja.
 
 ::: heading
-[Oratio]{#oratio-s-anselmi .oration} [C 3<!-- ref pending: #commune-confessoris-pontificis-oratio-3, p. C86 -->]{.oration}
+[Oratio]{#oratio-s-anselmi .oration} [[C 3](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui pópulo tuo ætérnæ salútis beátum Ansélmum minístrum tribuísti : præsta, quǽsumus; ut quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.
@@ -80,7 +80,7 @@
 [IN II VESPERIS]{#s-anselmi-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Ansélme, divínæ legis amátor, deprecáre pro nobis Fílium Dei. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 

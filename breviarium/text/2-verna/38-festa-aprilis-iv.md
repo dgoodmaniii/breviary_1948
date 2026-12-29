@@ -3,10 +3,10 @@
 
 [S. Petri Canisii]{#s-petri-canisii .feast} [Confessoris et Ecclesiæ Doctoris]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. C86 -->) [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Petre, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.
 
@@ -26,7 +26,7 @@
 
 [Oratio]{.rubric} [Gregem tuum, [ut supra. 856]{.rubric}](37-festa-aprilis-iii.md#oratio-ss-cleti-et-marcellini)
 
-[In I Nocturno, si dicendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[104]]{.rubric}<!-- ref pending: #lectiones-sapientiam, p. C104 -->
+[In I Nocturno, si dicendæ sint de Communi, Lectiones]{.rubric} [Sapiéntiam. [[104]]{.rubric}](56-commune-confessoris-pontificis.md#lectiones-sapientiam)
 
 ::: heading
 [In II Nocturno]{#s-petri-canisii-in-ii-nocturno .nocturn}
@@ -114,7 +114,7 @@
 [AD LAUDES]{#s-petri-canisii-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui, allelúja.
 
@@ -133,7 +133,7 @@
 
 [S. Pauli a Cruce]{#s-pauli-a-cruce .feast}
 
-[Confessoris [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank} [Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. C86 -->)]{.rank}
+[Confessoris [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank} [Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
 ::: heading
@@ -146,7 +146,7 @@
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Petre, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -228,7 +228,7 @@
 [AD LAUDES]{#s-pauli-a-cruce-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui, allelúja.
 
@@ -276,7 +276,7 @@
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu, allelúja.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}

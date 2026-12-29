@@ -295,10 +295,10 @@ In sempitérna sǽcula. Amen.
 
 [S. Joannis Damasceni]{#s-joannis-damasceni .feast} [Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. C86 -->) [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Duplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Joánnes, divínæ legis amátor, deprecáre pro nobis Fílium Dei. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
@@ -310,7 +310,7 @@ In sempitérna sǽcula. Amen.
 
 [Et, in Quadragesima, fit Commemoratio Feriæ.]{.rubric}
 
-[In I Nocturno Lectiones]{.rubric} Sapiéntiam,<!-- ref pending: #lectiones-sapientiam, p. C104 --> [de Communi Doctorum. [104]<!-- ref pending: #lectiones-sapientiam, p. C104 -->]{.rubric}
+[In I Nocturno Lectiones]{.rubric} [Sapiéntiam,](56-commune-confessoris-pontificis.md#lectiones-sapientiam) [[de Communi Doctorum. [104]](56-commune-confessoris-pontificis.md#lectiones-sapientiam)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-joannis-damasceni-in-ii-nocturno .nocturn}
@@ -386,7 +386,7 @@ In sempitérna sǽcula. Amen.
 [AD LAUDES]{#s-joannis-damasceni-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -404,7 +404,7 @@ In sempitérna sǽcula. Amen.
 [IN II VESPERIS]{#s-joannis-damasceni-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Joánnes, divínæ legis amátor, deprecáre pro nobis Fílium Dei. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
@@ -415,12 +415,12 @@ In sempitérna sǽcula. Amen.
 
 [S. Joannis a Capistrano]{#s-joannis-a-capistrano .feast} [Conf.]{.rubric}
 
-[Semiduplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. C86 -->) [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
+[Semiduplex ([m. t. v.](56-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{.oration}
@@ -504,7 +504,7 @@ In sempitérna sǽcula. Amen.
 [AD LAUDES]{#s-joannis-a-capistrano-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -520,7 +520,7 @@ In sempitérna sǽcula. Amen.
 [IN II VESPERIS]{#s-joannis-a-capistrano-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 

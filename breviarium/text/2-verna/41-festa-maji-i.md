@@ -342,20 +342,20 @@ In sempitérna sǽcula. Amen.
 
 [S. Athanasii]{#s-athanasii .feast} [Ep., Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex [84]<!-- ref pending: #commune-confessoris-pontificis, p. C84 -->]{.rank}
+[Duplex [[84]](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Athanási, divínæ legis amátor, deprecáre pro nobis Fílium Dei, allelúja.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
-[Oratio]{#oratio-s-athanasii .oration} [C 2<!-- ref pending: #commune-confessoris-pontificis-oratio-2, p. C86 -->]{.oration}
+[Oratio]{#oratio-s-athanasii .oration} [[C 2](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis-oratio-2)]{.oration}
 :::
 
 [E]{.lettrine}xáudi, quǽsumus, Dómine, preces nostras, quas in beáti Athanásii Confessóris tui atque Pontíficis solemnitáte deférimus : et, qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólve peccátis. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[104]]{.rubric}<!-- ref pending: #lectiones-sapientiam, p. C104 -->
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [Sapiéntiam. [[104]]{.rubric}](56-commune-confessoris-pontificis.md#lectiones-sapientiam)
 
 ::: heading
 [In II Nocturno]{#s-athanasii-in-ii-nocturno .nocturn}
@@ -445,12 +445,12 @@ In sempitérna sǽcula. Amen.
 [AD LAUDES]{#s-athanasii-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus, allelúja.
 
 ::: heading
-[Oratio]{.oration} [C 2<!-- ref pending: #commune-confessoris-pontificis-oratio-2, p. C86 -->]{.oration}
+[Oratio]{.oration} [[C 2](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis-oratio-2)]{.oration}
 :::
 
 [E]{.lettrine}xáudi, quǽsumus, Dómine, preces nostras, quas in beáti Athanásii Confessóris tui atque Pontíficis solemnitáte deférimus : et, qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólve peccátis. Per Dóminum.

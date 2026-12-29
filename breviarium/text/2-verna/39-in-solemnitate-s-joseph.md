@@ -83,7 +83,7 @@ Gratum prómere cánticum. Amen.
 
 [Ant.]{.antiphon} Angelus Dómini \* appáruit in somnis Joseph, dicens : Surge, et áccipe Púerum et Matrem ejus, et fuge in Ægýptum; et esto ibi usque dum dicam tibi, allelúja.
 
-[Psalmi trium Nocturnorum de Communi Confessoris Pontificis. [87]]{.rubric}<!-- ref pending: #commune-confessoris-pontificis-in-i-nocturno, p. C87 -->
+[[Psalmi trium Nocturnorum de Communi Confessoris Pontificis. [87]]{.rubric}](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis-in-i-nocturno)
 
 ℣. Confitébor nómini tuo, allelúja. ℟. Quóniam adjútor et protéctor factus es mihi, allelúja.
 

@@ -10,7 +10,7 @@
 [Semiduplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -72,7 +72,7 @@
 [AD LAUDES]{#s-casimiri-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -98,7 +98,7 @@
 [IN II VESPERIS]{#s-casimiri-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
@@ -188,7 +188,7 @@
 [Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Thoma, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
@@ -202,7 +202,7 @@
 
 <!-- brev_2-15.pdf p. 26 = p. 726 -->[]{#pg-726} [Deinde Commemoratio Feriæ.]{.rubric}
 
-[In I Nocturno Lectiones]{.rubric} Sapiéntiam,<!-- ref pending: #lectiones-sapientiam, p. C104 --> [de Communi Doctorum. [104]<!-- ref pending: #lectiones-sapientiam, p. C104 -->]{.rubric}
+[In I Nocturno Lectiones]{.rubric} [Sapiéntiam,](56-commune-confessoris-pontificis.md#lectiones-sapientiam) [[de Communi Doctorum. [104]](56-commune-confessoris-pontificis.md#lectiones-sapientiam)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-thomae-de-aquino-in-ii-nocturno .nocturn}
@@ -232,7 +232,7 @@
 
 ℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : \* Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Vos estis sal terræ,<!-- ref pending: #homilia-vos-estis-sal-terrae, p. C107 --> [de Communi Doct. 1 loco. [107]<!-- ref pending: #homilia-vos-estis-sal-terrae, p. C107 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Vos estis sal terræ,](56-commune-confessoris-pontificis.md#homilia-vos-estis-sal-terrae) [[de Communi Doct. 1 loco. [107]](56-commune-confessoris-pontificis.md#homilia-vos-estis-sal-terrae)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 
@@ -240,7 +240,7 @@
 [AD LAUDES]{#s-thomae-de-aquino-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -262,7 +262,7 @@
 [Duplex [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -276,7 +276,7 @@
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Thoma, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Oratio]{.rubric} [Deus, qui Ecclésiam, [ut supra. 728]{.rubric}](#oratio-s-thomae-de-aquino)
 
@@ -348,7 +348,7 @@
 [AD LAUDES]{#s-joannis-de-deo-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -384,7 +384,7 @@
 
 [Ant.]{.antiphon} Hic vir despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Oratio]{.rubric} [Deus, qui beátum Joánnem, [ut supra.]{.rubric}](#oratio-s-joannis-de-deo)
 
@@ -535,10 +535,10 @@
 
 [S. Gregorii I]{#s-gregorii-i .feast} [Papæ, Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex [84]<!-- ref pending: #commune-confessoris-pontificis, p. C84 -->]{.rank}
+[Duplex [[84]](56-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Gregóri, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
@@ -550,7 +550,7 @@
 
 [Et fit Commemoratio Feriæ.]{.rubric}
 
-<!-- brev_2-15.pdf p. 38 = p. 738 -->[]{#pg-738} [In I Nocturno Lectiones]{.rubric} Sapiéntiam,<!-- ref pending: #lectiones-sapientiam, p. C104 --> [de Communi Doctorum. [104]<!-- ref pending: #lectiones-sapientiam, p. C104 -->]{.rubric}
+<!-- brev_2-15.pdf p. 38 = p. 738 -->[]{#pg-738} [In I Nocturno Lectiones]{.rubric} [Sapiéntiam,](56-commune-confessoris-pontificis.md#lectiones-sapientiam) [[de Communi Doctorum. [104]](56-commune-confessoris-pontificis.md#lectiones-sapientiam)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-gregorii-i-in-ii-nocturno .nocturn}
@@ -634,7 +634,7 @@
 [IN II VESPERIS]{#s-gregorii-i-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ant.]{.antiphon} [O Doctor. [737]{.rubric}](#s-gregorii-i)
 

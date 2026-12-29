@@ -696,7 +696,7 @@ Gratum prómere cánticum. Amen.
 [Duplex majus [111]<!-- ref pending: #commune-confessoris-non-pontificis, p. C111 -->]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. C86 -->
+℣. [Amávit eum Dóminus.](56-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -708,7 +708,7 @@ Gratum prómere cánticum. Amen.
 
 [Et fit Commemoratio Feriæ.]{.rubric}
 
-[In I Nocturno Lectiones]{.rubric} Laudémus viros,<!-- ref pending: #lectiones-laudemus-viros, p. C100 --> [de Communi Conf. Pont. 2 loco [100],<!-- ref pending: #lectiones-laudemus-viros, p. C100 --> cum Responsoriis de Comm. Conf. non Pont. ibi notatis.]{.rubric}
+[In I Nocturno Lectiones]{.rubric} [Laudémus viros,](56-commune-confessoris-pontificis.md#lectiones-laudemus-viros) [[de Communi Conf. Pont. 2 loco [100],](56-commune-confessoris-pontificis.md#lectiones-laudemus-viros) cum Responsoriis de Comm. Conf. non Pont. ibi notatis.]{.rubric}
 
 <!-- brev_2-16.pdf p. 12 = p. 762 -->[]{#pg-762}
 
@@ -748,7 +748,7 @@ Gratum prómere cánticum. Amen.
 [AD LAUDES]{#s-benedicti-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -764,7 +764,7 @@ Gratum prómere cánticum. Amen.
 [IN II VESPERIS]{#s-benedicti-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. C86 -->
+℣. [Justum dedúxit.](56-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 

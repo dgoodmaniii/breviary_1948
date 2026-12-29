@@ -167,6 +167,9 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Dominicæ I–III Augusti cum hebdomadis](text/3-aestiva/17-dominicae-i-iii-augusti.md) | 485–513 | done |
 | 3 Æstiva | [Dominicæ IV–V Augusti cum hebdomadis](text/3-aestiva/18-dominicae-iv-v-augusti.md) | 513–532 | done |
 | 3 Æstiva | [Homiliæ et Orationes in Dominicis a IV usque ad XV post Pentecosten](text/3-aestiva/19-homiliae-post-pentecosten.md) | 532–555 | done |
+| 3 Æstiva | [Festa Maji : 18–26 Maji](text/3-aestiva/20-festa-maji-i.md) | 556–576 | done |
+| 3 Æstiva | [Festa Maji : 27–31 Maji](text/3-aestiva/21-festa-maji-ii.md) | 576–591 | done |
+| 3 Æstiva | [Festa Junii : 2–11 Junii](text/3-aestiva/22-festa-junii-i.md) | 591–612 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

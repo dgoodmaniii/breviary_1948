@@ -674,7 +674,7 @@ Ant: Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérun
 
 {Ad Vesperas, nisi sequenti die persolvendum sit Officium de Festo ix Lectionum, aut de qualibet Octava vel Vigilia, fit Commemoratio de sancta Maria, et de ea dicitur Officium in Sabbato sequenti. Quod item servatur in omnibus Sabbatis tempore æstivo occurrentibus.}
 
-= day: Sabbato #sabbato-infra-hebdomadam-iii-post-octavam-pentecostes
+= day: Sabbato #hebdomada-iii-post-pentecosten-sabbato
 
 = source: De libro primo Regum
 
@@ -698,7 +698,7 @@ Ant: Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérun
 
 ℟. Audi, Dómine, hymnum et oratiónem, quam servus tuus orat coram te hódie : ut sint óculi tui apérti, et aures tuæ inténtæ, * Super domum istam die ac nocte. ℣. Réspice, Dómine, de sanctuário tuo, et de excélso cælórum habitáculo. — Super. Glória Patri. Super.
 
-= hour: AD VESPERAS #sabbato-infra-hebdomadam-iii-post-octavam-pentecostes-ad-vesperas
+= hour: AD VESPERAS #hebdomada-iii-post-pentecosten-sabbato-ad-vesperas
 
 ℣. Vespertína orátio ascéndat ad te, Dómine. ℟. Et descéndat super nos misericórdia tua.
 

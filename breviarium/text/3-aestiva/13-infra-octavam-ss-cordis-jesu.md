@@ -959,7 +959,7 @@
 [Ad Vesperas, nisi sequenti die persolvendum sit Officium de Festo ix Lectionum, aut de qualibet Octava vel Vigilia, fit Commemoratio de sancta Maria, et de ea dicitur Officium in Sabbato sequenti. Quod item servatur in omnibus Sabbatis tempore æstivo occurrentibus.]{.rubric}
 
 ::: heading
-[Sabbato]{#sabbato-infra-hebdomadam-iii-post-octavam-pentecostes .day}
+[Sabbato]{#hebdomada-iii-post-pentecosten-sabbato .day}
 :::
 
 ::: heading
@@ -993,7 +993,7 @@
 ℟. Audi, Dómine, hymnum et oratiónem, quam servus tuus orat coram te hódie : ut sint óculi tui apérti, et aures tuæ inténtæ, \* Super domum istam die ac nocte. ℣. Réspice, Dómine, de sanctuário tuo, et de excélso cælórum habitáculo. — Super. Glória Patri. Super.
 
 ::: heading
-[AD VESPERAS]{#sabbato-infra-hebdomadam-iii-post-octavam-pentecostes-ad-vesperas .hour}
+[AD VESPERAS]{#hebdomada-iii-post-pentecosten-sabbato-ad-vesperas .hour}
 :::
 
 ℣. Vespertína orátio ascéndat ad te, Dómine. ℟. Et descéndat super nos misericórdia tua.

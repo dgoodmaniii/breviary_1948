@@ -163,6 +163,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Infra Octavam et in Octava Ss. Cordis Jesu; Dominica III post Pentecosten](text/3-aestiva/13-infra-octavam-ss-cordis-jesu.md) | 363–398 | done |
 | 3 Æstiva | [Dominicæ IV–VI post Pentecosten cum hebdomadis](text/3-aestiva/14-dominicae-iv-vi-post-pentecosten.md) | 399–432 | done |
 | 3 Æstiva | [Dominicæ VII–IX post Pentecosten cum hebdomadis](text/3-aestiva/15-dominicae-vii-ix-post-pentecosten.md) | 432–464 | done |
+| 3 Æstiva | [Dominicæ X–XI post Pentecosten cum hebdomadis](text/3-aestiva/16-dominicae-x-xi-post-pentecosten.md) | 464–485 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

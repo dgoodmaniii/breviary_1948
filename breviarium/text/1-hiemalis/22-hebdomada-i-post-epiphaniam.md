@@ -376,7 +376,7 @@
 
 ℟. Factus est mihi Dóminus in refúgium : \* Et Deus meus in auxílium spei meæ. ℣. Erípuit me de inimícis meis fortíssimis, et factus est Dóminus protéctor meus. — Et. Glória Patri. Et.
 
-[Ad Vesperas, nisi sequenti die persolvendum sit Officium <!-- brev_1-14.pdf p. 3 = p. 564 -->[]{#pg-564} de Festo novem Lectionum, aut de qualibet Octava vel Vigilia, et nisi anticipanda sit Dominica impedita, ut infra a Capitulo fit de sancta Maria,<!-- ref pending: #officium-s-mariae-in-sabbato, p. [189] --> et de ea dicitur Officium in Sabbato. Quod item fit in omnibus Sabbatis, similiter non impeditis, usque ad Sabbatum post Sexagesimam inclusive.]{.rubric}
+[Ad Vesperas, nisi sequenti die persolvendum sit Officium <!-- brev_1-14.pdf p. 3 = p. 564 -->[]{#pg-564} de Festo novem Lectionum, aut de qualibet Octava vel Vigilia, et nisi anticipanda sit Dominica impedita, ut infra a Capitulo fit [de sancta Maria,](53-officium-s-mariae-in-sabbato.md#officium-s-mariae-in-sabbato) et de ea dicitur Officium in Sabbato. Quod item fit in omnibus Sabbatis, similiter non impeditis, usque ad Sabbatum post Sexagesimam inclusive.]{.rubric}
 
 []{#rubrica-dominica-post-epiphaniam-anticipata}[¶ Si sequens Dominica II vel alia post Epiphaniam, Septuagesima superveniente impediatur, nec sit ei locus post Pentecosten, juxta Rubricas, de ea anticipatur Officium Sabbato sub ritu semiduplici, cum omnibus privilegiis Dominicæ propriis, tam in occursu, quam in concursu ad I Vesperas. In II autem Vesperis nihil fit de ea, quamvis sequens Dominica Septuagesimæ commemoranda tantum sit, juxta Rubricas.]{.rubric}
 
@@ -424,7 +424,7 @@
 
 ℟. Dómine, exáudi oratiónem meam, et clamor meus ad te pervéniat : \* Quia non spernis, Deus, preces páuperum. ℣. Fiant aures tuæ intendéntes in oratiónem servi tui. — Quia.
 
-[In Octavis simplicibus et in Officio sanctæ Mariæ in Sabbato<!-- ref pending: #officium-s-mariae-in-sabbato, p. [189] --> :]{.rubric} Glória Patri. Quia.
+[In Octavis simplicibus et in [Officio sanctæ Mariæ in Sabbato](53-officium-s-mariae-in-sabbato.md#officium-s-mariae-in-sabbato) :]{.rubric} Glória Patri. Quia.
 
 ::: heading
 [Lectio iii]{.lesson}

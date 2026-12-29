@@ -534,7 +534,7 @@ Amen.
 
 ℟. Ecce Adam quasi unus ex nobis factus est, sciens bonum et malum : \* Vidéte, ne forte sumat de ligno vitæ, et vivat in ætérnum. ℣. Fecit quoque Dóminus Deus Adæ túnicam <!-- brev_1-15.pdf p. 25 = p. 636 -->[]{#pg-636} pellíceam, et índuit eum, et dixit. — Vidéte, ne forte sumat de ligno vitæ, et vivat in ætérnum.
 
-[In Octavis simplicibus et in Officio sanctæ Mariæ in Sabbato<!-- ref pending: #officium-s-mariae-in-sabbato, p. [189] --> :]{.rubric} Glória Patri. Vidéte.
+[In Octavis simplicibus et in [Officio sanctæ Mariæ in Sabbato](53-officium-s-mariae-in-sabbato.md#officium-s-mariae-in-sabbato) :]{.rubric} Glória Patri. Vidéte.
 
 ::: heading
 [Lectio iii]{.lesson}

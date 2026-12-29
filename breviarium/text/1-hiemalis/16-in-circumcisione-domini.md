@@ -12,7 +12,7 @@
 
 [Ant. 1]{.antiphon} O admirábile commércium : \* Creátor géneris humáni, animátum corpus sumens, de Vírgine nasci dignátus est : et procédens homo sine sémine, largítus est nobis suam Deitátem.
 
-[Psalmi ut in Communi Festorum B. M. V. [174]<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] -->]{.rubric}
+[Psalmi [ut in Communi Festorum B. M. V. [174]](52-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)]{.rubric}
 
 [2]{.antiphon} Quando natus es \* ineffabíliter ex Vírgine, <!-- brev_1-11.pdf p. 36 = p. 447 -->[]{#pg-447} tunc implétæ sunt Scriptúræ : sicut plúvia in vellus descendísti, ut salvum fáceres genus humánum : te laudámus, Deus noster.
 

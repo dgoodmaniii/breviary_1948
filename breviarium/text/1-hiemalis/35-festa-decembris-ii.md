@@ -10,7 +10,7 @@
 [IN I VESPERIS]{#s-luciae-in-i-vesperis .hour}
 :::
 
-[Antiphonæ, Capitulum et Hymnus [de Laudibus 735;](#s-luciae-ad-laudes) Psalmi ut in Communi Festorum B. M. V.<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] -->]{.rubric}
+[Antiphonæ, Capitulum et Hymnus [de Laudibus 735;](#s-luciae-ad-laudes) Psalmi [ut in Communi Festorum B. M. V.](52-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)]{.rubric}
 
 ℣. [Spécie tua.](49-commune-virginum.md#versus-specie-tua)
 
@@ -275,7 +275,7 @@ Amen.
 [IN II VESPERIS]{#s-luciae-in-ii-vesperis .hour}
 :::
 
-[Antiphonæ, Capitulum et Hymnus [ut in Laudibus 735,](#s-luciae-ad-laudes) Psalmi ut in Communi Festorum B. Mariæ Virg.<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] -->]{.rubric}
+[Antiphonæ, Capitulum et Hymnus [ut in Laudibus 735,](#s-luciae-ad-laudes) Psalmi [ut in Communi Festorum B. Mariæ Virg.](52-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)]{.rubric}
 
 ℣. Diffúsa est grátia in lábiis tuis. ℟. Proptérea <!-- brev_1-17.pdf p. 27 = p. 738 -->[]{#pg-738} benedíxit te Deus in ætérnum.
 
@@ -313,7 +313,7 @@ Amen.
 
 [Deinde Commem. Feriæ.]{.rubric}
 
-[In I Nocturno Lectiones de Scriptura occurrenti; sed in [Feria IV Quatuor Temporum](11-adventus-hebdomada-iii.md#feria-iv-quatuor-temporum-adventus)]{.rubric} Ego sapiéntia,<!-- ref pending: #lectiones-ego-sapientia, p. [174] --> [de Communi Festorum B. M. V.<!-- ref pending: #lectiones-ego-sapientia, p. [174] --> cum [℟℟. ut in Festo 704,](33-in-conceptione-immaculata.md#in-conceptione-immaculata-in-i-nocturno) nisi resumendæ aut anticipandæ sint Lectiones de Scriptura impeditæ.]{.rubric}
+[In I Nocturno Lectiones de Scriptura occurrenti; sed in [Feria IV Quatuor Temporum](11-adventus-hebdomada-iii.md#feria-iv-quatuor-temporum-adventus)]{.rubric} [Ego sapiéntia,](52-commune-festorum-b-mariae-virginis.md#lectiones-ego-sapientia) [[de Communi Festorum B. M. V.](52-commune-festorum-b-mariae-virginis.md#lectiones-ego-sapientia) cum [℟℟. ut in Festo 704,](33-in-conceptione-immaculata.md#in-conceptione-immaculata-in-i-nocturno) nisi resumendæ aut anticipandæ sint Lectiones de Scriptura impeditæ.]{.rubric}
 
 ::: heading
 [In II Nocturno]{#dies-vii-infra-octavam-conceptionis-in-ii-nocturno .nocturn}

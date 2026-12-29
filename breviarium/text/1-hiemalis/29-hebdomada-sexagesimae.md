@@ -530,7 +530,7 @@ Amen.
 
 ℟. Ecce ego státuam pactum meum vobíscum, et cum sémine vestro post vos : \* Neque erit deínceps dilúvium díssipans terram. ℣. Arcum meum ponam in núbibus, et erit signum fœ́deris inter me et inter terram. — Neque.
 
-[In Octavis simplicibus et in Officio sanctæ Mariæ in Sabbato<!-- ref pending: #officium-s-mariae-in-sabbato, p. [189] --> :]{.rubric} Glória Patri. Neque.
+[In Octavis simplicibus et in [Officio sanctæ Mariæ in Sabbato](53-officium-s-mariae-in-sabbato.md#officium-s-mariae-in-sabbato) :]{.rubric} Glória Patri. Neque.
 
 ::: heading
 [Lectio iii]{.lesson}

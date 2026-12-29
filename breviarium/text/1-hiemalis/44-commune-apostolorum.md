@@ -8,7 +8,7 @@
 
 [In omnibus Festis novem Lectionum Apostolorum vel Evangelistarum, in Duplicibus I et II classis aliorum Sanctorum, in Dedicatione Ecclesiæ, in Festis beatæ Mariæ Virginis, non autem per eorum Octavas, Officium integrum, præter ea quæ suis locis propria assignantur, dicitur de respectivo Communi, ut infra.]{.rubric}
 
-[In reliquis Sanctorum Festis, in Octavis non privilegiatis quibuslibet et in Officio sanctæ Mariæ in Sabbato<!-- ref pending: #officium-s-mariae-in-sabbato, p. [189] -->, præter ea quæ pariter suis locis assignantur propria, Antiphonæ et Psalmi ad omnes Horas et Versus Nocturnorum sumuntur de occurrenti hebdomadæ die; Lectiones I Nocturni aut Lectio I et II cum suis Responsoriis dicuntur de Scriptura occurrenti, juxta Rubricas; reliqua omnia de respectivo Communi, ut infra, vel, in Octavis, ut in die Festo.]{.rubric}
+[In reliquis Sanctorum Festis, in Octavis non privilegiatis quibuslibet et in [Officio sanctæ Mariæ in Sabbato](53-officium-s-mariae-in-sabbato.md#officium-s-mariae-in-sabbato), præter ea quæ pariter suis locis assignantur propria, Antiphonæ et Psalmi ad omnes Horas et Versus Nocturnorum sumuntur de occurrenti hebdomadæ die; Lectiones I Nocturni aut Lectio I et II cum suis Responsoriis dicuntur de Scriptura occurrenti, juxta Rubricas; reliqua omnia de respectivo Communi, ut infra, vel, in Octavis, ut in die Festo.]{.rubric}
 
 ::: heading
 [In Vigiliis Apostolorum]{#vigilia-apostolorum .section}

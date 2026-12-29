@@ -8,7 +8,7 @@
 
 [Ant. 1]{.antiphon} Dum esset Rex \* in accúbitu suo, nardus mea dedit odórem suavitátis.
 
-[Psalmi ut in Communi Festorum B. Mariæ Virg. [174]<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] -->]{.rubric}
+[Psalmi [ut in Communi Festorum B. Mariæ Virg. [174]](52-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)]{.rubric}
 
 [2]{.antiphon} In odórem \* unguentórum tuórum cúrrimus : adolescéntulæ dilexérunt te nimis.
 

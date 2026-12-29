@@ -136,7 +136,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Festorum B. Mariæ Virg.<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] -->, præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Festorum B. Mariæ Virg.](52-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis), præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#in-purificatione-b-m-v-in-i-vesperis .hour}

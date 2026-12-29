@@ -18,7 +18,7 @@
 
 [Ant. 1]{.antiphon} Jacob autem \* génuit Joseph virum Maríæ; de qua natus est Jesus, qui vocátur Christus.
 
-[Psalmi ut in Communi Festorum B. Mariæ V.<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] -->]{.rubric}
+[Psalmi [ut in Communi Festorum B. Mariæ V.](52-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)]{.rubric}
 
 [2]{.antiphon} Angelus Dómini \* appáruit in somnis Joseph, dicens : Joseph, fili David, noli timére accípere Maríam cónjugem tuam; quod enim in ea natum est, de Spíritu Sancto est.
 

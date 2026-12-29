@@ -336,7 +336,7 @@
 
 ℟. Dómine, exáudi oratiónem meam, et clamor meus ad te pervéniat : \* Quia non spernis, Deus, preces páuperum. ℣. Fiant aures tuæ intendéntes in oratiónem servi tui. — Quia.
 
-[In Octavis simplicibus et in Officio sanctæ Mariæ in Sabbato<!-- ref pending: #officium-s-mariae-in-sabbato, p. [189] --> :]{.rubric} Glória Patri. Quia.
+[In Octavis simplicibus et in [Officio sanctæ Mariæ in Sabbato](53-officium-s-mariae-in-sabbato.md#officium-s-mariae-in-sabbato) :]{.rubric} Glória Patri. Quia.
 
 ::: heading
 [Lectio iii]{.lesson}

@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CLASS = dict(ant='antiphon', inv='invitatory', ps='psalm', ben='blessing', br='responsory', abs='absolution', cap='capitulum', hymn='hymn', ver='versicle', sea='season')
 # the text of a link may itself hold one level of brackets: a Commune page [29], or a span [355]{.rubric}
-LINK = re.compile(r'\[((?:[^\[\]]|\[[^\[\]]*\](?!\())*)\]\(#([\w-]+)\)')
+LINK = re.compile(r'\[((?:[^\[\]]|\[(?:[^\[\]]|\[[^\[\]]*\])*\](?!\())*)\]\(#([\w-]+)\)')
 ANCHOR = re.compile(r'@([\w-]+)@ ?')
 PAGE = re.compile(r'⟦([^⟧]+)⟧')
 

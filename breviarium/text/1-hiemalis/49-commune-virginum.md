@@ -8,7 +8,7 @@
 
 [Ant. 1]{.antiphon} Hæc est Virgo sápiens, \* et una de número prudéntum.
 
-[Psalmi ut in Communi Festorum B. Mariæ Virg. [174]<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] -->]{.rubric}
+[Psalmi [ut in Communi Festorum B. Mariæ Virg. [174]](52-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)]{.rubric}
 
 [2]{.antiphon} Hæc est Virgo sápiens, \* quam Dóminus vigilántem invénit.
 

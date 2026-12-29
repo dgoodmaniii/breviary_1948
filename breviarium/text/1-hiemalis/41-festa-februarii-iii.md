@@ -6,13 +6,13 @@
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi Festorum B. Mariæ Virginis<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] -->, præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Festorum B. Mariæ Virginis](52-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis), præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#in-apparitione-b-m-v-in-i-vesperis .hour}
 :::
 
-[Antiphonæ et Capitulum [de Laudibus. 892](#in-apparitione-b-m-v-ad-laudes) Hymnus]{.rubric} Ave, maris stella.<!-- ref pending: #commune-b-m-v-hymnus-ave-maris-stella, p. [176] --> [[176]<!-- ref pending: #commune-b-m-v-hymnus-ave-maris-stella, p. [176] -->]{.rubric}
+[Antiphonæ et Capitulum [de Laudibus. 892](#in-apparitione-b-m-v-ad-laudes) Hymnus]{.rubric} [Ave, maris stella.](52-commune-festorum-b-mariae-virginis.md#commune-b-m-v-hymnus-ave-maris-stella) [[[176]](52-commune-festorum-b-mariae-virginis.md#commune-b-m-v-hymnus-ave-maris-stella)]{.rubric}
 
 [Si hoc Festum careat II Vesperis, tunc sumitur Hymnus proprius]{.rubric} [Omnis expértem, [iisdem II Vesperis assignatus. 893]{.rubric}](#hymnus-omnis-expertem)
 

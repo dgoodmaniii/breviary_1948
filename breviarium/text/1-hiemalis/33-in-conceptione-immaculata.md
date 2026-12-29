@@ -10,7 +10,7 @@
 [DUPLEX I CLASSIS CUM OCTAVA COMMUNI]{.rank}
 :::
 
-[Omnia de Communi Festorum B. Mariæ Virginis,<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] --> præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Festorum B. Mariæ Virginis,](52-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis) præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#in-conceptione-immaculata-in-i-vesperis .hour}

@@ -47,7 +47,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Proprium Sanctorum: Festa Februarii, 1–4 Feb. (S. Ignatii – S. Andreæ Corsini)](text/1-hiemalis/39-festa-februarii-i.md) | 834–849 | done |
 | 1 Hiemalis | [Proprium Sanctorum: Festa Februarii, 5–10 Feb. (S. Agathæ – S. Scholasticæ)](text/1-hiemalis/40-festa-februarii-ii.md) | 849–879 | done |
 | 1 Hiemalis | [Proprium Sanctorum: Festa Februarii, 11–18 Feb. (In Apparitione B. M. V. Immaculatæ – S. Simeonis)](text/1-hiemalis/41-festa-februarii-iii.md) | 879–903 | done |
-| 1 Hiemalis | everything else | iij–xcij, 903 ff., [1]–[295] | to do |
+| 1 Hiemalis | [Proprium Sanctorum: Festa Februarii, 22–28 Feb. (In Cathedra S. Petri Antiochiæ – S. Gabrielis a Virgine Perdolente)](text/1-hiemalis/42-festa-februarii-iv.md) | 903–922 | done |
+| 1 Hiemalis | everything else | iij–xcij, 922 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

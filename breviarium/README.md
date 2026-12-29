@@ -95,6 +95,10 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Sabbato sancto](text/2-verna/17-sabbato-sancto.md) | 486–499 | done |
 | 2 Verna | [Dominica Resurrectionis et Octava Paschæ](text/2-verna/18-dominica-resurrectionis.md) | 500–522 | done |
 | 2 Verna | [Dominica in Albis et hebdomada I post Octavam Paschæ](text/2-verna/19-dominica-in-albis.md) | 522–540 | done |
+| 2 Verna | [Dominica II post Pascha et hebdomada II post Octavam Paschæ](text/2-verna/20-dominica-ii-post-pascha.md) | 540–557 | done |
+| 2 Verna | [Dominica III post Pascha et hebdomada III post Octavam Paschæ](text/2-verna/21-dominica-iii-post-pascha.md) | 557–573 | done |
+| 2 Verna | [Dominica IV post Pascha et hebdomada IV post Octavam Paschæ](text/2-verna/22-dominica-iv-post-pascha.md) | 574–588 | done |
+| 2 Verna | [Dominica V post Pascha et Rogationes](text/2-verna/23-dominica-v-post-pascha.md) | 588–599 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

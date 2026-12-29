@@ -82,7 +82,7 @@
 [Lectio ix]{.lesson}
 :::
 
-[U]{.lettrine}rbánus Románus, Alexándro Sevéro impeatóre <!-- sic: for imperatóre -->, doctrína et vitæ sanctitáte multos ad Christi fidem convértit; in illis Valeriánum, beátæ Cæcíliæ sponsum, et Tibúrtium, Valeriáni fratrem, qui póstea martýrium forti ánimo subiérunt. Hic de bonis Ecclésiæ attribútis scripsit his verbis : Ipsæ res fidélium, quæ Dómino <!-- brev_2-20.pdf p. 50 = p. 1000 -->[]{#pg-1000} offerúntur, non debent in álios usus quam ecclesiásticos et christianórum fratrum, vel indigéntium, convérti; quia vota sunt fidélium, et prétia peccatórum, ac patrimónia páuperum. Sedit annos sex, menses septem, dies quátuor : ac martýrio coronátus, sepúltus est in cœmetério Prætextáti, octávo Kaléndas Júnii. Ordinatiónibus quinque hábitis mense Decémbri, creávit presbýteros novem, diáconos quinque, epíscopos per divérsa loca octo.
+[U]{.lettrine}rbánus Románus, Alexándro Sevéro imperatóre <!-- sic: for imperatóre -->, doctrína et vitæ sanctitáte multos ad Christi fidem convértit; in illis Valeriánum, beátæ Cæcíliæ sponsum, et Tibúrtium, Valeriáni fratrem, qui póstea martýrium forti ánimo subiérunt. Hic de bonis Ecclésiæ attribútis scripsit his verbis : Ipsæ res fidélium, quæ Dómino <!-- brev_2-20.pdf p. 50 = p. 1000 -->[]{#pg-1000} offerúntur, non debent in álios usus quam ecclesiásticos et christianórum fratrum, vel indigéntium, convérti; quia vota sunt fidélium, et prétia peccatórum, ac patrimónia páuperum. Sedit annos sex, menses septem, dies quátuor : ac martýrio coronátus, sepúltus est in cœmetério Prætextáti, octávo Kaléndas Júnii. Ordinatiónibus quinque hábitis mense Decémbri, creávit presbýteros novem, diáconos quinque, epíscopos per divérsa loca octo.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 

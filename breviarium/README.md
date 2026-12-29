@@ -184,6 +184,10 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Festa Julii V (S. Jacobi – S. Ignatii)](text/3-aestiva/34-festa-julii-v.md) | 796–813 | done |
 | 3 Æstiva | [Festa Augusti I (1–3 Augusti)](text/3-aestiva/35-festa-augusti-i.md) | 813–833 | done |
 | 3 Æstiva | [Festa Augusti II (4–5 Augusti)](text/3-aestiva/36-festa-augusti-ii.md) | 833–838 | done |
+| 3 Æstiva | [In Transfiguratione D. N. J. C. (6 Augusti)](text/3-aestiva/37-in-transfiguratione.md) | 838–855 | done |
+| 3 Æstiva | [Festa Augusti III (7–9 Augusti)](text/3-aestiva/38-festa-augusti-iii.md) | 855–866 | done |
+| 3 Æstiva | [S. Laurentii Martyris (10 Augusti)](text/3-aestiva/39-s-laurentii.md) | 867–880 | done |
+| 3 Æstiva | [Festa Augusti IV (11–14 Augusti)](text/3-aestiva/40-festa-augusti-iv.md) | 880–887 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

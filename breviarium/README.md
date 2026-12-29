@@ -107,6 +107,10 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Festa Martii, a die 4 ad 12](text/2-verna/29-festa-martii-i.md) | 721–741 | done |
 | 2 Verna | [S. Patricii, S. Cyrilli Hierosolymitani](text/2-verna/30-festa-martii-ii.md) | 741–747 | done |
 | 2 Verna | [S. Joseph Sponsi B. Mariæ Virginis, S. Benedicti](text/2-verna/31-s-joseph-sponsi-b-mariae-virginis.md) | 747–763 | done |
+| 2 Verna | [S. Gabrielis Archangeli](text/2-verna/32-s-gabrielis-archangeli.md) | 763–779 | done |
+| 2 Verna | [In Annuntiatione B. Mariæ Virginis, S. Joannis Damasceni, S. Joannis a Capistrano](text/2-verna/33-festa-martii-iii.md) | 779–795 | done |
+| 2 Verna | [Septem Dolorum B. Mariæ Virginis](text/2-verna/34-septem-dolorum-b-mariae-virginis.md) | 795–812 | done |
+| 2 Verna | [Festa Aprilis, a die 2 ad 11](text/2-verna/35-festa-aprilis-i.md) | 812–828 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

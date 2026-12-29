@@ -150,6 +150,12 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Benedictiones variæ; Formulæ brevissimæ](text/2-verna/72-benedictiones-variae-et-formulae-brevissimae.md) | [301]–[305] | done |
 | 3 Æstiva | [Ordinarium divini Officii](text/3-aestiva/01-ordinarium.md) | 1–29 | done |
 | 3 Æstiva | [Psalterium: Dominica](text/3-aestiva/02-psalterium-dominica.md) | 30–64 | done |
+| 3 Æstiva | [Psalterium: Feria II](text/3-aestiva/03-psalterium-feria-ii.md) | 64–98 | done |
+| 3 Æstiva | [Psalterium: Feria III](text/3-aestiva/04-psalterium-feria-iii.md) | 98–131 | done |
+| 3 Æstiva | [Psalterium: Feria IV](text/3-aestiva/05-psalterium-feria-iv.md) | 131–167 | done |
+| 3 Æstiva | [Psalterium: Feria V](text/3-aestiva/06-psalterium-feria-v.md) | 167–201 | done |
+| 3 Æstiva | [Psalterium: Feria VI](text/3-aestiva/07-psalterium-feria-vi.md) | 201–238 | done |
+| 3 Æstiva | [Psalterium: Sabbato](text/3-aestiva/08-psalterium-sabbato.md) | 238–274 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

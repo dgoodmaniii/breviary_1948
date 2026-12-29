@@ -1060,7 +1060,7 @@ Orémus.
 [In Officio dominicali]{.variant}
 :::
 
-[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu. <!-- sic: full stop, for a comma --> Capitulum, Hymnus et Versus ad I Vesperas e Sabbato<!-- ref pending: #psalterium-sabbato-ad-vesperas, p. ? -->, ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
+[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu. <!-- sic: full stop, for a comma --> Capitulum, Hymnus et Versus ad I Vesperas [e Sabbato](08-psalterium-sabbato.md#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
 
 ::: heading
 [In Officio feriali]{.variant}

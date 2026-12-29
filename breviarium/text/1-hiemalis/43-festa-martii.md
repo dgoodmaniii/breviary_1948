@@ -687,3 +687,5 @@
 [D]{.lettrine}eus, qui ánimæ fámuli tui Gregórii ætérnæ beatitúdinis prǽmia contulísti : concéde propítius; ut, qui peccatórum nostrórum póndere prémimur, ejus apud te précibus sublevémur. Per Dóminum.
 
 [Et fit Commemoratio Feriæ.]{.rubric}
+
+![Ornamental rule](../../images/1-21-33-t1.png){.tailpiece}

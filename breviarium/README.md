@@ -6,6 +6,12 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 
 | Volume | Section | Printed pages | State |
 |---|---|---|---|
+| 1 Hiemalis | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | ij–x | done |
+| 1 Hiemalis | [De anno et ejus partibus; Paschal tables; movable feasts 2027–2057](text/1-hiemalis/00b-de-anno-et-ejus-partibus.md) | x–xxiij (xij–xiij missing from the scan) | done |
+| 1 Hiemalis | [Kalendarium](text/1-hiemalis/00c-kalendarium.md) | xxiv–xxxv | done |
+| 1 Hiemalis | [Rubricæ generales Breviarii](text/1-hiemalis/00d-rubricae-generales.md) | xxxvj–lxxj | done |
+| 1 Hiemalis | [Additiones et Variationes in Rubricis Breviarii](text/1-hiemalis/00e-additiones-et-variationes.md) | lxxij–lxxxj | done |
+| 1 Hiemalis | [Duæ Tabellæ; Notanda in præcedentes Tabellas](text/1-hiemalis/00f-tabellae.md) | lxxxij–xcij | done |
 | 1 Hiemalis | [Ordinarium divini Officii](text/1-hiemalis/01-ordinarium.md) | 1–35 | done |
 | 1 Hiemalis | [Psalterium: Dominica](text/1-hiemalis/02-psalterium-dominica.md) | 36–78 | done |
 | 1 Hiemalis | [Psalterium: Feria secunda](text/1-hiemalis/03-psalterium-feria-ii.md) | 78–117 | done |
@@ -70,10 +76,11 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Preces ante et post Missam](text/1-hiemalis/62-preces-ante-et-post-missam.md) | [266]–[284] | done |
 | 1 Hiemalis | [Litaniæ; Consecratio Sacratissimo Cordi Jesu](text/1-hiemalis/63-litaniae-et-consecratio-ss-cordi-jesu.md) | [285]–[291] | done |
 | 1 Hiemalis | [Benedictiones variæ; Formulæ brevissimæ](text/1-hiemalis/64-benedictiones-variae-et-formulae-brevissimae.md) | [291]–[295] | done |
-| 1 Hiemalis | everything else | iij–xcij | to do |
 | 2, 3, 4 | all | | to do |
 
-The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
+The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
+
+One table departs from the print: the *Tabella temporaria Festorum mobilium* (p. xxij) now gives 2027–2057. The printed years, 1942–1974, are in `src/1-hiemalis/tabella-temporaria-1942-1974.tsv`.
 
 The pictures of all four volumes are already extracted (`images/`, listed by scan page in `images/images.tsv`). They are placed in the text as each page is transcribed.
 

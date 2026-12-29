@@ -11,7 +11,7 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CLASS = dict(ant='antiphon', inv='invitatory', ps='psalm', ben='blessing', br='responsory', abs='absolution', cap='capitulum', hymn='hymn', ver='versicle', sea='season')
+CLASS = dict(ant='antiphon', inv='invitatory', ps='psalm', ben='blessing', br='responsory', abs='absolution', cap='capitulum', hymn='hymn', ver='versicle', sea='season', q='quotation', n='nigra')
 # the text of a link may itself hold one level of brackets: a Commune page [29], or a span [355]{.rubric}
 LINK = re.compile(r'\[((?:[^\[\]]|\[(?:[^\[\]]|\[[^\[\]]*\])*\](?!\())*)\]\(#([\w-]+)\)')
 ANCHOR = re.compile(r'@([\w-]+)@ ?')
@@ -24,8 +24,15 @@ def printed(label):
     return f"[{m.group(1)}{'⁰¹²³⁴⁵⁶⁷⁸⁹'[int(m.group(2))] if m.group(2) else ''}]" if m else label
 
 
+def roman(label):
+    v = [dict(i=1, j=1, v=5, x=10, l=50, c=100)[c] for c in label]
+    return sum(-a if a < b else a for a, b in zip(v, v[1:] + [0]))
+
+
 def pdf_of(pages, label):
-    """Scan file and page inside it for a printed page label."""
+    """Scan file and page inside it for a printed page label (front matter: roman, row prefix r)."""
+    if re.fullmatch('[ijvxlc]+', label):
+        label = f'r{roman(label)}'
     m = re.fullmatch(r'(.*?)(\d+)', label)
     n = int(m.group(2))
     rows = [r for r in pages if r[0] == m.group(1) and int(r[1]) <= n]
@@ -88,9 +95,9 @@ def expand(name, text, taken, cues=True):
 
 
 def spans(s):
-    """{rubric}, {key|label}, ^X^ lettrine, asterisks."""
+    """{rubric}, {key|label}, ^X^ lettrine, ^^X^ and ^^X-minor^ cut initials, asterisks."""
     s = re.sub(r'(?<!\\)\*', r'\\*', s)
-    s = re.sub(r'\^\^(\w)\^', lambda m: f'[{m[1]}]⦗.lettrine image="../../images/initials/{m[1]}.png"⦘', s)
+    s = re.sub(r'\^\^(\w)(-minor)?\^', lambda m: f'[{m[1]}]⦗.lettrine image="../../images/initials/{m[1]}{m[2] or ""}.png"⦘', s)
     s = re.sub(r'\^(\w)\^', r'[\1]⦗.lettrine⦘', s)
     s = re.sub(r'\{(\w+)\|([^{}]*)\}', lambda m: f'⦃{m.group(2)}⦄{CLASS[m.group(1)]}⦆', s)
     s = re.sub(r'\{([^{}]*)\}', lambda m: f'⦃{m.group(1)}⦄rubric⦆', s)
@@ -122,6 +129,14 @@ def block(b):
         return f'![{alt}](../../images/{name}){{.{cls}}}'
     if lines[0].startswith('/ ') or lines[0] == '/':     # hymn stanza
         return ' \\\n'.join(spans(ln[2:]) for ln in lines)
+    if lines[0].startswith('| '):                       # table: pipe rows, the first one its heads
+        rows = [spans(ln) for ln in lines]
+        n = rows[0].count(' |')
+        if any(x.count(' |') != n for x in rows):
+            raise SystemExit('uneven table: ' + lines[0])
+        return '\n'.join([rows[0], '|---' * n + '|', *rows[1:]])
+    if lines[0].startswith('- '):                       # list: one entry a line
+        return '\n'.join(spans(ln) for ln in lines)
     return spans(' '.join(lines))
 
 

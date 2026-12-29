@@ -66,7 +66,7 @@
 
 ℟. Ego te tuli de domo patris tui, dicit Dóminus, et pósui te páscere gregem pópuli mei : \* Et fui tecum in ómnibus, ubicúmque ambulásti, firmans regnum tuum in ætérnum. ℣. Fecíque tibi nomen grande, juxta nomen magnórum, qui sunt in terra : et réquiem dedi tibi ab ómnibus inimícis tuis. — Et. Glória Patri. Et.
 
-[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-dominica-vii-post-pentecosten, p. ? -->
+[[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-dominica-vii-post-pentecosten)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-vii-post-pentecosten-feria-ii .day}
@@ -358,7 +358,7 @@
 
 ℟. Ego te tuli de domo patris tui, dicit Dóminus, et pósui te páscere gregem pópuli mei : \* Et fui tecum in ómnibus, ubicúmque ambulásti, firmans regnum tuum in ætérnum. ℣. Fecíque tibi nomen grande, juxta nomen magnórum, qui sunt in terra : et réquiem dedi tibi ab ómnibus inimícis tuis. — Et. Glória Patri. Et.
 
-[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-dominica-viii-post-pentecosten, p. ? -->
+[[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-dominica-viii-post-pentecosten)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-viii-post-pentecosten-feria-ii .day}
@@ -654,7 +654,7 @@
 
 ℟. Ego te tuli de domo patris tui, dicit Dóminus, et pósui te páscere gregem pópuli mei : \* Et fui tecum in ómnibus, ubicúmque ambulásti, firmans regnum tuum in ætérnum. ℣. Fecíque tibi nomen grande, juxta nomen magnórum, qui sunt in terra : et réquiem dedi tibi ab ómnibus inimícis tuis. — Et. Glória Patri. Et.
 
-[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-dominica-ix-post-pentecosten, p. ? -->
+[[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-dominica-ix-post-pentecosten)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-ix-post-pentecosten-feria-ii .day}

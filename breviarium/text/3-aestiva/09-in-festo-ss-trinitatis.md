@@ -508,7 +508,7 @@ Judicábit orbem terrárum in justítia, \* et pópulos in æquitáte.
 
 <!-- brev_3-6.pdf p. 36 = p. 286 -->[]{#pg-286}
 
-℟. Duo Séraphim clamábant alter ad álterum : \* Sanctus, sanctus, sanctus Dóminus, Deus Sábaoth : \* Plena est omni terra glória ejus. ℣. Tres sunt qui testimónium dant in cælo : Pater, Verbum, et Spíritus Sanctus; et hi tres unum sunt. — Sanctus. Glória Patri. Plena.
+℟. Duo Séraphim clamábant alter ad álterum : \* Sanctus, sanctus, sanctus Dóminus, Deus Sábaoth : \* Plena est omni <!-- sic: for omnis --> terra glória ejus. ℣. Tres sunt qui testimónium dant in cælo : Pater, Verbum, et Spíritus Sanctus; et hi tres unum sunt. — Sanctus. Glória Patri. Plena.
 
 [Bened.]{.blessing} [Per evangélica dicta.](01-ordinarium.md#benedictio-ix)
 

@@ -12,7 +12,7 @@
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sapiéntia \* ædificávit sibi domum, excídit colúmnas septem, súbdidit sibi gentes, superbórum et sublímium colla própria virtúte calcávit.
 
-[Oratio, quæ contingit in ordine aliarum Dominicarum,]{.rubric} [ut infra.]{.rubric}<!-- ref pending: #homiliae-et-orationes-dominicarum, p. ? -->
+[Oratio, quæ contingit in ordine aliarum Dominicarum,]{.rubric} [[ut infra.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-et-orationes-dominicarum)
 
 ::: heading
 [DOMINICA I AUGUSTI]{#dominica-i-augusti .day}
@@ -84,7 +84,7 @@
 
 ℟. Verbum iníquum et dolósum longe fac a me, Dómine : \* Divítias et paupertátem ne déderis mihi, sed tantum víctui meo tríbue necessária. ℣. Duo rogávi te, ne <!-- brev_3-10.pdf p. 38 = p. 488 -->[]{#pg-488} déneges mihi, ántequam móriar. — Divítias et paupertátem ne déderis mihi, sed tantum víctui meo tríbue necessária. Glória Patri. Divítias.
 
-[℟. vii]{.rubric} Dómine [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-et-orationes-dominicarum, p. ? -->
+[[℟. vii]{.rubric} Dómine [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-et-orationes-dominicarum)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-i-augusti-feria-ii .day}
@@ -354,7 +354,7 @@
 [Lectio iv]{.lesson}
 :::
 
-[S]{.lettrine image="../../images/initials/S.png"}álomon cum sæculárium rerum concupiscéntia tenerétur, magnas eas et admirándas putábat, multúmque in eis labóris et sollicitúdinis insumébat, magníficas ædificándo domos, copiósum coacervándo aurum, congregándo cantórum choros, vária génera ministrórum mensæ et popínæ, quæréndo ánimæ suæ voluptátem ab hortórum et córporum formosórum grátia, et omnem, ut ita dicam, oblectatiónis et refrigérii viam sectándo.
+[S]{.lettrine image="../../images/initials/S.png"}alomon cum sæculárium rerum concupiscéntia tenerétur, magnas eas et admirándas putábat, multúmque in eis labóris et sollicitúdinis insumébat, magníficas ædificándo domos, copiósum coacervándo aurum, congregándo cantórum choros, vária génera ministrórum mensæ et popínæ, quæréndo ánimæ suæ voluptátem ab hortórum et córporum formosórum grátia, et omnem, ut ita dicam, oblectatiónis et refrigérii viam sectándo.
 
 ℟. Da mihi, Dómine, sédium tuárum assistrícem sapiéntiam, et noli me reprobáre a púeris tuis : \* Quóniam servus tuus sum ego, et fílius ancíllæ tuæ. ℣. Mitte illam de sede magnitúdinis tuæ, ut mecum sit et mecum labóret. — Quóniam.
 
@@ -374,7 +374,7 @@
 
 ℟. Verbum iníquum et dolósum longe fac a me, Dómine : \* Divítias et paupertátem ne déderis mihi, sed tantum víctui meo tríbue necessária. ℣. Duo rogávi te, ne déneges mihi, ántequam móriar. — Divítias. Glória Patri. Divítias.
 
-[℟. vii]{.rubric} Dómine [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-et-orationes-dominicarum, p. ? -->
+[[℟. vii]{.rubric} Dómine [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-et-orationes-dominicarum)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-ii-augusti-feria-ii .day}
@@ -500,7 +500,7 @@
 
 [N]{.lettrine}e déderis os tuum ut peccáre fácias carnem tuam; neque dicas coram Angelo : Non est providéntia; ne forte irátus Deus contra sermónes tuos díssipet cuncta ópera mánuum tuárum. Ubi multa sunt sómnia, plúrimæ sunt vanitátes et sermónes innúmeri; tu vero Deum time. Si víderis calúmnias egenórum et violénta judícia et subvérti justítiam in província, non miréris super hoc negótio; quia excélso excélsior est álius, et super hos quoque eminentióres sunt álii; et ínsuper univérsæ terræ rex ímperat serviénti.
 
-℟. Gyrum cæli circuívi sola, et in flúctibus maris ambulávi, in omni gente et in omni pópulo primátum ténui : \* Superbórum et sublímium colla própria virtúte calcávi. ℣. Ego in altíssimis hábito, et thronus meus in colúmna nubis. — Superbórum.
+℟. Gyrum cæli circuivi <!-- sic: for circuívi --> sola, et in flúctibus maris ambulávi, in omni gente et in omni pópulo primátum ténui : \* Superbórum et sublímium colla própria virtúte calcávi. ℣. Ego in altíssimis hábito, et thronus meus in colúmna nubis. — Superbórum.
 
 [In Octavis et Festis ritus simplicis :]{.rubric} Glória Patri. Superbórum.
 
@@ -664,7 +664,7 @@
 
 ℟. Verbum iníquum et dolósum longe fac a me, Dómine : \* Divítias et paupertátem ne déderis mihi, sed tantum víctui meo tríbue necessária. ℣. Duo rogávi te, ne déneges mihi, ántequam móriar. — Divítias. Glória Patri. Divítias.
 
-[℟. vii]{.rubric} Dómine [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-et-orationes-dominicarum, p. ? -->
+[[℟. vii]{.rubric} Dómine [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-et-orationes-dominicarum)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-iii-augusti-feria-ii .day}

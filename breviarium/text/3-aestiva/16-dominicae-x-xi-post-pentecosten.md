@@ -68,7 +68,7 @@
 
 ℟. Ego te tuli de domo patris tui, dicit Dóminus, et pósui te páscere gregem pópuli mei : \* Et fui tecum in ómnibus, ubicúmque ambulásti, firmans regnum tuum in ætérnum. ℣. Fecíque tibi nomen grande, juxta nomen magnórum, qui sunt in terra : et réquiem dedi tibi ab ómnibus inimícis tuis. — Et. Glória Patri. Et.
 
-[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-dominica-x-post-pentecosten, p. ? -->
+[[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-dominica-x-post-pentecosten)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-x-post-pentecosten-feria-ii .day}
@@ -366,7 +366,7 @@
 
 ℟. Ego te tuli de domo patris tui, dicit Dóminus, et pósui te páscere gregem pópuli mei : \* Et fui tecum in ómnibus, ubicúmque ambulásti, firmans regnum tuum in ætérnum. ℣. Fecíque tibi nomen grande, juxta nomen magnórum, qui sunt in terra : et réquiem dedi tibi ab ómnibus inimícis tuis. — Et fui. Glória Patri. Et fui.
 
-[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-dominica-xi-post-pentecosten, p. ? -->
+[[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-dominica-xi-post-pentecosten)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-xi-post-pentecosten-feria-ii .day}

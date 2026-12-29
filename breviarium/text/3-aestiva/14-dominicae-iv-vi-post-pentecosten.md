@@ -80,7 +80,7 @@
 
 [Lectiones III Nocturni de Homilia Dominicæ IV post Pentecosten habentur ad finem hujus Partis de Tempore, in ordine aliarum Dominicarum usque ad Dominicam XV post Pentecosten. — Similiter Antiphonæ ad Benedictus et Magnificat, et Orationes.]{.rubric}
 
-[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-dominica-iv-post-pentecosten, p. ? -->
+[[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-dominica-iv-post-pentecosten)
 
 [Ad Laudes, in hac et sequentibus Dominicis tempore æstivo occurrentibus, dicitur Hymnus]{.rubric} [Ecce jam noctis, [ut in Psalterio. 39]{.rubric}](02-psalterium-dominica.md#hymnus-ecce-jam-noctis)
 
@@ -376,7 +376,7 @@
 
 ℟. Ego te tuli de domo patris tui, dicit Dóminus, et pósui te páscere gregem pópuli mei : \* Et fui tecum in ómnibus, ubicúmque ambulásti, firmans regnum tuum in ætérnum. ℣. Fecíque tibi nomen grande, juxta nomen magnórum, qui sunt in terra : et réquiem dedi tibi ab ómnibus inimícis tuis. — Et. Glória Patri. Et.
 
-[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-dominica-v-post-pentecosten, p. ? -->
+[[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-dominica-v-post-pentecosten)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-v-post-pentecosten-feria-ii .day}
@@ -670,7 +670,7 @@
 
 ℟. Ego te tuli de domo patris tui, dicit Dóminus, et pósui te páscere gregem pópuli mei : \* Et fui tecum in ómnibus, ubicúmque ambulásti, firmans regnum tuum in ætérnum. ℣. Fecíque tibi nomen grande, juxta nomen magnórum, qui sunt in terra : et réquiem dedi tibi ab ómnibus inimícis tuis. — Et. Glória Patri. Et.
 
-[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}<!-- ref pending: #homiliae-dominica-vi-post-pentecosten, p. ? -->
+[[℟. vii]{.rubric} Peccávi [et ℟. viii]{.rubric} Duo Séraphim, [ut infra in Homiliis.]{.rubric}](19-homiliae-post-pentecosten.md#homiliae-dominica-vi-post-pentecosten)
 
 ::: heading
 [FERIA SECUNDA]{#hebdomada-vi-post-pentecosten-feria-ii .day}

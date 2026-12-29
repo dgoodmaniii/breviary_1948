@@ -39,11 +39,13 @@ def cut(job):
     c = g[y0:y1, x0:x1]
     # paper level, then straighten (framed blocks by their own edges, the rest by the lines of the page)
     a = skew(c, True) if kind in ('frame', 'initial') else skew(cv2.resize(g, None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA), False)
-    if kind == 'ornament':
+    if kind in ('ornament', 'faint'):
         a = skew(c, False)
     H, W = c.shape
     c = cv2.warpAffine(c, cv2.getRotationMatrix2D((W / 2, H / 2), a, 1), (W, H), flags=cv2.INTER_CUBIC, borderValue=235)
-    c = np.clip((c.astype('float32') - 70) * 255 / (178 - 70), 0, 255).astype('uint8')
+    # a faintly printed ornament takes its levels from its own ink and paper
+    lo, hi = (np.percentile(c, .3), np.median(c) - 14) if kind == 'faint' else (70, 178)
+    c = np.clip((c.astype('float32') - lo) * 255 / (hi - lo), 0, 255).astype('uint8')
     # keep only ink that belongs to the block found by the detector; drop specks
     ink = (c < 170).astype('uint8')
     n, lab, st, _ = cv2.connectedComponentsWithStats(ink, connectivity=8)

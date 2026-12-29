@@ -59,7 +59,14 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Commune Sanctorum: Dedicationis Ecclesiæ](text/1-hiemalis/51-commune-dedicationis-ecclesiae.md) | [140]–[173] | done |
 | 1 Hiemalis | [Commune Sanctorum: Festorum B. Mariæ Virginis](text/1-hiemalis/52-commune-festorum-b-mariae-virginis.md) | [174]–[189] | done |
 | 1 Hiemalis | [Commune Sanctorum: Officium S. Mariæ in Sabbato](text/1-hiemalis/53-officium-s-mariae-in-sabbato.md) | [189]–[195] | done |
-| 1 Hiemalis | everything else | iij–xcij, [195]–[295] | to do |
+| 1 Hiemalis | [Commune Sanctorum: Officium Parvum B. Mariæ Virginis](text/1-hiemalis/54-officium-parvum-b-mariae-virginis.md) | [195]–[206] | done |
+| 1 Hiemalis | [Officium Defunctorum](text/1-hiemalis/55-officium-defunctorum.md) | [207]–[231] | done |
+| 1 Hiemalis | [Psalmi Graduales](text/1-hiemalis/56-psalmi-graduales.md) | [232]–[233] | done |
+| 1 Hiemalis | [Septem Psalmi Pænitentiales cum Litaniis](text/1-hiemalis/57-septem-psalmi-paenitentiales.md) | [233]–[244] | done |
+| 1 Hiemalis | [Ordo Commendationis animæ](text/1-hiemalis/58-ordo-commendationis-animae.md) | [244]–[251] | done |
+| 1 Hiemalis | [Benedictio mensæ](text/1-hiemalis/59-benedictio-mensae.md) | [252]–[254] | done |
+| 1 Hiemalis | [Itinerarium](text/1-hiemalis/60-itinerarium.md) | [254]–[255] | done |
+| 1 Hiemalis | everything else | iij–xcij, [256]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

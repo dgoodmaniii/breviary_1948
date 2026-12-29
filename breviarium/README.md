@@ -93,6 +93,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Feria V in Cœna Domini](text/2-verna/15-feria-v-in-coena-domini.md) | 450–470 | done |
 | 2 Verna | [Feria VI in Parasceve](text/2-verna/16-feria-vi-in-parasceve.md) | 471–485 | done |
 | 2 Verna | [Sabbato sancto](text/2-verna/17-sabbato-sancto.md) | 486–499 | done |
+| 2 Verna | [Dominica Resurrectionis et Octava Paschæ](text/2-verna/18-dominica-resurrectionis.md) | 500–522 | done |
+| 2 Verna | [Dominica in Albis et hebdomada I post Octavam Paschæ](text/2-verna/19-dominica-in-albis.md) | 522–540 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

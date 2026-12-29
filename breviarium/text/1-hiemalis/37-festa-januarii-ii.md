@@ -90,7 +90,7 @@
 [IN I VESPERIS]{#s-agnetis-in-i-vesperis .hour}
 :::
 
-[Sicubi I Vesperæ dicendæ sint integræ, Antiphonæ [de Laudibus 788;](#s-agnetis-ad-laudes) Psalmi ut in I Vesp. de Communi App. [3]<!-- ref pending: #commune-apostolorum, p. [3] -->]{.rubric}
+[Sicubi I Vesperæ dicendæ sint integræ, Antiphonæ [de Laudibus 788;](#s-agnetis-ad-laudes) Psalmi [ut in I Vesp. de Communi App. [3]](44-commune-apostolorum.md#commune-apostolorum)]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Eccli. 51, 1-3]{.citation}

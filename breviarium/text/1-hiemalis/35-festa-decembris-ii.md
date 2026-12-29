@@ -581,7 +581,7 @@ Amen.
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3]<!-- ref pending: #commune-apostolorum, p. [3] --> præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Apostolorum [3]](44-commune-apostolorum.md#commune-apostolorum) præter ea quæ hic habentur propria.]{.rubric}
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Quia vidísti me, \* Thoma, credidísti : beáti qui non vidérunt et credidérunt, allelúja.
 
@@ -593,7 +593,7 @@ Amen.
 
 [Et fit Commemoratio Feriæ.]{.rubric}
 
-[In I Nocturno Lectiones]{.rubric} Sic nos exístimet,<!-- ref pending: #lectiones-sic-nos-existimet, p. [9] --> [de eodem Communi. [9]<!-- ref pending: #lectiones-sic-nos-existimet, p. [9] -->]{.rubric}
+[In I Nocturno Lectiones]{.rubric} [Sic nos exístimet,](44-commune-apostolorum.md#lectiones-sic-nos-existimet) [[de eodem Communi. [9]](44-commune-apostolorum.md#lectiones-sic-nos-existimet)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-thomae-apostoli-in-ii-nocturno .nocturn}

@@ -18,13 +18,21 @@ ANCHOR = re.compile(r'@([\w-]+)@ ?')
 PAGE = re.compile(r'⟦([^⟧]+)⟧')
 
 
+def printed(label):
+    """C12 -> [12], C28-3 -> [28³]: the pages numbered in brackets from the Commune on."""
+    m = re.fullmatch(r'C(\d+)(?:-(\d))?', label)
+    return f"[{m.group(1)}{'⁰¹²³⁴⁵⁶⁷⁸⁹'[int(m.group(2))] if m.group(2) else ''}]" if m else label
+
+
 def pdf_of(pages, label):
     """Scan file and page inside it for a printed page label."""
-    for prefix, first, pdf, pos in pages:
-        m = re.fullmatch(re.escape(prefix) + r'(\d+)', label)
-        if m:
-            k = (int(pdf) - 1) * 50 + int(pos) - 1 + int(m.group(1)) - int(first)
-            return k // 50 + 1, k % 50 + 1
+    m = re.fullmatch(r'(.*?)(\d+)', label)
+    n = int(m.group(2))
+    rows = [r for r in pages if r[0] == m.group(1) and int(r[1]) <= n]
+    if rows:
+        _, first, pdf, pos = max(rows, key=lambda r: int(r[1]))
+        k = (int(pdf) - 1) * 50 + int(pos) - 1 + n - int(first)
+        return k // 50 + 1, k % 50 + 1
     raise SystemExit(f'no scan page known for p. {label}')
 
 
@@ -42,7 +50,7 @@ def expand(name, text, taken, cues=True):
     code = re.sub(r'^\d+-(psalterium-)?', '', name)
     blocks = re.split(r'\n\s*\n', text.strip())
     for i, b in enumerate(blocks):
-        m = re.match(r'(⟦\d+⟧)?= (?:psalm: )Psalmus (\d+)(?:, (\w+))?', b)
+        m = re.match(r'(⟦[^⟧]+⟧)?= (?:psalm: )Psalmus (\d+)(?:, (\w+))?', b)
         if m and '#' not in b.split('\n')[0]:
             ident = 'psalmus-' + m[2] + ('-' + m[3] if m[3] else '')
             if ident in taken:
@@ -158,9 +166,9 @@ def build(vol):
 
         body = [b for b in re.split(r'\n\s*\n', source[f].strip())]
         labels = PAGE.findall('\n'.join(body))
-        nums = [int(re.sub(r'\D', '', x)) for x in labels]
+        nums = [(a - 1) * 50 + b for a, b in (pdf_of(pages, x) for x in labels)]
         if nums != list(range(nums[0], nums[0] + len(nums))):
-            bad.append(f'{f.name}: page markers not consecutive: {nums}')
+            bad.append(f'{f.name}: page markers not consecutive: {labels}')
         done += len(nums)
         plain = [PAGE.sub('', ANCHOR.sub('', b)).strip() for b in body]
         bad += [f'{f.name}: printed twice running: {y[:60]}' for x, y in zip(plain, plain[1:]) if y and x == y]
@@ -169,7 +177,7 @@ def build(vol):
 
         def page(m):
             a, b = pdf_of(pages, m.group(1))
-            return f'<!-- brev_{name[0]}-{a}.pdf p. {b} = p. {m.group(1)} -->[]{{#pg-{m.group(1)}}}'
+            return f'<!-- brev_{name[0]}-{a}.pdf p. {b} = p. {printed(m.group(1))} -->[]{{#pg-{m.group(1)}}}'
 
         text = PAGE.sub(page, text)
         bad += [f'{me}: broken page marker: {x.strip()}' for x in text.split('\n') if '⟦' in x or '⟧' in x]

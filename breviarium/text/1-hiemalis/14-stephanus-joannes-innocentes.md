@@ -289,7 +289,7 @@ Amen.
 [DUPLEX II CLASSIS CUM OCTAVA SIMPLICI]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3]<!-- ref pending: #commune-apostolorum, p. [3] -->, præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Apostolorum [3]](44-commune-apostolorum.md#commune-apostolorum), præter ea quæ hic habentur propria.]{.rubric}
 
 []{#s-joannis-commemoratio}[Pro Commem. S. Joannis in [II Vesperis S. Stephani.](#s-stephani-in-ii-vesperis)]{.rubric}
 

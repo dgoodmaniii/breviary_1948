@@ -10,7 +10,7 @@
 [IN I VESPERIS]{#s-agathae-in-i-vesperis .hour}
 :::
 
-[Quando I Vesperæ dicendæ sint integræ, Añæ [de Laud. 860;](#s-agathae-ad-laudes) Psalmi ut in I Vesperis de Communi Ap. [3]<!-- ref pending: #commune-apostolorum, p. [3] -->]{.rubric}
+[Quando I Vesperæ dicendæ sint integræ, Añæ [de Laud. 860;](#s-agathae-ad-laudes) Psalmi [ut in I Vesperis de Communi Ap. [3]](44-commune-apostolorum.md#commune-apostolorum)]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Eccli. 51, 1-3]{.citation}
@@ -681,7 +681,7 @@ Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Designávit Dóminus,<!-- ref pending: #homilia-designavit-dominus, p. [27] --> [de Comm. Evang., cum Responsoriis de Comm. Conf. Pont. ibi notatis. [27]<!-- ref pending: #homilia-designavit-dominus, p. [27] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Designávit Dóminus,](44-commune-apostolorum.md#homilia-designavit-dominus) [de Comm. Evang., cum Responsoriis de Comm. Conf. Pont. [ibi notatis. [27]](44-commune-apostolorum.md#homilia-designavit-dominus)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ, alias]{.rubric}
 

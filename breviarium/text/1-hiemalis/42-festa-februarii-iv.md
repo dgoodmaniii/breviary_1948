@@ -186,7 +186,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 ℟. Elégit te Dóminus sacerdótem sibi, ad sacrificándum ei \* Hóstiam laudis. ℣. Immola Deo sacrifícium laudis, et redde Altíssimo vota tua. — Hóstiam. Glória Patri. Hóstiam.
 
-[Si hoc Festum ante Quadragesimam occurrerit in Sabbato, et annus non sit bissextilis, legitur ix Lectio de Homilia Vigiliæ anticipatæ S. Matthiæ ut in Vigiliis Apostolorum [1],<!-- ref pending: #vigilia-apostolorum, p. [1] --> et de ea fit Commem. ad Laudes post Commemorationem S. Pauli. In Quadragesima autem ix Lectio erit de Homilia Feriæ occurrentis cum Commemoratione de ea, et in Officio nihil fit de Vigilia. Alias]{.rubric}
+[Si hoc Festum ante Quadragesimam occurrerit in Sabbato, et annus non sit bissextilis, legitur ix Lectio de Homilia Vigiliæ anticipatæ S. Matthiæ [ut in Vigiliis Apostolorum [1],](44-commune-apostolorum.md#vigilia-apostolorum) et de ea fit Commem. ad Laudes post Commemorationem S. Pauli. In Quadragesima autem ix Lectio erit de Homilia Feriæ occurrentis cum Commemoratione de ea, et in Officio nihil fit de Vigilia. Alias]{.rubric}
 
 ::: heading
 [Lectio ix]{.lesson}
@@ -364,7 +364,7 @@ m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. [70] -
 [In Vigilia S. Matthiæ]{#in-vigilia-s-matthiae .feast} [Apostoli]{.rubric}
 :::
 
-[Omnia dicuntur ut pro Vigiliis Apostolorum in Communi. [1]<!-- ref pending: #vigilia-apostolorum, p. [1] -->]{.rubric}
+[Omnia dicuntur [ut pro Vigiliis Apostolorum in Communi. [1]](44-commune-apostolorum.md#vigilia-apostolorum)]{.rubric}
 
 <!-- brev_1-21.pdf p. 3 = p. 914 -->[]{#pg-914}
 
@@ -384,7 +384,7 @@ m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. [70] -
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3],<!-- ref pending: #commune-apostolorum, p. [3] --> præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Apostolorum [3],](44-commune-apostolorum.md#commune-apostolorum) præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [Oratio]{.oration}
@@ -438,7 +438,7 @@ m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. [70] -
 
 ℟. Dum stetéritis ante reges et prǽsides, nolíte cogitáre quómodo aut quid loquámini : \* Dábitur enim vobis in illa hora quid loquámini. ℣. Non enim vos estis qui loquímini; sed Spíritus Patris vestri, qui lóquitur in vobis. — Dábitur. Glória Patri. Dábitur.
 
-[In II Nocturno Lectiones]{.rubric} Fundaménta,<!-- ref pending: #lectiones-fundamenta, p. [21] --> [de Communi Apostolorum 2 loco. [21]<!-- ref pending: #lectiones-fundamenta, p. [21] -->]{.rubric}
+[In II Nocturno Lectiones]{.rubric} [Fundaménta,](44-commune-apostolorum.md#lectiones-fundamenta) [[de Communi Apostolorum 2 loco. [21]](44-commune-apostolorum.md#lectiones-fundamenta)]{.rubric}
 
 ::: heading
 [In III Nocturno]{#s-matthiae-in-iii-nocturno .nocturn}

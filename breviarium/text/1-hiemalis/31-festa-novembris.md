@@ -92,7 +92,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3]<!-- ref pending: #commune-apostolorum, p. [3] -->, præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi Apostolorum [3]](44-commune-apostolorum.md#commune-apostolorum), præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#s-andreae-in-i-vesperis .hour}

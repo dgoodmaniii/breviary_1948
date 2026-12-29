@@ -18,28 +18,28 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from build import expand
 
-STOP = re.compile(r'(⟦\d+⟧)?\s*(?:@[\w-]+@)?(=|\{|℣|Ant[:>]|$)|\(\[|! ')
+STOP = re.compile(r'(⟦[^⟧]+⟧)?\s*(?:@[\w-]+@)?(=|\{|℣|Ant[:>]|$)|\(\[|! ')
 
 
 def body(blocks, ident):
     for i, b in enumerate(blocks):
-        if b.lstrip('⟦0123456789⟧').startswith('=') and re.search(rf'#{re.escape(ident)}$', b, re.M):
+        if re.sub(r'^⟦[^⟧]+⟧\s*', '', b).startswith('=') and re.search(rf'#{re.escape(ident)}$', b, re.M):
             out = []
             for c in blocks[i + 1:]:
-                if re.fullmatch(r'⟦\d+⟧', c):
+                if re.fullmatch(r'⟦[^⟧]+⟧', c):
                     continue
                 if STOP.match(c) and not (re.search(r'preces: ', b) and c[0] in '℣['):
                     break
-                c = re.sub(r'\s*⟦\d+⟧\s*(?=\n)|^⟦\d+⟧', '', c)
-                c = re.sub(r'\s*⟦\d+⟧\s*', ' ', c)
+                c = re.sub(r'\s*⟦[^⟧]+⟧\s*(?=\n)|^⟦[^⟧]+⟧', '', c)
+                c = re.sub(r'\s*⟦[^⟧]+⟧\s*', ' ', c)
                 out.append(re.sub(r'@[\w-]+@', '', c))
             return '\n\n'.join(out)
 
 
 def unmark(t):
-    t = re.sub(r'\n⟦\d+⟧(?=\n)|⟦\d+⟧(?=\n\n)', '', t)
-    t = re.sub(r'(?<=\n)⟦\d+⟧|(?<=/ )⟦\d+⟧', '', t)
-    t = re.sub(r'\s*⟦\d+⟧\s*', ' ', t)
+    t = re.sub(r'\n⟦[^⟧]+⟧(?=\n)|⟦[^⟧]+⟧(?=\n\n)', '', t)
+    t = re.sub(r'(?<=\n)⟦[^⟧]+⟧|(?<=/ )⟦[^⟧]+⟧', '', t)
+    t = re.sub(r'\s*⟦[^⟧]+⟧\s*', ' ', t)
     return re.sub(r'@[\w-]+@| #[\w-]+$', '', t, flags=re.M)
 
 
@@ -70,10 +70,10 @@ def main():
             if '=>' in c:
                 old, repl = c.split('=>')
             else:
-                old = re.sub(r'^⟦\d+⟧\s?', '', c)
+                old = re.sub(r'^⟦[^⟧]+⟧\s?', '', c)
                 repl = c
             if repl.endswith('~~'):
-                repl, old = repl[:-2], re.sub(r'^⟦\d+⟧\s?|~~$', '', old)
+                repl, old = repl[:-2], re.sub(r'^⟦[^⟧]+⟧\s?|~~$', '', old)
             old, repl = old.replace('\\n', '\n'), repl.replace('\\n', '\n')
             if new.count(old) != 1:
                 errors.append(f'{m[1]} {ident}: "{old}" found {new.count(old)} times')

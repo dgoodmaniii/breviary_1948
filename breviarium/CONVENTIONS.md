@@ -25,6 +25,7 @@ Everything is marked by meaning; there are no `#` headings.
 | Source | Meaning |
 |---|---|
 | `⟦12⟧` | printed page 12 begins |
+| `⟦C12⟧`, `⟦C28-3⟧` | printed page [12], [28³] begins: the pages numbered in brackets, from the Commune Sanctorum on (`#pg-C12`, `#pg-C28-3`) |
 | `= hour: Ad Laudes #id` | heading line; ` ; ` separates two parts on one line |
 | `{…}` | rubric |
 | `{ant\|Ant.}` | label (`ant`, `inv`, `ps`, `ben`, `br`, `abs`, `cap`, `hymn`, `ver`, `sea`) |

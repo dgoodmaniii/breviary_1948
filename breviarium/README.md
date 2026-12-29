@@ -216,10 +216,11 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Preces ante et post Missam](text/3-aestiva/66-preces-ante-et-post-missam.md) | [251]–[269] | done |
 | 3 Æstiva | [Litaniæ; Consecratio Sacratissimo Cordi Jesu](text/3-aestiva/67-litaniae-et-consecratio-ss-cordi-jesu.md) | [270]–[276] | done |
 | 3 Æstiva | [Benedictiones variæ; Formulæ brevissimæ](text/3-aestiva/68-benedictiones-variae-et-formulae-brevissimae.md) | [276]–[280] | done |
-| 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 
-The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
+The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. The scan of volume 3 likewise begins at p. 1 and ends at p. [280]. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
+
+Pages [1]–[189] and [202]–[280] of volume 3 are, with few exceptions, printed from the same plates as volume 1. There the text of volume 1 was carried over, the two scans were laid over each other to find the places that differ, and those places, with the pages set anew, were read from volume 3.
 
 One table departs from the print: the *Tabella temporaria Festorum mobilium* (p. xxij) now gives 2027–2057. The printed years, 1942–1974, are in `src/1-hiemalis/tabella-temporaria-1942-1974.tsv`.
 

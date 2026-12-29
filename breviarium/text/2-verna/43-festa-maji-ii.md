@@ -382,7 +382,7 @@
 [IN II VESPERIS]{#s-joannis-ante-portam-latinam-in-ii-vesperis .hour}
 :::
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} In fervéntis \* ólei dólium missus beátus Joánnes Apóstolus, divína se protegénte grátia, illǽsus exívit, allelúja.
 
@@ -393,12 +393,12 @@
 
 [S. Stanislai]{#s-stanislai .feast} [Episcopi et Martyris]{.rubric}
 
-[Duplex [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
+[Duplex [[74]](55-commune-martyrum-tempore-paschali.md#commune-martyrum-tempore-paschali)]{.rank}
 :::
 
 [Ant.]{.antiphon} Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 ::: heading
 [Oratio]{#oratio-s-stanislai .oration}
@@ -446,7 +446,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Ego sum vitis vera,<!-- ref pending: #homilia-ego-sum-vitis-vera, p. C77 --> [de Communi Martyrum Tempore Paschali 1 loco. [77]<!-- ref pending: #homilia-ego-sum-vitis-vera, p. C77 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Ego sum vitis vera,](55-commune-martyrum-tempore-paschali.md#homilia-ego-sum-vitis-vera) [[de Communi Martyrum Tempore Paschali 1 loco. [77]](55-commune-martyrum-tempore-paschali.md#homilia-ego-sum-vitis-vera)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 
@@ -454,7 +454,7 @@
 [AD LAUDES]{#s-stanislai-ad-laudes .hour}
 :::
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Fíliæ Jerúsalem, \* veníte et <!-- brev_2-19.pdf p. 42 = p. 942 -->[]{#pg-942} vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 

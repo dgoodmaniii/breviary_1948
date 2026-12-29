@@ -600,7 +600,7 @@ Laudet univérsitas. Amen.
 
 [Ant.]{.antiphon} Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 ::: heading
 [Oratio]{.oration}

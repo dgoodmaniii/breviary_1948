@@ -86,7 +86,7 @@
 
 [Omnia [de Communi Apostolorum Tempore Paschali [4],](52-commune-apostolorum.md#commune-apostolorum-tempore-paschali) præter Orationem et Lectiones, ut infra.]{.rubric}
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Lux perpétua \* lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
@@ -226,7 +226,7 @@
 [AD LAUDES]{#s-barnabae-ad-laudes .hour}
 :::
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Fíliæ Jerúsalem, \* veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 
@@ -240,7 +240,7 @@
 [IN II VESPERIS]{#s-barnabae-in-ii-vesperis .hour}
 :::
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sancti et justi, \* in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
 
@@ -270,7 +270,7 @@
 
 [Ant.]{.antiphon} Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 ::: heading
 [Oratio]{#oratio-ss-basilidis-cyrini-naboris-et-nazarii .oration}
@@ -294,7 +294,7 @@
 
 [Ant.]{.antiphon} Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Oratio]{.rubric} [Sanctórum Mártyrum, [ut supra. 1040]{.rubric}](#oratio-ss-basilidis-cyrini-naboris-et-nazarii)
 
@@ -396,7 +396,7 @@
 
 [Ant.]{.antiphon} Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 ::: heading
 [Oratio]{#oratio-ss-viti-modesti-atque-crescentiae .oration}
@@ -410,7 +410,7 @@
 
 [Ant.]{.antiphon} Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 ::: heading
 [Die 18 Junii]{#dies-18-junii .day}
@@ -436,7 +436,7 @@
 
 [Ant.]{.antiphon} Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 ::: heading
 [Oratio]{#oratio-ss-marci-et-marcelliani .oration}
@@ -460,7 +460,7 @@
 
 [Ant.]{.antiphon} Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Oratio]{.rubric} [Præsta, [ut supra.]{.rubric}](#oratio-ss-marci-et-marcelliani)
 
@@ -498,7 +498,7 @@
 
 [Ant.]{.antiphon} Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 ::: heading
 [Oratio]{#oratio-ss-gervasii-et-protasii .oration}
@@ -526,6 +526,6 @@
 
 [Ant.]{.antiphon} Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Oratio]{.rubric} [Deus, qui nos, [ut supra.]{.rubric}](#oratio-ss-gervasii-et-protasii)

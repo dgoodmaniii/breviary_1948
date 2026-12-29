@@ -22,7 +22,7 @@
 
 [Ant.]{.antiphon} Sancti et justi, \* in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Oratio]{.rubric} [Semper nos, [ut supra.]{.rubric}](45-festa-maji-iii.md#oratio-ss-nerei-achillei-domitillae-et-pancratii-ad-laudes)
 
@@ -139,12 +139,12 @@
 
 [S. Bonifatii]{#s-bonifatii .feast} [Martyris]{.rubric}
 
-[Simplex [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
+[Simplex [[74]](55-commune-martyrum-tempore-paschali.md#commune-martyrum-tempore-paschali)]{.rank}
 :::
 
 [Ant.]{.antiphon} Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 ::: heading
 [Oratio]{#oratio-s-bonifatii .oration}
@@ -160,7 +160,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Fíliæ Jerúsalem, \* veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 

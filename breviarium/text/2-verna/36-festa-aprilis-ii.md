@@ -3,7 +3,7 @@
 
 [S. Hermenegildi]{#s-hermenegildi .feast} [Mart.]{.rubric}
 
-[Semiduplex [[33]](53-commune-unius-martyris.md#commune-unius-martyris) vel [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
+[Semiduplex [[33]](53-commune-unius-martyris.md#commune-unius-martyris) vel [[74]](55-commune-martyrum-tempore-paschali.md#commune-martyrum-tempore-paschali)]{.rank}
 
 [IN I VESPERIS]{#s-hermenegildi-in-i-vesperis .hour}
 
@@ -66,7 +66,7 @@ Flamen láudibus éfferant. Amen.
 [Tempore Paschali]{.season}
 :::
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Lux perpétua \* lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
@@ -96,7 +96,7 @@ Flamen láudibus éfferant. Amen.
 
 [Hymnus]{.rubric} [Regáli sólio, [ut supra.]{.rubric}](#hymnus-regali-solio)
 
-[In I Nocturno Tempore Quadragesimæ, et si Tempore Paschali dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} Fratres : Debitóres,<!-- ref pending: #lectiones-fratres-debitores, p. C57 --> [de Communi plurimorum Martyrum extra Tempus Paschale, cum Responsoriis de Communi unius Martyris pro temporis qualitate ibi notatis. [57]<!-- ref pending: #lectiones-fratres-debitores, p. C57 -->]{.rubric}
+[In I Nocturno Tempore Quadragesimæ, et si Tempore Paschali dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} [Fratres : Debitóres,](54-commune-plurimorum-martyrum.md#lectiones-fratres-debitores) [de Communi plurimorum Martyrum extra Tempus Paschale, cum Responsoriis de Communi unius Martyris pro temporis qualitate [ibi notatis. [57]](54-commune-plurimorum-martyrum.md#lectiones-fratres-debitores)]{.rubric}
 
 <!-- brev_2-17.pdf p. 30 = p. 830 -->[]{#pg-830}
 
@@ -265,10 +265,10 @@ Flamen láudibus éfferant. Amen.
 
 [S. Justini]{#s-justini .feast} [Martyris]{.rubric}
 
-[Duplex [[33]](53-commune-unius-martyris.md#commune-unius-martyris) vel [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
+[Duplex [[33]](53-commune-unius-martyris.md#commune-unius-martyris) vel [[74]](55-commune-martyrum-tempore-paschali.md#commune-martyrum-tempore-paschali)]{.rank}
 :::
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Lux perpétua \* lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
@@ -294,7 +294,7 @@ Flamen láudibus éfferant. Amen.
 
 [Ant.]{.antiphon} Sancti et justi, in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Oratio]{.rubric} [Deus, qui beátum, [ut supra.]{.rubric}](#oratio-s-hermenegildi)
 
@@ -306,7 +306,7 @@ Flamen láudibus éfferant. Amen.
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. C54 -->
+℣. [Lætámini in Dómino.](54-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Tempore Paschali]{.season}
@@ -324,7 +324,7 @@ Flamen láudibus éfferant. Amen.
 
 [P]{.lettrine}ræsta, quǽsumus, omnípotens Deus : ut, qui sanctórum Mártyrum tuórum Tibúrtii, Valeriáni et Máximi solémnia cólimus; eórum étiam virtútes imitémur. Per Dóminum.
 
-[In I Nocturno Tempore Quadragesimæ, et si Tempore Paschali dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} Fratres : Debitóres,<!-- ref pending: #lectiones-fratres-debitores, p. C57 --> [de Communi plurimorum Martyrum extra Tempus Paschale, cum Responsoriis de Communi unius Martyris pro temporis qualitate ibi notatis. [57]<!-- ref pending: #lectiones-fratres-debitores, p. C57 -->]{.rubric}
+[In I Nocturno Tempore Quadragesimæ, et si Tempore Paschali dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} [Fratres : Debitóres,](54-commune-plurimorum-martyrum.md#lectiones-fratres-debitores) [de Communi plurimorum Martyrum extra Tempus Paschale, cum Responsoriis de Communi unius Martyris pro temporis qualitate [ibi notatis. [57]](54-commune-plurimorum-martyrum.md#lectiones-fratres-debitores)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-justini-in-ii-nocturno .nocturn}
@@ -492,7 +492,7 @@ Flamen láudibus éfferant. Amen.
 [Tempore Paschali]{.season}
 :::
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Fíliæ Jerúsalem, \* veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 
@@ -510,7 +510,7 @@ Flamen láudibus éfferant. Amen.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. C67 -->
+℣. [Exsultábunt Sancti.](54-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 ::: heading
 [Tempore Paschali]{.season}
@@ -518,7 +518,7 @@ Flamen láudibus éfferant. Amen.
 
 [Ant.]{.antiphon} Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 ::: heading
 [Oratio]{.oration}
@@ -540,7 +540,7 @@ Flamen láudibus éfferant. Amen.
 [Tempore Paschali]{.season}
 :::
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sancti et justi, \* in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
 
@@ -553,7 +553,7 @@ Flamen láudibus éfferant. Amen.
 
 [S. Aniceti]{#s-aniceti .feast} [Papæ et Martyris]{.rubric}
 
-[Simplex [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
+[Simplex [[74]](55-commune-martyrum-tempore-paschali.md#commune-martyrum-tempore-paschali)]{.rank}
 
 [Extra Tempus Paschale]{.variant}
 :::
@@ -566,7 +566,7 @@ Flamen láudibus éfferant. Amen.
 [Tempore Paschali]{.season}
 :::
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Lux perpétua \* lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
@@ -598,6 +598,6 @@ Flamen láudibus éfferant. Amen.
 [Tempore Paschali]{.season}
 :::
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.

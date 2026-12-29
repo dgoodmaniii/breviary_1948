@@ -110,7 +110,7 @@ Amen.
 
 [Ant.]{.antiphon} Sancti et justi, in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 ::: heading
 [Oratio]{.oration}

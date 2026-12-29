@@ -455,12 +455,12 @@
 
 [Sanctorum Quadraginta Martyrum]{#ss-quadraginta-martyrum .feast}
 
-[Semiduplex [53]<!-- ref pending: #commune-plurimorum-martyrum, p. C53 -->]{.rank}
+[Semiduplex [[53]](54-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rank}
 :::
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. C54 -->
+℣. [Lætámini in Dómino.](54-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{.oration}
@@ -470,7 +470,7 @@
 
 [Et fit Commemoratio Feriæ.]{.rubric}
 
-[In I Nocturno Lectiones]{.rubric} Fratres : Debitóres,<!-- ref pending: #lectiones-fratres-debitores, p. C57 --> [de Communi plurimorum Martyrum extra Tempus Paschale. [57]<!-- ref pending: #lectiones-fratres-debitores, p. C57 -->]{.rubric}
+[In I Nocturno Lectiones]{.rubric} [Fratres : Debitóres,](54-commune-plurimorum-martyrum.md#lectiones-fratres-debitores) [[de Communi plurimorum Martyrum extra Tempus Paschale. [57]](54-commune-plurimorum-martyrum.md#lectiones-fratres-debitores)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#ss-quadraginta-martyrum-in-ii-nocturno .nocturn}
@@ -500,7 +500,7 @@
 
 ℟. Tamquam aurum in fornáce probávit eléctos Dóminus, et quasi holocáusti hóstiam accépit illos; et in témpore erit respéctus illórum, \* Quóniam donum et pax est eléctis Dei. ℣. Qui confídunt in illum, intélligent veritátem : et fidéles in dilectióne acquiéscent illi. — Quóniam. Glória Patri. Quóniam.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Descéndens Jesus,<!-- ref pending: #homilia-descendens-jesus, p. C71 --> [de Communi plurimorum Martyrum extra Tempus Paschale 2 loco. [66]<!-- ref pending: #homilia-descendens-jesus, p. C71 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Descéndens Jesus,](54-commune-plurimorum-martyrum.md#homilia-descendens-jesus) [[de Communi plurimorum Martyrum extra Tempus Paschale 2 loco. [66]](54-commune-plurimorum-martyrum.md#homilia-descendens-jesus)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 
@@ -508,7 +508,7 @@
 [AD LAUDES]{#ss-quadraginta-martyrum-ad-laudes .hour}
 :::
 
-℣. Exsultábunt sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. C67 -->
+℣. [Exsultábunt sancti.](54-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
@@ -524,7 +524,7 @@
 [IN VESPERIS]{#ss-quadraginta-martyrum-in-ii-vesperis .hour}
 :::
 
-℣. Exsultábunt sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. C67 -->
+℣. [Exsultábunt sancti.](54-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Gaudent in cælis \* ánimæ Sanctórum, qui Christi vestígia sunt secúti : et quia pro ejus amóre sánguinem suum fudérunt, ídeo cum Christo exsúltant sine fine.
 

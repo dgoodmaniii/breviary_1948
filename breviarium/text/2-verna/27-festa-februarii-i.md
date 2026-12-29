@@ -940,10 +940,10 @@ Exémpla patrum súbsequi. Amen.
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. C54 -->
+℣. [Lætámini in Dómino.](54-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
-[Oratio]{.oration} [C 3<!-- ref pending: #commune-plurimorum-martyrum-oratio-3, p. C55 -->]{.oration}
+[Oratio]{.oration} [[C 3](54-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos ánnua sanctórum Mártyrum tuórum Faustíni et Jovítæ solemnitáte lætíficas : concéde propítius; ut, quorum gaudémus méritis, accendámur exémplis. Per Dóminum.

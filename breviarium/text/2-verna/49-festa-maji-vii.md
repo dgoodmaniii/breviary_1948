@@ -91,12 +91,12 @@
 
 [S. Felicis I]{#s-felicis-i .feast} [Papæ et Martyris]{.rubric}
 
-[Simplex [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
+[Simplex [[74]](55-commune-martyrum-tempore-paschali.md#commune-martyrum-tempore-paschali)]{.rank}
 :::
 
 [Ant.]{.antiphon} Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 ::: heading
 [Oratio]{#oratio-s-felicis-i .oration}
@@ -114,7 +114,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Fíliæ Jerúsalem, \* veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 

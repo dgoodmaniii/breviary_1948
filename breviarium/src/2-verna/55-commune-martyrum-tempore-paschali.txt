@@ -1,0 +1,435 @@
+= section: Commune unius aut plurimorum Martyrum ; season: TEMPORE PASCHALI #commune-martyrum-tempore-paschali
+= hour: IN I VESPERIS #commune-martyrum-tempore-paschali-in-i-vesperis
+
+{Antiphonæ et Psalmi [ut in I. Vesperis de Comm. Apost. Tempore Paschali. [4]](#commune-apostolorum-tempore-paschali-in-i-vesperis)}
+
+= capitulum: Capitulum ; citation: Sap. 5, 1 #commune-martyrum-tempore-paschali-capitulum
+
+^S^tabunt justi in magna constántia advérsus eos, qui se angustiavérunt et qui abstulérunt labóres eórum.
+
+= variant: Pro uno Martyre
+
+= hymn: Hymnus #hymnus-deus-tuorum-militum-tempore-paschali
+
+/ ^D^eus, tuórum mílitum
+/ Sors et coróna, prǽmium,
+/ Laudes canéntes Mártyris
+/ Absólve nexu críminis.
+
+/ Hic nempe mundi gáudia
+/ Et blanda fraudum pábula
+/ Imbúta felle députans,
+/ Pervénit ad cæléstia.
+
+/ Pœnas cucúrrit fórtiter
+/ Et sústulit viríliter,
+/ Fundénsque pro te sánguinem,
+/ Ætérna dona póssidet.
+
+/ Ob hoc precátu súpplici
+/ Te póscimus, piíssime :
+/ In hoc triúmpho Mártyris
+/ Dimítte noxam sérvulis.
+
+/ * Deo Patri sit glória,
+/ Et Fílio, qui a mórtuis
+/ Surréxit, ac Paráclito,
+/ In sempitérna sǽcula.
+/ Amen.
+
+{¶ Ab Ascensione autem usque ad Feriam VI ante Vigiliam Pentecostes inclusive, etiam in aliis Hymnis ejusdem metri, nisi aliter notetur, dicitur :}
+
+/ * Jesu, tibi sit glória,
+/ Qui victor in cælum redis,
+/ Cum Patre, et almo Spíritu,
+/ In sempitérna sǽcula.
+/ Amen.
+
+⟦C75⟧
+
+= variant: Pro pluribus Martyribus
+
+= hymn: Hymnus #hymnus-rex-gloriose-martyrum-tempore-paschali
+
+/ ^R^ex glorióse Mártyrum,
+/ Coróna confiténtium,
+/ Qui respuéntes térrea
+/ Perdúcis ad cæléstia :
+
+/ Aurem benígnam prótinus
+/ Inténde nostris vócibus :
+/ Trophǽa sacra pángimus :
+/ Ignósce quod delíquimus.
+
+/ Tu vincis inter Mártyres
+/ Parcísque Confessóribus :
+/ Tu vince nostra crímina,
+/ Largítor indulgéntiæ.
+
+/ * Deo Patri sit glória,
+/ Et Fílio, qui a mórtuis
+/ Surréxit, ac Paráclito,
+/ In sempitérna sǽcula.
+/ Amen.
+
+@versus-sancti-et-justi@℣. Sancti et justi, in Dómino gaudéte, allelúja. ℟. Vos elégit Deus in hereditátem sibi, allelúja.
+
+{Ad Magnif.} Ant: Lux perpétua * lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
+
+= variant: In II Vesperis
+
+@versus-pretiosa@℣. Pretiósa in conspéctu Dómini, allelúja. ℟. Mors Sanctórum ejus, allelúja.
+
+{Ad Magnif.} Ant: Sancti et justi, * in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
+
+{[Oratio ut ad Laudes.](#commune-martyrum-tempore-paschali-oratio-1)}
+
+{[Completorium de Dominica.](#psalterium-dominica-ad-completorium)}
+
+= hour: AD MATUTINUM #commune-martyrum-tempore-paschali-ad-matutinum
+
+{inv|Invit.} Exsúltent in Dómino Sancti, * Allelúja. {Ps. 94} [Veníte.](#psalmus-94)
+
+= variant: Pro uno Martyre
+
+{Hymnus} [Deus, tuórum mílitum, {ut supra. [74]}](#hymnus-deus-tuorum-militum-tempore-paschali)
+
+= variant: Pro pluribus Martyribus
+
+= hymn: Hymnus #hymnus-christo-profusum-sanguinem-tempore-paschali
+
+/ ^C^hristo profúsum sánguinem
+/ Et Mártyrum victórias
+/ Dignámque cælo láuream
+/ Lætis sequámur vócibus.
+
+/ Terróre victo sǽculi
+/ Pœnísque spretis córporis,
+/ Mortis sacræ compéndio
+/ Vitam beátam póssident.
+
+/ Tradúntur igni Mártyres
+/ Et bestiárum déntibus;
+/ Armáta sævit úngulis
+/ Tortóris insáni manus.
+
+/ Nudáta pendent víscera,
+/ Sanguis sacrátus fúnditur;
+/ Sed pérmanent immóbiles
+/ Vitæ perénnis grátia.
+
+{¶ Sequens Conclusio numquam mutatur.}
+
+/ Te nunc, Redémptor, quǽsumus,
+/ Ut Mártyrum consórtio
+/ Jungas precántes sérvulos
+/ In sempitérna sǽcula.
+/ Amen.
+
+= nocturn: In I Nocturno #commune-martyrum-tempore-paschali-in-i-nocturno
+
+Ant: Stabunt justi * in magna constántia ⟦C76⟧ advérsus eos, qui se angustiavérunt, allelúja.
+
+{Sub una tantum Antiphona in quolibet Nocturno, dicuntur Psalmi cum Ant. et Versu ut in Communi unius aut plurimorum Martyrum extra Tempus Paschale, pro qualitate Festi.} [{[35]}](#commune-unius-martyris-in-i-nocturno) {vel} [{[55]}](#commune-plurimorum-martyrum-in-i-nocturno)
+
+℣. Sancti et justi, in Dómino gaudéte, allelúja. ℟. Vos elégit Deus in hereditátem sibi, allelúja.
+
+{abs|Absolutio} [Exáudi Dómine.](#absolutio-exaudi-domine)
+
+{ben|Benedictio} [Benedictióne.](#benedictiones-i-nocturni)
+
+{Lectiones et Responsoria I Nocturni de Communi unius aut plurimorum Martyrum extra Tempus Paschale, pro qualitate Festi,} [{[37]}](#lectiones-a-mileto) {vel} [{[57]}](#lectiones-fratres-debitores) {cum ℟℟. pro Tempore Paschali ibidem notatis.}
+
+= nocturn: In II Nocturno #commune-martyrum-tempore-paschali-in-ii-nocturno
+
+Ant: Ecce * quómodo computáti sunt inter fílios Dei, et inter Sanctos sors illórum est, allelúja.
+
+℣. Lux perpétua lucébit Sanctis tuis, Dómine, allelúja. ℟. Et ætérnitas témporum, allelúja.
+
+{abs|Absolutio} [Ipsíus píetas.](#absolutio-ipsius-pietas)
+
+{ben|Benedictio} [Deus Pater.](#benedictiones-ii-nocturni)
+
+= source: Sermo sancti Ambrósii Epíscopi
+
+= lesson: Lectio iv ; citation: Sermo 22
+
+^^D^^ignum et cóngruum est, fratres, ut post lætítiam Paschæ, quam in Ecclésia celebrávimus, gáudia nostra cum sanctis Martýribus conferámus; et iis annuntiémus Domínicæ resurrectiónis glóriam, qui consórtes sunt Domínicæ passiónis. Qui enim sócii sunt contuméliæ, debent et partícipes esse lætítiæ. Ita enim dicit beátus Apóstolus : Sicut sócii passiónum estis, et resurrectiónis éritis; si tolerábimus, inquit, et conregnábimus. Qui ergo toleravérunt mala propter Christum, debent et glóriam habére cum Christo.
+
+℟. Lux perpétua lucébit Sanctis tuis, Dómine, * Et ætérnitas témporum, allelúja, allelúja. ℣. Lætítia sempitérna erit super cápita eórum : gáudium et exsultatiónem obtinébunt. — Et ætérnitas.
+
+{ben|Bened.} [Christus perpétuæ.](#benedictio-v)
+
+= lesson: Lectio v
+
+^A^nnuntiémus, inquam, sanctis Martýribus Domínicæ Paschæ grátiam : ut, dum sepultúræ illíus prædicámus reseráta claustra, et horum sepúlcra reseréntur; dum corpus illíus mórtuum dícimus, tepéntibus venis, súbito viguísse, horum quoque membra jam frígida immortalitátis calóre foveántur. Eadem enim rátio Mártyres súscitat, quæ et Dóminum suscitávit. Nam, sicut viam passiónis ⟦C77⟧ ejus expérti sunt, ita experiéntur et vitæ. Scriptum est enim in Psalmo : Notas mihi fecísti vias vitæ. Hoc útique in resurrectióne ex persóna dícitur Salvatóris; ut, qui dum post mortem ab ínferis redit ad súperos, incípiat notam habére viam vitæ, quæ ante habebátur ignóta.
+
+℟. In servis suis, allelúja, * Consolábitur Deus, allelúja. ℣. Judicábit Dóminus pópulum suum, et in servis suis. — Consolábitur.
+
+{ben|Bened.} [Ignem sui amóris.](#benedictio-vi)
+
+= lesson: Lectio vi
+
+^I^gnóta enim erat ante Christi advéntum via vitæ, quæ nullíus adhuc resurgéntis fúerat temeráta vestígio. At, ubi Dóminus resurréxit, nota facta, solo attríta est plurimórum; de quibus sanctus Evangelísta ait : Multórum córpora Sanctórum surrexérunt cum eo, et introiérunt in sanctam civitátem. Unde, cum Dóminus in resurrectióne sua díxerit : Notas mihi fecísti vias vitæ, póssumus et nos jam dícere Dómino : Notas fecísti nobis vias vitæ. Ipse enim nobis notas fecit vias vitæ, qui nobis sémitam manifestávit ad vitam. Notas enim mihi fecit vias vitæ, cum me dócuit fidem, misericórdiam, justítiam, castitátem; his enim pervenítur itinéribus ad salútem.
+
+℟. Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus * In die solemnitátis et lætítiæ, allelúja. ℣. Quóniam confortávit seras portárum tuárum, benedíxit fílios tuos in te. — In. Glória Patri. In.
+
+= nocturn: In III Nocturno #commune-martyrum-tempore-paschali-in-iii-nocturno
+
+Ant: Lux perpétua * lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
+
+℣. Lætítia sempitérna super cápita eórum, allelúja. ℟. Gáudium et exsultatiónem obtinébunt, allelúja.
+
+{abs|Absolutio} [A vínculis.](#absolutio-a-vinculis)
+
+{ben|Bened.} [Evangélica léctio.](#benedictiones-iii-nocturni)
+
+{Lectiones sequentes III Nocturni dicuntur in Festo unius Martyris. In Festo autem plurimorum Martyrum Homilia in Evangelium} [Ego sum vitis, vos pálmites,](#homilia-ego-sum-vitis-vos-palmites) {quæ ponitur [infra 2 loco. [83]](#homilia-ego-sum-vitis-vos-palmites)}
+
+= source: Léctio sancti Evangélii secúndum Joánnem #homilia-ego-sum-vitis-vera
+
+= lesson: Lectio vii ; citation: Cap. 15, 1-7
+
+^I^n illo témpore : Dixit Jesus discípulis suis : Ego sum vitis vera, et ⟦C78⟧ Pater meus agrícola est. Et réliqua.
+
+= source: Homilía sancti Augustíni Epíscopi
+= citation: Tract. 80 in Joannem
+
+^^I^^ste locus evangélicus, fratres, ubi se dicit Dóminus vitem et discípulos suos pálmites, secúndum hoc dicit, quod est caput Ecclésiæ nosque membra ejus, mediátor Dei et hóminum, homo Christus Jesus. Uníus quippe natúræ sunt vitis et pálmites. Propter quod cum esset Deus, cujus natúræ non sumus, factus est homo, ut in illo esset vitis humána natúra, cujus et nos hómines pálmites esse possémus.
+
+℟. Ego sum vitis vera, et vos pálmites : * Qui manet in me, et ego in eo, hic fert fructum multum, allelúja, allelúja. ℣. Sicut diléxit me Pater, et ego diléxi vos. — Qui.
+
+{Feria III et VI infra hebdomadam I et II post Octavam Paschæ, quoties in I Nocturno Lectiones fuerint de Scriptura occurrenti cum suis Responsoriis de Tempore, loco præcedentis Responsorii dicitur sequens}
+
+℟. Tristítia vestra, allelúja, * Convertétur in gáudium, allelúja, allelúja. ℣. Mundus autem gaudébit, vos vero contristabímini, sed tristítia vestra. — Convertétur.
+
+{ben|Benedictio} [Cujus {vel} Quorum festum cólimus.](#benedictio-viii)
+
+= lesson: Lectio viii
+
+^Q^uid ergo est, Ego sum vitis vera? Numquid ut ádderet, vera, hoc ad eam vitem rétulit, unde ista similitúdo transláta est? Sic enim dícitur vitis per similitúdinem, non per proprietátem, quemádmodum dícitur ovis, agnus, leo, petra, lapis anguláris, et cétera hujúsmodi; quæ magis ipsa sunt vera, ex quibus ducúntur istæ similitúdines, non proprietátes. Sed cum dicit, Ego sum vitis vera, ab illa se útique discérnit, cui dícitur : Quómodo convérsa es in amaritúdinem, vitis aliéna? Nam quo pacto est vitis vera, quæ exspectáta est ut fáceret uvam, fecit autem spinas?
+
+℟. Cándidi facti sunt Nazarǽi ejus, allelúja; splendórem Deo dedérunt, allelúja : * Et sicut lac coaguláti sunt, allelúja, allelúja. ℣. Candidióres nive, nitidióres lacte, rubicundióres ébore antíquo, sapphíro pulchrióres. — Et. Glória. Et.
+
+{ben|Benedictio} [Ad societátem.](#benedictio-ix)
+
+= lesson: Lectio ix
+
+^E^go sum, inquit, vitis vera, et Pater meus agrícola est. Numquid ⟦C79⟧ unum sunt agrícola et vitis? Secúndum hoc ergo vitis Christus, secúndum quod ait : Pater major me est. Secúndum autem id, quod ait : Ego et Pater unum sumus; et ipse agrícola est; nec talis, quales sunt, qui extrínsecus operándo éxhibent ministérium; sed talis, ut det étiam intrínsecus increméntum. Nam, neque qui plantat est áliquid, neque qui rigat; sed, qui increméntum dat, Deus. Sed útique Deus est Christus, quia Deus erat Verbum; unde ipse et Pater unum sunt. Et, si Verbum caro factum est, quod non erat, manet quod erat.
+
+[Te Deum laudámus.](#te-deum)
+
+= hour: AD LAUDES ; rubric: et per Horas, Añæ #commune-martyrum-tempore-paschali-ad-laudes
+
+{ant|1} Sancti tui, * Dómine, florébunt sicut lílium, allelúja : et sicut odor bálsami erunt ante te, allelúja.
+
+{[Psalmi de Dominica 1 loco.](#psalterium-dominica-ad-laudes)}
+
+{ant|2} In cæléstibus regnis * Sanctórum habitátio est, allelúja : et in ætérnum réquies eórum, allelúja.
+
+{ant|3} In velaménto * clamábant Sancti tui, Dómine, allelúja, allelúja, allelúja.
+
+{ant|4} Spíritus et ánimæ * justórum, hymnum dícite Deo nostro, allelúja, allelúja.
+
+{ant|5} Fulgébunt justi * sicut sol in conspéctu Dei, allelúja.
+
+= capitulum: Capitulum ; citation: Sap. 5, 1 #commune-martyrum-tempore-paschali-capitulum-ad-laudes
+
+^S^tabunt justi in magna constántia advérsus eos, qui se angustiavérunt et qui abstulérunt labóres eórum.
+
+= variant: Pro uno Martyre
+
+= hymn: Hymnus #hymnus-invicte-martyr-tempore-paschali
+
+/ ^I^nvícte Martyr, únicum
+/ Patris secútus Fílium,
+/ Victis triúmphas hóstibus,
+/ Victor fruens cæléstibus.
+
+/ Tui precátus múnere
+/ Nostrum reátum dílue,
+/ Arcens mali contágium,
+/ Vitæ repéllens tǽdium.
+
+/ Solúta sunt jam víncula
+/ Tui sacráti córporis :
+/ Nos solve vinclis sǽculi
+/ Dono supérni Núminis.
+
+/ * Deo Patri sit glória,
+/ Et Fílio, qui a mórtuis
+/ Surréxit, ac Paráclito,
+/ In sempitérna sǽcula.
+/ Amen.
+
+{¶ Ab Ascensione autem usque ad Feriam VI ante Vigiliam Pentecostes inclusive, etiam in aliis Hymnis ejusdem metri, nisi aliter notetur, dicitur :}
+
+/ * Jesu, tibi sit glória,
+/ Qui victor in cælum redis,
+/ Cum Patre, et almo Spíritu,
+/ In sempitérna sǽcula.
+/ Amen.
+
+⟦C80⟧
+
+= variant: Pro pluribus Martyribus
+
+= hymn: Hymnus
+
+/ ^R^ex glorióse Mártyrum,
+/ Coróna confiténtium,
+/ Qui respuéntes térrea
+/ Perdúcis ad cæléstia :
+
+/ Aurem benígnam prótinus
+/ Inténde nostris vócibus :
+/ Trophǽa sacra pángimus :
+/ Ignósce quod delíquimus.
+
+/ Tu vincis inter Mártyres
+/ Parcísque Confessóribus :
+/ Tu vince nostra crímina,
+/ Largítor indulgéntiæ.
+
+/ * Deo Patri sit glória,
+/ Et Fílio, qui a mórtuis
+/ Surréxit, ac Paráclito,
+/ In sempitérna sǽcula.
+/ Amen.
+
+℣. Pretiósa in conspéctu Dómini, allelúja. ℟. Mors Sanctórum ejus, allelúja.
+
+{Ad Bened.} Ant: Fíliæ Jerúsalem, * veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
+
+= variant: Pro uno Martyre Pont.
+= oration: 1 — Oratio #commune-martyrum-tempore-paschali-oratio-1
+
+^I^nfirmitátem nostram réspice, omnípotens Deus : et, quia pondus própriæ actiónis gravat, beáti {N.} Mártyris tui atque Pontíficis intercéssio gloriósa nos prótegat. Per Dóminum.
+
+= oration: 2 — Item alia Oratio #commune-martyrum-tempore-paschali-oratio-2
+
+^D^eus, qui nos beáti {N.} Mártyris tui atque Pontíficis ánnua solemnitáte lætíficas : concéde propítius; ut, cujus natalítia cólimus, de ejúsdem étiam protectióne gaudeámus. Per Dóminum.
+
+= variant: Pro uno Mart. non Pont.
+= oration: 3 — Oratio #commune-martyrum-tempore-paschali-oratio-3
+
+^P^ræsta, quǽsumus, omnípotens Deus : ut, qui beáti {N.} Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.
+
+= oration: 4 — Item alia Oratio #commune-martyrum-tempore-paschali-oratio-4
+
+^P^ræsta, quǽsumus, omnípotens Deus : ut, intercedénte beáto {N.} Mártyre tuo, et a cunctis adversitátibus liberémur in córpore, et a pravis cogitatiónibus mundémur in mente. Per Dóminum.
+
+= variant: Pro pluribus Martyribus Pontificibus
+= oration: 5 — Oratio #commune-martyrum-tempore-paschali-oratio-5
+
+^B^eatórum Mártyrum paritérque Pontíficum {N.} et {N.} nos, quǽsumus, Dómine, festa tueántur : et eórum comméndet orátio veneránda. Per Dóminum.
+
+= variant: Pro pluribus Martyribus, qui non fuerint Pontifices
+= oration: 6 — Oratio #commune-martyrum-tempore-paschali-oratio-6
+
+^D^eus, qui nos concédis sanctórum Mártyrum tuórum {N.} et {N.} natalítia cólere : da nobis in ætérna beatitúdine de eórum societáte gaudére. Per Dóminum.
+
+⟦C81⟧
+
+= oration: 7 — Item alia Oratio #commune-martyrum-tempore-paschali-oratio-7
+
+^D^eus, qui nos ánnua sanctórum Mártyrum tuórum {N.} et {N.} solemnitáte lætíficas : concéde propítius; ut, quorum gaudémus méritis, accendámur exémplis. Per Dóminum.
+
+{Ad Horas Psalmi [de Dominica,](#psalterium-dominica-ad-primam) ad Primam tamen [ut in Festis.](#psalmus-53)}
+
+= hour: AD TERTIAM #commune-martyrum-tempore-paschali-ad-tertiam
+
+= capitulum: Capitulum ; citation: Sap. 5, 1
+
+^S^tabunt justi in magna constántia advérsus eos, qui se angustiavérunt et qui abstulérunt labóres eórum.
+
+℟. {br|br.} Sancti et justi, in Dómino gaudéte, * Allelúja, allelúja. Sancti. ℣. Vos elégit Deus in hereditátem sibi. Allelúja, allelúja. Glória Patri. Sancti. ℣. Lux perpétua lucébit Sanctis tuis, Dómine, allelúja. ℟. Et ætérnitas témporum, allelúja.
+
+= hour: AD SEXTAM #commune-martyrum-tempore-paschali-ad-sextam
+
+= capitulum: Capitulum ; citation: Sap. 5, 5
+
+^E^cce quómodo computáti sunt inter fílios Dei, et inter Sanctos sors illórum est.
+
+℟. {br|br.} Lux perpétua lucébit Sanctis tuis, Dómine, * Allelúja, allelúja. Lux. ℣. Et ætérnitas témporum. Allelúja, allelúja. Glória Patri. Lux. ℣. Lætítia sempitérna super cápita eórum, allelúja. ℟. Gáudium et exsultatiónem obtinébunt, allelúja.
+
+= hour: AD NONAM #commune-martyrum-tempore-paschali-ad-nonam
+
+= capitulum: Capitulum ; citation: Rom. 8, 28
+
+^S^cimus quóniam diligéntibus Deum ómnia cooperántur in bonum, iis qui secúndum propósitum vocáti sunt sancti.
+
+℟. {br|br.} Lætítia sempitérna super cápita eórum, * Allelúja, allelúja. Lætítia. ℣. Gáudium et exsultatiónem obtinébunt. Allelúja, allelúja. Glória Patri. Lætítia. ℣. Pretiósa in conspéctu Dómini, allelúja. ℟. Mors Sanctórum ejus, allelúja.
+
+= hour: IN II VESPERIS #commune-martyrum-tempore-paschali-in-ii-vesperis
+
+{Antiphonæ [de Laudibus.](#commune-martyrum-tempore-paschali-ad-laudes)}
+
+{Psalmi (cum Antiphonis) [ut in I Vesp. de Comm. App. Tempore Paschali [4],](#commune-apostolorum-tempore-paschali-in-i-vesperis) sed loco ultimi dicitur} [{Ps. 115} Crédidi. {[69]}](#commune-plurimorum-martyrum-psalmus-115)
+
+{Capitulum et Hymnus [ut in I Vesperis. [74]](#commune-martyrum-tempore-paschali-capitulum)}
+
+℣. Pretiósa in conspéctu Dómini, allelúja. ℟. Mors Sanctórum ejus, allelúja.
+
+{Ad Magnif.} Ant: Sancti et justi, * in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
+
+{[Completorium de Dominica.](#psalterium-dominica-ad-completorium)}
+
+⟦C82⟧
+
+= variant: II ALIÆ LECTIONES ; rubric: pro Martyribus T. P. #commune-martyrum-tempore-paschali-aliae-lectiones
+= nocturn: In II Nocturno #commune-martyrum-tempore-paschali-2-loco-in-ii-nocturno
+
+= source: De Epístola sancti Cypriáni Epíscopi et Mártyris ad Mártyres et Confessóres #lectiones-quibus-ego
+= citation: Liber 2 Epist. 6
+
+= lesson: Lectio iv
+
+^^Q^^uibus ego vos láudibus prǽdicem, fortíssimi Mártyres? robur péctoris vestri, et perseverántiam fídei, quo præcónio vocis exórnem? Tolerástis usque ad consummatiónem glóriæ duríssimam quæstiónem; nec cessístis supplíciis, sed vobis pótius supplícia cessérunt. Finem dolóribus, quem torménta non dabant, corónæ dedérunt. Laniéna grávior ad hoc diu perseverávit, non ut stantem fidem dejíceret, sed ut hómines Dei ad Deum velócius mítteret.
+
+℟. Lux perpétua lucébit Sanctis tuis, Dómine, * Et ætérnitas témporum, allelúja, allelúja. ℣. Lætítia sempitérna erit super cápita eórum : gáudium et exsultatiónem obtinébunt. — Et.
+
+= lesson: Lectio v
+
+^V^idit admírans præséntium multitúdo cæléste certámen, certámen Dei, certámen spiritále, prœ́lium Christi : stetísse servos ejus voce líbera, mente incorrúpta, virtúte divína, telis quidem sæculáribus nudos, sed armis fídei ardéntis armátos. Stetérunt torti torquéntibus fortióres; et pulsántes ac laniántes úngulas, pulsáta ac laniáta membra vicérunt. Inexpugnábilem fidem superáre non pótuit sǽviens diu plaga repetíta, quamvis, rupta compáge víscerum, torqueréntur in servis Dei jam non membra, sed vúlnera. Fluébat sanguis, qui incéndium persecutiónis exstíngueret, qui flammas et ignes gehénnæ glorióso cruóre sopíret.
+
+℟. In servis suis, allelúja, * Consolábitur Deus, allelúja. ℣. Judicábit Dóminus pópulum suum, et in servis suis. — Consolábitur.
+
+= lesson: Lectio vi
+
+= oration: Oratio #uale illud fuit spectáculum Dómino, quam sublíme, quam magnum, quam Dei óculis sacraménto ac devotióne mílitis ejus accéptum! sicut scriptum est in Psalmis, Spíritu Sancto loquénte ad nos páriter et monénte : Pretiósa est in conspéctu Dómini mors justórum ejus. Pretiósa mors hæc est, quæ emit immortalitátem prétio sui ⟦C83⟧ sánguinis, quæ accépit corónam de consummatióne virtútis. Quam lætus illic Christus fuit, quam libens in tálibus servis suis et pugnávit et vicit protéctor fídei, dans credéntibus tantum, quantum se credit cápere qui sumit! Certámini suo ádfuit, prœliatóres atque assertóres sui nóminis eréxit, corroborávit, animávit. Et qui pro nobis mortem semel vicit, semper vincit in nobis.
+
+℟. Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus * In die solemnitátis et lætítiæ, allelúja. ℣. Quóniam confortávit seras portárum tuárum, benedíxit fílios tuos in te. — In. Glória Patri. In.
+
+= nocturn: In III Nocturno #commune-martyrum-tempore-paschali-2-loco-in-iii-nocturno
+
+= source: Léctio sancti Evangélii secúndum Joánnem #homilia-ego-sum-vitis-vos-palmites
+
+= lesson: Lectio vii ; citation: Cap. 15, 5-11
+
+^I^n illo témpore : Dixit Jesus discípulis suis : Ego sum vitis, vos pálmites : qui manet in me, et ego in eo, hic fert fructum multum; quia sine me nihil potéstis fácere. Et réliqua.
+
+= source: Homilía sancti Augustíni Epíscopi
+= citation: Tract. 81 in Joann., sub med.
+
+^^N^^e quisquam putáret saltem parvum áliquem fructum posse a semetípso pálmitem ferre, cum dixísset, Hic fert fructum multum; non ait, Quia sine me parum potéstis fácere; sed, Nihil potéstis fácere. Sive ergo parum sive multum, sine illo fíeri non potest, sine quo nihil fíeri potest. Quia, etsi parum attúlerit palmes, eum purgat agrícola, ut plus áfferat; tamen, nisi in vite mánserit et víxerit de radíce, quamtúmlibet fructum a semetípso non potest ferre. Quamvis autem Christus vitis non esset, nisi homo esset, tamen istam grátiam palmítibus <!-- sic: for pálmitibus --> non præbéret, nisi étiam Deus esset.
+
+℟. Ego sum vitis vera, et vos pálmites : * Qui manet in me, et ego in eo, hic fert fructum multum, allelúja, allelúja. ℣. Sicut diléxit me Pater, et ego diléxi vos. — Qui.
+
+{Feria III et VI infra hebdomadam I et II post Octavam Paschæ quoties in I Nocturno Lectiones fuerint de Scriptura occurrenti cum suis Responsoriis de Tempore, loco præcedentis Responsorii dicitur sequens}
+
+℟. Tristítia vestra, allelúja, * Convertétur in gáudium, allelúja, allelúja. ℣. Mundus autem gaudébit, vos vero contristabímini, sed tristítia vestra. — Convertétur in gáudium, allelúja, allelúja.
+
+⟦C84⟧
+
+= lesson: Lectio viii
+
+^V^erum, quia ita sine ista grátia non potest vivi, ut et mors in potestáte sit líberi arbítrii : Si quis in me, inquit, non mánserit, mittétur foras sicut palmes, et aréscet; et cólligent eum, et in ignem mittent, et ardet. Ligna ítaque vitis tanto sunt contemptibilióra, si in vite non mánserint, quanto gloriosióra, si mánserint. Dénique, sicut de his étiam per Ezechiélem Prophétam Dóminus dicit, præcísa nullis agricolárum úsibus prosunt, nullis fabrílibus opéribus deputántur. Unum de duóbus pálmiti cóngruit, aut vitis, aut ignis : si in vite non est, in igne erit. Ut ergo in igne non sit, in vite sit.
+
+℟. Cándidi facti sunt Nazarǽi ejus, allelúja; splendórem Deo dedérunt, allelúja : * Et sicut lac coaguláti sunt, allelúja, allelúja. ℣. Candidióres nive, nitidióres lacte, rubicundióres ébore antíquo, sapphíro pulchrióres. — Et. Glória Patri. Et.
+
+= lesson: Lectio ix
+
+^S^i manséritis in me, inquit, et verba mea in vobis mánserint, quodcúmque voluéritis petétis, et fiet vobis. Manéndo quippe in Christo, quid velle possunt, nisi quod cónvenit Christo? Quid velle possunt manéndo in Salvatóre, nisi quod non est aliénum a salúte? Aliud quippe vólumus quia sumus in Christo, et áliud vólumus quia sumus adhuc in hoc sǽculo. De mansióne namque hujus sǽculi nobis aliquándo subrépit, ut hoc petámus, quod nobis non expedíre nescímus. Sed absit ut fiat nobis, si manémus in Christo, qui non facit, quando pétimus, nisi quod éxpedit nobis.
+
+[Te Deum.](#te-deum)

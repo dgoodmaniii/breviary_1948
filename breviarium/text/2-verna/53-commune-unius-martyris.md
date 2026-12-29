@@ -386,7 +386,7 @@ Dómini est salus : \* et super pópulum tuum benedíctio tua.
 
 [Benedictio]{.blessing} [Benedictióne.](01-ordinarium.md#benedictiones-i-nocturni)
 
-[Lectiones sequentes I Nocturni dicuntur in Festo Martyris Pontificis. In Festo autem Martyris non Pontificis adhibentur Lectiones]{.rubric} Fratres : Debitóres,<!-- ref pending: #lectiones-fratres-debitores, p. C57 --> [quæ positæ sunt in Communi plurimorum Martyrum [57]<!-- ref pending: #lectiones-fratres-debitores, p. C57 --> cum Responsoriis tamen pro uno Martyre non Pontifice ibi notatis.]{.rubric}
+[Lectiones sequentes I Nocturni dicuntur in Festo Martyris Pontificis. In Festo autem Martyris non Pontificis adhibentur Lectiones]{.rubric} [Fratres : Debitóres,](54-commune-plurimorum-martyrum.md#lectiones-fratres-debitores) [quæ positæ sunt [in Communi plurimorum Martyrum [57]](54-commune-plurimorum-martyrum.md#lectiones-fratres-debitores) cum Responsoriis tamen pro uno Martyre non Pontifice ibi notatis.]{.rubric}
 
 ::: heading
 [De Actibus Apostolórum]{#lectiones-a-mileto .source}

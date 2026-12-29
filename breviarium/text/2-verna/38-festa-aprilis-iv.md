@@ -22,7 +22,7 @@
 
 [Ant.]{.antiphon} Sancti et justi in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Oratio]{.rubric} [Gregem tuum, [ut supra. 856]{.rubric}](37-festa-aprilis-iii.md#oratio-ss-cleti-et-marcellini)
 
@@ -158,7 +158,7 @@
 
 [Ant.]{.antiphon} Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 ::: heading
 [Oratio]{.oration} [[C 3](53-commune-unius-martyris.md#commune-unius-martyris-oratio-3)]{.oration}
@@ -244,7 +244,7 @@
 
 [Ant.]{.antiphon} Fíliæ Jerúsalem, veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 ::: heading
 [Oratio]{#oratio-s-vitalis .oration} [[C 3](53-commune-unius-martyris.md#commune-unius-martyris-oratio-3)]{.oration}
@@ -259,10 +259,10 @@
 
 [S. Petri]{#s-petri-martyris .feast}
 
-[Martyris]{.rank} [Duplex [74]<!-- ref pending: #commune-martyrum-tempore-paschali, p. C74 -->]{.rank}
+[Martyris]{.rank} [Duplex [[74]](55-commune-martyrum-tempore-paschali.md#commune-martyrum-tempore-paschali)]{.rank}
 :::
 
-℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
+℣. [Sancti et justi.](55-commune-martyrum-tempore-paschali.md#versus-sancti-et-justi)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Lux perpétua \* lucébit Sanctis tuis, Dómine, et ætérnitas témporum, allelúja.
 
@@ -324,7 +324,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Ego sum vitis vera,<!-- ref pending: #homilia-ego-sum-vitis-vera, p. C77 --> [de Comm. Martyrum Tempore Paschali 1 loco. [77]<!-- ref pending: #homilia-ego-sum-vitis-vera, p. C77 -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Ego sum vitis vera,](55-commune-martyrum-tempore-paschali.md#homilia-ego-sum-vitis-vera) [[de Comm. Martyrum Tempore Paschali 1 loco. [77]](55-commune-martyrum-tempore-paschali.md#homilia-ego-sum-vitis-vera)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 
@@ -332,7 +332,7 @@
 [AD LAUDES]{#s-petri-martyris-ad-laudes .hour}
 :::
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Fíliæ Jerúsalem, \* veníte et vidéte Mártyres cum corónis, quibus coronávit eos Dóminus in die solemnitátis et lætítiæ, allelúja, allelúja.
 
@@ -368,7 +368,7 @@
 
 [Ant.]{.antiphon} Sancti et justi, in Dómino gaudéte, allelúja : vos elégit Deus in hereditátem sibi, allelúja.
 
-℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
+℣. [Pretiósa in conspéctu.](55-commune-martyrum-tempore-paschali.md#versus-pretiosa)
 
 [Oratio]{.rubric} [Præsta quǽsumus, [ut supra. 868]{.rubric}](#oratio-s-petri-martyris)
 

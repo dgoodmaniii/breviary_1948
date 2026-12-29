@@ -148,7 +148,9 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Preces ante et post Missam](text/2-verna/70-preces-ante-et-post-missam.md) | [276]–[294] | done |
 | 2 Verna | [Litaniæ; Consecratio Ss. Cordi Jesu](text/2-verna/71-litaniae-et-consecratio-ss-cordi-jesu.md) | [295]–[301] | done |
 | 2 Verna | [Benedictiones variæ; Formulæ brevissimæ](text/2-verna/72-benedictiones-variae-et-formulae-brevissimae.md) | [301]–[305] | done |
-| 3, 4 | all | | to do |
+| 3 Æstiva | [Ordinarium divini Officii](text/3-aestiva/01-ordinarium.md) | 1–29 | done |
+| 3 Æstiva | the rest | | to do |
+| 4 Autumnalis | all | | to do |
 
 The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
 

@@ -149,6 +149,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Litaniæ; Consecratio Ss. Cordi Jesu](text/2-verna/71-litaniae-et-consecratio-ss-cordi-jesu.md) | [295]–[301] | done |
 | 2 Verna | [Benedictiones variæ; Formulæ brevissimæ](text/2-verna/72-benedictiones-variae-et-formulae-brevissimae.md) | [301]–[305] | done |
 | 3 Æstiva | [Ordinarium divini Officii](text/3-aestiva/01-ordinarium.md) | 1–29 | done |
+| 3 Æstiva | [Psalterium: Dominica](text/3-aestiva/02-psalterium-dominica.md) | 30–64 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

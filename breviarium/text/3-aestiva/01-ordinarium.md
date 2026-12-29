@@ -104,13 +104,13 @@ Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat <!-- brev_3-1.pdf p. 4
 [In Officio dominicali]{.variant}
 :::
 
-[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu, Invitatorium et Hymnus ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-matutinum, p. ? -->.]{.rubric}
+[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu, Invitatorium et Hymnus [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-matutinum).]{.rubric}
 
 ::: heading
 [In Officio feriali]{.variant}
 :::
 
-[In omnibus Feriis, Invitatorium et Hymnus de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. ? -->]{.rubric}
+[In omnibus Feriis, Invitatorium et Hymnus de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium)]{.rubric}
 
 ::: heading
 [In Festis]{.variant}
@@ -438,13 +438,13 @@ In publica vero recitatione, [Matutinum in Choro a Laudibus separari non potest.
 [In Officio dominicali]{.variant}
 :::
 
-[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacratissimi Cordis Jesu Capitulum, Hymnus et Versus ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-laudes, p. ? -->.]{.rubric}
+[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacratissimi Cordis Jesu Capitulum, Hymnus et Versus [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-laudes).]{.rubric}
 
 ::: heading
 [In Officio feriali]{.variant}
 :::
 
-[In omnibus Feriis, Capitulum, Hymnus et Versus de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. ? -->.]{.rubric}
+[In omnibus Feriis, Capitulum, Hymnus et Versus de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium).]{.rubric}
 
 [Recitato Versu, dicitur cum Antiphona convenienti sequens]{.rubric}
 
@@ -612,13 +612,13 @@ Amen.
 [In Officio dominicali]{.variant}
 :::
 
-[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi et Sacrat. Cordis Jesu, Antiphona ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-primam, p. ? -->.]{.rubric}
+[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi et Sacrat. Cordis Jesu, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-primam).]{.rubric}
 
 ::: heading
 [In Officio feriali]{.variant}
 :::
 
-[In omnibus Feriis, Antiphona de Feria currenti ut in Psalterio<!-- ref pending: #psalterium, p. ? -->.]{.rubric}
+[In omnibus Feriis, Antiphona de Feria currenti [ut in Psalterio](02-psalterium-dominica.md#psalterium).]{.rubric}
 
 [Post enuntiatam Antiphonam dicuntur tres Psalmi Officio diei congruentes.]{.rubric}
 
@@ -818,7 +818,7 @@ Amen.
 [In Officio dominicali]{.variant}
 :::
 
-[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu, Aña ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-tertiam, p. ? -->, et dicitur sequens]{.rubric}
+[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu, Aña [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-tertiam), et dicitur sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [1 Joann. 4, 16]{.citation}
@@ -832,7 +832,7 @@ Amen.
 [In Officio feriali]{.variant}
 :::
 
-[In omnibus Feriis, Antiphona de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. ? -->; et dicitur quotidie sequens]{.rubric}
+[In omnibus Feriis, Antiphona de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium); et dicitur quotidie sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Jer. 17, 14]{.citation}
@@ -904,7 +904,7 @@ Amen.
 [In Officio dominicali]{.variant}
 :::
 
-[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu, Aña ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-sextam, p. ? -->, et dicitur sequens]{.rubric}
+[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu, Aña [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-sextam), et dicitur sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Gal. 6, 2]{.citation}
@@ -918,7 +918,7 @@ Amen.
 [In Officio feriali]{.variant}
 :::
 
-[In omnibus Feriis, Antiphona de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. ? -->; et dicitur quotidie sequens]{.rubric}
+[In omnibus Feriis, Antiphona de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium); et dicitur quotidie sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Rom. 13, 8]{.citation}
@@ -990,7 +990,7 @@ Amen.
 [In Officio dominicali]{.variant}
 :::
 
-[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu, Aña ut in Psalterio<!-- ref pending: #psalterium-dominica-ad-nonam, p. ? -->, et dicitur sequens]{.rubric}
+[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu, Aña [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-nonam), et dicitur sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [1 Cor. 6, 20]{.citation}
@@ -1004,7 +1004,7 @@ Amen.
 [In Officio feriali]{.variant}
 :::
 
-[In omnibus Feriis, Antiphona de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. ? -->; et dicitur quotidie sequens]{.rubric}
+[In omnibus Feriis, Antiphona de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium); et dicitur quotidie sequens]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [1 Petr. 1, 17-19]{.citation}
@@ -1060,13 +1060,13 @@ Orémus.
 [In Officio dominicali]{.variant}
 :::
 
-[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu. <!-- sic: full stop, for a comma --> Capitulum, Hymnus et Versus ad I Vesperas e Sabbato<!-- ref pending: #psalterium-sabbato-ad-vesperas, p. ? -->, ad II Vesperas e Dominica<!-- ref pending: #psalterium-dominica-ad-vesperas, p. ? -->, ut in Psalterio.]{.rubric}
+[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu. <!-- sic: full stop, for a comma --> Capitulum, Hymnus et Versus ad I Vesperas e Sabbato<!-- ref pending: #psalterium-sabbato-ad-vesperas, p. ? -->, ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
 
 ::: heading
 [In Officio feriali]{.variant}
 :::
 
-[In omnibus Feriis, Capitulum, Hymnus et Versus de Feria currenti, ut in Psalterio<!-- ref pending: #psalterium, p. ? -->.]{.rubric}
+[In omnibus Feriis, Capitulum, Hymnus et Versus de Feria currenti, [ut in Psalterio](02-psalterium-dominica.md#psalterium).]{.rubric}
 
 [Recitato Versu, dicitur cum Antiphona convenienti sequens]{.rubric}
 
@@ -1098,7 +1098,7 @@ Sicut locútus est ad patres nostros, \* Abraham, et sémini ejus in sǽcula.
 
 [Glória Patri.](#gloria-patri-in-canticis)
 
-[Expleto Cantico ac repetita Antiphona, statim dicitur :]{.rubric}
+[]{#ordinarium-ad-vesperas-post-canticum}[Expleto Cantico ac repetita Antiphona, statim dicitur :]{.rubric}
 
 []{#ordinarium-ad-vesperas-oratio}℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.
 

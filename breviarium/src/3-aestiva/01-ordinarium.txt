@@ -951,7 +951,7 @@ Sicut locútus est ad patres nostros, * Abraham, et sémini ejus in sǽcula.
 
 [Glória Patri.](#gloria-patri-in-canticis)
 
-{Expleto Cantico ac repetita Antiphona, statim dicitur :}
+@ordinarium-ad-vesperas-post-canticum@{Expleto Cantico ac repetita Antiphona, statim dicitur :}
 
 @ordinarium-ad-vesperas-oratio@℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.
 

@@ -6,7 +6,7 @@
 [Commune unius aut plurium Summorum Pontificum]{#commune-summorum-pontificum .section}
 :::
 
-[Omnia [de Communi unius](#commune-unius-martyris) aut [plurimorum Martyrum](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum) vel Confessoris Pontificis,<!-- ref pending: #commune-confessoris-pontificis, p. [69] --> juxta qualitatem festi, præter sequentia :]{.rubric}
+[Omnia [de Communi unius](#commune-unius-martyris) aut [plurimorum Martyrum](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum) vel [Confessoris Pontificis,](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis) juxta qualitatem festi, præter sequentia :]{.rubric}
 
 ::: heading
 [Oratio]{#commune-summorum-pontificum-oratio .oration}

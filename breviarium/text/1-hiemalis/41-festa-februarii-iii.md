@@ -727,7 +727,7 @@ Témporis ævo. Amen.
 
 <!-- brev_1-20.pdf p. 35 = p. 896 -->[]{#pg-896}
 
-[In I Nocturno, si dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} Laudémus viros,<!-- ref pending: #lectiones-laudemus-viros, p. [83] --> [ut in Communi Confessoris Pontificis 2 loco, cum Responsoriis de Communi Conf. non Pont. ibi notatis. [83]<!-- ref pending: #lectiones-laudemus-viros, p. [83] -->]{.rubric}
+[In I Nocturno, si dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} [Laudémus viros,](47-commune-confessoris-pontificis.md#lectiones-laudemus-viros) [ut in Communi Confessoris Pontificis 2 loco, cum Responsoriis de Communi Conf. non Pont. [ibi notatis. [83]](47-commune-confessoris-pontificis.md#lectiones-laudemus-viros)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#ss-septem-fundatorum-in-ii-nocturno .nocturn}

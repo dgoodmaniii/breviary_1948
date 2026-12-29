@@ -24,7 +24,7 @@
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Oratio]{.rubric} [Deus qui, [ut supra. 834]{.rubric}](38-festa-januarii-iii.md#oratio-s-joannis-bosco)
 
@@ -485,10 +485,10 @@ Amen.
 
 [S. Andreæ Corsini]{#s-andreae-corsini .feast} [Episcopi et Confessoris]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. [70] -->) [69]<!-- ref pending: #commune-confessoris-pontificis, p. [69] -->]{.rank}
+[Duplex ([m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)) [[69]](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. [71] -->
+℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sacérdos et Póntifex, \* et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
@@ -538,13 +538,13 @@ Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Homo péregre,<!-- ref pending: #homilia-homo-peregre, p. [80] --> [de Communi Conf. Pont. 1 loco. [80]<!-- ref pending: #homilia-homo-peregre, p. [80] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Homo péregre,](47-commune-confessoris-pontificis.md#homilia-homo-peregre) [[de Communi Conf. Pont. 1 loco. [80]](47-commune-confessoris-pontificis.md#homilia-homo-peregre)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-andreae-corsini-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia <!-- brev_1-19.pdf p. 38 = p. 849 -->[]{#pg-849} in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 

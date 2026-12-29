@@ -195,10 +195,10 @@
 
 [S. Damasi I]{#s-damasi .feast} [Papæ et Confessoris]{.rubric}
 
-[Semiduplex [69]<!-- ref pending: #commune-confessoris-pontificis, p. [69] -->]{.rank}
+[Semiduplex [[69]](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. [71] -->
+℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sacérdos et Póntifex, \* et <!-- brev_1-17.pdf p. 13 = p. 724 -->[]{#pg-724} virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
@@ -268,7 +268,7 @@
 [Ad Laudes]{#s-damasi-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -296,7 +296,7 @@
 [In II Vesperis]{#s-damasi-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Dum esset summus Póntifex, \* terréna non métuit, sed ad cæléstia regna gloriósus migrávit.
 

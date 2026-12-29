@@ -605,9 +605,9 @@ Amen.
 [Duplex]{.rank}
 :::
 
-[In I Vesperis Antiphonæ et Psalmi [de Nativitate 402;](13-nativitas-domini.md#in-nativitate-domini-in-ii-vesperis) Capit. et reliqua de Comm. Conf. Pont. [70]<!-- ref pending: #commune-confessoris-pontificis, p. [69] -->]{.rubric}
+[In I Vesperis Antiphonæ et Psalmi [de Nativitate 402;](13-nativitas-domini.md#in-nativitate-domini-in-ii-vesperis) Capit. et reliqua [de Comm. Conf. Pont. [70]](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
-℣. Amávit eum Dóminus.<!-- ref pending: #commune-confessoris-pontificis, p. [69] -->
+℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sacérdos et Póntifex, \* et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
@@ -631,7 +631,7 @@ Amen.
 
 [Completorium de Feria currenti.]{.rubric}
 
-[Ad reliquas Horas Antiphonæ et Psalmi, et ad Matutinum etiam Versus, de Feria; reliqua de Communi,<!-- ref pending: #commune-confessoris-pontificis, p. [69] --> præter Lectiones.]{.rubric}
+[Ad reliquas Horas Antiphonæ et Psalmi, et ad Matutinum etiam Versus, de Feria; reliqua [de Communi,](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis) præter Lectiones.]{.rubric}
 
 ::: heading
 [In I Nocturno]{.nocturn}
@@ -703,7 +703,7 @@ Amen.
 [AD LAUDES]{#s-silvestri-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #commune-confessoris-pontificis, p. [69] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 

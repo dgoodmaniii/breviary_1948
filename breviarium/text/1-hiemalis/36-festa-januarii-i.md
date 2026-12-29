@@ -9,17 +9,17 @@
 
 [S. Hilarii]{#s-hilarii .feast} [Ep., Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex [69]<!-- ref pending: #commune-confessoris-pontificis, p. [69] -->]{.rank}
+[Duplex [[69]](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
-[(]{.rubric}m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. [70] -->[), nisi tamen alicubi I Vesperas habeat.]{.rubric}
+[(]{.rubric}[m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)[), nisi tamen alicubi I Vesperas habeat.]{.rubric}
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Hilári, divínæ legis <!-- brev_1-17.pdf p. 42 = p. 753 -->[]{#pg-753} amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. [71] -->
+℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
-[Oratio]{.oration} [C 3<!-- ref pending: #commune-confessoris-pontificis-oratio-3, p. [71] -->]{.oration}
+[Oratio]{.oration} [[C 3](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui pópulo tuo ætérnæ salútis beátum Hilárium minístrum tribuísti : præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. [(]{.rubric}Per Dóminum.[)]{.rubric}
@@ -36,7 +36,7 @@
 
 [C]{.lettrine}oncéde, quǽsumus, omnípotens Deus : ut ad meliórem vitam Sanctórum tuórum exémpla nos próvocent; quátenus, quorum solémnia ágimus, étiam actus imitémur. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam<!-- ref pending: #lectiones-sapientiam, p. [87] --> [[87];<!-- ref pending: #lectiones-sapientiam, p. [87] --> quod servatur et in aliis Festis Doctorum, nisi aliter suis locis notetur.]{.rubric}
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [Sapiéntiam](47-commune-confessoris-pontificis.md#lectiones-sapientiam) [[[87];](47-commune-confessoris-pontificis.md#lectiones-sapientiam) quod servatur et in aliis Festis Doctorum, nisi aliter suis locis notetur.]{.rubric}
 
 ::: heading
 [In II Nocturno]{#s-hilarii-in-ii-nocturno .nocturn}
@@ -78,7 +78,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Vos estis sal terræ,<!-- ref pending: #homilia-vos-estis-sal-terrae-2, p. [91] --> [de Comm. Doctorum 2 loco. [91]<!-- ref pending: #homilia-vos-estis-sal-terrae-2, p. [91] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Vos estis sal terræ,](47-commune-confessoris-pontificis.md#homilia-vos-estis-sal-terrae-2) [[de Comm. Doctorum 2 loco. [91]](47-commune-confessoris-pontificis.md#homilia-vos-estis-sal-terrae-2)]{.rubric}
 
 ::: heading
 [Pro S. Felice Presbytero et Martyre]{#s-felicis-presbyteri .variant}
@@ -98,12 +98,12 @@
 [AD LAUDES]{#s-hilarii-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
 ::: heading
-[Oratio]{#oratio-s-hilarii .oration} [C 3<!-- ref pending: #commune-confessoris-pontificis-oratio-3, p. [71] -->]{.oration}
+[Oratio]{#oratio-s-hilarii .oration} [[C 3](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui pópulo tuo ætérnæ salútis beátum Hilárium minístrum tribuísti : præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.
@@ -127,10 +127,10 @@
 
 [S. Pauli]{#s-pauli-primi-eremitae .feast} [primi Eremitæ, Confess.]{.rubric}
 
-[Duplex {(}m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. [70] -->{)} [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
+[Duplex {(}[m. t. v.](47-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus){)} [94]<!-- ref pending: #commune-confessoris-non-pontificis, p. [94] -->]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. [71] -->
+℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -144,7 +144,7 @@
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Hilári, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Oratio]{.rubric} [Deus, qui pópulo, [ut supra.]{.rubric}](#oratio-s-hilarii)
 
@@ -222,7 +222,7 @@
 [AD LAUDES]{#s-pauli-primi-eremitae-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -236,7 +236,7 @@
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. [71] -->
+℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{.oration}
@@ -250,7 +250,7 @@
 [IN II VESPERIS]{#s-pauli-primi-eremitae-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir, despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
@@ -402,7 +402,7 @@
 [AD LAUDES]{#s-antonii-abbatis-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -422,7 +422,7 @@
 [Duplex majus]{.rank}
 :::
 
-[Omnia ut in Communi Confessoris Pontificis [69],<!-- ref pending: #commune-confessoris-pontificis, p. [69] --> præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [ut in Communi Confessoris Pontificis [69],](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis) præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#in-cathedra-s-petri-romae-in-i-vesperis .hour}
@@ -470,7 +470,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. [82] -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 <!-- brev_1-18.pdf p. 5 = p. 766 -->[]{#pg-766}
 

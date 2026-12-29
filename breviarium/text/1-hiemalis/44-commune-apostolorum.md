@@ -60,7 +60,7 @@
 
 <!-- brev_1-21.pdf p. 36 = p. [3] -->[]{#pg-C3}
 
-[Si tamen præcedens Oratio dicta jam fuerit in Officio vel Commemoratione de Communi Conf. Pont.<!-- ref pending: #commune-confessoris-pontificis, p. [69] -->, tunc dicatur sequens]{.rubric}
+[Si tamen præcedens Oratio dicta jam fuerit in Officio vel Commemoratione de [Communi Conf. Pont.](47-commune-confessoris-pontificis.md#commune-confessoris-pontificis), tunc dicatur sequens]{.rubric}
 
 ::: heading
 [Oratio]{.oration}

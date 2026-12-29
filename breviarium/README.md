@@ -177,6 +177,9 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Ss. Apostolorum Petri et Pauli](text/3-aestiva/27-ss-petri-et-pauli.md) | 676–697 | done |
 | 3 Æstiva | [Pretiosissimi Sanguinis D. N. J. C.](text/3-aestiva/28-pretiosissimi-sanguinis.md) | 697–714 | done |
 | 3 Æstiva | [In Visitatione B. Mariæ Virginis](text/3-aestiva/29-in-visitatione-b-mariae-virginis.md) | 715–721 | done |
+| 3 Æstiva | [Festa Julii I (3–7 Julii)](text/3-aestiva/30-festa-julii-i.md) | 721–743 | done |
+| 3 Æstiva | [Festa Julii II (8–15 Julii)](text/3-aestiva/31-festa-julii-ii.md) | 743–764 | done |
+| 3 Æstiva | [Festa Julii III (16–19 Julii)](text/3-aestiva/32-festa-julii-iii.md) | 764–779 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

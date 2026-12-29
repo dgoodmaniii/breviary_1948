@@ -241,7 +241,7 @@ Ant: Apértum est os Zacharíæ, et prophetávit dicens : Benedíctus Deus Isra�
 
 = hour: IN II VESPERIS #ss-joannis-et-pauli-in-ii-vesperis
 
-{[Antiphonæ de Laudibus 665](#ss-joannis-et-pauli-ad-laudes); [Psalmi ut in I Vesperis de Communi App. [3]](#commune-apostolorum-in-i-vesperis), sed loco ultimi dicitur} [{Psalmus 115} Crédidi. {[18]}](#commune-apostolorum-psalmus-115)
+{[Antiphonæ de Laudibus 665](#ss-joannis-et-pauli-ad-laudes); [Psalmi ut in I Vesperis de Communi App. [3]](#commune-apostolorum-in-i-vesperis), sed loco ultimi dicitur} [{Psalmus 115} Crédidi. {[18]}](#psalmus-115-commune-apostolorum-ii)
 
 = capitulum: Capitulum ; citation: Sap. 3, 1-3
 

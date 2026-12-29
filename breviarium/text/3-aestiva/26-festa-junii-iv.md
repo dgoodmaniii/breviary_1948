@@ -1,14 +1,14 @@
 ::: heading
 [Die 25 Junii]{#dies-25-junii .day}
 
-[S. Gulielmi]{#s-gulielmi .feast} [Abbatis [94]]{.rubric}
+[S. Gulielmi]{#s-gulielmi .feast} [Abbatis [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-gulielmi .oration}
@@ -56,13 +56,13 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Evang.]{.rubric} Ecce nos relíquimus, [de Communi Abbatum 1 loco. [107]]{.rubric}
+[In III Nocturno Homilia in Evang.]{.rubric} [Ecce nos relíquimus, [de Communi Abbatum 1 loco. [107]]{.rubric}](53-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus)
 
 ::: heading
 [AD LAUDES]{#s-gulielmi-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gaúdium Dómini tui.
 
@@ -89,14 +89,14 @@ Te Deum laudámus.
 ::: heading
 [Die 26 Junii]{#dies-26-junii .day}
 
-[Ss. Joannis et Pauli]{#ss-joannis-et-pauli .feast} [Martyrum [49]<!-- ref pending: #commune-plurimorum-martyrum, p. ? -->]{.rubric}
+[Ss. Joannis et Pauli]{#ss-joannis-et-pauli .feast} [Martyrum [[49]](51-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rubric}
 
 [Duplex]{.rank}
 
 [IN I VESPERIS]{#ss-joannis-et-pauli-in-i-vesperis .hour}
 :::
 
-[Quando dicendæ sint integræ, [Antiphonæ de Laudibus]{.rubric} <!-- brev_3-14.pdf p. 12 = p. 662 -->[]{#pg-662} [665](#ss-joannis-et-pauli-ad-laudes); Psalmi ut in I Vesperis de Communi App. [3]]{.rubric}
+[Quando dicendæ sint integræ, [Antiphonæ de Laudibus]{.rubric} <!-- brev_3-14.pdf p. 12 = p. 662 -->[]{#pg-662} [665](#ss-joannis-et-pauli-ad-laudes); [Psalmi ut in I Vesperis de Communi App. [3]](49-commune-apostolorum.md#commune-apostolorum-in-i-vesperis)]{.rubric}
 
 ::: heading
 [Capitulum]{.capitulum} [Sap. 3, 1-3]{.citation}
@@ -153,7 +153,7 @@ Amen.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 <!-- brev_3-14.pdf p. 13 = p. 663 -->[]{#pg-663}
 
@@ -181,7 +181,7 @@ Amen.
 [AD MATUTINUM]{#ss-joannis-et-pauli-ad-matutinum .hour}
 :::
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Fratres : Debitóres. [[52]]{.rubric}
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [Fratres : Debitóres. [[52]]{.rubric}](51-commune-plurimorum-martyrum.md#lectiones-fratres-debitores)
 
 ::: heading
 [In II Nocturno]{#ss-joannis-et-pauli-in-ii-nocturno .nocturn}
@@ -223,9 +223,9 @@ Amen.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Atténdite a ferménto, [de Communi plurimorum Martyrum 3 loco. [67]]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Atténdite a ferménto, [de Communi plurimorum Martyrum 3 loco. [67]]{.rubric}](51-commune-plurimorum-martyrum.md#homilia-attendite-a-fermento)
 
-[℟. viii]{.rubric} Hæc est vera fratérnitas. [[67]]{.rubric}
+[[℟. viii]{.rubric} Hæc est vera fratérnitas. [[67]]{.rubric}](51-commune-plurimorum-martyrum.md#responsorium-haec-est-vera-fraternitas)
 
 ::: heading
 [AD LAUDES]{#ss-joannis-et-pauli-ad-laudes .hour}
@@ -298,7 +298,7 @@ Amen.
 
 [D]{.lettrine}eus, qui præséntem diem honorábilem nobis in beáti Joánnis nativitáte fecísti : da pópulis tuis spirituálium grátiam gaudiórum; et ómnium fidélium mentes dírige in viam salútis ætérnæ. Per Dóminum.
 
-[Ad Horas Antiphona et Psalmi de Feria; ad Primam Lectio brevis]{.rubric} Fulgébunt justi, [et ad reliquas Horas Capitulum et ℟. br.]{.rubric} [de Communi.]{.rubric}<!-- ref pending: #commune-plurimorum-martyrum, p. ? -->
+[Ad Horas Antiphona et Psalmi de Feria; ad Primam Lectio brevis]{.rubric} Fulgébunt justi, [et ad reliquas Horas Capitulum et ℟. br.]{.rubric} [[de Communi.]{.rubric}](51-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)
 
 [Sicubi autem hoc Festum sub ritu duplici I vel II classis recolatur, Antiphonæ de Laudibus ut supra, cum Psalmis de Dominica ut in Festis.]{.rubric}
 
@@ -306,7 +306,7 @@ Amen.
 [IN II VESPERIS]{#ss-joannis-et-pauli-in-ii-vesperis .hour}
 :::
 
-[[Antiphonæ de Laudibus 665](#ss-joannis-et-pauli-ad-laudes); Psalmi ut in I Vesperis de Communi App. [3], sed loco ultimi dicitur]{.rubric} [Psalmus 115]{.rubric} Crédidi. [[18]]{.rubric}
+[[Antiphonæ de Laudibus 665](#ss-joannis-et-pauli-ad-laudes); [Psalmi ut in I Vesperis de Communi App. [3]](49-commune-apostolorum.md#commune-apostolorum-in-i-vesperis), sed loco ultimi dicitur]{.rubric} [[Psalmus 115]{.rubric} Crédidi. [[18]]{.rubric}](49-commune-apostolorum.md#psalmus-115-commune-apostolorum-ii)
 
 ::: heading
 [Capitulum]{.capitulum} [Sap. 3, 1-3]{.citation}
@@ -468,12 +468,12 @@ Te Deum laudámus.
 ::: heading
 [Die 28 Junii]{#dies-28-junii .day}
 
-[S. Irenæi]{#s-irenaei .feast} [Episcopi et Martyris [29]]{.rubric}
+[S. Irenæi]{#s-irenaei .feast} [Episcopi et Martyris [[29]](50-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Iste Sanctus \* pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
@@ -595,7 +595,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-irenaei-ad-laudes .hour}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 

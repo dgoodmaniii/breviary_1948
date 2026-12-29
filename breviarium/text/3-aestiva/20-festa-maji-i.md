@@ -27,7 +27,7 @@
 
 [Die 18 Maji]{#dies-18-maji .day}
 
-[S. Venantii]{#s-venantii .feast} [Martyris [29]]{.rubric}
+[S. Venantii]{#s-venantii .feast} [Martyris [[29]](50-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Duplex]{.rank}
 
@@ -36,7 +36,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-venantii .oration}
@@ -108,7 +108,7 @@ Da per preces Venántii \
 Beáta nobis gáudia. \
 Amen.
 
-[In I Nocturno, si dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} Fratres : Debitóres, [de Communi plurimorum Martyrum, cum]{.rubric} ℟℟. [de Communi unius Mart. ibidem notatis. [52]]{.rubric}
+[In I Nocturno, si dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} [Fratres : Debitóres, [de Communi plurimorum Martyrum, cum]{.rubric} ℟℟. [de Communi unius Mart. ibidem notatis. [52]]{.rubric}](51-commune-plurimorum-martyrum.md#lectiones-fratres-debitores)
 
 ::: heading
 [In II Nocturno]{#s-venantii-in-ii-nocturno .nocturn}
@@ -150,7 +150,7 @@ Amen.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Evang.]{.rubric} Nolíte arbitrári, [de Comm. unius Mart. 3 loco. [45]]{.rubric}
+[In III Nocturno Homilia in Evang.]{.rubric} [Nolíte arbitrári, [de Comm. unius Mart. 3 loco. [45]]{.rubric}](50-commune-unius-martyris.md#homilia-nolite-arbitrari)
 
 ::: heading
 [AD LAUDES]{#s-venantii-ad-laudes .hour}
@@ -191,7 +191,7 @@ Da per preces Venántii \
 Beáta nobis gáudia. \
 Amen.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -208,12 +208,12 @@ Amen.
 ::: heading
 [Die 19 Maji]{#dies-19-maji .day}
 
-[S. Petri Cælestini]{#s-petri-caelestini .feast} [Papæ et Confessoris [69]]{.rubric}
+[S. Petri Cælestini]{#s-petri-caelestini .feast} [Papæ et Confessoris [[69]](52-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sacérdos et Póntifex, \* et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
@@ -227,7 +227,7 @@ Amen.
 
 [Ant.]{.antiphon} Qui vult veníre post me, ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [[Oratio]{.rubric} Deus qui hunc, [ut supra.]{.rubric}](#oratio-s-venantii-ad-laudes)
 
@@ -235,7 +235,7 @@ Amen.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](54-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-pudentianae .oration}
@@ -327,9 +327,9 @@ Amen.
 
 [Ad Laudes pro Commemoratione S. Pudentianæ Virg. :]{.rubric}
 
-[Ant.]{.antiphon} Símile est. [[124]]{.rubric}
+[Ant.]{.antiphon} [Símile est. [[124]]{.rubric}](54-commune-virginum.md#commune-virginum-ad-laudes)
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [[Oratio]{.rubric} Exáudi nos. [561]{.rubric}](#oratio-s-pudentianae)
 
@@ -337,7 +337,7 @@ Amen.
 [IN II VESPERIS]{#s-petri-caelestini-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Dum esset Summus Póntifex, \* terréna non métuit, sed ad cæléstia regna gloriósus migrávit.
 
@@ -352,14 +352,14 @@ Amen.
 ::: heading
 [Die 20 Maji]{#dies-20-maji .day}
 
-[S. Bernardini Senensis]{#s-bernardini-senensis .feast} [Confessoris [94]]{.rubric}
+[S. Bernardini Senensis]{#s-bernardini-senensis .feast} [Confessoris [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Semiduplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-bernardini-senensis .oration}
@@ -407,7 +407,7 @@ Amen.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Ecce nos relíquimus, [de Comm. Abbatum 1 loco. [107]]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Ecce nos relíquimus, [de Comm. Abbatum 1 loco. [107]]{.rubric}](53-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus)
 
 <!-- brev_3-12.pdf p. 18 = p. 568 -->[]{#pg-568}
 
@@ -415,7 +415,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-bernardini-senensis-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -429,19 +429,19 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-bernardini-senensis-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
 ::: heading
 [Die 25 Maji]{#dies-25-maji .day}
 
-[S. Gregorii VII]{#s-gregorii-vii .feast} [Papæ et Confessoris [69]]{.rubric}
+[S. Gregorii VII]{#s-gregorii-vii .feast} [Papæ et Confessoris [[69]](52-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sacérdos et Póntifex, \* et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
@@ -455,7 +455,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-urbani-i .oration}
@@ -505,7 +505,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus, [de Comm. unius aut plurium Summorum Pontificum. [28¹]]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Venit Jesus, [de Comm. unius aut plurium Summorum Pontificum. [28¹]]{.rubric}](50-commune-unius-martyris.md#homilia-venit-jesus)
 
 ::: heading
 [Pro S. Urbano I Papa et Mart.]{#s-urbani-i .variant}
@@ -525,7 +525,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-gregorii-vii-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -539,7 +539,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -552,12 +552,12 @@ Te Deum laudámus.
 ::: heading
 [Die 26 Maji]{#dies-26-maji .day}
 
-[S. Philippi Nerii]{#s-philippi-nerii .feast} [Conf. [94]]{.rubric}
+[S. Philippi Nerii]{#s-philippi-nerii .feast} [Conf. [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -571,7 +571,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Dum esset summus Póntifex, terréna non métuit, sed ad cæléstia regna gloriósus migrávit.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Deus, in te sperántium, [ut supra.]{.rubric}](#oratio-s-gregorii-vii-ad-laudes)
 
@@ -579,7 +579,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-eleutherii .oration}
@@ -627,7 +627,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi vestri, [de Communi Conf. non Pont. 1 loco. [98]]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Sint lumbi vestri, [de Communi Conf. non Pont. 1 loco. [98]]{.rubric}](53-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)
 
 ::: heading
 [Pro S. Eleutherio Papa et Mart.]{#s-eleutherii .variant}
@@ -645,7 +645,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-philippi-nerii-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -659,7 +659,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 <!-- brev_3-12.pdf p. 26 = p. 576 -->[]{#pg-576}
 

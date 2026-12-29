@@ -1,12 +1,12 @@
 ::: heading
 [Die 21 Augusti]{#dies-21-augusti .day}
 
-[S. Joannæ Franciscæ Frémiot de Chantal]{#s-joannae-franciscae-fremiot-de-chantal .feast} [Viduæ [130]]{.rubric}
+[S. Joannæ Franciscæ Frémiot de Chantal]{#s-joannae-franciscae-fremiot-de-chantal .feast} [Viduæ [[130]](55-commune-non-virginum.md#commune-non-virginum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](54-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -20,7 +20,7 @@
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Bernárde, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Deus, qui pópulo, [ut supra.]{.rubric}](43-festa-augusti-v.md#oratio-s-bernardi)
 
@@ -74,13 +74,13 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile est regnum cælórum, [de Communi non Virginum. [134]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Símile est regnum cælórum, [de Communi non Virginum. [134]]{.rubric}](55-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)
 
 ::: heading
 [AD LAUDES]{#s-joannae-franciscae-fremiot-de-chantal-ad-laudes .hour}
 :::
 
-℣. Diffúsa est.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Date ei \* de fructu mánuum suárum, et laudent eam in portis ópera ejus.
 
@@ -124,7 +124,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem, et panem otiósa non comédit.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [[Oratio]{.rubric} Omnípotens, [ut supra. 918]{.rubric}](#oratio-s-joannae-franciscae-ad-laudes)
 
@@ -132,7 +132,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](51-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{#oratio-ss-timothei-hippolyti-et-symphoriani .oration}
@@ -258,7 +258,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](51-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 ::: heading
 [Oratio]{.oration}

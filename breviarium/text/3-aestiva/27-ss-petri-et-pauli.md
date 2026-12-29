@@ -8,7 +8,7 @@
 [DUPLEX I CLASSIS CUM OCTAVA COMMUNI]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3], præter ea quæ hic habentur propria.]{.rubric}
+[[Omnia de Communi Apostolorum [3], præter ea quæ hic habentur propria.]{.rubric}](49-commune-apostolorum.md#commune-apostolorum)
 
 ::: heading
 [IN I VESPERIS]{#ss-petri-et-pauli-in-i-vesperis .hour}
@@ -285,7 +285,7 @@ Per univérsa æternitátis sǽcula. Amen.
 [IN II VESPERIS]{#ss-petri-et-pauli-in-ii-vesperis .hour}
 :::
 
-[Antiphonæ et Psalmi de Communi [18];]{.rubric} [[Capitulum]{.rubric} <!-- brev_3-14.pdf p. 33 = p. 683 -->[]{#pg-683} Misit, [et Hymnus]{.rubric} Decóra lux, [ut in I Vesperis. 676]{.rubric}](#ss-petri-et-pauli-in-i-vesperis)
+[[Antiphonæ et Psalmi de Communi [18];](49-commune-apostolorum.md#commune-apostolorum-in-ii-vesperis)]{.rubric} [[Capitulum]{.rubric} <!-- brev_3-14.pdf p. 33 = p. 683 -->[]{#pg-683} Misit, [et Hymnus]{.rubric} Decóra lux, [ut in I Vesperis. 676]{.rubric}](#ss-petri-et-pauli-in-i-vesperis)
 
 ℣. Annuntiavérunt ópera Dei. ℟. Et facta ejus intellexérunt.
 
@@ -299,7 +299,7 @@ Per univérsa æternitátis sǽcula. Amen.
 [IN I VESPERIS]{#in-commemoratione-s-pauli-in-i-vesperis .hour}
 :::
 
-[[Antiphonæ et Capitulum de Laudibus 694](#in-commemoratione-s-pauli-ad-laudes); Psalmi ut in I Vesperis de Communi App. [3]]{.rubric}
+[[Antiphonæ et Capitulum de Laudibus 694](#in-commemoratione-s-pauli-ad-laudes); [Psalmi ut in I Vesperis de Communi App. [3]](49-commune-apostolorum.md#commune-apostolorum-in-i-vesperis)]{.rubric}
 
 [[Hymnus]{.rubric} Egrégie Doctor, [ut infra.]{.rubric}](#hymnus-egregie-doctor)
 
@@ -325,7 +325,7 @@ Per univérsa æternitátis sǽcula. Amen.
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3], præter ea, quæ hic habentur propria.]{.rubric}
+[[Omnia de Communi Apostolorum [3], præter ea, quæ hic habentur propria.]{.rubric}](49-commune-apostolorum.md#commune-apostolorum)
 
 ::: heading
 [AD MATUTINUM]{#in-commemoratione-s-pauli-ad-matutinum .hour}
@@ -912,7 +912,7 @@ Amen.
 
 [Vesperæ de sequenti, sine ulla Commemoratione.]{.rubric}
 
-[¶ Sicubi tamen II Vesperæ S. Pauli dicendæ sint integræ, Antiphonæ et Psalmi sumuntur de Communi App. [18]; [Capitulum, Hymnus, Versus, Ant. ad Magnificat et Commemoratio S. Petri ut in I Vesperis. 683](#in-commemoratione-s-pauli-in-i-vesperis)]{.rubric}
+[¶ Sicubi tamen II Vesperæ S. Pauli dicendæ sint integræ, [Antiphonæ et Psalmi sumuntur de Communi App. [18];](49-commune-apostolorum.md#commune-apostolorum-in-ii-vesperis) [Capitulum, Hymnus, Versus, Ant. ad Magnificat et Commemoratio S. Petri ut in I Vesperis. 683](#in-commemoratione-s-pauli-in-i-vesperis)]{.rubric}
 
 [[Et Completorium dicitur de Dominica.]{.rubric}](02-psalterium-dominica.md#psalterium-dominica-ad-completorium)
 

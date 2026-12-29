@@ -6,7 +6,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Conf. non Pont. [94], præter ea quæ hic habentur propria.]{.rubric} (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)
+[[Omnia de Communi Conf. non Pont. [94], præter ea quæ hic habentur propria.]{.rubric}](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis) ([m. t. v.](52-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))
 
 [Ant.]{.antiphon} Laudémus virum gloriósum in generatióne sua, quia benedictiónem ómnium géntium dedit illi Dóminus, et testaméntum suum confirmávit super caput ejus.
 
@@ -20,7 +20,7 @@
 
 [D]{.lettrine}eus, qui præ ómnibus Sanctis tuis beátum Jóachim Genitrícis Fílii tui patrem esse voluísti : concéde, quǽsumus; ut, cujus festa venerámur, ejus quoque perpétuo patrocínia sentiámus. Per eúmdem Dóminum.
 
-[In I Nocturno Lectiones]{.rubric} Beátus vir, [de eodem Communi 1 loco. [96]]{.rubric}
+[[In I Nocturno Lectiones]{.rubric} Beátus vir, [de eodem Communi 1 loco. [96]]{.rubric}](53-commune-confessoris-non-pontificis.md#lectiones-beatus-vir-qui-inventus)
 
 ::: heading
 [In II Nocturno]{#s-joachim-in-ii-nocturno .nocturn}
@@ -129,17 +129,17 @@ Te Deum laudámus.
 ::: heading
 [Die 17 Augusti]{#dies-17-augusti .day}
 
-[S. Hyacinthi]{#s-hyacinthi .feast} [Conf. [94]]{.rubric}
+[S. Hyacinthi]{#s-hyacinthi .feast} [Conf. [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Duplex ([m. t. v.](52-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
-[Oratio]{#oratio-s-hyacinthi .oration} [C 1<!-- ref pending: #commune-confessoris-non-pontificis-oratio-1, p. ? -->]{.oration}
+[Oratio]{#oratio-s-hyacinthi .oration} [[C 1](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos beáti Hyacínthi Confessóris tui ánnua solemnitáte lætíficas : concéde propítius; ut, cujus natalítia cólimus, étiam actiónes imitémur. Per Dóminum.
@@ -184,18 +184,18 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi, [de Comm. Conf. non Pont. 1 loco. [98]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi, [de Comm. Conf. non Pont. 1 loco. [98]]{.rubric}](53-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)
 
 ::: heading
 [AD LAUDES]{#s-hyacinthi-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-confessoris-non-pontificis-oratio-1, p. ? -->]{.oration}
+[Oratio]{.oration} [[C 1](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos beáti Hyacínthi Confessóris tui ánnua solemnitáte lætíficas : concéde propítius, ut, cujus natalítia cólimus, étiam actiónes imitémur. Per Dóminum.
@@ -230,7 +230,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-hyacinthi-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
@@ -256,7 +256,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 <!-- brev_3-19.pdf p. 28 = p. 904 -->[]{#pg-904}
 
@@ -382,7 +382,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -395,12 +395,12 @@ Te Deum laudámus.
 ::: heading
 [Die 19 Augusti]{#dies-19-augusti .day}
 
-[S. Joannis Eudes]{#s-joannis-eudes .feast} [Confessoris [94]]{.rubric}
+[S. Joannis Eudes]{#s-joannis-eudes .feast} [Confessoris [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -462,13 +462,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi vestri, [de Comm. Conf. non Pont. 1 loco. [98]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi vestri, [de Comm. Conf. non Pont. 1 loco. [98]]{.rubric}](53-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)
 
 ::: heading
 [AD LAUDES]{#s-joannis-eudes-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -495,19 +495,19 @@ Te Deum laudámus.
 ::: heading
 [Die 20 Augusti]{#dies-20-augusti .day}
 
-[S. Bernardi]{#s-bernardi .feast} [Abbatis et Eccl. Doctoris [94]]{.rubric}
+[S. Bernardi]{#s-bernardi .feast} [Abbatis et Eccl. Doctoris [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Bernárde, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
 <!-- brev_3-19.pdf p. 36 = p. 912 -->[]{#pg-912}
 
 ::: heading
-[Oratio]{#oratio-s-bernardi .oration} [C 3<!-- ref pending: #commune-confessoris-non-pontificis-oratio-3, p. ? -->]{.oration}
+[Oratio]{#oratio-s-bernardi .oration} [[C 3](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui pópulo tuo ætérnæ salútis beátum Bernárdum minístrum tribuísti : præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.
@@ -516,7 +516,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -536,7 +536,7 @@ Te Deum laudámus.
 
 [F]{.lettrine}amulórum tuórum, quǽsumus Dómine, delíctis ignósce : ut, qui tibi placére de áctibus nostris non valémus; Genitrícis Fílii tui Dómini nostri intercessióne salvémur : Qui tecum vivit.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[87]]{.rubric}
+[[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[87]]{.rubric}](52-commune-confessoris-pontificis.md#lectiones-sapientiam)
 
 ::: heading
 [In II Nocturno]{#s-bernardi-in-ii-nocturno .nocturn}
@@ -578,20 +578,20 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Vos estis sal terræ, [de Comm. Doctorum 1 loco. [90]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Vos estis sal terræ, [de Comm. Doctorum 1 loco. [90]]{.rubric}](52-commune-confessoris-pontificis.md#homilia-vos-estis-sal-terrae)
 
 ::: heading
 [AD LAUDES]{#s-bernardi-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
 <!-- brev_3-19.pdf p. 39 = p. 915 -->[]{#pg-915}
 
 ::: heading
-[Oratio]{.oration} [C 3<!-- ref pending: #commune-confessoris-non-pontificis-oratio-3, p. ? -->]{.oration}
+[Oratio]{.oration} [[C 3](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui pópulo tuo ætérnæ salútis beátum Bernárdum minístrum tribuísti : præsta quǽsumus, ut quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.

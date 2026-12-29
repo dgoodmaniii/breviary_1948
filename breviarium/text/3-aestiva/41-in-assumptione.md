@@ -6,7 +6,7 @@
 [DUPLEX I CLASSIS CUM OCTAVA COMMUNI]{.rank}
 :::
 
-[Omnia de Comm. Festorum B. Mariæ Virg. [174], præter ea quæ hic habentur propria.]{.rubric}<!-- ref pending: #commune-festorum-b-mariae-virginis, p. ? -->
+[[Omnia de Comm. Festorum B. Mariæ Virg. [174], præter ea quæ hic habentur propria.]{.rubric}](57-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)
 
 ::: heading
 [IN I VESPERIS]{#in-assumptione-in-i-vesperis .hour}
@@ -256,7 +256,7 @@ Quis est iste Rex glóriæ? \* Dóminus virtútum ipse est Rex glóriæ.
 [In II Nocturno]{#in-assumptione-in-ii-nocturno .nocturn}
 :::
 
-[Antiphonæ et Psalmi de Communi. [180]]{.rubric}
+[[Antiphonæ et Psalmi de Communi. [180]]{.rubric}](57-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis-in-ii-nocturno)
 
 ℣. Assúmpta est María in cælum : gaudent Angeli. ℟. Laudántes benedícunt Dóminum.
 
@@ -294,7 +294,7 @@ Quis est iste Rex glóriæ? \* Dóminus virtútum ipse est Rex glóriæ.
 [In III Nocturno]{#in-assumptione-in-iii-nocturno .nocturn}
 :::
 
-[Antiphonæ et Psalmi de Communi. [184]]{.rubric}
+[[Antiphonæ et Psalmi de Communi. [184]]{.rubric}](57-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis-in-iii-nocturno)
 
 ℣. María Virgo assúmpta est ad æthéreum thálamum. ℟. In quo Rex regum stelláto sedet sólio.
 

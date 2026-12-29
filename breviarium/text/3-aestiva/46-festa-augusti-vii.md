@@ -3,16 +3,16 @@
 ::: heading
 [Die 23 Augusti]{#dies-23-augusti .day}
 
-[S. Philippi Benitii]{#s-philippi-benitii .feast} [Confessoris [94]]{.rubric}
+[S. Philippi Benitii]{#s-philippi-benitii .feast} [Confessoris [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-[(m. t. v.,<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? --> nisi tamen alicubi I Vesperas habeat.)]{.rubric}
+[([m. t. v.,](52-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus) nisi tamen alicubi I Vesperas habeat.)]{.rubric}
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-philippi-benitii .oration}
@@ -48,17 +48,17 @@
 
 ℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : \* Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére, [de Comm. Conf. non Pont. 2 loco. [105]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére, [de Comm. Conf. non Pont. 2 loco. [105]]{.rubric}](53-commune-confessoris-non-pontificis.md#homilia-nolite-timere)
 
 <!-- brev_3-20.pdf p. 7 = p. 926 -->[]{#pg-926}
 
-[]{#in-vigilia-s-bartholomaei}[IX Lectio pro Vigilia S. Bartholomæi Ap. de Homilia in Ev.]{.rubric} Hoc est præcéptum, [ut pro Vigiliis Apostolorum in Communi. [1]]{.rubric}<!-- ref pending: #vigilia-apostolorum, p. ? -->
+[]{#in-vigilia-s-bartholomaei}[[IX Lectio pro Vigilia S. Bartholomæi Ap. de Homilia in Ev.]{.rubric} Hoc est præcéptum, [ut pro Vigiliis Apostolorum in Communi. [1]]{.rubric}](49-commune-apostolorum.md#vigilia-apostolorum)
 
 ::: heading
 [AD LAUDES]{#s-philippi-benitii-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -86,7 +86,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3], præter ea quæ hic habentur propria.]{.rubric}
+[[Omnia de Communi Apostolorum [3], præter ea quæ hic habentur propria.]{.rubric}](49-commune-apostolorum.md#commune-apostolorum)
 
 ::: heading
 [Oratio]{#oratio-s-bartholomaei .oration}
@@ -98,7 +98,7 @@
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Deus, qui per beátum, [ut supra.]{.rubric}](#oratio-s-philippi-benitii)
 
@@ -181,14 +181,14 @@ Te Deum laudámus.
 ::: heading
 [Die 25 Augusti]{#dies-25-augusti .day}
 
-[S. Ludovici]{#s-ludovici .feast} [Regis, Conf. [94]]{.rubric}
+[S. Ludovici]{#s-ludovici .feast} [Regis, Conf. [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Semiduplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-ludovici .oration}
@@ -280,7 +280,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-ludovici-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -294,7 +294,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-ludovici-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
@@ -303,14 +303,14 @@ Te Deum laudámus.
 ::: heading
 [Die 26 Augusti]{#dies-26-augusti .day}
 
-[S. Zephyrini]{#s-zephyrini .feast} [Papæ et Mart. [29]]{.rubric}
+[S. Zephyrini]{#s-zephyrini .feast} [Papæ et Mart. [[29]](50-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Simplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{.oration}
@@ -326,7 +326,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -335,12 +335,12 @@ Te Deum laudámus.
 ::: heading
 [Die 27 Augusti]{#dies-27-augusti .day}
 
-[S. Josephi Calasanctii]{#s-josephi-calasanctii .feast} [Confessoris [94]]{.rubric}
+[S. Josephi Calasanctii]{#s-josephi-calasanctii .feast} [Confessoris [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Duplex ([m. t. v.](52-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -434,7 +434,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-josephi-calasanctii-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 

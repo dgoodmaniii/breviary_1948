@@ -3,10 +3,10 @@
 
 [S. Augustini]{#s-augustini .feast} [Ep., Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex [69]]{.rank}
+[Duplex [[69]](52-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Augustíne, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
@@ -20,7 +20,7 @@
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 <!-- brev_3-20.pdf p. 19 = p. 938 -->[]{#pg-938}
 
@@ -34,7 +34,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-hermetis .oration}
@@ -42,7 +42,7 @@
 
 [D]{.lettrine}eus, qui beátum Hermétem Mártyrem tuum virtúte constántiæ in passióne roborásti : ex ejus nobis imitatióne tríbue; pro amóre tuo próspera mundi despícere, et nulla ejus advérsa formidáre. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[87]]{.rubric}
+[[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[87]]{.rubric}](52-commune-confessoris-pontificis.md#lectiones-sapientiam)
 
 ::: heading
 [In II Nocturno]{#s-augustini-in-ii-nocturno .nocturn}
@@ -84,13 +84,13 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Vos estis sal terræ, [de Comm. Doctorum 1 loco. [90]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Vos estis sal terræ, [de Comm. Doctorum 1 loco. [90]]{.rubric}](52-commune-confessoris-pontificis.md#homilia-vos-estis-sal-terrae)
 
 ::: heading
 [AD LAUDES]{#s-augustini-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -104,7 +104,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 <!-- brev_3-20.pdf p. 22 = p. 941 -->[]{#pg-941}
 
@@ -124,7 +124,7 @@ Te Deum laudámus.
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi unius Martyris [29], præter ea quæ hic habentur propria.]{.rubric}
+[[Omnia de Communi unius Martyris [29], præter ea quæ hic habentur propria.]{.rubric}](50-commune-unius-martyris.md#commune-unius-martyris)
 
 ::: heading
 [IN I VESPERIS]{#in-decollatione-s-joannis-baptistae-in-i-vesperis .hour}
@@ -132,7 +132,7 @@ Te Deum laudámus.
 
 [Ant. 1]{.antiphon} Heródes enim ténuit \* et ligávit Joánnem et pósuit in cárcerem propter Herodíadem.
 
-[Psalmi ut in I Vesperis de Communi Apostolorum. [3]]{.rubric}
+[[Psalmi ut in I Vesperis de Communi Apostolorum. [3]]{.rubric}](49-commune-apostolorum.md#commune-apostolorum-in-i-vesperis)
 
 [2]{.antiphon} Dómine mi rex, \* da mihi in disco caput Joánnis Baptístæ.
 
@@ -227,7 +227,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Augustíne, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -239,7 +239,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri <!-- brev_3-20.pdf p. 24 = p. 943 -->[]{#pg-943} quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](54-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-sabinae .oration}
@@ -493,9 +493,9 @@ Nunc et per omne sǽculum. Amen.
 
 [[Omnia ut in I Vesperis 941](#in-decollatione-s-joannis-baptistae-in-i-vesperis), præter sequentia :]{.rubric}
 
-[Psalmi ut in I Vesperis de Communi App. [3], sed loco ultimi dicitur]{.rubric} [[Ps. 115]{.rubric} Crédidi, [ut supra notatur. 941]{.rubric}](#in-decollatione-s-joannis-baptistae-psalmus-115)
+[[Psalmi ut in I Vesperis de Communi App. [3]](49-commune-apostolorum.md#commune-apostolorum-in-i-vesperis), sed loco ultimi dicitur]{.rubric} [[Ps. 115]{.rubric} Crédidi, [ut supra notatur. 941]{.rubric}](#in-decollatione-s-joannis-baptistae-psalmus-115)
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Misit rex incrédulus \* minístros detestábiles, et amputári jussit caput Joánnis Baptístæ.
 

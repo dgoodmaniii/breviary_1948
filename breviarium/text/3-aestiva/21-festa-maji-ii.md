@@ -1,12 +1,12 @@
 ::: heading
 [Die 27 Maji]{#dies-27-maji .day}
 
-[S. Bedæ Venerabilis]{#s-bedae-venerabilis .feast} [Conf. et Eccl. Doct. [94]]{.rubric}
+[S. Bedæ Venerabilis]{#s-bedae-venerabilis .feast} [Conf. et Eccl. Doct. [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Duplex ([m. t. v.](52-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Beda, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
@@ -20,7 +20,7 @@
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -32,7 +32,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-joannis-i .oration}
@@ -40,7 +40,7 @@
 
 [G]{.lettrine}regem tuum, Pastor ætérne, placátus inténde : et per beátum Joánnem Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastórem. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[87]]{.rubric}
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [Sapiéntiam. [[87]]{.rubric}](52-commune-confessoris-pontificis.md#lectiones-sapientiam)
 
 ::: heading
 [In II Nocturno]{#s-bedae-venerabilis-in-ii-nocturno .nocturn}
@@ -132,7 +132,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-bedae-venerabilis-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -146,7 +146,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -161,12 +161,12 @@ Te Deum laudámus.
 ::: heading
 [Die 28 Maji]{#dies-28-maji .day}
 
-[S. Augustini]{#s-augustini-cantuariensis .feast} [Episcopi et Conf. [69]]{.rubric}
+[S. Augustini]{#s-augustini-cantuariensis .feast} [Episcopi et Conf. [[69]](52-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Duplex ([m. t. v.](52-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sacérdos et Póntifex, \* et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
@@ -180,7 +180,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Beda, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -228,13 +228,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Designávit Dóminus, [de Communi Ev. cum ℟℟. de Communi Conf. Pont. ibidem notatis. [27]]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Designávit Dóminus, [de Communi Ev. cum ℟℟. de Communi Conf. Pont. ibidem notatis. [27]]{.rubric}](49-commune-apostolorum.md#homilia-designavit-dominus)
 
 ::: heading
 [AD LAUDES]{#s-augustini-cantuariensis-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -248,7 +248,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-augustini-cantuariensis-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Amávit eum Dóminus, \* et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.
 
@@ -259,14 +259,14 @@ Te Deum laudámus.
 ::: heading
 [Die 29 Maji]{#dies-29-maji .day}
 
-[S. Mariæ Magdalenæ de Pazzis]{#s-mariae-magdalenae-de-pazzis .feast} [Virginis [111]]{.rubric}
+[S. Mariæ Magdalenæ de Pazzis]{#s-mariae-magdalenae-de-pazzis .feast} [Virginis [[111]](54-commune-virginum.md#commune-virginum)]{.rubric}
 
 [Semiduplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](54-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-mariae-magdalenae-de-pazzis .oration}
@@ -316,13 +316,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum <!-- brev_3-12.pdf p. 37 = p. 587 -->[]{#pg-587} cælórum decem virgínibus, [de Communi Virg. 1 loco. [122]]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile erit regnum <!-- brev_3-12.pdf p. 37 = p. 587 -->[]{#pg-587} cælórum decem virgínibus, [de Communi Virg. 1 loco. [122]]{.rubric}](54-commune-virginum.md#homilia-simile-erit-regnum-caelorum)
 
 ::: heading
 [AD LAUDES]{#s-mariae-magdalenae-de-pazzis-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -336,7 +336,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-mariae-magdalenae-de-pazzis-in-ii-vesperis .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -345,14 +345,14 @@ Te Deum laudámus.
 ::: heading
 [Die 30 Maji]{#dies-30-maji .day}
 
-[S. Felicis I]{#s-felicis-i .feast} [Papæ et Martyris [29]]{.rubric}
+[S. Felicis I]{#s-felicis-i .feast} [Papæ et Martyris [[29]](50-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Simplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-felicis-i .oration}
@@ -368,7 +368,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -379,12 +379,12 @@ Te Deum laudámus.
 ::: heading
 [Die 31 Maji]{#dies-31-maji .day}
 
-[S. Angelæ Mericiæ]{#s-angelae-mericiae .feast} [Virginis [111]]{.rubric}
+[S. Angelæ Mericiæ]{#s-angelae-mericiae .feast} [Virginis [[111]](54-commune-virginum.md#commune-virginum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](54-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -398,7 +398,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{#oratio-s-petronillae .oration}
@@ -446,13 +446,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum decem virgínibus, [de Communi Virg. 1 loco. [122]]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile erit regnum cælórum decem virgínibus, [de Communi Virg. 1 loco. [122]]{.rubric}](54-commune-virginum.md#homilia-simile-erit-regnum-caelorum)
 
 ::: heading
 [AD LAUDES]{#s-angelae-mericiae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símili <!-- sic: for Símile --> est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa dedit ómnia sua, et comparávit eam.
 
@@ -466,7 +466,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua, et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua, et.](54-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{.oration}
@@ -478,7 +478,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-angelae-mericiae-in-ii-vesperis .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 

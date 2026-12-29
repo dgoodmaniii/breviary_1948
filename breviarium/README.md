@@ -196,6 +196,17 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Festa Augusti VII (23–27 Augusti)](text/3-aestiva/46-festa-augusti-vii.md) | 924–937 | done |
 | 3 Æstiva | [Festa Augusti VIII (28–29 Augusti)](text/3-aestiva/47-festa-augusti-viii.md) | 937–949 | done |
 | 3 Æstiva | [Festa Augusti IX (30–31 Augusti); Festa Septembris (1–2 Septembris)](text/3-aestiva/48-festa-augusti-ix-et-septembris.md) | 949–959 | done |
+| 3 Æstiva | [Commune Sanctorum: In Vigiliis Apostolorum, Commune Apostolorum et Evangelistarum](text/3-aestiva/49-commune-apostolorum.md) | [1]–[28] | done |
+| 3 Æstiva | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/3-aestiva/50-commune-unius-martyris.md) | [28¹]–[48] | done |
+| 3 Æstiva | [Commune Sanctorum: plurimorum Martyrum](text/3-aestiva/51-commune-plurimorum-martyrum.md) | [49]–[68] | done |
+| 3 Æstiva | [Commune Sanctorum: Confessoris Pontificis, Doctorum](text/3-aestiva/52-commune-confessoris-pontificis.md) | [69]–[93] | done |
+| 3 Æstiva | [Commune Sanctorum: Confessoris non Pontificis, Abbatum](text/3-aestiva/53-commune-confessoris-non-pontificis.md) | [94]–[111] | done |
+| 3 Æstiva | [Commune Sanctorum: Virginum](text/3-aestiva/54-commune-virginum.md) | [111]–[130] | done |
+| 3 Æstiva | [Commune Sanctorum: non Virginum](text/3-aestiva/55-commune-non-virginum.md) | [130]–[140] | done |
+| 3 Æstiva | [Commune Sanctorum: Dedicationis Ecclesiæ](text/3-aestiva/56-commune-dedicationis-ecclesiae.md) | [140]–[173] | done |
+| 3 Æstiva | [Commune Sanctorum: Festorum B. Mariæ Virginis](text/3-aestiva/57-commune-festorum-b-mariae-virginis.md) | [174]–[189] | done |
+| 3 Æstiva | [Commune Sanctorum: Officium S. Mariæ in Sabbato](text/3-aestiva/58-officium-s-mariae-in-sabbato.md) | [189]–[195] | done |
+| 3 Æstiva | [Commune Sanctorum: Officium Parvum B. Mariæ Virginis](text/3-aestiva/59-officium-parvum-b-mariae-virginis.md) | [195]–[201] | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

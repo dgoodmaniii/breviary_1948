@@ -1,7 +1,7 @@
 ::: heading
 [Die 11 Augusti]{#dies-11-augusti .day}
 
-[Ss. Tiburtii et Susannæ]{#ss-tiburtii-et-susannae .feast} [Virg., Mart. [49]<!-- ref pending: #commune-plurimorum-martyrum, p. ? -->]{.rubric}
+[Ss. Tiburtii et Susannæ]{#ss-tiburtii-et-susannae .feast} [Virg., Mart. [[49]](51-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rubric}
 
 [Simplex]{.rank}
 :::
@@ -12,7 +12,7 @@
 
 [T]{.lettrine}ibúrtius, Chromátii præfécti Urbis fílius, sancti Sebastiáni ópera christiánus, cum ob eam causam ad Fabiánum júdicem addúctus esset múltaque apud illum de Christi fide prædicáret, excandéscens judex paviméntum candéntibus carbónibus sterni jubet. Mox, Tibúrti, inquit, vel diis nostris sacrífices opórtet, vel per istos carbónes nudis pédibus tibi incedéndum est. At ille, crucis signo se <!-- brev_3-18.pdf p. 31 = p. 881 -->[]{#pg-881} múniens fidentérque ámbulans in pruna, Disce, inquit, ex hoc solum esse Deum, quem Christiáni colunt; prunæ enim mihi flores vidéntur. Quod cum mágicis ártibus tribuerétur, extra Urbem ductus Tibúrtius, ac via Lavicána tértio ab Urbe lápide gládio percússus, ibi a Christiánis sepelítur. Quo die Susánna virgo nobilíssima, quod Galérii Maximiáni, fílii Diocletiáni imperatóris, conjúgium recusáret, ut quæ virginitátem Deo vóverat : post multa tormentórum génera, quibus várie tentátum est sanctum Vírginis propósitum, domi suæ, jussu imperatóris, gládio percússa, ad duplex virginitátis et martýrii prǽmium migrávit in cælum. [Te Deum.](01-ordinarium.md#te-deum)
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](51-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
@@ -27,17 +27,17 @@
 ::: heading
 [Die 12 Augusti]{#dies-12-augusti .day}
 
-[S. Claræ]{#s-clarae .feast} [Virginis [111]]{.rubric}
+[S. Claræ]{#s-clarae .feast} [Virginis [[111]](54-commune-virginum.md#commune-virginum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](54-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
 ::: heading
-[Oratio]{#oratio-s-clarae .oration} [C 3<!-- ref pending: #commune-virginum-oratio-3, p. ? -->]{.oration}
+[Oratio]{#oratio-s-clarae .oration} [[C 3](54-commune-virginum.md#commune-virginum-oratio-3)]{.oration}
 :::
 
 [E]{.lettrine}xáudi nos, Deus, salutáris noster : ut, sicut de beátæ Claræ Vírginis tuæ festivitáte gaudémus; ita piæ devotiónis erudiámur afféctu. Per Dóminum.
@@ -82,18 +82,18 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum, [de Communi Virginum 1 loco. [122]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum, [de Communi Virginum 1 loco. [122]]{.rubric}](54-commune-virginum.md#homilia-simile-erit-regnum-caelorum)
 
 ::: heading
 [AD LAUDES]{#s-clarae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam. <!-- sic: no asterisk printed -->
 
 ::: heading
-[Oratio]{#oratio-s-clarae-ad-laudes .oration} [C 3<!-- ref pending: #commune-virginum-oratio-3, p. ? -->]{.oration}
+[Oratio]{#oratio-s-clarae-ad-laudes .oration} [[C 3](54-commune-virginum.md#commune-virginum-oratio-3)]{.oration}
 :::
 
 [E]{.lettrine}xáudi nos Deus salutáris noster : ut sicut de beátæ Claræ Vírginis tuæ festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu. Per Dóminum.
@@ -102,7 +102,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-clarae-in-ii-vesperis .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -111,14 +111,14 @@ Te Deum laudámus.
 ::: heading
 [Die 13 Augusti]{#dies-13-augusti .day}
 
-[Ss. Hippolyti et Cassiani]{#ss-hippolyti-et-cassiani .feast} [Martyrum [49]<!-- ref pending: #commune-plurimorum-martyrum, p. ? -->]{.rubric}
+[Ss. Hippolyti et Cassiani]{#ss-hippolyti-et-cassiani .feast} [Martyrum [[49]](51-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rubric}
 
 [Simplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](51-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{#oratio-ss-hippolyti-et-cassiani .oration}
@@ -136,7 +136,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](51-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
@@ -154,7 +154,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-eusebii .oration}
@@ -216,7 +216,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}

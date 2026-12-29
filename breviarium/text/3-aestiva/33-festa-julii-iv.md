@@ -1,12 +1,12 @@
 ::: heading
 [Die 20 Julii]{#dies-20-julii .day}
 
-[S. Hieronymi Æmiliani]{#s-hieronymi-aemiliani .feast} [Confessoris [94]]{.rubric}
+[S. Hieronymi Æmiliani]{#s-hieronymi-aemiliani .feast} [Confessoris [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Duplex ([m. t. v.](52-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -22,7 +22,7 @@
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -34,7 +34,7 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua.](54-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-margaritae .oration}
@@ -128,7 +128,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-hieronymi-aemiliani-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -142,7 +142,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 <!-- brev_3-16.pdf p. 35 = p. 785 -->[]{#pg-785}
 
@@ -156,7 +156,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-hieronymi-aemiliani-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
@@ -165,17 +165,17 @@ Te Deum laudámus.
 ::: heading
 [Die 21 Julii]{#dies-21-julii .day}
 
-[S. Praxedis]{#s-praxedis .feast} [Virg. [111]]{.rubric}
+[S. Praxedis]{#s-praxedis .feast} [Virg. [[111]](54-commune-virginum.md#commune-virginum)]{.rubric}
 
 [Simplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua.](54-commune-virginum.md#versus-specie-tua)
 
 ::: heading
-[Oratio]{#oratio-s-praxedis .oration} [C 3<!-- ref pending: #commune-virginum-oratio-3, p. ? -->]{.oration}
+[Oratio]{#oratio-s-praxedis .oration} [[C 3](54-commune-virginum.md#commune-virginum-oratio-3)]{.oration}
 :::
 
 [E]{.lettrine}xáudi nos, Deus, salutáris noster : ut, sicut de beátæ Praxédis Vírginis tuæ festivitáte gaudémus; ita piæ devotiónis erudiámur afféctu. Per Dóminum.
@@ -188,7 +188,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -201,7 +201,7 @@ Te Deum laudámus.
 ::: heading
 [Die 22 Julii]{#dies-22-julii .day}
 
-[S. Mariæ Magdalenæ]{#s-mariae-magdalenae .feast} [Pœnitentis [130]]{.rubric}
+[S. Mariæ Magdalenæ]{#s-mariae-magdalenae .feast} [Pœnitentis [[130]](55-commune-non-virginum.md#commune-non-virginum)]{.rubric}
 
 [Duplex]{.rank}
 
@@ -447,7 +447,7 @@ Remíttit, et dat prǽmia. Amen.
 ::: heading
 [Die 23 Julii]{#dies-23-julii .day}
 
-[S. Apollinaris]{#s-apollinaris .feast} [Episcopi et Martyris [29]]{.rubric}
+[S. Apollinaris]{#s-apollinaris .feast} [Episcopi et Martyris [[29]](50-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Duplex]{.rank}
 :::
@@ -470,7 +470,7 @@ Remíttit, et dat prǽmia. Amen.
 
 [Ant.]{.antiphon} Sacérdos et Póntifex, et virtútum ópifex, <!-- brev_3-16.pdf p. 42 = p. 792 -->[]{#pg-792} pastor bone in pópulo, ora pro nobis Dóminum.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-liborii .oration}
@@ -566,7 +566,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-apollinaris-ad-laudes .hour}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -576,13 +576,13 @@ Te Deum laudámus.
 
 [D]{.lettrine}eus fidélium remunerátor animárum, qui hunc diem beáti Apollináris sacerdótis tui martýrio consecrásti : tríbue nobis quǽsumus fámulis tuis; ut cujus venerándam celebrámus festivitátem, précibus ejus indulgéntiam consequámur. Per Dóminum.
 
-[In Sabbato fit Commemoratio Vigiliæ anticipatæ ut supra<!-- ref pending: #vigilia-apostolorum, p. ? -->; et tunc pro S. Liborio [sumitur Oratio]{.rubric} Exáudi, [ut infra](#oratio-s-liborii-exaudi), secus dicitur [Oratio]{.rubric} Da, quǽsumus, [ibidem](#oratio-s-liborii-ad-laudes).]{.rubric}
+[In Sabbato fit [Commemoratio Vigiliæ anticipatæ ut supra](49-commune-apostolorum.md#vigilia-apostolorum); et tunc pro S. Liborio [sumitur Oratio]{.rubric} Exáudi, [ut infra](#oratio-s-liborii-exaudi), secus dicitur [Oratio]{.rubric} Da, quǽsumus, [ibidem](#oratio-s-liborii-ad-laudes).]{.rubric}
 
 [Pro Commemoratione S. Liborii Ep. et Conf. :]{.rubric}
 
 [Ant.]{.antiphon} Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{#oratio-s-liborii-ad-laudes .oration}
@@ -602,7 +602,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-apollinaris-in-ii-vesperis .hour}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Qui vult veníre post me, \* ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
@@ -616,10 +616,10 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua.](54-commune-virginum.md#versus-specie-tua)
 
 ::: heading
-[Oratio]{#oratio-s-christinae .oration} [C 2<!-- ref pending: #commune-virginum-oratio-2, p. ? -->]{.oration}
+[Oratio]{#oratio-s-christinae .oration} [[C 2](54-commune-virginum.md#commune-virginum-oratio-2)]{.oration}
 :::
 
 [I]{.lettrine}ndulgéntiam nobis, quǽsumus, Dómine, beáta Christína Virgo et Martyr implóret : quæ tibi grata semper éxstitit, et mérito castitátis et tuæ professióne virtútis. Per Dóminum.
@@ -630,16 +630,16 @@ Te Deum laudámus.
 [In Vigilia S. Jacobi Apostoli]{#in-vigilia-s-jacobi .feast}
 :::
 
-[Omnia dicuntur ut pro Vigiliis App. in Communi. [1]]{.rubric}<!-- ref pending: #vigilia-apostolorum, p. ? -->
+[[Omnia dicuntur ut pro Vigiliis App. in Communi. [1]]{.rubric}](49-commune-apostolorum.md#vigilia-apostolorum)
 
 [Et ad Laudes fit Commemoratio S. Christinæ Virg. et Mart. :]{.rubric}
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
-[Oratio]{#oratio-s-christinae-ad-laudes .oration} [C 2<!-- ref pending: #commune-virginum-oratio-2, p. ? -->]{.oration}
+[Oratio]{#oratio-s-christinae-ad-laudes .oration} [[C 2](54-commune-virginum.md#commune-virginum-oratio-2)]{.oration}
 :::
 
 [I]{.lettrine}ndulgéntiam nobis, quǽsumus, Dómine, beáta Christína Virgo et Martyr implóret : quæ tibi grata semper éxstitit, et mérito castitátis et tuæ professióne virtútis. Per Dóminum.

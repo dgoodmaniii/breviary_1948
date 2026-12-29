@@ -495,7 +495,7 @@ De præparáto habitáculo suo \* respéxit super omnes, qui hábitant terram.
 
 Qui finxit sigillátim corda eórum : \* qui intélligit ómnia ópera eórum.
 
-Non salvábitur rex per multam virtútem : \* et gigas non salvábitur in multitúdine virtútis suæ.
+Non salvátur rex per multam virtútem : \* et gigas non salvábitur in multitúdine virtútis suæ.
 
 Fallax equus ad salútem : \* in abundántia autem virtútis suæ non salvábitur.
 

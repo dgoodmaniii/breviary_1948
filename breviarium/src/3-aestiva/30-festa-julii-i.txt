@@ -262,7 +262,7 @@ Ant: Gloriósi príncipes terræ, quómodo in vita sua dilexérunt se, ita et in
 
 ^F^ratres : Jam non estis hóspites et ádvenæ; sed estis cives sanctórum, et doméstici Dei, superædificáti super fundaméntum Apostolórum et Prophetárum, ipso summo angulári lápide Christo Jesu.
 
-= hymn: Hymnus #hymnus-exsultet-orbis-gaudiis
+= hymn: Hymnus #hymnus-exsultet-orbis-gaudiis-in-octava-apostolorum
 
 / ^E^xsúltet orbis gáudiis,
 / Cælum resúltet láudibus :
@@ -371,7 +371,7 @@ Te Deum laudámus.
 
 = hour: AD LAUDES #in-octava-ss-petri-et-pauli-ad-laudes
 
-[{Capitulum} Fratres,](#capitulum-fratres-jam-non-estis) [{et Hymnus} Exsúltet, {ut supra in I Vesperis. 733}](#hymnus-exsultet-orbis-gaudiis)
+[{Capitulum} Fratres,](#capitulum-fratres-jam-non-estis) [{et Hymnus} Exsúltet, {ut supra in I Vesperis. 733}](#hymnus-exsultet-orbis-gaudiis-in-octava-apostolorum)
 
 ℣. In omnem terram exívit sonus eórum. ℟. Et in fines orbis terræ verba eórum.
 

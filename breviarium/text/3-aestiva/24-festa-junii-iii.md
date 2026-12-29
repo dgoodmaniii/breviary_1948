@@ -1,7 +1,7 @@
 ::: heading
 [Die 19 Junii]{#dies-19-junii .day}
 
-[S. Julianæ de Falconeriis]{#s-julianae-de-falconeriis .feast} [Virginis [111]]{.rubric}
+[S. Julianæ de Falconeriis]{#s-julianae-de-falconeriis .feast} [Virginis [[111]](54-commune-virginum.md#commune-virginum)]{.rubric}
 
 [Duplex]{.rank}
 
@@ -63,7 +63,7 @@ Soli tibi sit glória. Amen.
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Ephræm, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Deus, qui Ecclésiam, [ut supra. 628]{.rubric}](23-festa-junii-ii.md#oratio-s-ephraem-syri-ad-laudes)
 
@@ -71,7 +71,7 @@ Soli tibi sit glória. Amen.
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](51-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{#oratio-ss-gervasii-et-protasii .oration}
@@ -127,7 +127,7 @@ Soli tibi sit glória. Amen.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit, [de Communi Virginum 1 loco. [122]]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile erit, [de Communi Virginum 1 loco. [122]]{.rubric}](54-commune-virginum.md#homilia-simile-erit-regnum-caelorum)
 
 ::: heading
 [Pro Ss. Gervasio et Protasio Martyribus]{#ss-gervasii-et-protasii .variant}
@@ -145,7 +145,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-julianae-de-falconeriis-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -159,7 +159,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](51-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 ::: heading
 [Oratio]{.oration}
@@ -174,14 +174,14 @@ Te Deum laudámus.
 ::: heading
 [Die 20 Junii]{#dies-20-junii .day}
 
-[S. Silverii]{#s-silverii .feast} [Papæ et Martyris [29]]{.rubric}
+[S. Silverii]{#s-silverii .feast} [Papæ et Martyris [[29]](50-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Simplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-silverii .oration}
@@ -197,7 +197,7 @@ Te Deum laudámus.
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -212,12 +212,12 @@ Te Deum laudámus.
 ::: heading
 [Die 21 Junii]{#dies-21-junii .day}
 
-[S. Aloisii Gonzagæ]{#s-aloisii-gonzagae .feast} [Conf. [94]]{.rubric}
+[S. Aloisii Gonzagæ]{#s-aloisii-gonzagae .feast} [Conf. [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -313,7 +313,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-aloisii-gonzagae-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, seve <!-- sic: for serve --> bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -330,12 +330,12 @@ Te Deum laudámus.
 ::: heading
 [Die 22 Junii]{#dies-22-junii .day}
 
-[S. Paulini]{#s-paulini .feast} [Episcopi et Conf. [69]]{.rubric}
+[S. Paulini]{#s-paulini .feast} [Episcopi et Conf. [[69]](52-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sacérdos et Póntifex, \* et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
@@ -349,7 +349,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Cæléstium, [ut supra. 638]{.rubric}](#oratio-s-aloisii-gonzagae-ad-laudes)
 
@@ -439,7 +439,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-paulini-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -453,7 +453,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-paulini-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Amávit eum Dóminus, \* et <!-- brev_3-13.pdf p. 44 = p. 644 -->[]{#pg-644} ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.
 

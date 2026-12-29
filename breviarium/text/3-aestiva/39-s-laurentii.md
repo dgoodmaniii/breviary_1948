@@ -12,7 +12,7 @@
 
 [Ant. 1]{.antiphon} Lauréntius \* ingréssus est Martyr, et conféssus est nomen Dómini Jesu Christi.
 
-[Psalmi ut in I Vesperis de Communi Apostolorum. [3]]{.rubric}
+[[Psalmi ut in I Vesperis de Communi Apostolorum. [3]]{.rubric}](49-commune-apostolorum.md#commune-apostolorum-in-i-vesperis)
 
 [2]{.antiphon} Lauréntius \* bonum opus operátus est, qui per signum crucis cæcos illuminávit.
 
@@ -107,7 +107,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -627,7 +627,7 @@ Nunc et per omne sǽculum. Amen.
 
 [[Omnia ut in I Vesperis 867](#s-laurentii-in-i-vesperis), præter sequentia :]{.rubric}
 
-[Psalmi ut in I Vesperis de Communi App. [3], sed loco ultimi dicitur]{.rubric} [[Ps. 115]{.rubric} Crédidi, [ut supra notatur. 867]{.rubric}](#s-laurentii-psalmus-115)
+[[Psalmi ut in I Vesperis de Communi App. [3]](49-commune-apostolorum.md#commune-apostolorum-in-i-vesperis), sed loco ultimi dicitur]{.rubric} [[Ps. 115]{.rubric} Crédidi, [ut supra notatur. 867]{.rubric}](#s-laurentii-psalmus-115)
 
 ℣. Levíta Lauréntius bonum opus operátus est. ℟. Qui per signum crucis cæcos illuminávit.
 

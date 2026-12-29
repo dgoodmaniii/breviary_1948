@@ -1,12 +1,12 @@
 ::: heading
 [Die 4 Augusti]{#dies-4-augusti .day}
 
-[S. Dominici]{#s-dominici .feast} [Conf. [94]]{.rubric}
+[S. Dominici]{#s-dominici .feast} [Conf. [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Duplex majus (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Duplex majus ([m. t. v.](52-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -70,7 +70,7 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi, [de Communi Conf. non Pont. 1 loco. [98]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi, [de Communi Conf. non Pont. 1 loco. [98]]{.rubric}](53-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)
 
 ::: heading
 [Oratio]{#oratio-s-dominici-ad-laudes .oration}
@@ -88,14 +88,14 @@ Te Deum laudámus.
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi Festorum B. Mariæ Virginis [174]<!-- ref pending: #commune-festorum-b-mariae-virginis, p. ? -->, præter [Lectiones II Nocturni, ut infra](#in-dedicatione-s-mariae-ad-nives-lectio-iv).]{.rubric}
+[[Omnia de Communi Festorum B. Mariæ Virginis [174]](57-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis), præter [Lectiones II Nocturni, ut infra](#in-dedicatione-s-mariae-ad-nives-lectio-iv).]{.rubric}
 
 ℣. Dignáre me laudáre te, Virgo sacráta. ℟. Da mihi virtútem contra hostes tuos.
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sancta María, \* succúrre míseris, juva pusillánimes, réfove flébiles, ora pro pópulo, intérveni pro clero, intercéde pro devóto femíneo sexu : séntiant omnes tuum juvámen, quicúmque célebrant tuam sanctam festivitátem.
 
 ::: heading
-[Oratio]{#oratio-in-dedicatione-s-mariae-ad-nives .oration} [C<!-- ref pending: #commune-festorum-b-mariae-virginis-oratio, p. ? -->]{.oration}
+[Oratio]{#oratio-in-dedicatione-s-mariae-ad-nives .oration} [[C](57-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis-oratio)]{.oration}
 :::
 
 [C]{.lettrine}oncéde nos fámulos tuos, quǽsumus, Dómine Deus, perpétua mentis et córporis sanitáte gaudére : et gloriósa beátæ Maríæ semper Vírginis intercessióne, a præsénti liberári tristítia, et ætérna pérfrui lætítia. Per Dóminum.
@@ -104,7 +104,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Deus, qui Ecclésiam, [ut supra.]{.rubric}](#oratio-s-dominici-ad-laudes)
 
@@ -157,7 +157,7 @@ Te Deum laudámus.
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Beáta es, \* María, quæ credidísti : perficiéntur in te, quæ dicta sunt tibi a Dómino, allelúja.
 
 ::: heading
-[Oratio]{#oratio-in-dedicatione-s-mariae-ad-nives-ad-laudes .oration} [C<!-- ref pending: #commune-festorum-b-mariae-virginis-oratio, p. ? -->]{.oration}
+[Oratio]{#oratio-in-dedicatione-s-mariae-ad-nives-ad-laudes .oration} [[C](57-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis-oratio)]{.oration}
 :::
 
 [C]{.lettrine}oncéde nos fámulos tuos, quǽsumus, Dómine Deus, perpétua mentis et córporis sanitáte gaudére : et gloriósa beátæ Maríæ semper Vírginis intercessióne, a præsénti liberári tristítia, et ætérna pérfrui lætítia. Per Dóminum.

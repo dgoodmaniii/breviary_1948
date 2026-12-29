@@ -10,7 +10,7 @@
 [Duplex II classis]{.rank}
 :::
 
-[Omnia de Comm. Festorum B. M. V., præter ea quæ hic habentur propria.]{.rubric}<!-- ref pending: #commune-festorum-b-mariae-virginis, p. ? -->
+[[Omnia de Comm. Festorum B. M. V., præter ea quæ hic habentur propria.]{.rubric}](57-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)
 
 [¶ De [die Octava Assumptionis](44-festa-augusti-vi.md#in-octava-assumptionis) B. Mariæ V. nihil fit in Officio Immaculati Cordis. Sicubi tamen hac die celebretur aliquod Festum duplex I vel II classis, quod non sit B. Mariæ Virg., de ipsa die Octava fit Commemoratio, juxta Rubricas.]{.rubric}
 

@@ -10,7 +10,7 @@
 
 [Ant. 1]{.antiphon} Ipse præíbit \* ante illum in spíritu et virtúte Elíæ paráre Dómino plebem perféctam.
 
-[Psalmi ut in I Vesperis de Communi Apostolorum. [3]]{.rubric}
+[[Psalmi ut in I Vesperis de Communi Apostolorum. [3]]{.rubric}](49-commune-apostolorum.md#commune-apostolorum-in-i-vesperis)
 
 [2]{.antiphon} Joánnes \* est nomen ejus : vinum et síceram non bibet, et multi in nativitáte ejus gaudébunt.
 
@@ -605,7 +605,7 @@ Parce redémptis. Amen.
 [IN II VESPERIS]{#in-nativitate-s-joannis-baptistae-in-ii-vesperis .hour}
 :::
 
-[[Antiphonæ et Capit. de Laudibus 656](#in-nativitate-s-joannis-baptistae-ad-laudes); Psalmi ut in I Vesperis de Communi App. [3]]{.rubric}
+[[Antiphonæ et Capit. de Laudibus 656](#in-nativitate-s-joannis-baptistae-ad-laudes); [Psalmi ut in I Vesperis de Communi App. [3]](49-commune-apostolorum.md#commune-apostolorum-in-i-vesperis)]{.rubric}
 
 ::: heading
 [Hymnus]{.hymn}

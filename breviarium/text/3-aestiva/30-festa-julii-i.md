@@ -1,14 +1,14 @@
 ::: heading
 [Die 3 Julii]{#dies-3-julii .day}
 
-[S. Leonis II]{#s-leonis-ii .feast} [Papæ et Confessoris [69]]{.rubric}
+[S. Leonis II]{#s-leonis-ii .feast} [Papæ et Confessoris [[69]](52-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
 [Semiduplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Sacérdos et Póntifex, et virtútum ópifex, <!-- brev_3-15.pdf p. 22 = p. 722 -->[]{#pg-722} pastor bone in pópulo, ora pro nobis Dóminum.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-leonis-ii .oration}
@@ -56,13 +56,13 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus, [de Communi unius aut plurium Summorum Pontificum [28¹]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus, [de Communi unius aut plurium Summorum Pontificum [28¹]]{.rubric}](50-commune-unius-martyris.md#homilia-venit-jesus)
 
 ::: heading
 [AD LAUDES]{#s-leonis-ii-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -86,7 +86,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-leonis-ii-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Dum esset summus Póntifex, \* terréna non métuit, sed ad cæléstia regna gloriosus <!-- sic: for gloriósus --> migrávit.
 
@@ -103,7 +103,7 @@ Te Deum laudámus.
 
 [De VI die infra Octav. Ss. Petri et Pauli App.]{#de-vi-die-infra-octavam-ss-petri-et-pauli .feast}
 
-[Semiduplex [6]]{.rank}
+[Semiduplex [[6]](49-commune-apostolorum.md#commune-apostolorum-ad-matutinum)]{.rank}
 :::
 
 [Ant.]{.antiphon} Petrus Apóstolus et Paulus Doctor géntium, ipsi nos docuérunt legem tuam, Dómine.
@@ -209,12 +209,12 @@ Te Deum laudámus.
 ::: heading
 [Die 5 Julii]{#dies-5-julii .day}
 
-[S. Antonii Mariæ Zaccaria]{#s-antonii-mariae-zaccaria .feast} [Confessoris [94]]{.rubric}
+[S. Antonii Mariæ Zaccaria]{#s-antonii-mariae-zaccaria .feast} [Confessoris [[94]](53-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -324,7 +324,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-antonii-mariae-zaccaria-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -358,7 +358,7 @@ Te Deum laudámus.
 [Duplex majus]{.rank}
 :::
 
-[Antiphonæ et Psalmi ad omnes Horas et Versus Nocturnorum de occurrenti Hebdomadæ die, ut in Psalterio; reliqua de Communi [6], præter ea quæ hic habentur propria.]{.rubric}
+[Antiphonæ et Psalmi ad omnes Horas et Versus Nocturnorum de occurrenti Hebdomadæ die, ut in Psalterio; [reliqua de Communi [6],](49-commune-apostolorum.md#commune-apostolorum-ad-matutinum) præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#in-octava-ss-petri-et-pauli-in-i-vesperis .hour}
@@ -371,7 +371,7 @@ Te Deum laudámus.
 [F]{.lettrine}ratres : Jam non estis hóspites et ádvenæ; sed estis cives sanctórum, et doméstici Dei, superædificáti super fundaméntum Apostolórum et Prophetárum, ipso summo angulári lápide Christo Jesu.
 
 ::: heading
-[Hymnus]{#hymnus-exsultet-orbis-gaudiis .hymn}
+[Hymnus]{#hymnus-exsultet-orbis-gaudiis-in-octava-apostolorum .hymn}
 :::
 
 [E]{.lettrine}xsúltet orbis gáudiis, \
@@ -421,7 +421,7 @@ Amen.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -513,7 +513,7 @@ Te Deum laudámus.
 [AD LAUDES]{#in-octava-ss-petri-et-pauli-ad-laudes .hour}
 :::
 
-[[Capitulum]{.rubric} Fratres,](#capitulum-fratres-jam-non-estis) [[et Hymnus]{.rubric} Exsúltet, [ut supra in I Vesperis. 733]{.rubric}](#hymnus-exsultet-orbis-gaudiis)
+[[Capitulum]{.rubric} Fratres,](#capitulum-fratres-jam-non-estis) [[et Hymnus]{.rubric} Exsúltet, [ut supra in I Vesperis. 733]{.rubric}](#hymnus-exsultet-orbis-gaudiis-in-octava-apostolorum)
 
 ℣. In omnem terram exívit sonus eórum. ℟. Et in fines orbis terræ verba eórum.
 
@@ -538,7 +538,7 @@ Te Deum laudámus.
 ::: heading
 [Die 7 Julii]{#dies-7-julii .day}
 
-[Ss. Cyrilli et Methodii]{#ss-cyrilli-et-methodii .feast} [Epp. et Cc. [69]]{.rubric}
+[Ss. Cyrilli et Methodii]{#ss-cyrilli-et-methodii .feast} [Epp. et Cc. [[69]](52-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 
@@ -597,7 +597,7 @@ Qui bonus nobis bona cuncta præbes, \
 Sint tibi grates, tibi sit per omne \
 Glória sæclum. Amen.
 
-[In I Nocturno, si sumendæ sint de Communi,]{.rubric} [Lectiones]{.rubric} Laudémus viros, [2 loco. [83]]{.rubric}
+[In I Nocturno, si sumendæ sint de Communi,]{.rubric} [[Lectiones]{.rubric} Laudémus viros, [2 loco. [83]]{.rubric}](52-commune-confessoris-pontificis.md#lectiones-laudemus-viros)
 
 ::: heading
 [In II Nocturno]{#ss-cyrilli-et-methodii-in-ii-nocturno .nocturn}
@@ -641,7 +641,7 @@ Glória sæclum. Amen.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Designávit Dóminus, [ut in Comm. Evang., cum ℟℟. de Comm. Conf. Pont. ibidem notatis. [27]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Designávit Dóminus, [ut in Comm. Evang., cum ℟℟. de Comm. Conf. Pont. ibidem notatis. [27]]{.rubric}](49-commune-apostolorum.md#homilia-designavit-dominus)
 
 ::: heading
 [AD LAUDES]{#ss-cyrilli-et-methodii-ad-laudes .hour}

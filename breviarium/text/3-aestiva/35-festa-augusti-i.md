@@ -8,7 +8,7 @@
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3], præter ea quæ hic habentur propria.]{.rubric}
+[[Omnia de Communi Apostolorum [3], præter ea quæ hic habentur propria.]{.rubric}](49-commune-apostolorum.md#commune-apostolorum)
 
 ::: heading
 [IN I VESPERIS]{#s-petri-ad-vincula-in-i-vesperis .hour}
@@ -80,7 +80,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -94,7 +94,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](51-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{#oratio-ss-machabaeorum .oration}
@@ -312,7 +312,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](51-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 ::: heading
 [Oratio]{.oration}
@@ -393,14 +393,14 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [S. Alfonsi Mariæ de Ligorio]{#s-alfonsi-mariae-de-ligorio .feast} [Ep., Conf. et Eccl. Doct.]{.rubric}
 
-[Duplex [69]]{.rank}
+[Duplex [[69]](52-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rank}
 :::
 
-(m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->, [nisi tamen alicubi primas Vesperas habeat, saltem a Capitulo.)]{.rubric}
+([m. t. v.](52-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus), [nisi tamen alicubi primas Vesperas habeat, saltem a Capitulo.)]{.rubric}
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Alfónse María, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](52-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-alfonsi-mariae-de-ligorio .oration}
@@ -412,7 +412,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-stephani-i .oration}
@@ -420,7 +420,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [G]{.lettrine}regem tuum, Pastor ætérne, placátus inténde : et per beátum Stéphanum Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastórem. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[87]]{.rubric}
+[[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[87]]{.rubric}](52-commune-confessoris-pontificis.md#lectiones-sapientiam)
 
 ::: heading
 [In II Nocturno]{#s-alfonsi-mariae-de-ligorio-in-ii-nocturno .nocturn}
@@ -462,7 +462,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Designávit Dóminus, [ut in Comm. Ev., cum ℟℟. de Comm. Doct. ibidem notatis. [27]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Designávit Dóminus, [ut in Comm. Ev., cum ℟℟. de Comm. Doct. ibidem notatis. [27]]{.rubric}](49-commune-apostolorum.md#homilia-designavit-dominus)
 
 ::: heading
 [Pro S. Stephano I P. et M. :]{#s-stephani-i .variant}
@@ -480,7 +480,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-alfonsi-mariae-de-ligorio-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -496,7 +496,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](50-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -508,7 +508,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-alfonsi-mariae-de-ligorio-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Alfónse María, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
@@ -524,11 +524,11 @@ Te Deum laudámus.
 [IN I VESPERIS]{#in-inventione-s-stephani-in-i-vesperis .hour}
 :::
 
-[Sicubi dicendæ sint integræ, [Añæ et Capitulum de Laudibus 832](#in-inventione-s-stephani-ad-laudes); Psalmi et Hymnus de Communi unius Mart. [29]]{.rubric}
+[Sicubi dicendæ sint integræ, [Añæ et Capitulum de Laudibus 832](#in-inventione-s-stephani-ad-laudes); [Psalmi et Hymnus de Communi unius Mart. [29]](50-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Ant.]{.antiphon} Stéphanus autem plenus grátia et fortitúdine, faciébat signa magna in pópulo.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](50-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-in-inventione-s-stephani .oration}
@@ -542,7 +542,7 @@ Te Deum laudámus.
 [AD MATUTINUM]{#in-inventione-s-stephani-ad-matutinum .hour}
 :::
 
-[Invitatorium et Hymnus de Comm. unius Martyris [31]; Antiphonæ, Psalmi et Versus Nocturnorum de Feria.]{.rubric}
+[[Invitatorium et Hymnus de Comm. unius Martyris [31]](50-commune-unius-martyris.md#commune-unius-martyris-ad-matutinum); Antiphonæ, Psalmi et Versus Nocturnorum de Feria.]{.rubric}
 
 ::: heading
 [In I Nocturno]{#in-inventione-s-stephani-in-i-nocturno .nocturn}
@@ -762,4 +762,4 @@ Nunc, et per omne sǽculum. Amen.
 
 [Vesperæ de sequenti, Commemoratio præcedentis.]{.rubric}
 
-[Si II Vesperæ dicendæ sint integræ, [Antiphonæ et Capitulum de Laudibus 832](#in-inventione-s-stephani-ad-laudes); Psalmi et Hymnus de Communi unius Martyris [29], [Versus et Antiphona ad Magnificat, ut infra](36-festa-augusti-ii.md#commemoratio-inventionis-s-stephani).]{.rubric}
+[Si II Vesperæ dicendæ sint integræ, [Antiphonæ et Capitulum de Laudibus 832](#in-inventione-s-stephani-ad-laudes); [Psalmi et Hymnus de Communi unius Martyris [29]](50-commune-unius-martyris.md#commune-unius-martyris), [Versus et Antiphona ad Magnificat, ut infra](36-festa-augusti-ii.md#commemoratio-inventionis-s-stephani).]{.rubric}

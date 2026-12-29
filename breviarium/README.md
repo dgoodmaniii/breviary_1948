@@ -170,6 +170,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Festa Maji : 18–26 Maji](text/3-aestiva/20-festa-maji-i.md) | 556–576 | done |
 | 3 Æstiva | [Festa Maji : 27–31 Maji](text/3-aestiva/21-festa-maji-ii.md) | 576–591 | done |
 | 3 Æstiva | [Festa Junii : 2–11 Junii](text/3-aestiva/22-festa-junii-i.md) | 591–612 | done |
+| 3 Æstiva | [Festa Junii : 12–18 Junii](text/3-aestiva/23-festa-junii-ii.md) | 612–628 | done |
+| 3 Æstiva | [Festa Junii : 19–23 Junii](text/3-aestiva/24-festa-junii-iii.md) | 628–645 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

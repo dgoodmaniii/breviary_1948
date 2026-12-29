@@ -125,7 +125,7 @@
 
 [Ss. Perpetuæ et Felicitatis]{#ss-perpetuae-et-felicitatis .feast} [Martyrum]{.rubric}
 
-[Duplex [130]<!-- ref pending: #commune-non-virginum, p. [130] -->]{.rank}
+[Duplex [[130]](50-commune-non-virginum.md#commune-non-virginum)]{.rank}
 :::
 
 ℣. Glória et honóre coronásti eas, Dómine. ℟. Et constituísti eas super ópera mánuum tuárum.
@@ -133,7 +133,7 @@
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Istárum est enim \* regnum cælórum, quæ contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
 ::: heading
-[Oratio]{.oration} [C 3<!-- ref pending: #commune-non-virginum-oratio-3, p. [131] -->]{.oration}
+[Oratio]{.oration} [[C 3](50-commune-non-virginum.md#commune-non-virginum-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}a nobis, quǽsumus, Dómine, Deus noster, sanctárum Mártyrum tuárum Perpétuæ et Felicitátis palmas incessábili devotióne venerári : ut, quas digna mente non póssumus celebráre; humílibus saltem frequentémus obséquiis. Per Dóminum.
@@ -182,7 +182,7 @@
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile est,<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. [134] --> [de Communi non Virginum. [134]<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. [134] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile est,](50-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) [[de Communi non Virginum. [134]](50-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 
@@ -195,7 +195,7 @@
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Istárum est enim \* regnum cælórum, quæ contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
 ::: heading
-[Oratio]{.oration} [C 3<!-- ref pending: #commune-non-virginum-oratio-3, p. [131] -->]{.oration}
+[Oratio]{.oration} [[C 3](50-commune-non-virginum.md#commune-non-virginum-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}a nobis, quǽsumus, Dómine, Deus noster, sanctárum Mártyrum tuárum Perpétuæ et Felicitátis palmas incessábili devotióne venerári : ut, quas digna mente non póssumus celebráre; humílibus saltem frequentémus obséquiis. Per Dñum.
@@ -433,7 +433,7 @@
 
 [S. Franciscæ Romanæ]{#s-franciscae-romanae .feast} [Viduæ]{.rubric}
 
-[Duplex [130]<!-- ref pending: #commune-non-virginum, p. [130] -->]{.rank}
+[Duplex [[130]](50-commune-non-virginum.md#commune-non-virginum)]{.rank}
 :::
 
 ℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
@@ -496,7 +496,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile est regnum cælórum,<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. [134] --> [de Communi non Virginum. [134]<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. [134] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile est regnum cælórum,](50-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) [[de Communi non Virginum. [134]](50-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ.]{.rubric}
 

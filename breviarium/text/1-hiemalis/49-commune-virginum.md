@@ -195,7 +195,7 @@ Dómine, Dóminus noster, \* quam admirábile est nomen tuum in univérsa terra!
 [Pro non Virgine]{.variant}
 :::
 
-[Ant.]{.antiphon} Læva ejus \* sub cápite meo, et déxtera illíus amplexábitur me.
+[]{#commune-virginum-ant-laeva-ejus}[Ant.]{.antiphon} Læva ejus \* sub cápite meo, et déxtera illíus amplexábitur me.
 
 ::: heading
 [Psalmus 18]{#psalmus-18-commune-virginum .psalm}
@@ -847,7 +847,7 @@ Amen.
 
 <!-- brev_1-24.pdf p. 16 = p. [129] -->[]{#pg-C129}
 
-[In III Nocturno Homilia in Evangelium]{.rubric} Símile est regnum cælórum thesáuro,<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. [134] --> [ut infra in Communi non Virginum [134],<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. [134] --> cum Responsoriis pro Virgine ibi notatis.]{.rubric}
+[In III Nocturno Homilia in Evangelium]{.rubric} [Símile est regnum cælórum thesáuro,](50-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) [ut infra [in Communi non Virginum [134],](50-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) cum Responsoriis pro Virgine ibi notatis.]{.rubric}
 
 ::: heading
 [III ALIA HOMILIA]{#commune-virginum-iii-alia-homilia .variant}

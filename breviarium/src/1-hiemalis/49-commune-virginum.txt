@@ -161,7 +161,7 @@ Ant: Ante torum * hujus Vírginis frequentáte nobis dúlcia cántica drámatis.
 
 = variant: Pro non Virgine
 
-Ant: Læva ejus * sub cápite meo, et déxtera illíus amplexábitur me.
+@commune-virginum-ant-laeva-ejus@Ant: Læva ejus * sub cápite meo, et déxtera illíus amplexábitur me.
 
 = psalm: Psalmus 18 #psalmus-18-commune-virginum
 

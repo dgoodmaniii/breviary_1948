@@ -64,7 +64,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile est regnum cælórum thesáuro abscóndito,<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. [134] --> [ut in Communi non Virginum cum ℟℟. tamen de Communi Virginum ibi notatis. [134]<!-- ref pending: #homilia-simile-est-regnum-caelorum-thesauro, p. [134] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile est regnum cælórum thesáuro abscóndito,](50-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro) [[ut in Communi non Virginum cum ℟℟. tamen de Communi Virginum ibi notatis. [134]](50-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-bibianae-ad-laudes .hour}

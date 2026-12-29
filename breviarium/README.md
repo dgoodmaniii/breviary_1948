@@ -55,7 +55,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Commune Sanctorum: Confessoris Pontificis, Doctorum](text/1-hiemalis/47-commune-confessoris-pontificis.md) | [69]–[93] | done |
 | 1 Hiemalis | [Commune Sanctorum: Confessoris non Pontificis, Abbatum](text/1-hiemalis/48-commune-confessoris-non-pontificis.md) | [94]–[111] | done |
 | 1 Hiemalis | [Commune Sanctorum: Virginum](text/1-hiemalis/49-commune-virginum.md) | [111]–[130] | done |
-| 1 Hiemalis | everything else | iij–xcij, [130]–[295] | to do |
+| 1 Hiemalis | [Commune Sanctorum: non Virginum](text/1-hiemalis/50-commune-non-virginum.md) | [130]–[140] | done |
+| 1 Hiemalis | everything else | iij–xcij, [140]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

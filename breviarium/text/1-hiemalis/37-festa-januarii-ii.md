@@ -699,7 +699,7 @@ Amen.
 
 [Psalmi [de Dominica 70,](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas) sed loco ultimi]{.rubric} [[Ps. 147]{.rubric} Lauda, Jerúsalem [247;]{.rubric}](07-psalterium-feria-vi.md#psalmus-147) [(vel omnes Psalmi de Communi Dedicationis Ecclesiæ. [140]<!-- ref pending: #commune-dedicationis-ecclesiae-in-i-vesperis, p. [140] -->]{.rubric}
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Stans beáta Agnes \* in médio flammæ, expánsis mánibus orábat ad Dóminum : Omnípotens, adoránde, <!-- brev_1-18.pdf p. 29 = p. 790 -->[]{#pg-790} colénde, treménde, benedíco te, et glorífico nomen tuum in ætérnum.
 
@@ -815,7 +815,7 @@ Amen.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{.oration}
@@ -897,7 +897,7 @@ Amen.
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}

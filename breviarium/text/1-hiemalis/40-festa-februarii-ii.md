@@ -53,7 +53,7 @@ Amen.
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Stans beáta Agatha \* in médio cárceris, expánsis mánibus orábat ad Dóminum : Dómine Jesu Christe, magíster bone, grátias tibi <!-- brev_1-19.pdf p. 39 = p. 850 -->[]{#pg-850} ago, qui me fecísti víncere torménta carníficum; jube me, Dómine, ad tuam immarcescíbilem glóriam felíciter perveníre.
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-virginum-oratio-1, p. [112] -->]{.oration}
+[Oratio]{.oration} [[C 1](49-commune-virginum.md#commune-virginum-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui inter cétera poténtiæ tuæ mirácula étiam in sexu frágili victóriam martýrii contulísti : concéde propítius; ut, qui beátæ Agathæ Vírginis et Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.
@@ -546,7 +546,7 @@ Amen.
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Paganórum \* multitúdo fúgiens ad sepúlcrum Vírginis, tulérunt velum ejus contra ignem; ut comprobáret Dóminus, quod a perículis incéndii méritis beátæ Agathæ Mártyris suæ eos liberáret.
 
 ::: heading
-[Oratio]{#oratio-s-agathae .oration} [C 1<!-- ref pending: #commune-virginum-oratio-1, p. [112] -->]{.oration}
+[Oratio]{#oratio-s-agathae .oration} [[C 1](49-commune-virginum.md#commune-virginum-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui inter cétera poténtiæ tuæ mirácula étiam in sexu frágili victóriam martýrii contulísti : concéde propítius; ut, qui beátæ Agathæ Vírginis et Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.
@@ -621,7 +621,7 @@ Amen.
 
 [Ant.]{.antiphon} Stans beáta Agatha in médio cárceris, expánsis mánibus orábat ad Dóminum : Dómine Jesu Christe, magíster bone, grátias tibi ago, qui me fecísti víncere torménta carníficum; jube me, Dómine, ad tuam immarcescíbilem glóriam felíciter perveníre.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}
@@ -633,7 +633,7 @@ Amen.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{.oration}
@@ -717,7 +717,7 @@ Amen.
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}
@@ -951,7 +951,7 @@ Amen.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{.oration}
@@ -1039,7 +1039,7 @@ Amen.
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}
@@ -1056,10 +1056,10 @@ Amen.
 
 [S. Scholasticæ]{#s-scholasticae .feast} [Virginis]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-virginum, p. [111] -->]{.rank}
+[Duplex [[111]](49-commune-virginum.md#commune-virginum)]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -1127,7 +1127,7 @@ Amen.
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum,<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. [122] --> [de Communi Virginum 1 loco. [122]<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. [122] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile erit regnum cælórum,](49-commune-virginum.md#homilia-simile-erit-regnum-caelorum) [[de Communi Virginum 1 loco. [122]](49-commune-virginum.md#homilia-simile-erit-regnum-caelorum)]{.rubric}
 
 [In Quadragesima ix Lectio de Homilia Feriæ.]{.rubric}
 
@@ -1135,7 +1135,7 @@ Amen.
 [AD LAUDES]{#s-scholasticae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* <!-- brev_1-20.pdf p. 18 = p. 879 -->[]{#pg-879} hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 

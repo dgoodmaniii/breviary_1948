@@ -140,7 +140,7 @@
 
 [Et, in Quadragesima, fit Commemoratio Feriæ.]{.rubric}
 
-[In I Nocturno, si dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} Confitébor<!-- ref pending: #lectiones-confitebor-2, p. [126] --> [cum suis Responsoriis, ut in Comm. Virginum 2 loco. [126]<!-- ref pending: #lectiones-confitebor-2, p. [126] -->]{.rubric}
+[In I Nocturno, si dicendæ non sint de Scriptura occurrenti, Lectiones]{.rubric} [Confitébor](49-commune-virginum.md#lectiones-confitebor-2) [[cum suis Responsoriis, ut in Comm. Virginum 2 loco. [126]](49-commune-virginum.md#lectiones-confitebor-2)]{.rubric}
 
 ::: heading
 [In II Nocturno]{#ss-perpetuae-et-felicitatis-in-ii-nocturno .nocturn}
@@ -436,7 +436,7 @@
 [Duplex [130]<!-- ref pending: #commune-non-virginum, p. [130] -->]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri, quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -504,7 +504,7 @@
 [AD LAUDES]{#s-franciscae-romanae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Date ei \* de fructu mánuum suárum, et laudent eam in portis ópera ejus.
 
@@ -520,7 +520,7 @@
 [IN II VESPERIS]{#s-franciscae-romanae-in-ii-vesperis .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Manum suam \* apéruit ínopi, et palmas suas exténdit ad páuperem, et panem otiósa non comédit.
 

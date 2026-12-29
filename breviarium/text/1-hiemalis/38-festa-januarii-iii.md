@@ -911,7 +911,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [Ant.]{.antiphon} Stans a dextris ejus Agnus nive candídior, Christus sibi sponsam et Mártyrem consecrávit.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{.oration}
@@ -991,7 +991,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [Ant.]{.antiphon} Ecce quod concupívi, \* jam vídeo : quod sperávi, jam téneo : ipsi sum juncta in cælis, quem in terris pósita, tota devotióne diléxi.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}
@@ -1102,17 +1102,17 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [S. Martinæ]{#s-martinae .feast} [Virginis et Martyris]{.rubric}
 
-[Semiduplex [111]<!-- ref pending: #commune-virginum, p. [111] -->]{.rank}
+[Semiduplex [[111]](49-commune-virginum.md#commune-virginum)]{.rank}
 :::
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
 
 <!-- brev_1-19.pdf p. 15 = p. 826 -->[]{#pg-826}
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-virginum-oratio-1, p. [112] -->]{.oration}
+[Oratio]{.oration} [[C 1](49-commune-virginum.md#commune-virginum-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui inter cétera poténtiæ tuæ mirácula étiam in sexu frágili victóriam martýrii contulísti : concéde propítius; ut, qui beátæ Martínæ Vírginis et Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.
@@ -1164,7 +1164,7 @@ Tu, qui Martýribus dexter ades, Deus \
 Une et Trine : tuis da fámulis jubar, \
 Quo clemens ánimos beas. Amen.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Confitébor,<!-- ref pending: #lectiones-confitebor-2, p. [126] --> [2 loco. [126]<!-- ref pending: #lectiones-confitebor-2, p. [126] -->]{.rubric}
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [Confitébor,](49-commune-virginum.md#lectiones-confitebor-2) [[2 loco. [126]](49-commune-virginum.md#lectiones-confitebor-2)]{.rubric}
 
 <!-- brev_1-19.pdf p. 16 = p. 827 -->[]{#pg-827}
 
@@ -1208,7 +1208,7 @@ Quo clemens ánimos beas. Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum,<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. [122] --> [de Communi Virginum 1 loco. [122]<!-- ref pending: #homilia-simile-erit-regnum-caelorum, p. [122] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Símile erit regnum cælórum,](49-commune-virginum.md#homilia-simile-erit-regnum-caelorum) [[de Communi Virginum 1 loco. [122]](49-commune-virginum.md#homilia-simile-erit-regnum-caelorum)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#s-martinae-ad-laudes .hour}
@@ -1249,7 +1249,7 @@ Quo clemens ánimos beas. Amen.
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
 ::: heading
-[Oratio]{#oratio-s-martinae .oration} [C 1<!-- ref pending: #commune-virginum-oratio-1, p. [112] -->]{.oration}
+[Oratio]{#oratio-s-martinae .oration} [[C 1](49-commune-virginum.md#commune-virginum-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui inter cétera poténtiæ tuæ mirácula étiam in sexu frágili victóriam martýrii contulísti : concéde propítius; ut, qui beátæ Martínæ Vírginis et Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.
@@ -1278,7 +1278,7 @@ Quo clemens ánimos beas. Amen.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Oratio]{.rubric} [Deus, qui inter, [ut supra.]{.rubric}](#oratio-s-martinae)
 

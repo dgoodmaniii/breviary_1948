@@ -30,7 +30,7 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Oratio]{.rubric} [Deus, qui ánimam, [ut supra.]{.rubric}](40-festa-februarii-ii.md#oratio-s-scholasticae)
 

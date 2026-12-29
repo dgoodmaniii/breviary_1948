@@ -7,10 +7,10 @@
 
 [S. Bibianæ]{#s-bibianae .feast} [Virginis et Martyris]{.rubric}
 
-[Semiduplex [111]<!-- ref pending: #commune-virginum, p. [111] -->]{.rank}
+[Semiduplex [[111]](49-commune-virginum.md#commune-virginum)]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -70,7 +70,7 @@
 [AD LAUDES]{#s-bibianae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -108,7 +108,7 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Oratio]{.rubric} [Deus ómnium, [ut supra. 686]{.rubric}](#oratio-s-bibianae-ad-laudes)
 
@@ -246,10 +246,10 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua et.](49-commune-virginum.md#versus-specie-tua)
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-virginum-oratio-1, p. [112] -->]{.oration}
+[Oratio]{.oration} [[C 1](49-commune-virginum.md#commune-virginum-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui inter cétera poténtiæ tuæ mirácula étiam in sexu frágili victóriam martýrii contulísti : concéde propítius; ut, qui beátæ Bárbaræ Vírginis et Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.
@@ -320,10 +320,10 @@
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. [124] -->
+℣. [Diffúsa est grátia.](49-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-virginum-oratio-1, p. [112] -->]{.oration}
+[Oratio]{.oration} [[C 1](49-commune-virginum.md#commune-virginum-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui inter cétera poténtiæ tuæ mirácula étiam in sexu frágili victóriam martýrii contulísti : concéde propítius; ut, qui beátæ Bárbaræ Vírginis et Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.

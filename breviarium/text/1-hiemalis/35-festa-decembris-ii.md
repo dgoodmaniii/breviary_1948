@@ -3,7 +3,7 @@
 
 [S. Luciæ]{#s-luciae .feast} [Virginis et Martyris]{.rubric}
 
-[Duplex [111]<!-- ref pending: #commune-virginum, p. [111] -->]{.rank}
+[Duplex [[111]](49-commune-virginum.md#commune-virginum)]{.rank}
 :::
 
 ::: heading
@@ -12,7 +12,7 @@
 
 [Antiphonæ, Capitulum et Hymnus [de Laudibus 735;](#s-luciae-ad-laudes) Psalmi ut in Communi Festorum B. M. V.<!-- ref pending: #commune-festorum-b-mariae-virginis, p. [174] -->]{.rubric}
 
-℣. Spécie tua.<!-- ref pending: #versus-specie-tua, p. [112] -->
+℣. [Spécie tua.](49-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} In tua patiéntia \* possedísti ánimam tuam, Lúcia, sponsa Christi : odísti quæ in mundo sunt, et corúscas cum Angelis : sánguine próprio inimícum vicísti.
 
@@ -258,7 +258,7 @@ Amen.
 ℟. [br.]{.responsory} Adjuvábit eam \* Deus vultu suo. Adjuvábit. ℣. Deus in médio ejus, non commovébitur. Deus vultu suo. Glória Patri. Adjuvábit. ℣. Elégit eam Deus, et præelégit eam. ℟. In tabernáculo suo habitáre facit eam.
 
 ::: heading
-[AD NONAM]{#s-luciae-ad-nonam .hour} [C<!-- ref pending: #commune-virginum, p. [111] -->]{.hour}
+[AD NONAM]{#s-luciae-ad-nonam .hour} [[C](49-commune-virginum.md#commune-virginum)]{.hour}
 :::
 
 ::: heading

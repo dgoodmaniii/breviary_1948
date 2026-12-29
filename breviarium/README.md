@@ -119,6 +119,9 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Proper of Saints: Feasts of May (1–2 May)](text/2-verna/41-festa-maji-i.md) | 901–912 | done |
 | 2 Verna | [Proper of Saints: Finding of the Holy Cross](text/2-verna/42-in-inventione-s-crucis.md) | 913–927 | done |
 | 2 Verna | [Proper of Saints: Feasts of May (4–7 May)](text/2-verna/43-festa-maji-ii.md) | 927–942 | done |
+| 2 Verna | [Proper of Saints: Apparition of St Michael](text/2-verna/44-in-apparitione-s-michaelis.md) | 942–957 | done |
+| 2 Verna | [Proper of Saints: Feasts of May (9–12 May)](text/2-verna/45-festa-maji-iii.md) | 957–967 | done |
+| 2 Verna | [Proper of Saints: Feasts of May (13–16 May)](text/2-verna/46-festa-maji-iv.md) | 967–980 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

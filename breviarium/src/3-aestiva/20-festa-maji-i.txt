@@ -260,7 +260,7 @@ Ant: Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in 
 
 {Ad Laudes pro Commemoratione S. Pudentianæ Virg. :}
 
-Ant> [Símile est. {[124]}](#commune-virginum-ad-benedictus-1)
+{ant|Ant.} [Símile est. {[124]}](#commune-virginum-ad-laudes)
 
 ℣. [Diffúsa est grátia.](#versus-diffusa-est-gratia)
 

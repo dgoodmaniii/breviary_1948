@@ -174,6 +174,9 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Festa Junii : 19–23 Junii](text/3-aestiva/24-festa-junii-iii.md) | 628–645 | done |
 | 3 Æstiva | [In Nativitate S. Joannis Baptistæ](text/3-aestiva/25-in-nativitate-s-joannis-baptistae.md) | 645–659 | done |
 | 3 Æstiva | [Festa Junii : 25–28 Junii](text/3-aestiva/26-festa-junii-iv.md) | 659–675 | done |
+| 3 Æstiva | [Ss. Apostolorum Petri et Pauli](text/3-aestiva/27-ss-petri-et-pauli.md) | 676–697 | done |
+| 3 Æstiva | [Pretiosissimi Sanguinis D. N. J. C.](text/3-aestiva/28-pretiosissimi-sanguinis.md) | 697–714 | done |
+| 3 Æstiva | [In Visitatione B. Mariæ Virginis](text/3-aestiva/29-in-visitatione-b-mariae-virginis.md) | 715–721 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

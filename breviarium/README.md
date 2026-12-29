@@ -122,6 +122,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Proper of Saints: Apparition of St Michael](text/2-verna/44-in-apparitione-s-michaelis.md) | 942–957 | done |
 | 2 Verna | [Proper of Saints: Feasts of May (9–12 May)](text/2-verna/45-festa-maji-iii.md) | 957–967 | done |
 | 2 Verna | [Proper of Saints: Feasts of May (13–16 May)](text/2-verna/46-festa-maji-iv.md) | 967–980 | done |
+| 2 Verna | [Festa Maji: 17–20 May (Paschal Baylon, Venantius, Peter Celestine, Bernardine of Siena)](text/2-verna/47-festa-maji-v.md) | 981–996 | done |
+| 2 Verna | [Festa Maji: 25–28 May (Gregory VII, Philip Neri, Bede, Augustine of Canterbury)](text/2-verna/48-festa-maji-vi.md) | 996–1013 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

@@ -161,7 +161,7 @@
 ℣. Sancti et justi.<!-- ref pending: #versus-sancti-et-justi, p. C74 -->
 
 ::: heading
-[Oratio]{.oration} [C 3<!-- ref pending: #commune-unius-martyris-oratio-3, p. C34 -->]{.oration}
+[Oratio]{.oration} [C 3<!-- ref pending: #commune-unius-martyris-oratio-3, p. C35 -->]{.oration}
 :::
 
 [P]{.lettrine}ræsta, quǽsumus, omnípotens Deus : ut, qui beáti Vitális Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.
@@ -247,7 +247,7 @@
 ℣. Pretiósa in conspéctu.<!-- ref pending: #versus-pretiosa, p. C75 -->
 
 ::: heading
-[Oratio]{#oratio-s-vitalis .oration} [C 3<!-- ref pending: #commune-unius-martyris-oratio-3, p. C34 -->]{.oration}
+[Oratio]{#oratio-s-vitalis .oration} [C 3<!-- ref pending: #commune-unius-martyris-oratio-3, p. C35 -->]{.oration}
 :::
 
 [P]{.lettrine}ræsta, quǽsumus, omnípotens Deus : ut, qui beáti Vitális Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.

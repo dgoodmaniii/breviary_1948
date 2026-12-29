@@ -2433,3 +2433,5 @@ Orémus.
 ℣. Divínum auxílium.
 
 [Pater noster](01-ordinarium.md#pater-noster), [Ave María](01-ordinarium.md#ave-maria) [et]{.rubric} [Credo.](01-ordinarium.md#credo)
+
+![Ornamental rule](../../images/1-08-16-t1.png){.tailpiece}

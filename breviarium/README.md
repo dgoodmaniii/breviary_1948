@@ -66,7 +66,11 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Ordo Commendationis animæ](text/1-hiemalis/58-ordo-commendationis-animae.md) | [244]–[251] | done |
 | 1 Hiemalis | [Benedictio mensæ](text/1-hiemalis/59-benedictio-mensae.md) | [252]–[254] | done |
 | 1 Hiemalis | [Itinerarium](text/1-hiemalis/60-itinerarium.md) | [254]–[255] | done |
-| 1 Hiemalis | everything else | iij–xcij, [256]–[295] | to do |
+| 1 Hiemalis | [Appendix: In Translatione almæ Domus B. M. V.](text/1-hiemalis/61-appendix-translatio-almae-domus.md) | [256]–[265] | done |
+| 1 Hiemalis | [Preces ante et post Missam](text/1-hiemalis/62-preces-ante-et-post-missam.md) | [266]–[284] | done |
+| 1 Hiemalis | [Litaniæ; Consecratio Sacratissimo Cordi Jesu](text/1-hiemalis/63-litaniae-et-consecratio-ss-cordi-jesu.md) | [285]–[291] | done |
+| 1 Hiemalis | [Benedictiones variæ; Formulæ brevissimæ](text/1-hiemalis/64-benedictiones-variae-et-formulae-brevissimae.md) | [291]–[295] | done |
+| 1 Hiemalis | everything else | iij–xcij | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

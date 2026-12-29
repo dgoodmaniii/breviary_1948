@@ -118,6 +118,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Proper of Saints: days in the Octave of St Joseph](text/2-verna/40-infra-octavam-s-joseph.md) | 881–900 | done |
 | 2 Verna | [Proper of Saints: Feasts of May (1–2 May)](text/2-verna/41-festa-maji-i.md) | 901–912 | done |
 | 2 Verna | [Proper of Saints: Finding of the Holy Cross](text/2-verna/42-in-inventione-s-crucis.md) | 913–927 | done |
+| 2 Verna | [Proper of Saints: Feasts of May (4–7 May)](text/2-verna/43-festa-maji-ii.md) | 927–942 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

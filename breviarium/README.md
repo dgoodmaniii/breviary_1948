@@ -116,6 +116,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Festa Aprilis, a die 27 ad 30](text/2-verna/38-festa-aprilis-iv.md) | 856–871 | done |
 | 2 Verna | [Proper of Saints: Solemnity of St Joseph](text/2-verna/39-in-solemnitate-s-joseph.md) | 872–881 | done |
 | 2 Verna | [Proper of Saints: days in the Octave of St Joseph](text/2-verna/40-infra-octavam-s-joseph.md) | 881–900 | done |
+| 2 Verna | [Proper of Saints: Feasts of May (1–2 May)](text/2-verna/41-festa-maji-i.md) | 901–912 | done |
+| 2 Verna | [Proper of Saints: Finding of the Holy Cross](text/2-verna/42-in-inventione-s-crucis.md) | 913–927 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

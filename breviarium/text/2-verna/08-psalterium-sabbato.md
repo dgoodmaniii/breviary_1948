@@ -2108,7 +2108,7 @@ Quia ástitit a dextris páuperis, \* ut salvam fáceret a persequéntibus ánim
 
 [F]{.lettrine}range esuriénti panem tuum, et egénos vagósque induc in domum tuam : cum víderis nudum, óperi eum, et carnem tuam ne despéxeris.
 
-℟. [br.]{.responsory} Scuto circúmdabit te \* Véritas ejus. Scuto. ℣. Non timébis a timóre noctúrno. Véritas ejus. Glória Patri. Scuto.
+℟. [br.]{.responsory} Scuto circúmdabit te \* Véritas ejus. Scuto. ℣. Non timébis a timóre noctúrno. Véritas ejus. Glória. Scuto.
 
 ℣. Angelis suis Deus mandávit de te. ℟. Ut custódiant te in ómnibus viis tuis.
 

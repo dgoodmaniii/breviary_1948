@@ -81,6 +81,9 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 2 Verna | [Psalterium: Feria II](text/2-verna/03-psalterium-feria-ii.md) | 80–123 | done |
 | 2 Verna | [Psalterium: Feria III](text/2-verna/04-psalterium-feria-iii.md) | 123–165 | done |
 | 2 Verna | [Psalterium: Feria IV](text/2-verna/05-psalterium-feria-iv.md) | 166–210 | done |
+| 2 Verna | [Psalterium: Feria V](text/2-verna/06-psalterium-feria-v.md) | 211–253 | done |
+| 2 Verna | [Psalterium: Feria VI](text/2-verna/07-psalterium-feria-vi.md) | 253–295 | done |
+| 2 Verna | [Psalterium: Sabbato](text/2-verna/08-psalterium-sabbato.md) | 296–338 | done |
 | 2 Verna | the rest | | to do |
 | 3, 4 | all | | to do |
 

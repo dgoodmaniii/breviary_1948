@@ -172,6 +172,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Festa Junii : 2–11 Junii](text/3-aestiva/22-festa-junii-i.md) | 591–612 | done |
 | 3 Æstiva | [Festa Junii : 12–18 Junii](text/3-aestiva/23-festa-junii-ii.md) | 612–628 | done |
 | 3 Æstiva | [Festa Junii : 19–23 Junii](text/3-aestiva/24-festa-junii-iii.md) | 628–645 | done |
+| 3 Æstiva | [In Nativitate S. Joannis Baptistæ](text/3-aestiva/25-in-nativitate-s-joannis-baptistae.md) | 645–659 | done |
+| 3 Æstiva | [Festa Junii : 25–28 Junii](text/3-aestiva/26-festa-junii-iv.md) | 659–675 | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

@@ -41,7 +41,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Proprium Sanctorum: The Immaculate Conception (8 December)](text/1-hiemalis/33-in-conceptione-immaculata.md) | 701–716 | done |
 | 1 Hiemalis | [Proprium Sanctorum: Within the Octave of the Immaculate Conception (9–12 December); St Damasus](text/1-hiemalis/34-infra-octavam-conceptionis-i.md) | 716–731 | done |
 | 1 Hiemalis | [Proprium Sanctorum: St Lucy, Octave of the Immaculate Conception, St Eusebius, St Thomas (13–21 December)](text/1-hiemalis/35-festa-decembris-ii.md) | 731–752 | done |
-| 1 Hiemalis | everything else | iij–xcij, 752 ff., [1]–[295] | to do |
+| 1 Hiemalis | [Proprium Sanctorum: Festa Januarii, 14–19 Jan. (S. Hilarii – Ss. Marii et Soc.)](text/1-hiemalis/36-festa-januarii-i.md) | 752–773 | done |
+| 1 Hiemalis | everything else | iij–xcij, 773 ff., [1]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

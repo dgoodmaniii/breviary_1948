@@ -1,0 +1,575 @@
+= title: FESTA JANUARII #festa-januarii
+= rubric: post Octavam Epiphaniæ occurrentia
+
+= day: Die 14 Januarii
+= feast: S. Hilarii ; rubric: Ep., Conf. et Eccl. Doct. #s-hilarii
+= rank: Duplex [[69]](#commune-confessoris-pontificis)
+
+{(}[m. t. v.](#commune-confessoris-mutatur-tertius-versus){), nisi tamen alicubi I Vesperas habeat.}
+
+Ant: O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Hilári, divínæ legis ⟦753⟧ amátor, deprecáre pro nobis Fílium Dei.
+
+℣. [Amávit eum Dóminus.](#versus-amavit-eum-dominus)
+
+= oration: Oratio ; oration: [C 3](#commune-confessoris-pontificis-oratio-3)
+
+^D^eus, qui pópulo tuo ætérnæ salútis beátum Hilárium minístrum tribuísti : præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. {(}Per Dóminum.{)}
+
+{Et fit Commemoratio S. Felicis Presbyteri et Mart. :}
+
+Ant: Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
+
+℣. [Glória et honóre.](#versus-gloria-et-honore)
+
+= oration: Oratio #oratio-s-felicis
+
+^C^oncéde, quǽsumus, omnípotens Deus : ut ad meliórem vitam Sanctórum tuórum exémpla nos próvocent; quátenus, quorum solémnia ágimus, étiam actus imitémur. Per Dóminum.
+
+{In I Nocturno, si sumendæ sint de Communi, Lectiones} [Sapiéntiam](#lectiones-sapientiam) {[[87];](#lectiones-sapientiam) quod servatur et in aliis Festis Doctorum, nisi aliter suis locis notetur.}
+
+= nocturn: In II Nocturno #s-hilarii-in-ii-nocturno
+
+= lesson: Lectio iv
+
+^^H^ilárius, in Aquitánia nóbili génere natus, doctrína et eloquéntia excélluit. Qui primum in matrimónio quasi mónachi vitam egit : deínde propter singuláres virtútes Pictavórum epíscopus creátur : quod munus episcopále sic gessit, ut a fidélibus summam laudem consequerétur. Quo témpore, cum terróribus, bonórum spoliatióne, exsílio, et omni crudelitáte Constántius imperátor Cathólicos vexáret, nisi ad Ariánas partes transírent; Hilárius tamquam firmíssimum murum se Ariánis oppónens, illórum furórem in se concitávit. Itaque multis petítus insídiis, tandem dolo Saturníni Arelaténsis epíscopi, de sýnodo Biterrénsi in Phrýgiam relegátus est : ubi et mórtuum suscitávit, et libros duódecim scripsit de Trinitáte contra Ariános.
+
+℟. Invéni David servum meum, óleo sancto meo unxi eum : * Manus enim mea auxiliábitur ei. ℣. Nihil profíciet inimícus in eo, et fílius iniquitátis non nocébit ei. — Manus.
+
+= lesson: Lectio v
+
+^Q^uadriénnio post coácto concílio ad Seleucíam, Isáuriæ urbem, Hilárius adésse compúlsus est : ac deínde Constantinópolim proféctus, ubi extrémum fídei perículum animadvértit, tribus libéllis ⟦754⟧ públice datis, audiéntiam imperatóris popóscit, ut de fide cum adversáriis coram disputáret. Verum cum Ursácius et Valens, Ariáni epíscopi, quos Hilárius scriptis confutárat, præséntis eruditiónem pertiméscerent, Constántio persuasérunt, ut spécie honóris eum in suum episcopátum restitúeret. Tunc Hilárium e prǽlio hæreticórum reverténtem, ut inquit sanctus Hierónymus, Galliárum ecclésia compléxa est : quem ad episcopátum secútus est Martínus, qui póstea Turonénsi prǽfuit ecclésiæ; tantúmque illo doctóre profécit, quantum ejus póstea sánctitas declarávit.
+
+℟. Pósui adjutórium super poténtem, et exaltávi eléctum de plebe mea : * Manus enim mea auxiliábitur ei. ℣. Invéni David servum meum, óleo sancto meo unxi eum. — Manus.
+
+= lesson: Lectio vi
+
+^M^agna deínceps tranquillitáte Pictavórum ecclésiam administrávit : Galliámque univérsam addúxit, ut Arianórum impietátem condemnáret. Multos libros scripsit mira eruditióne; quos omnes sanctus Hierónymus ad Lætam, sine ulla erróris suspicióne legi posse testátur illis verbis : Hilárii libros inoffénso decúrrat pede. Migrávit in cælum Idibus Januárii, Valentiniáno et Valénte imperatóribus, anno post Christum natum trecentésimo sexagésimo nono. Eum a multis Pátribus et concíliis insígnem Ecclésiæ Doctórem nuncupátum, atque uti talem in áliquot diœcésibus cultum, tandem instánte sýnodo Burdigalénsi Pius nonus Póntifex máximus, ex sacrórum Rítuum Congregatiónis consúlto, universális Ecclésiæ Doctórem declarávit et confirmávit, ac ipsíus festo die Missam et Offícium de Doctóribus ab ómnibus recitári jussit.
+
+℟. Iste est, qui ante Deum magnas virtútes operátus est, et omnis terra doctrína ejus repléta est : * Ipse intercédat pro peccátis ómnium populórum. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Ipse. Glória Patri. Ipse.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^H^ilárius, in Aquitánia nóbili génere natus, doctrína et eloquéntia ⟦755⟧ excélluit. Pictavórum epíscopus creátus, tale munus sic gessit, ut a fidélibus summam laudem consequerétur. Ob cathólicam fidem, quam strénue propugnávit, quadriénnio apud Phrýgiam relegátus, inter ália mirácula, mórtuum suscitávit. Duódecim libros scripsit de Trinitáte contra Ariános, et Gálliam univérsam addúxit, ut Arianórum impietátem condemnáret. Multos libros scripsit mira eruditióne; quos omnes sanctus Hierónymus ad Lætam, sine ulla erróris suspicióne legi posse testátur illis verbis : Hilárii libros inoffénso decúrrat pede. Migrávit in cælum Idibus Januárii, anno trecentésimo sexagésimo nono. Eum Pius nonus Póntifex máximus, instánte sýnodo Burdigalénsi, Doctórem universális Ecclésiæ declarávit et confirmávit.
+
+[Te Deum laudámus.](#te-deum)
+
+{In III Nocturno Homilia in Ev.} [Vos estis sal terræ,](#homilia-vos-estis-sal-terrae-2) {[de Comm. Doctorum 2 loco. [91]](#homilia-vos-estis-sal-terrae-2)}
+
+= variant: Pro S. Felice Presbytero et Martyre #s-felicis-presbyteri
+
+= lesson: Lectio ix
+
+^F^elix Nolánus présbyter, cum in idóla veheméntius inveherétur, ab infidélibus várie vexátus, in cárcerem conjícitur. Unde ab Angelo nocte edúctus, quǽrere jussus est Maximiánum Nolæ epíscopum : qui, cum sénio conféctus desperáret se ferre posse supplícia persequéntium, se abdíderat in silvam. Quo cum Felix Deo duce pervenísset, sanctum epíscopum humi jacéntem pene mórtuum videt; quem recreátum ac sublátum in húmeros, apud fidélem víduam reficiéndum curávit. Sed cum is íterum idolórum cultóres impietátis argúeret, facto in ipsum ímpetu, fúgiens in angústo duórum paríetum intervállo se occultávit; qui áditus cum repénte araneárum telis pertéxtus visus esset, némini recéntis látebræ suspiciónem relíquit. Inde ígitur evádens Felix in ǽdibus piæ mulíeris tres menses látuit. Cum vero Dei Ecclésia requiéscere cœpísset, Nolam rédiens, multísque ibi vitæ exémplis, et doctrínæ præcéptis, miraculísque ad Christi fidem convérsis, constánter étiam recusáto ejus urbis episcopátu, obdormívit in Dómino, sepultúsque est prope Nolam in loco, quem in Pincis appellábant.
+
+[Te Deum laudámus.](#te-deum)
+
+⟦756⟧
+
+= hour: AD LAUDES #s-hilarii-ad-laudes
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Bened.} Ant: Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
+
+= oration: Oratio ; oration: [C 3](#commune-confessoris-pontificis-oratio-3) #oratio-s-hilarii
+
+^D^eus, qui pópulo tuo ætérnæ salútis beátum Hilárium minístrum tribuísti : præsta, quǽsumus; ut, quem Doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.
+
+{Et fit Commem. S. Felicis Presb. et Mart. :}
+
+Ant: Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+= oration: Oratio
+
+^C^oncéde, quǽsumus, omnípotens Deus : ut ad meliórem vitam Sanctórum tuórum exémpla nos próvocent; quátenus, quorum solémnia ágimus, étiam actus imitémur. Per Dóminum.
+
+{Vesperæ a Capitulo de sequ., Commemoratio præcedentis ac S. Mauri Abbatis.}
+
+= day: Die 15 Januarii
+= feast: S. Pauli ; rubric: primi Eremitæ, Confess. #s-pauli-primi-eremitae
+= rank: Duplex {(}[m. t. v.](#commune-confessoris-mutatur-tertius-versus){)} [[94]](#commune-confessoris-non-pontificis)
+
+℣. [Amávit eum Dóminus.](#versus-amavit-eum-dominus)
+
+{Ad Magnif.} Ant: Similábo eum * viro sapiénti, qui ædificávit domum suam supra petram.
+
+= oration: Oratio ; oration: [C 1](#commune-confessoris-non-pontificis-oratio-1)
+
+^D^eus, qui nos beáti Pauli Confessóris tui ánnua solemnitáte lætíficas : concéde propítius; ut, cujus natalítia cólimus, étiam actiónes imitémur. Per Dóminum.
+
+{Et fit Commemoratio præcedentis :}
+
+Ant: O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Hilári, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Oratio} [Deus, qui pópulo, {ut supra.}](#oratio-s-hilarii)
+
+{Deinde Commem. S. Mauri Abbatis :} @commemoratio-s-mauri@
+
+Ant: Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
+
+℣. Os justi meditábitur sapiéntiam. ℟. Et lingua ejus loquétur judícium.
+
+⟦757⟧
+
+= oration: Oratio ; oration: [C 1](#commune-confessoris-non-pontificis-oratio-4) <!-- sic: C 1, for C 4 as on p. 762 -->
+
+^I^ntercéssio nos, quǽsumus, Dómine, beáti Mauri Abbátis comméndet : ut quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
+
+= nocturn: In II Nocturno #s-pauli-primi-eremitae-in-ii-nocturno
+
+= lesson: Lectio iv
+
+^^P^aulus, eremitárum auctor et magíster, apud inferiórem Thebáidem natus, cum quíndecim esset annórum, orbátus paréntibus est. Qui póstea declinándæ causa persecutiónis Décii et Valeriáni, et Deo libérius inserviéndi, in erémi spelúncam se cóntulit : ubi, palma ei victum et vestítum præbénte, vixit ad centésimum et décimum tértium annum, quo témpore ab António nonagenário Dei admónitu invísitur. Quibus inter se, cum ántea non nossent, próprio nómine consalutántibus, et multa de regno Dei colloquéntibus, corvus, qui ántea semper Paulo dimidiátum panem attúlerat, íntegrum détulit.
+
+℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : * Et dedit illi claritátem ætérnam. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei. — Et.
+
+= lesson: Lectio v
+
+^P^ost corvi discéssum, Eja, inquit Paulus, Dóminus nobis prándium misit, vere pius, vere miséricors. Sexagínta jam anni sunt, cum accípio quotídie dimídii panis fragméntum, nunc ad advéntum tuum milítibus suis Christus duplicávit annónam. Quare cum gratiárum actióne ad fontem capiéntes cibum, ubi tantísper recreáti sunt, íterum grátiis de more Deo actis, noctem in divínis láudibus consumpsérunt. Dilúculo Paulus de morte, quæ sibi instáret, ádmonens Antónium, hortátur, ut pállium, quod ab Athanásio accéperat, ad involvéndum suum corpus afférret. Quo ex itínere rédiens ille, vidit inter Angelórum choros, inter Prophetárum et Apostolórum cœtus Pauli ánimam in cælum ascéndere.
+
+℟. Amávit eum Dóminus, et ornávit eum : stolam glóriæ índuit eum, * Et ad portas paradísi coronávit eum. ℣. Induit eum Dóminus lorícam fídei, et ornávit eum. — Et ad portas.
+
+⟦758⟧
+
+= lesson: Lectio vi
+
+^C^umque ad ejus cellam pervenísset, invénit génibus complicátis, erécta cervíce, extensísque in altum mánibus corpus exánime : quod pállio obvólvens, hymnósque et psalmos ex christiána traditióne decántans, cum sárculum, quo terram fóderet, non habéret, duo leónes ex interióre erémo rápido cursu ad beáti senis corpus ferúntur; ut fácile intelligerétur, eos, quo modo póterant, plorátum édere : qui certátim terram pédibus effodiéntes, fóveam, quæ hóminem cómmode cáperet, effecérunt. Qui cum abiíssent, Antónius sanctum corpus in eum locum íntulit; et injécta humo, túmulum ex christiáno more compósuit : túnicam vero Pauli, quam in sportæ modum ex palmæ fóliis ille sibi contexúerat, secum áuferens, eo vestítu diébus solémnibus Paschæ et Pentecóstes, quoad vixit, usus est.
+
+℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : * Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^P^aulus, eremitárum auctor et magíster, apud inferiórem Thebáidem natus, persecutióne Décii et Valeriáni sæviénte, in erémi spelúncam se cóntulit; ubi, palma ei victum et vestítum præbénte, sanctíssime vixit ad centésimum et décimum tértium annum, quo témpore ab António nonagenário invísitur. Hunc Paulus humaníssime excépit, mox, sanctis sermónibus in multam noctem prodúctis, admónuit de morte, quæ sibi instáret, simúlque hortátus est, ut pállium, quod ab Athanásio accéperat, ad involvéndum suum corpus afférret. Quod dum Antónius præstábat, rédiens ex itínere, vidit Pauli ánimam in cælum ascéndere; corpus vero in cella réperit, similitúdinem orántis reddens. Quod cum mæstíssimus, hymnis de more decantátis, pállio obvolvísset, nec, quo terram fóderet, habéret; duo leónes, ex interióri parte solitúdinis veniéntes, uníus hóminis capácem locum effodérunt. ⟦759⟧ Tum Antónius, humáto córpore ac túmulo compósito, ábiit, túnicam Pauli ex palmárum fóliis contéxtam secum déferens; quo vestítu diébus solemnióribus Paschæ et Pentecóstes, quoad vixit, usus est.
+
+[Te Deum laudámus.](#te-deum)
+
+{In III Nocturno Homilia in Evangelium} [Confíteor tibi,](#homilia-confiteor-tibi) {[de Comm. Abbatum 2 loco. [108]](#homilia-confiteor-tibi)}
+
+= variant: Pro S. Mauro Abbate #s-mauri
+
+= lesson: Lectio ix
+
+^M^aurus nóbilis Románus, puer a patre Eutýchio Deo sub sancti Benedícti disciplína oblátus, brevi tantum divína grátia profécit, ut ipsi magístro admiratióni esset; qui illum sæpe, véluti reguláris observántiæ et virtútum ómnium spécimen, céteris discípulis ad imitándum proponébat. Cujus adhuc adolescéntis illud admirábilis obediéntiæ exémplum a sancto Gregório Papa commemorátur : nam, cum Plácidus mónachus in lacum prolápsus, aquárum ímpetu raperétur, sancti Patris jussu accúrrens Maurus, et super aquas incédens, sócium capíllis apprehénsum, ad terram attráxit. Missus in Gálliam ab eódem sancto Benedícto, célebri monastério exstrúcto, cui annos quadragínta prǽfuit, monásticam disciplínam mirífice propagávit. Dénique sanctitáte et miráculis clarus, septuagenário major migrávit in cælum, anno salútis quingentésimo sexagésimo quinto.
+
+[Te Deum laudámus.](#te-deum)
+
+= hour: AD LAUDES #s-pauli-primi-eremitae-ad-laudes
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Bened.} Ant: Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
+
+= oration: Oratio ; oration: [C 1](#commune-confessoris-non-pontificis-oratio-1)
+
+^D^eus, qui nos beáti Pauli Confessóris tui ánnua solemnitáte lætíficas : concéde propítius; ut, cujus natalítia cólimus, étiam actiónes imitémur. Per Dóminum.
+
+{Et fit Commem. S. Mauri Abbatis :}
+
+Ant: Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
+
+℣. [Amávit eum Dóminus.](#versus-amavit-eum-dominus)
+
+= oration: Oratio
+
+^I^ntercéssio nos, quǽsumus, Dómine, beáti Mauri Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
+
+⟦760⟧
+
+= hour: IN II VESPERIS #s-pauli-primi-eremitae-in-ii-vesperis
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Magnif.} Ant: Hic vir, despíciens mundum * et terréna, triúmphans, divítias cælo cóndidit ore, manu.
+
+{Et fit Commem. sequentis.}
+
+= day: Die 16 Januarii
+= feast: S. Marcelli I ; rubric: Papæ et Martyris #s-marcelli-i
+= rank: Semiduplex [[29]](#commune-unius-martyris)
+
+Ant: Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
+
+℣. [Glória et honóre.](#versus-gloria-et-honore)
+
+= oration: Oratio
+
+^P^reces pópuli tui, quǽsumus, Dómine, cleménter exáudi : ut beáti Marcélli Mártyris tui atque Pontíficis méritis adjuvémur, cujus passióne lætámur. Per Dóminum.
+
+= nocturn: In II Nocturno #s-marcelli-i-in-ii-nocturno
+
+= lesson: Lectio iv
+
+^^M^arcéllus Románus, a Constántio et Galério usque ad Maxéntium pontificátum gessit. Cujus hortátu Lucína matróna Romána, bonórum suórum Dei Ecclésiam fecit herédem. Aucto in Urbe fidélium número, ad eórum utilitátem, ad baptísmum pœnitentiámque dandam eis, qui christiánam religiónem suscíperent, et ad Mártyrum sepultúram, novos títulos instítuit, et quasi álteras diœcéses distríbuit. Quibus rebus ira incénsus Maxéntius, Marcéllo grávia supplícia minátur, nisi, depósito pontificátu, idólis immoláret.
+
+℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : * Et dedit illi claritátem ætérnam. ℣. Descendítque cum illo in fóveam, et in vínculis non derelíquit eum. — Et.
+
+= lesson: Lectio v
+
+^Q^ui cum insánas hóminis voces neglígeret, misit eum in catábulum, ut bestiárum, quæ públice alebántur, curam sustinéret : ubi Marcéllus assíduis jejúniis et précibus novem menses vitam duxit, paróchias, quas præsens non póterat, vísitans per epístolas. Inde eréptus a cléricis, hospítio recípitur a beáta Lucína, in cujus ǽdibus ecclésiam dedicávit, quæ hódie título sancti Marcélli nominátur : in qua et Christiáni orábant, et ipse beátus Marcéllus prædicábat.
+
+⟦761⟧ ℟. Desidérium ánimæ ejus tribuísti ei, Dómine, * Et voluntáte labiórum ejus non fraudásti eum. ℣. Quóniam prævenísti eum in benedictiónibus dulcédinis, posuísti in cápite ejus corónam de lápide pretióso. — Et.
+
+= lesson: Lectio vi
+
+^Q^uibus cógnitis, Maxéntius in eam ecclésiam catábuli béstias transférri et a Marcéllo custodíri jubet : ubi loci fœditáte multísque ærúmnis afflíctus obdormívit in Dómino. Cujus corpus in cœmetério Priscíllæ via Salária a beáta Lucína sepúltum est décimo séptimo Kaléndas Februárii. Sedit annos quinque, mensem unum, dies vigínti quinque. Scripsit epístolam ad epíscopos Antiochénæ provínciæ de primátu Románæ Ecclésiæ, quam caput ecclesiárum appellándam demónstrat; ubi étiam illud scriptum est, nullum concílium jure celebrári, nisi ex auctoritáte Románi Pontíficis. Ordinávit mense Decémbri Romæ presbýteros vigínti quinque, diáconos duos, epíscopos per divérsa loca vigínti unum.
+
+℟. Stola jucunditátis índuit eum Dóminus : * Et corónam pulchritúdinis pósuit super caput ejus. ℣. Cibávit illum Dóminus pane vitæ et intelléctus : et aqua sapiéntiæ salutáris potávit illum. — Et. Glória Patri. Et.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^M^arcéllus Románus, a Constántio et Galério usque ad Maxéntium pontificátum gessit. Ejus hortátu Lucína, matróna Romána, bonórum suórum Dei Ecclésiam fecit herédem. Aucto in Urbe fidélium número, novos títulos instítuit, et quasi álteras diœcéses distríbuit. Quare irátus Maxéntius, grávia supplícia minátur, nisi, depósito pontificátu, idólis immoláret. Acriter réstitit póntifex, ideóque missus fuit in catábulum, ut bestiárum, quæ públice alebántur, curam sustinéret. Novem menses ibi tradúxit, paróchias, quas præsens non póterat, vísitans per epístolas. Inde eréptus a cléricis, hospítio recípitur a beáta Lucína, in cujus ǽdibus ecclésiam dedicávit, ubi fidélibus prædicábat. Tunc Maxéntius in eam ecclésiam béstias catábuli transférri et a Marcéllo custodíri jubet; qui, loci fœditáte et ærúmnis afflíctus, obdormívit ⟦762⟧ in Dómino. Ejus corpus in cœmetério Priscíllæ via Salária a beáta Lucína sepúltum est, die décima sexta Januárii.
+
+[Te Deum laudámus.](#te-deum)
+
+{In III Nocturno Homilia in Ev.} [Venit Jesus,](#homilia-venit-jesus) {[de Communi unius aut plurium Summorum Pontificum. [28¹]](#homilia-venit-jesus)}
+
+℟. {viii} [Dómine, prævenísti.](#responsorium-domine-praevenisti-summorum-pontificum) {[[28³]](#responsorium-domine-praevenisti-summorum-pontificum)}
+
+= hour: AD LAUDES #s-marcelli-i-ad-laudes
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+{Ad Bened.} Ant: Qui odit * ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
+
+= oration: Oratio #oratio-s-marcelli
+
+^P^reces pópuli tui, quǽsumus, Dómine, cleménter exáudi : ut beáti Marcélli Mártyris tui atque Pontíficis méritis adjuvémur, cujus passióne lætámur. Per Dóminum.
+
+{Vesperæ de sequenti, Commemoratio præcedentis.}
+
+= day: Die 17 Januarii
+= feast: S. Antonii ; rubric: Abbatis #s-antonii-abbatis
+= rank: Duplex [[94]](#commune-confessoris-non-pontificis)
+
+= oration: Oratio ; oration: [C 4](#commune-confessoris-non-pontificis-oratio-4)
+
+^I^ntercéssio nos, quǽsumus, Dómine, beáti Antónii Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
+
+{Et fit Commem. præcedentis :}
+
+Ant: Qui vult veníre post me, ábneget semetípsum, et tollat crucem suam, et sequátur me.
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+{Oratio} [Preces, {ut supra.}](#oratio-s-marcelli)
+
+= nocturn: In II Nocturno #s-antonii-abbatis-in-ii-nocturno
+
+= lesson: Lectio iv
+
+^^A^ntónius Ægýptius, nobílibus et christiánis paréntibus natus, quibus adoléscens orbátus est, cum ingréssus ecclésiam ex Evangélio audivísset : Si vis perféctus esse, vade, et vende ómnia quæ habes, et da paupéribus; tamquam ea sibi dicta essent, sic Christo Dómino obtemperándum existimávit. Itaque, véndita re familiári, pecúniam omnem paupéribus distríbuit. Quibus solútus impediméntis, cæléstis vitæ genus in terris cólere instítuit. Sed cum in periculósum illud certámen descénderet, ad fídei præsídium, quo erat armátus, adhibéndum sibi putávit subsídium reliquárum virtútum; quarum tanto stúdio incénsus fuit, ut, quemcúmque vidéret áliqua virtútis laude excelléntem, illum imitári studéret.
+
+⟦763⟧ ℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : * Et dedit illi claritátem ætérnam. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei. — Et.
+
+= lesson: Lectio v
+
+^N^ihil ígitur eo continéntius, nihil vigilántius erat. Patiéntia, mansuetúdine, misericórdia, humilitáte, labóre, ac stúdio divinárum Scripturárum superábat omnes. Ab hæreticórum et schismaticórum hóminum, máxime Arianórum, congréssu et collóquio sic abhorrébat, ut ne prope quidem ad eos accedéndum díceret. Humi jacébat, cum eum necessárius somnus occupásset. Jejúnium autem ádeo cóluit, ut salem tantúmmodo ad panem adhibéret, sitim aqua exstíngueret; neque se ante solis occásum cibo aut potu recreábat, sæpe étiam bíduum cibo abstinébat; sæpíssime in oratióne pernoctábat. Cum talis tantúsque Dei miles evasísset Antónius, sanctíssimum júvenem hostis humáni géneris váriis tentatiónibus aggréditur, quas ille jejúnio et oratióne vincébat. Nec vero frequens de sátana triúmphus secúrum reddébat Antónium, qui diáboli innumerábiles artes nocéndi nóverat.
+
+℟. Amávit eum Dóminus, et ornávit eum : stolam glóriæ índuit eum, * Et ad portas paradísi coronávit eum. ℣. Induit eum Dóminus lorícam fídei, et ornávit eum. — Et.
+
+= lesson: Lectio vi
+
+^I^taque cóntulit se in vastíssimam Ægýpti solitúdinem : ubi quotídie ad christiánam perfectiónem profíciens, dǽmones (quorum tanto erant acrióres ímpetus, quanto Antónius ad resisténdum fórtior evadébat) ita contémpsit, ut illis exprobráret imbecillitátem; ac sæpe discípulos suos éxcitans ad pugnándum contra diábolum, docénsque quibus armis vincerétur : Mihi crédite, dicébat, fratres, pertiméscit sátanas piórum vigílias, oratiónes, jejúnia, voluntáriam paupertátem, misericórdiam et humilitátem, máxime vero ardéntem amórem in Christum Dóminum, cujus único sanctíssimæ crucis signo debilitátus áufugit. Sic autem dæmónibus erat formidolósus, ut multi per Ægýptum ab illis agitáti, invocáto nómine Antónii liberaréntur : tántaque ⟦764⟧ erat ejus fama sanctitátis, ut per lítteras se ejus oratiónibus Constantínus Magnus et fílii commendárent. Qui aliquándo quintum et centésimum annum agens, cum innumerábiles sui institúti imitatóres habéret, convocátis mónachis et ad perféctam christiánæ vitæ régulam instrúctis, sanctitáte et miráculis clarus migrávit in cælum, décimo sexto Kaléndas Februárii.
+
+℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : * Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^A^ntónius Ægýptius, cum ingréssus ecclésiam ex Evangélio audivísset : Si vis perféctus esse, vade, et vende ómnia quæ habes, et da paupéribus; tamquam ea sibi dicta essent, sic Christo Dómino obtemperándum existimávit. Itaque, véndita re familiári, prétium distríbuit paupéribus, ípseque in vastam Ægýpti solitúdinem recéssit. Virtútum ómnium stúdio ita incénsus fuit, ut, quemcúmque vidéret áliqua virtútis laude excelléntem, illum imitári studéret. Nihil ígitur eo continéntius, nihil vigilántius. Tanto terróri dæmónibus erat, ut multi per Ægýptum ab illis agitáti, nómine Antónii super ipsos invocáto liberaréntur. Ita, sanctitáte et miráculis clarus, cum innumerábiles sui institúti imitatóres habéret, annum agens quintum ultra centésimum, e vita migrávit décimo sexto Kaléndas Februárias.
+
+[Te Deum laudámus.](#te-deum)
+
+{In III Nocturno Homilia in Ev.} [Sint lumbi vestri præcíncti,](#homilia-sint-lumbi) {[de Communi Conf. non Pont. 1 loco. [98]](#homilia-sint-lumbi)}
+
+= hour: AD LAUDES #s-antonii-abbatis-ad-laudes
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Bened.} Ant: Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
+
+= oration: Oratio ; oration: [C 4](#commune-confessoris-non-pontificis-oratio-4)
+
+^I^ntercéssio nos, quǽsumus, Dómine, beáti Antónii Abbátis comméndet : ut, quod nostris méritis non valémus, ejus ⟦765⟧ patrocínio assequámur. Per Dóminum.
+
+{Vesperæ de sequenti, Commemoratio S. Pauli Ap., præcedentis ac S. Priscæ Virg. et Mart.}
+
+= day: Die 18 Januarii
+= feast: In Cathedra S. Petri Ap. Romæ #in-cathedra-s-petri-romae
+= rank: Duplex majus
+
+{Omnia [ut in Communi Confessoris Pontificis [69],](#commune-confessoris-pontificis) præter ea quæ hic habentur propria.}
+
+= hour: IN I VESPERIS #in-cathedra-s-petri-romae-in-i-vesperis
+
+= hymn: Hymnus #hymnus-quodcumque-in-orbe
+
+/ ^Q^uodcúmque in orbe néxibus revínxeris,
+/ Erit revínctum, Petre, in arce síderum :
+/ Et quod resólvit hic potéstas trádita,
+/ Erit solútum cæli in alto vértice :
+/ In fine mundi judicábis sǽculum.
+
+/ Patri perénne sit per ævum glória;
+/ Tibíque laudes concinámus ínclytas,
+/ Ætérne Nate; sit, supérne Spíritus,
+/ Honor tibi decúsque : sancta júgiter
+/ Laudétur omne Trínitas per sǽculum. Amen.
+
+℣. Tu es Petrus. ℟. Et super hanc petram ædificábo Ecclésiam meam.
+
+{Ad Magnif.} Ant: Tu es pastor óvium, * Princeps Apostolórum, tibi tráditæ sunt claves regni cælórum.
+
+= oration: Oratio
+
+^D^eus, qui beáto Petro Apóstolo tuo, collátis clávibus regni cæléstis, ligándi atque solvéndi pontifícium tradidísti : concéde; ut intercessiónis ejus auxílio, a peccatórum nostrórum néxibus liberémur : Qui vivis et regnas.
+
+{Et fit Com. S. Pauli Ap. ante omnes alias Commemorationes :}
+
+Ant: Sancte Paule Apóstole, prædicátor veritátis et Doctor géntium, intercéde pro nobis ad Deum, qui te elégit.
+
+℣. Tu es vas electiónis, sancte Paule Apóstole. ℟. Prædicátor veritátis in univérso mundo.
+
+= oration: Oratio
+
+^D^eus, qui multitúdinem géntium beáti Pauli Apóstoli prædicatióne docuísti : da nobis, quǽsumus; ut, cujus commemoratiónem cólimus, ejus apud te patrocínia sentiámus. {(}Per Dóminum.{)}
+
+{Deinde Commem. præced.}
+
+Ant: Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+⟦766⟧
+
+= oration: Oratio
+
+^I^ntercéssio nos, quǽsumus, Dómine, beáti Antónii Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. {(}Per Dóminum.{)}
+
+{Postea Commem. S. Priscæ Virg. et Mart.}
+
+Ant: Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
+
+℣. [Spécie tua et.](#versus-specie-tua)
+
+= oration: Oratio
+
+^D^a, quǽsumus, omnípotens Deus : ut, qui beátæ Priscæ Vírginis et Mártyris tuæ natalítia cólimus, et ánnua solemnitáte lætémur, et tantæ fídei proficiámus exémplo. Per Dóminum.
+
+= hour: AD MATUTINUM #in-cathedra-s-petri-romae-ad-matutinum
+
+{inv|Invitat.} Tu es pastor óvium, Princeps Apostolórum : * Tibi trádidit Deus claves regni cælórum. {Ps. 94} [Veníte. {3}](#psalmus-94)
+
+{Hymnus} [Quodcúmque, {ut supra. 765}](#hymnus-quodcumque-in-orbe)
+
+= nocturn: In I Nocturno #in-cathedra-s-petri-romae-in-i-nocturno
+
+= source: Incipit Epístola prima beáti Petri Apóstoli
+
+= lesson: Lectio i ; citation: Cap. 1, 1-12
+
+^^P^etrus Apóstolus Jesu Christi, eléctis ádvenis dispersiónis Ponti, Galátiæ, Cappadóciæ, Asiæ, et Bithýniæ secúndum præsciéntiam Dei Patris, in sanctificatiónem Spíritus, in obediéntiam, et aspersiónem sánguinis Jesu Christi : Grátia vobis, et pax multiplicétur. Benedíctus Deus et Pater Dómini nostri Jesu Christi, qui secúndum misericórdiam suam magnam regenerávit nos in spem vivam, per resurrectiónem Jesu Christi ex mórtuis, in hereditátem incorruptíbilem, et incontaminátam, et immarcescíbilem, conservátam in cælis in vobis, qui in virtúte Dei custodímini per fidem in salútem, parátam revelári in témpore novíssimo.
+
+℟. Simon Petre, ántequam de navi vocárem te, novi te, et super plebem meam príncipem te constítui, * Et claves regni cælórum trádidi tibi. ℣. Quodcúmque ligáveris super terram, erit ligátum et in cælis; et quodcúmque sólveris super terram, erit solútum et in cælis. — Et.
+
+= lesson: Lectio ii
+
+^I^n quo exsultábitis, módicum nunc si opórtet contristári in váriis tentatiónibus : ut probátio vestræ fídei multo pretiósior auro (quod per ignem probátur) inveniátur in ⟦767⟧ laudem, et glóriam, et honorem <!-- sic: for honórem -->, in revelatióne Jesu Christi : quem cum non vidéritis, dilígitis : in quem nunc quoque non vidéntes créditis : credéntes autem exsultábitis lætítia inenarrábili et glorificáta : reportántes finem fídei vestræ, salútem animárum.
+
+℟. Si díligis me, Simon Petre, pasce oves meas. Dómine, tu nosti quia amo te, * Et ánimam meam pono pro te. ℣. Si oportúerit me mori tecum, non te negábo. — Et.
+
+= lesson: Lectio iii
+
+^D^e qua salúte exquisiérunt atque scrutáti sunt prophétæ, qui de futúra in vobis grátia prophetavérunt; scrutántes in quod vel quale tempus significáret in eis Spíritus Christi : prænúntians eas quæ in Christo sunt passiónes et posterióres glórias : quibus revelátum est, quia non sibimetípsis, vobis autem ministrábant ea, quæ nunc nuntiáta sunt vobis per eos, qui evangelizavérunt vobis, Spíritu Sancto misso de cælo, in quem desíderant Angeli prospícere.
+
+℟. Tu es Petrus, et super hanc petram ædificábo Ecclésiam meam, et portæ ínferi non prævalébunt advérsus eam : * Et tibi dabo claves regni cælórum. ℣. Quodcúmque ligáveris super terram, erit ligátum et in cælis; et quodcúmque sólveris super terram, erit solútum et in cælis. — Et tibi dabo claves regni cælórum. Glória Patri. Et.
+
+= nocturn: In II Nocturno #in-cathedra-s-petri-romae-in-ii-nocturno
+
+= source: Sermo sancti Leónis Papæ
+= citation: Sermo 1 de Ss. App. Petro et Paulo, ante medium
+
+= lesson: Lectio iv
+
+^^C^um duódecim Apóstoli, accépta per Spíritum Sanctum ómnium locutióne linguárum, imbuéndum Evangélio mundum, distribútis sibi terrárum pártibus, suscepíssent, beatíssimus Petrus, princeps apostólici órdinis, ad arcem Románi destinátur impérii, ut lux veritátis, quæ in ómnium géntium revelabátur salútem, efficácius se ab ipso cápite per totum mundi corpus effúnderet. Cujus autem natiónis hómines in hac tunc urbe non essent? aut quæ usquam gentes ignorárent quod Roma didicísset?
+
+℟. Tu es pastor óvium, Princeps Apostolórum : tibi trádidit Deus ómnia regna mundi : * Et ídeo tibi tráditæ sunt claves regni cælórum. ℣. Quodcúmque ligáveris super ⟦768⟧ terram, erit ligátum et in cælis; et quodcúmque sólveris super terram, erit solútum et in cælis. — Et ídeo tibi tráditæ sunt claves regni cælórum.
+
+= lesson: Lectio v
+
+^H^ic conculcándæ philosophíæ opiniónes, hic dissolvéndæ erant terrénæ sapiéntiæ vanitátes, hic confutándi dǽmonum cultus, hic ómnium sacrilegiórum impíetas destruénda, ubi diligentíssima superstitióne habebátur colléctum quidquid usquam fúerat vanis erróribus institútum. Ad hanc ergo urbem tu, beatíssime Petre Apóstole, veníre non métuis, et, consórte glóriæ tuæ Paulo Apóstolo, aliárum adhuc ecclesiárum ordinatiónibus occupáto, silvam istam freméntium bestiárum, et turbulentíssimæ profunditátis océanum, constántior quam cum supra mare graderéris, ingréderis.
+
+℟. Ego pro te rogávi, Petre, ut non defíciat fides tua : * Et tu aliquándo convérsus confírma fratres tuos. ℣. Caro et sanguis non revelávit tibi, sed Pater meus, qui est in cælis. — Et.
+
+= lesson: Lectio vi
+
+^J^am pópulos, qui ex circumcisióne credíderant, erudíeras : jam Antiochénam ecclésiam, ubi primum christiáni nóminis dígnitas est orta, fundáveras : jam Pontum, Galátiam, Cappadóciam, Asiam atque Bithýniam légibus evangélicæ prædicatiónis impléveras; nec aut dúbius de provéctu óperis, aut de spátio tuæ ignárus ætátis, trophǽum crucis Christi Románis árcibus inferébas, quo te divínis præordinatiónibus anteíbant, et honor potestátis, et glória passiónis.
+
+℟. Petre, amas me? Tu scis, Dómine, quia amo te. * Pasce oves meas. ℣. Simon Joánnis, díligis me plus his? Tu scis, Dómine, quia amo te. — Pasce. Glória Patri. Pasce.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+= source: Sermo sancti Leónis Papæ
+= citation: Sermo 1 de Ss. App. Petro et Paulo, ante medium
+
+^C^um duódecim Apóstoli, accépta per Spíritum Sanctum ómnium locutióne linguárum, imbuéndum Evangélio mundum, distribútis sibi terrárum pártibus, suscepíssent, beatíssimus Petrus, Princeps apostólici órdinis, ad arcem Románi ⟦769⟧ destinátur impérii, ut lux veritátis, quæ in ómnium géntium revelabátur salútem, efficácius se ab ipso cápite per totum mundi corpus effúnderet. Ad hanc ergo urbem tu, beatíssime Petre Apóstole, veníre non métuis. Jam pópulos, qui ex circumcisióne credíderant, erudíeras : jam Antiochénam ecclésiam, ubi primum christiáni nóminis dígnitas est orta, fundáveras : jam Pontum, Galátiam, Cappadóciam, Asiam atque Bithýniam légibus evangélicæ prædicatiónis impléveras; nec aut dúbius de provéctu óperis, aut de spátio tuæ ignárus ætátis, trophǽum crucis Christi Románis árcibus inferébas, quo te divínis præordinatiónibus anteíbant, et honor potestátis, et glória passiónis.
+
+[Te Deum laudámus.](#te-deum)
+
+= nocturn: In III Nocturno #in-cathedra-s-petri-romae-in-iii-nocturno
+
+= source: Léctio sancti Evangélii secúndum Matthǽum
+
+= lesson: Lectio vii ; citation: Cap. 16, 13-19
+
+^I^n illo témpore : Venit Jesus in partes Cæsaréæ Philíppi, et interrogábat discípulos suos, dicens : Quem dicunt hómines esse Fílium hóminis? Et réliqua.
+
+= source: Homilía sancti Hilárii Epíscopi
+= citation: Comment. in Matth. can. 16 post initium
+
+^^D^óminus a discípulis requírit quem se hómines esse dícerent; et adjécit, hóminis fílium. Hæc enim confessiónis tenénda rátio est, ut sicut Dei Fílium, ita et fílium hóminis meminérimus : quia álterum sine áltero nihil spei tríbuit ad salútem. Editis ítaque, quæ divérsæ de eo erant, hóminum opiniónibus, quid de se ipsi séntiant quærit. Petrus respóndit : Tu es Christus Fílius Dei vivi. Sed Petrus conditiónes propositiónis expénderat. Dóminus enim díxerat : Quem me hómines esse dicunt, fílium hóminis? Et certe fílium hóminis contemplátio córporis præferébat. Sed addéndo, Quem me esse dicunt, significávit, præter id quod in se videbátur, esse áliud sentiéndum; erat enim hóminis fílius. Quod ígitur de se opinándi judícium desiderábat? Non illud arbitrámur, quod de se ipse conféssus est : sed occúltum erat de quo quærebátur, in quod se credéntium fides debébat exténdere.
+
+℟. Quem dicunt hómines esse fílium hóminis? dixit ⟦770⟧ Jesus discípulis suis. Respóndens Petrus dixit : Tu es Christus Fílius Dei vivi. * Et ego dico tibi, quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam. ℣. Beátus es, Simon Bar-Jona, quia caro et sanguis non revelávit tibi, sed Pater meus, qui est in cælis. — Et.
+
+{Si ix Lectio alicujus Officii commemorati dicenda non sit, tunc ex viii Lectione fiunt duæ, quarum prior desinit ad signum ¶.}
+
+= lesson: Lectio viii
+
+^E^t dignum plane conféssio Petri prǽmium consecúta est, quia Dei Fílium in hómine vidísset. Beátus hic est, qui ultra humánum óculos intendísse et vidísse laudátus est : non id quod ex carne et sánguine erat cóntuens, sed Dei Fílium cæléstis Patris revelatióne conspíciens; dignúsque judicátus, qui quod in Christo Dei esset, primus agnósceret. {¶} O in nuncupatióne novi nóminis felix Ecclésiæ fundaméntum, dígnaque ædificatióne illíus petra, quæ inférnas leges, et tártari portas, et ómnia mortis claustra dissólveret! O beátus cæli jánitor, cujus arbítrio claves ætérni áditus tradúntur, cujus terréstre judícium præjudicáta auctóritas sit in cælo; ut quæ in terris aut ligáta sint aut solúta, statúti ejúsdem conditiónem obtíneant et in cælo.
+
+℟. Elégit te Dóminus sacerdótem sibi, ad sacrificándum ei * Hóstiam laudis. ℣. Immola Deo sacrifícium laudis, et redde Altíssimo vota tua. — Hóstiam laudis. Glória Patri. Hóstiam laudis.
+
+= variant: Pro S. Prisca Virg. et Mart. #s-priscae
+
+= lesson: Lectio ix
+
+^P^risca, nóbilis virgo Romána, trédecim annos nata, Cláudio imperatóre, christiánæ fídei accusáta, ejúsdem jussu ducta ad Appóllinis templum, ut idólis immoláret, cum rem detestarétur, cólaphis cæsa, in cárcerem tráditur : atque inde emíssa, cum in fídei constántia perseveráret, affécta verbéribus, ferventíque ádipe delibúta, rursus in cárcerem inclúditur. Post tríduum in amphitheátrum prodúcta, leóni objícitur; qui suæ feritátis oblítus, humíliter se ad ejus pedes abjécit. Quæ póstea in ergástulo tríduum inédia afflícta, in equúleo suspénditur, et úngulis férreis excarnificáta in rogum injícitur, unde étiam mirabíliter evásit incólumis. Dénique extra Urbem cápite abscísso, virginitátis palmam ⟦771⟧ martýrii coróna cumulávit. Cujus corpus via Ostiénsi, décimo ab Urbe milliário, a Christiánis décimo quinto Kaléndas Februárii sepelítur.
+
+Te Deum.
+
+= hour: AD LAUDES #in-cathedra-s-petri-romae-ad-laudes
+
+= hymn: Hymnus #hymnus-beate-pastor-petre
+
+/ ^B^eáte pastor, Petre, clemens áccipe
+/ Voces precántum, criminúmque víncula
+/ Verbo resólve, cui potéstas trádita
+/ Aperíre terris cælum, apértum cláudere.
+
+/ Sit Trinitáti sempitérna glória,
+/ Honor, potéstas atque jubilátio,
+/ In unitáte, quæ gubérnat ómnia,
+/ Per univérsa æternitátis sǽcula. Amen.
+
+℣. Exáltent eum in ecclésia plebis. ℟. Et in cáthedra seniórum laudent eum.
+
+{Ad Bened.} Ant: Quodcúmque * ligáveris super terram, erit ligátum et in cælis; et quodcúmque sólveris super terram, erit solútum et in cælis : dicit Dóminus Simóni Petro.
+
+= oration: Oratio
+
+^D^eus, qui beáto Petro Apóstolo tuo, collátis clávibus regni cæléstis, ligándi atque solvéndi pontifícium tradidísti : concéde; ut intercessiónis ejus auxílio, a peccatórum nostrórum néxibus liberémur : Qui vivis.
+
+{Et fit Commem. S. Pauli Apostoli :} @in-cathedra-s-petri-romae-commemoratio-s-pauli@
+
+Ant: Sancte Paule Apóstole, prædicátor veritátis et doctor géntium, intercéde pro nobis ad Deum, qui te elégit.
+
+℣. Tu es vas electiónis, sancte Paule Apóstole. ℟. Prædicátor veritátis in univérso mundo.
+
+= oration: Oratio
+
+^D^eus, qui multitúdinem Géntium beáti Pauli Apóstoli prædicatióne docuísti : da nobis, quǽsumus; ut, cujus commemoratiónem cólimus, ejus apud te patrocínia sentiámus. Per Dóminum.
+
+{Deinde S. Priscæ Virg. et Mart. :}
+
+Ant: Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
+
+℣. [Diffúsa est grátia.](#versus-diffusa-est-gratia)
+
+= oration: Oratio
+
+^D^a, quǽsumus, omnípotens Deus : ut, qui beátæ Priscæ Vírginis et Mártyris tuæ natalítia cólimus, et ánnua solemnitáte lætémur, et tantæ fídei proficiámus exémplo. Per Dóminum.
+
+⟦772⟧
+
+= hour: IN II VESPERIS #in-cathedra-s-petri-romae-in-ii-vesperis
+
+= hymn: Hymnus
+
+/ ^Q^uodcúmque in orbe néxibus revínxeris,
+/ Erit revínctum, Petre, in arce síderum :
+/ Et quod resólvit hic potéstas trádita,
+/ Erit solútum cæli in alto vértice :
+/ In fine mundi judicábis sǽculum.
+
+/ Patri perénne sit per ævum glória;
+/ Tibíque laudes concinámus ínclytas,
+/ Ætérne Nate; sit, supérne Spíritus,
+/ Honor tibi decúsque : sancta júgiter
+/ Laudétur omne Trínitas per sǽculum. Amen.
+
+℣. Elégit te Dóminus sacerdótem sibi. ℟. Ad sacrificándum ei hóstiam laudis.
+
+{Ad Magnif.} Ant: Dum esset summus Póntifex, * terréna non métuit, sed ad cæléstia regna gloriósus migrávit.
+
+{Et fit Commem. S. Pauli Ap., [ut ad Laudes.](#in-cathedra-s-petri-romae-commemoratio-s-pauli)}
+
+{Deinde Com. sequentis ac [S. Canuti Regis, Mart., ut infra.](#s-canuti)}
+
+= day: Die 19 Januarii
+= feast: Ss. Marii, Marthæ, Audifacis et Abachum ; rubric: Mm. #ss-marii-et-sociorum
+= rank: Simplex [[49]](#commune-plurimorum-martyrum)
+
+Ant: Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
+
+℣. [Lætámini in Dómino.](#versus-laetamini-in-domino)
+
+= oration: Oratio #oratio-ss-marii-et-sociorum
+
+^E^xáudi, Dómine, pópulum tuum cum Sanctórum tuórum patrocínio supplicántem : ut et temporális vitæ nos tríbuas pace gaudére; et ætérnæ reperíre subsídium. {(}Per Dóminum.{)}
+
+@s-canuti@{Pro Commem. S. Canuti Regis Mart. :}
+
+Ant: Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
+
+℣. [Glória et honóre.](#versus-gloria-et-honore)
+
+= oration: Oratio #oratio-s-canuti
+
+^D^eus, qui ad illustrándam Ecclésiam tuam beátum Canútum regem martýrii palma et gloriósis miráculis decoráre dignátus es : concéde propítius; ut, sicut ipse Domínicæ passiónis imitátor fuit, ita nos, per ejus vestígia ⟦773⟧ gradiéntes, ad gáudia sempitérna perveníre mereámur. Per eúmdem Dóminum.
+
+= lesson: Lectio iii
+
+^M^arius Persa, nóbili loco natus, cum Martha cónjuge pari nobilitáte, et duóbus fíliis Audíface et Abachum, Romam venit Cláudio imperatóre, ut Mártyrum sepúlcra venerarétur. Ibi Christiános in víncula conjéctos fovébant, et ópera ac facultátibus suis sustentábant, et Sanctórum córpora sepeliébant. Quam ob rem comprehénsi omnes, cum nec impiórum minis nec terróre commoveréntur, ut diis sacrificárent; primum fústibus debilitáti, deínde fúnibus attrácti, tum admótis candéntibus láminis combústi, et úngulis férreis excarnificáti sunt. Postrémo præcísis mánibus, et ad collum alligátis, ducti per médiam urbem, via Cornélia ad tértium décimum ab Urbe milliárium, in eum locum, qui Nymphe dicebátur, necántur : ac primum Martha quæ virum ac fílios ad supplícia pro Jesu Christi fide constánter perferénda, veheménter fúerat cohortáta; mox céteris in eádem arenária cervíces abscindúntur, eorúmque córpora conjiciúntur in ignem. Quæ semiústa, Felícitas matróna Romána nóbilis, colligénda et in suo prǽdio sepeliénda curávit.
+
+[Te Deum laudámus.](#te-deum)
+
+= hour: Ad Laudes #ss-marii-et-sociorum-ad-laudes
+
+℣. [Exsultábunt Sancti.](#versus-exsultabunt-sancti)
+
+{Ad Bened.} Ant: Vestri capílli cápitis * omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
+
+{Oratio} [Exáudi, {ut supra. 772}](#oratio-ss-marii-et-sociorum)
+
+{Et fit Commem. S. Canuti Regis, Mart. :}
+
+Ant: Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+{Oratio} [Deus qui, {ut supra. 772}](#oratio-s-canuti)
+
+{Vesperæ de sequenti.}

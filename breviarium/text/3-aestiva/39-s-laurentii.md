@@ -637,4 +637,4 @@ Nunc et per omne sǽculum. Amen.
 
 [[Completorium de Dominica.]{.rubric}](02-psalterium-dominica.md#psalterium-dominica-ad-completorium)
 
-[De Octava S. Laurentii fit tantum Commemoratio in die ipsa Octava<!-- ref pending: #octava-s-laurentii, p. ? -->, ut suo loco notatur.]{.rubric}
+[De Octava S. Laurentii fit tantum Commemoratio in [die ipsa Octava](43-festa-augusti-v.md#octava-s-laurentii), ut suo loco notatur.]{.rubric}

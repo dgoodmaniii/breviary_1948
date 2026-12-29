@@ -460,6 +460,6 @@ In sempitérna sǽcula. Amen.
 
 [F]{.lettrine}amulórum tuórum, quǽsumus, Dómine, delíctis ignósce : ut, qui tibi placére de áctibus nostris non valémus; Genitrícis Fílii tui Dómini nostri intercessióne salvémur : Qui tecum vivit.
 
-[Et fit Commemoratio sequentis<!-- ref pending: #s-joachim, p. ? -->, ut infra.]{.rubric}
+[Et fit [Commemoratio sequentis](43-festa-augusti-v.md#s-joachim), ut infra.]{.rubric}
 
 []{#infra-octavam-assumptionis}[Infra Octavam et in die Octava Antiphonæ et Psalmi ad omnes Horas et Versus Nocturnorum de occurrenti hebdomadæ die, ut in Psalterio; reliqua ut in [Festo](#in-assumptione) præter Lectiones, quæ etiam in I Nocturno pro singulis diebus assignantur propriæ.]{.rubric}

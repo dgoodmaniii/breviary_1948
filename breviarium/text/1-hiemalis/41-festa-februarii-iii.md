@@ -965,17 +965,17 @@ Exémpla patrum súbsequi. Amen.
 
 [Ss. Faustini et Jovitæ]{#ss-faustini-et-jovitae .feast} [Martyrum]{.rubric}
 
-[Simplex [49]<!-- ref pending: #commune-plurimorum-martyrum, p. [49] -->]{.rank}
+[Simplex [[49]](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rank}
 :::
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. [50] -->
+℣. [Lætámini in Dómino.](46-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Istórum est enim \* regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
 <!-- brev_1-20.pdf p. 41 = p. 902 -->[]{#pg-902}
 
 ::: heading
-[Oratio]{.oration} [C 3<!-- ref pending: #commune-plurimorum-martyrum-oratio-3, p. [50] -->]{.oration}
+[Oratio]{.oration} [[C 3](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos ánnua sanctórum Mártyrum tuórum Faustíni et Jovítæ solemnitáte lætíficas : concéde propítius; ut, quorum gaudémus méritis, accendámur exémplis. Per Dóminum.
@@ -988,7 +988,7 @@ Exémpla patrum súbsequi. Amen.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. [62] -->
+℣. [Exsultábunt Sancti.](46-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 

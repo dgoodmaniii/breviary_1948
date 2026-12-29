@@ -531,12 +531,12 @@
 
 [Sanctorum Quadraginta Martyrum]{#ss-quadraginta-martyrum .feast}
 
-[Semiduplex [49]<!-- ref pending: #commune-plurimorum-martyrum, p. [49] -->]{.rank}
+[Semiduplex [[49]](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rank}
 :::
 
 [Ant.]{.antiphon} Istórum est enim \* regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. [50] -->
+℣. [Lætámini in Dómino.](46-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{.oration}
@@ -576,7 +576,7 @@
 
 ℟. Tamquam aurum in fornáce probávit eléctos Dóminus, et quasi holocáusti hóstiam accépit illos; et in témpore erit respéctus illórum, \* Quóniam donum et pax est eléctis Dei. ℣. Qui confídunt in illum, intélligent veritátem : et fidéles in dilectióne acquiéscent illi. — Quóniam. Glória Patri. Quóniam.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Descéndens Jesus,<!-- ref pending: #homilia-descendens-jesus, p. [66] --> [de Communi plurimorum Martyrum 2 loco. [66]<!-- ref pending: #homilia-descendens-jesus, p. [66] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Descéndens Jesus,](46-commune-plurimorum-martyrum.md#homilia-descendens-jesus) [[de Communi plurimorum Martyrum 2 loco. [66]](46-commune-plurimorum-martyrum.md#homilia-descendens-jesus)]{.rubric}
 
 [IX Lectio de Homilia Feriæ.]{.rubric}
 
@@ -584,7 +584,7 @@
 [AD LAUDES]{#ss-quadraginta-martyrum-ad-laudes .hour}
 :::
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. [62] -->
+℣. [Exsultábunt Sancti.](46-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
@@ -600,7 +600,7 @@
 [IN II VESPERIS]{#ss-quadraginta-martyrum-in-ii-vesperis .hour}
 :::
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. [62] -->
+℣. [Exsultábunt Sancti.](46-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Gaudent in cælis \* ánimæ <!-- brev_1-21.pdf p. 31 = p. 942 -->[]{#pg-942} Sanctórum, qui Christi vestígia sunt secúti : et quia pro ejus amóre sánguinem suum fudérunt, ídeo cum Christo exsúltant sine fine.
 

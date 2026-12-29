@@ -717,12 +717,12 @@ Laudétur omne Trínitas per sǽculum. Amen.
 
 [Ss. Marii, Marthæ, Audifacis et Abachum]{#ss-marii-et-sociorum .feast} [Mm.]{.rubric}
 
-[Simplex [49]<!-- ref pending: #commune-plurimorum-martyrum, p. [49] -->]{.rank}
+[Simplex [[49]](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rank}
 :::
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. [50] -->
+℣. [Lætámini in Dómino.](46-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{#oratio-ss-marii-et-sociorum .oration}
@@ -754,7 +754,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 [Ad Laudes]{#ss-marii-et-sociorum-ad-laudes .hour}
 :::
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. [62] -->
+℣. [Exsultábunt Sancti.](46-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 

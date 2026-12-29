@@ -6,7 +6,7 @@
 [Commune unius aut plurium Summorum Pontificum]{#commune-summorum-pontificum .section}
 :::
 
-[Omnia [de Communi unius](#commune-unius-martyris) aut plurimorum Martyrum<!-- ref pending: #commune-plurimorum-martyrum, p. [49] --> vel Confessoris Pontificis,<!-- ref pending: #commune-confessoris-pontificis, p. [69] --> juxta qualitatem festi, præter sequentia :]{.rubric}
+[Omnia [de Communi unius](#commune-unius-martyris) aut [plurimorum Martyrum](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum) vel Confessoris Pontificis,<!-- ref pending: #commune-confessoris-pontificis, p. [69] --> juxta qualitatem festi, præter sequentia :]{.rubric}
 
 ::: heading
 [Oratio]{#commune-summorum-pontificum-oratio .oration}
@@ -352,7 +352,7 @@ Dómini est salus : \* et super pópulum tuum benedíctio tua.
 
 [Benedictio]{.blessing} [Benedictióne.](01-ordinarium.md#benedictiones-i-nocturni)
 
-[Lectiones sequentes I Nocturni dicuntur in Festo Martyris Pontificis. In Festo autem Martyris non Pontificis adhibentur Lectiones]{.rubric} Fratres : Debitóres,<!-- ref pending: #lectiones-fratres-debitores, p. [52] --> [quæ positæ sunt in Communi plurimorum Martyrum [52]<!-- ref pending: #lectiones-fratres-debitores, p. [52] --> cum Responsoriis tamen pro uno Martyre non Pontifice ibi notatis.]{.rubric}
+[Lectiones sequentes I Nocturni dicuntur in Festo Martyris Pontificis. In Festo autem Martyris non Pontificis adhibentur Lectiones]{.rubric} [Fratres : Debitóres,](46-commune-plurimorum-martyrum.md#lectiones-fratres-debitores) [quæ positæ sunt [in Communi plurimorum Martyrum [52]](46-commune-plurimorum-martyrum.md#lectiones-fratres-debitores) cum Responsoriis tamen pro uno Martyre non Pontifice ibi notatis.]{.rubric}
 
 ::: heading
 [De Actibus Apostolórum]{#lectiones-a-mileto .source}

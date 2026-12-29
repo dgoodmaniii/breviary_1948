@@ -51,7 +51,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 1 Hiemalis | [Proprium Sanctorum: Festa Martii, 4–12 Mart. (S. Casimiri – S. Gregorii I)](text/1-hiemalis/43-festa-martii.md) | 922–944 | done |
 | 1 Hiemalis | [Commune Sanctorum: In Vigiliis Apostolorum, Commune Apostolorum et Evangelistarum](text/1-hiemalis/44-commune-apostolorum.md) | [1]–[28] | done |
 | 1 Hiemalis | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/1-hiemalis/45-commune-unius-martyris.md) | [28¹]–[48] | done |
-| 1 Hiemalis | everything else | iij–xcij, [49]–[295] | to do |
+| 1 Hiemalis | [Commune Sanctorum: plurimorum Martyrum](text/1-hiemalis/46-commune-plurimorum-martyrum.md) | [49]–[68] | done |
+| 1 Hiemalis | everything else | iij–xcij, [69]–[295] | to do |
 | 2, 3, 4 | all | | to do |
 
 The scans hold 5,120 pages. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

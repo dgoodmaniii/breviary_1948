@@ -5,10 +5,10 @@
 
 [et Sebastiani]{#ss-fabiani-et-sebastiani .feast} [Martyrum]{.rubric}
 
-[Duplex [49]<!-- ref pending: #commune-plurimorum-martyrum, p. [49] -->]{.rank}
+[Duplex [[49]](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rank}
 :::
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. [50] -->
+℣. [Lætámini in Dómino.](46-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Istórum est enim \* regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
@@ -60,13 +60,13 @@
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Descéndens Jesus,<!-- ref pending: #homilia-descendens-jesus, p. [66] --> [de Communi plurimorum Martyrum 2 loco. [66]<!-- ref pending: #homilia-descendens-jesus, p. [66] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Descéndens Jesus,](46-commune-plurimorum-martyrum.md#homilia-descendens-jesus) [[de Communi plurimorum Martyrum 2 loco. [66]](46-commune-plurimorum-martyrum.md#homilia-descendens-jesus)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#ss-fabiani-et-sebastiani-ad-laudes .hour}
 :::
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. [62] -->
+℣. [Exsultábunt Sancti.](46-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
@@ -144,7 +144,7 @@ Amen.
 
 [Ant.]{.antiphon} Gaudent in cælis ánimæ Sanctórum, qui Christi vestígia sunt secúti, et quia pro ejus amóre sánguinem suum fudérunt, ídeo cum Christo exsúltant sine fine.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. [62] -->
+℣. [Exsultábunt Sancti.](46-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Oratio]{.rubric} [Infirmitátem, [ut supra. 776]{.rubric}](#oratio-ss-fabiani-et-sebastiani)
 
@@ -714,12 +714,12 @@ Amen.
 
 [et Anastasii]{#ss-vincentii-et-anastasii .feast} [Martyrum]{.rubric}
 
-[Semiduplex [49]<!-- ref pending: #commune-plurimorum-martyrum, p. [49] -->]{.rank}
+[Semiduplex [[49]](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rank}
 :::
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. [50] -->
+℣. [Lætámini in Dómino.](46-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{.oration}
@@ -767,7 +767,7 @@ Amen.
 
 [Te Deum.](01-ordinarium.md#te-deum)
 
-[In III Nocturno Homilia in Ev.]{.rubric} Cum audiéritis,<!-- ref pending: #homilia-cum-audieritis, p. [60] --> [de Communi plurimorum Martyrum 1 loco. [60]<!-- ref pending: #homilia-cum-audieritis, p. [60] -->]{.rubric}
+[In III Nocturno Homilia in Ev.]{.rubric} [Cum audiéritis,](46-commune-plurimorum-martyrum.md#homilia-cum-audieritis) [[de Communi plurimorum Martyrum 1 loco. [60]](46-commune-plurimorum-martyrum.md#homilia-cum-audieritis)]{.rubric}
 
 ::: heading
 [AD LAUDES]{#ss-vincentii-et-anastasii-ad-laudes .hour}
@@ -807,7 +807,7 @@ Amen.
 
 [Ant.]{.antiphon} Gaudent in cælis ánimæ Sanctórum, qui <!-- brev_1-18.pdf p. 32 = p. 793 -->[]{#pg-793} Christi vestígia sunt secúti; et, quia pro ejus amóre sánguinem suum fudérunt, ídeo cum Christo exsúltant sine fine.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. [62] -->
+℣. [Exsultábunt Sancti.](46-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Oratio]{.rubric} [Adésto, [ut supra. 792]{.rubric}](#oratio-ss-vincentii-et-anastasii)
 

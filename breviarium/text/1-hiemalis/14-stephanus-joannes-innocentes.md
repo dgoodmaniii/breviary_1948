@@ -564,7 +564,7 @@ Amen.
 [DUPLEX II CLASSIS CUM OCTAVA SIMPLICI]{.rank}
 :::
 
-[Omnia de Communi plurimorum Martyrum [49]<!-- ref pending: #commune-plurimorum-martyrum, p. [49] -->, præter ea quæ hic habentur propria.]{.rubric}
+[Omnia [de Communi plurimorum Martyrum [49]](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum), præter ea quæ hic habentur propria.]{.rubric}
 
 []{#ss-innocentium-commemoratio}[Pro Commem. Ss. Innocentium in [II Vesperis S. Joannis](#s-joannis-in-ii-vesperis) :]{.rubric}
 
@@ -683,7 +683,7 @@ Amen.
 [In III Nocturno]{.nocturn}
 :::
 
-[Loco 2 Antiphonæ]{.rubric} Tradidérunt<!-- ref pending: #commune-plurimorum-martyrum, p. [49] --> [dicitur]{.rubric}
+[Loco 2 Antiphonæ]{.rubric} [Tradidérunt](46-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum) [dicitur]{.rubric}
 
 [Ant.]{.antiphon} Isti sunt qui venérunt \* ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni.
 

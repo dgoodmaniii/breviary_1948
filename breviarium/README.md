@@ -207,6 +207,15 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Commune Sanctorum: Festorum B. Mariæ Virginis](text/3-aestiva/57-commune-festorum-b-mariae-virginis.md) | [174]–[189] | done |
 | 3 Æstiva | [Commune Sanctorum: Officium S. Mariæ in Sabbato](text/3-aestiva/58-officium-s-mariae-in-sabbato.md) | [189]–[195] | done |
 | 3 Æstiva | [Commune Sanctorum: Officium Parvum B. Mariæ Virginis](text/3-aestiva/59-officium-parvum-b-mariae-virginis.md) | [195]–[201] | done |
+| 3 Æstiva | [Officium Defunctorum](text/3-aestiva/60-officium-defunctorum.md) | [202]–[226] | done |
+| 3 Æstiva | [Psalmi Graduales](text/3-aestiva/61-psalmi-graduales.md) | [227]–[228] | done |
+| 3 Æstiva | [Septem Psalmi Pænitentiales cum Litaniis](text/3-aestiva/62-septem-psalmi-paenitentiales.md) | [228]–[239] | done |
+| 3 Æstiva | [Ordo Commendationis animæ](text/3-aestiva/63-ordo-commendationis-animae.md) | [239]–[246] | done |
+| 3 Æstiva | [Benedictio mensæ](text/3-aestiva/64-benedictio-mensae.md) | [247]–[249] | done |
+| 3 Æstiva | [Itinerarium](text/3-aestiva/65-itinerarium.md) | [249]–[250] | done |
+| 3 Æstiva | [Preces ante et post Missam](text/3-aestiva/66-preces-ante-et-post-missam.md) | [251]–[269] | done |
+| 3 Æstiva | [Litaniæ; Consecratio Sacratissimo Cordi Jesu](text/3-aestiva/67-litaniae-et-consecratio-ss-cordi-jesu.md) | [270]–[276] | done |
+| 3 Æstiva | [Benedictiones variæ; Formulæ brevissimæ](text/3-aestiva/68-benedictiones-variae-et-formulae-brevissimae.md) | [276]–[280] | done |
 | 3 Æstiva | the rest | | to do |
 | 4 Autumnalis | all | | to do |
 

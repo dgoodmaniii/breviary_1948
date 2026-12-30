@@ -3,7 +3,7 @@
 ::: heading
 [Feria sexta in Parasceve]{#feria-vi-in-parasceve .day}
 
-[Duplex II classis <!-- sic: for I classis -->]{.rank}
+[Duplex I classis <!-- corr: printed II classis -->]{.rank}
 
 [AD MATUTINUM]{#feria-vi-in-parasceve-ad-matutinum .hour}
 
@@ -54,7 +54,7 @@ Cum exárserit in brevi ira ejus, \* beáti omnes qui confídunt in eo.
 
 [D]{.lettrine}eus, Deus meus, réspice in me : quare me dereliquísti? \* longe a salúte mea verba delictórum meórum.
 
-<!-- brev_2-10.pdf p. 22 = p. 472 -->[]{#pg-472}Deus meus, clamábo per diem, \* et non exáudies : <!-- sic: two asterisks --> \* et nocte, et non ad insipiéntiam mihi.
+<!-- brev_2-10.pdf p. 22 = p. 472 -->[]{#pg-472}Deus meus, clamábo per diem, et non exáudies : <!-- corr: printed diem, \* et --> \* et nocte, et non ad insipiéntiam mihi.
 
 Tu autem in sancto hábitas, \* laus Israël.
 
@@ -418,7 +418,7 @@ Pater noster [secreto.]{.rubric}
 [Psalmus 58]{#feria-vi-in-parasceve-psalmus-58 .psalm}
 :::
 
-[E]{.lettrine image="../../images/initials/E.png"}ripe me de inimícis meis. <!-- sic: for meis, --> Deus meus : \* et ab insurgéntibus in me líbera me.
+[E]{.lettrine image="../../images/initials/E.png"}ripe me de inimícis meis, <!-- corr: printed meis. --> Deus meus : \* et ab insurgéntibus in me líbera me.
 
 Eripe me de operántibus iniquitátem : \* et de viris sánguinum salva me.
 
@@ -612,7 +612,7 @@ Pater noster [secreto.]{.rubric}
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Posuérunt \* super caput ejus causam ipsíus scriptam : Jesus Nazarénus, Rex Judæórum.
 
-[[Cantisum]{.rubric} <!-- sic: for Canticum --> Benedíctus. [464]{.rubric}](15-feria-v-in-coena-domini.md#feria-v-in-coena-domini-benedictus)
+[[Canticum]{.rubric} <!-- corr: printed Cantisum --> Benedíctus. [464]{.rubric}](15-feria-v-in-coena-domini.md#feria-v-in-coena-domini-benedictus)
 
 [Ant.]{.antiphon} Christus factus est pro nobis obédiens usque ad mortem, mortem autem crucis.
 

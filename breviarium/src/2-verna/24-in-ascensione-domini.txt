@@ -490,7 +490,7 @@ Te Deum laudámus.
 
 {ant|1} Viri Galilǽi, * quid aspícitis in cælum? Hic Jesus, qui assúmptus est a vobis in cælum, sic véniet, allelúja.
 
-[{Psalmi de Domin. 1 loco. 72}](#psalterium-dominica-ad-laudes) <!-- sic: for 49 -->
+[{Psalmi de Domin. 1 loco. 49}](#psalterium-dominica-ad-laudes) <!-- corr: printed 72 -->
 
 ⟦612⟧
 
@@ -502,7 +502,7 @@ Te Deum laudámus.
 
 {ant|5} Vidéntibus illis, * elevátus est, et nubes suscépit eum in cælo, allelúja.
 
-= capitulum: Capitulum ; citation: Act. 5, 1-2 <!-- sic: for 1, 1-2 --> #in-ascensione-domini-capitulum-primum-quidem
+= capitulum: Capitulum ; citation: Act. 1, 1-2 <!-- corr: printed 5, 1-2 --> #in-ascensione-domini-capitulum-primum-quidem
 
 ^P^rimum quidem sermónem feci de ómnibus, o Theóphile, quæ cœpit Jesus fácere et docére usque in diem, qua præcípiens Apóstolis per Spíritum Sanctum, quos elégit, assúmptus est.
 
@@ -531,7 +531,7 @@ Te Deum laudámus.
 {¶ Sequens Conclusio numquam mutatur.}
 
 / Tu, dux ad astra, et sémita,
-/ Sis metas <!-- sic: for meta --> nostris córdibus,
+/ Sis meta <!-- corr: printed metas --> nostris córdibus,
 / Sis lacrimárum gáudium,
 / Sis dulce vitæ prǽmium.
 
@@ -689,7 +689,7 @@ Te Deum.
 
 = lesson: Lectio ii
 
-^U^num vero hoc non láteat vos, caríssimi, quia unus dies apud Dóminum sicut mille anni, et mille anni sicut dies unus. Non tardat Dóminus promissiónem suam, sicut quidam exístimant : sed patiénter agit propter vos, nolens áliquos períre, sed omnes ad pœniténtiam revérti. Advéniet autem dies Dómini ut fur : in quo cæli magno ímpetu tránsiet <!-- sic: for tránsient -->, eleménta vero calóre solvéntur, terra autem, et quæ in ipsa sunt ópera, exuréntur. Cum ígitur hæc ómnia dissolvénda sint, quales opórtet vos esse in sanctis conversatiónibus et pietátibus, exspectántes et properántes in advéntum diéi Dómini, per quem cæli ardéntes solvéntur, et eleménta ignis ardóre tabéscent? Novos vero cælos et novam terram ⟦619⟧ secúndum promíssa ipsíus exspectámus, in quibus justítia hábitat.
+^U^num vero hoc non láteat vos, caríssimi, quia unus dies apud Dóminum sicut mille anni, et mille anni sicut dies unus. Non tardat Dóminus promissiónem suam, sicut quidam exístimant : sed patiénter agit propter vos, nolens áliquos períre, sed omnes ad pœniténtiam revérti. Advéniet autem dies Dómini ut fur : in quo cæli magno ímpetu tránsient <!-- corr: printed tránsiet -->, eleménta vero calóre solvéntur, terra autem, et quæ in ipsa sunt ópera, exuréntur. Cum ígitur hæc ómnia dissolvénda sint, quales opórtet vos esse in sanctis conversatiónibus et pietátibus, exspectántes et properántes in advéntum diéi Dómini, per quem cæli ardéntes solvéntur, et eleménta ignis ardóre tabéscent? Novos vero cælos et novam terram ⟦619⟧ secúndum promíssa ipsíus exspectámus, in quibus justítia hábitat.
 
 ℟. Omnis pulchritúdo Dómini exaltáta est super sídera : * Spécies ejus in núbibus cæli, et nomen ejus in ætérnum pérmanet, allelúja. ℣. A summo cælo egréssio ejus, et occúrsus ejus usque ad summum ejus. — Spécies.
 

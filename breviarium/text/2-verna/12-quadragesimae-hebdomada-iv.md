@@ -149,7 +149,7 @@ Laváre cordis víctimam, \
 Quam læta adúrat cáritas.
 
 Quo fonte manávit nefas, \
-Fluent perénnes lácrimæ <!-- sic: the comma is wanting in the print --> \
+Fluent perénnes lácrimæ, <!-- corr: printed lácrimæ --> \
 Si virga pæniténtiæ \
 Cordis rigórem cónterat.
 
@@ -605,7 +605,7 @@ Amen.
 [Antiphonæ et Psalmi [de Sabbato, ut in Psalterio. 332](08-psalterium-sabbato.md#psalterium-sabbato-ad-vesperas)]{.rubric}
 
 ::: heading
-[Capit.]{.capitulum} [Hebr. 6, 11-12 <!-- sic: for 9, 11-12 -->]{.citation}
+[Capit.]{.capitulum} [Hebr. 9, 11-12 <!-- corr: printed 6, 11-12 -->]{.citation}
 :::
 
 [F]{.lettrine}ratres : Christus assístens Póntifex futurórum bonórum, per ámplius <!-- brev_2-9.pdf p. 16 = p. 416 -->[]{#pg-416} et perféctius tabernáculum non manu factum, id est, non hujus creatiónis : neque per sánguinem hircórum, aut vitulórum, sed per próprium sánguinem introívit semel in Sancta, ætérna redemptióne invénta.

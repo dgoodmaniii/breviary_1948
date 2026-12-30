@@ -257,7 +257,7 @@ Dómini est salus : \* et super pópulum tuum benedíctio tua.
 :::
 
 ::: heading
-[Lectio iii]{.lesson} [Cap. 6, 9-15 <!-- sic: for Cap. 2 -->]{.citation}
+[Lectio iii]{.lesson} [Cap. 2, 9-15 <!-- corr: printed Cap. 6, -->]{.citation}
 :::
 
 [I]{.lettrine}n Christo inhábitat omnis plenitúdo divinitátis corporáliter : et estis in illo repléti, qui est caput omnis principátus et potestátis; in quo et circumcísi estis circumcisióne non manu facta in exspoliatióne córporis carnis, sed in circumcisióne Christi; consepúlti ei in baptísmo, in quo et resurrexístis per fidem operatiónis Dei, qui suscitávit illum a mórtuis. Et vos, cum mórtui essétis in delíctis et præpútio carnis vestræ, convivificávit cum illo, donans vobis ómnia delícta : delens quod advérsus nos erat chirógraphum decréti, quod erat contrárium nobis, et ipsum tulit de médio, affígens illud cruci : et exspólians principátus, et potestátes tradúxit confidénter, palam triúmphans illos in semetípso.

@@ -143,7 +143,7 @@ Ant: Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, all
 
 {Oratio} [Gregem tuum, {ut supra.}](#oratio-ss-soteris-et-caji)
 
-{In III Nocturno Lectiones} <!-- sic: for II Nocturno --> [Quibus ego,](#lectiones-quibus-ego) {[de Communi Martyrum Tempore Paschali 2 loco. [82]](#lectiones-quibus-ego)}
+{In II Nocturno Lectiones} <!-- corr: printed III Nocturno --> [Quibus ego,](#lectiones-quibus-ego) {[de Communi Martyrum Tempore Paschali 2 loco. [82]](#lectiones-quibus-ego)}
 
 {¶ Pro hoc Festo simplificato non dicitur ix Lectio.}
 

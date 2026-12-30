@@ -606,7 +606,7 @@ Amen.
 [Capitulum]{.capitulum} [Ephes. 5, 1-2]{.citation}
 :::
 
-[F]{.lettrine}ratres : Estóte imitatóres Dei, sicut fílii caríssimi : et ambuláte in <!-- brev_2-8.pdf p. 28 = p. 378 -->[]{#pg-378} dilectióne, sicut et Christus diléxit nos, et trádidit semetípsum pro nobis oblatiónem et hóstiam Dei <!-- sic: for Deo --> in odórem suavitátis.
+[F]{.lettrine}ratres : Estóte imitatóres Dei, sicut fílii caríssimi : et ambuláte in <!-- brev_2-8.pdf p. 28 = p. 378 -->[]{#pg-378} dilectióne, sicut et Christus diléxit nos, et trádidit semetípsum pro nobis oblatiónem et hóstiam Deo <!-- corr: printed Dei --> in odórem suavitátis.
 
 ::: heading
 [Hymnus]{.hymn}

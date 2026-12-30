@@ -82,7 +82,7 @@ Funes cecidérunt mihi in præcláris : \* étenim heréditas mea præclára est
 
 Benedícam Dóminum, qui tríbuit mihi intelléctum : \* ínsuper et usque ad noctem increpuérunt me renes mei.
 
-Providébam Dóminum in conspéctu meo semper : \* quóniam a dextris est mihi, ne commóvear <!-- sic: for commóvear. -->
+Providébam Dóminum in conspéctu meo semper : \* quóniam a dextris est mihi, ne commóvear. <!-- corr: printed commóvear -->
 
 Propter hoc lætátum est cor meum, et exsultávit lingua mea : \* ínsuper et caro mea requiéscet in spe.
 
@@ -550,7 +550,7 @@ Glória Patri. Sicut erat.
 
 Et exsultávit spíritus meus \* in Deo, salutári meo.
 
-Quia rexpéxit <!-- sic: for respéxit --> humilitátem ancíllæ suæ : \* ecce enim ex hoc beátam me dicent omnes generatiónes.
+Quia respéxit <!-- corr: printed rexpéxit --> humilitátem ancíllæ suæ : \* ecce enim ex hoc beátam me dicent omnes generatiónes.
 
 Quia fecit mihi magna qui potens est : \* et sanctum nomen ejus.
 

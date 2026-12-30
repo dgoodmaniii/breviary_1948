@@ -223,7 +223,7 @@ Ant: Factus est * repénte de cælo sonus adveniéntis spíritus veheméntis, al
 
 Fundátur exsultatióne univérsæ terræ mons Sion, * látera Aquilónis, cívitas Regis magni.
 
-Deus in dóminus <!-- sic: for dómibus --> ejus cognoscétur, * cum suscípiet eam.
+Deus in dómibus <!-- corr: printed dóminus --> ejus cognoscétur, * cum suscípiet eam.
 
 Quóniam ecce reges terræ congregáti sunt : * convenérunt in unum.
 
@@ -259,7 +259,7 @@ Et justi epuléntur, et exsúltent in conspéctu Dei : * et delecténtur in læt
 
 Cantáte Deo, psalmum dícite nómini ejus : * iter fácite ei, qui ascéndit ⟦659⟧ super occásum : Dóminus nomen illi.
 
-Exsultáte in conspéctu ejus : * turbabúntur a fácie ejus, patris orphanórum, et júdicis viduárum, <!-- sic: for viduárum. -->
+Exsultáte in conspéctu ejus : * turbabúntur a fácie ejus, patris orphanórum, et júdicis viduárum. <!-- corr: printed viduárum, -->
 
 Deus in loco sancto suo : * Deus qui inhabitáre facit uníus moris in domo :
 
@@ -576,7 +576,7 @@ Ant: Repléti sunt omnes * Spíritu Sancto, et cœpérunt loqui, allelúja, alle
 
 = hour: AD NONAM #dominica-pentecostes-ad-nonam
 
-Ant: Loquebántur * váriis linguis Apóstoli magnália Dei, allelúja, allelúja, allelúja <!-- sic: for allelúja. -->
+Ant: Loquebántur * váriis linguis Apóstoli magnália Dei, allelúja, allelúja, allelúja. <!-- corr: printed allelúja -->
 
 = capitulum: Capitulum ; citation: Act. 2, 11 #dominica-pentecostes-capitulum-judaei-quoque
 
@@ -698,7 +698,7 @@ Montes exsultavérunt ut aríetes, * et colles sicut agni óvium.
 
 Quid est tibi, mare, quod fugísti : * et tu, Jordánis, quia convérsus es retrórsum?
 
-Montes, exsultástis sicut aríetes, * et colles, sicut agni óvium. <!-- sic: for óvium? -->
+Montes, exsultástis sicut aríetes, * et colles, sicut agni óvium? <!-- corr: printed óvium. -->
 
 A fácie Dómini mota est terra, * a fácie Dei Jacob.
 
@@ -891,7 +891,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-{Ad Bened.} Ant: Ego sum óstium, * dicit Dóminus : per me si quis introíerit, salvábitur, et páscua invéniet, allelúja <!-- sic: for allelúja. -->
+{Ad Bened.} Ant: Ego sum óstium, * dicit Dóminus : per me si quis introíerit, salvábitur, et páscua invéniet, allelúja. <!-- corr: printed allelúja -->
 
 = oration: Oratio
 
@@ -900,7 +900,7 @@ Te Deum laudámus.
 {Ad Magnif.} Ant: Pacem * relínquo vobis, pacem meam do vobis : non quómodo mundus dat, ego do vobis, allelúja.
 
 = day: Feria IV Quatuor Temporum Pentecostes #feria-iv-quatuor-temporum-pentecostes
-= rank: Semiduplex [658 <!-- sic: for 656 -->](#dominica-pentecostes)
+= rank: Semiduplex [656 <!-- corr: printed 658 -->](#dominica-pentecostes)
 
 ℣. Repléti sunt omnes Spíritu Sancto, allelúja. ℟. Et cœpérunt loqui, allelúja.
 
@@ -941,7 +941,7 @@ Te Deum.
 
 = oration: Oratio
 
-^M^entes nostras, quæsumus <!-- sic: for quǽsumus -->, Dómine, Paráclitus, qui a te procédit, illúminet : et indúcat in omnem, sicut tuus promísit Fílius, veritátem : Qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti Deus.
+^M^entes nostras, quǽsumus <!-- corr: printed quæsumus -->, Dómine, Paráclitus, qui a te procédit, illúminet : et indúcat in omnem, sicut tuus promísit Fílius, veritátem : Qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti Deus.
 
 ⟦676⟧
 

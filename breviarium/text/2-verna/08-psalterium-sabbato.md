@@ -714,7 +714,7 @@ Lætábitur justus in Dómino, et sperábit in eo, \* et laudabúntur omnes rect
 
 [Ant.]{.antiphon} Lætábitur justus in Dómino, et sperábit in eo.
 
-[Ant.]{.antiphon} Osténde nobis, Dómine, \* lumen <!-- sic: lucem, p. 308 --> miseratiónum tuárum.
+[Ant.]{.antiphon} Osténde nobis, Dómine, \* lucem <!-- corr: printed lumen --> miseratiónum tuárum.
 
 ::: heading
 [Canticum Ecclesiastici]{#canticum-ecclesiastici .canticle}
@@ -814,7 +814,7 @@ Tibi soli peccávi, et malum coram te feci : \* ut justificéris in sermónibus 
 
 Ecce enim, in iniquitátibus concéptus sum : \* et in peccátis concépit me mater mea.
 
-Ecce enim, veritátem dilexísti : \* incérta et <!-- brev_2-7.pdf p. 9 = p. 309 -->[]{#pg-309} occúlta sapiéntiæ <!-- sic: tuæ omitted --> manifestásti mihi.
+Ecce enim, veritátem dilexísti : \* incérta et <!-- brev_2-7.pdf p. 9 = p. 309 -->[]{#pg-309} occúlta sapiéntiæ tuæ <!-- corr: printed sapiéntiæ --> manifestásti mihi.
 
 Aspérges me hyssópo, et mundábor : \* lavábis me, et super nivem dealbábor.
 
@@ -1332,7 +1332,7 @@ Dóminus scit cogitatiónes hóminum, \* quóniam vanæ sunt.
 [Psalmus 93, ii]{#psalmus-93-ii .psalm}
 :::
 
-[B]{.lettrine}eátus homo, quem tu erudíeris, Dómine \* : et <!-- sic: for Dómine : \* et --> de lege tua docúeris eum,
+[B]{.lettrine}eátus homo, quem tu erudíeris, Dómine : \* et <!-- corr: printed Dómine \* : et --> de lege tua docúeris eum,
 
 Ut mítiges ei a diébus malis : \* donec fodiátur peccatóri fóvea.
 
@@ -1456,7 +1456,7 @@ Ut fáciant in eis judícium conscríptum : \* glória hæc est ómnibus sanctis
 [Tempore Paschali]{.variant}
 :::
 
-℟. [br.]{.responsory} Christe, Fili Dei vivi, miserére nobis, \* Allelúja, allelúja. Christe. ℣. _Qui surrexísti a mortuis._ <!-- sic: for mórtuis --> Allelúja, allelúja. Glória Patri. Christe. ℣. Exsúrge, Christe, ádjuva nos, allelúja. ℟. Et líbera nos propter nomen tuum, allelúja.
+℟. [br.]{.responsory} Christe, Fili Dei vivi, miserére nobis, \* Allelúja, allelúja. Christe. ℣. _Qui surrexísti a mórtuis._ <!-- corr: printed mortuis. --> Allelúja, allelúja. Glória Patri. Christe. ℣. Exsúrge, Christe, ádjuva nos, allelúja. ℟. Et líbera nos propter nomen tuum, allelúja.
 
 [In Officio sanctæ Mariæ in Sabbato dicitur sequens]{.rubric} ℣. Qui natus es de María Vírgine.
 
@@ -1510,7 +1510,7 @@ Orémus.
 [Oratio]{.oration}
 :::
 
-[S]{.lettrine}ancta María, et ómnes <!-- sic: for omnes --> Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum. ℟. Amen.
+[S]{.lettrine}ancta María, et omnes <!-- corr: printed ómnes --> Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum. ℟. Amen.
 
 ℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. [Et dicitur ter; ultimo additur :]{.rubric} Glória Patri. Sicut erat.
 

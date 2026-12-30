@@ -26,7 +26,7 @@
 [Lectio ii]{.lesson}
 :::
 
-[E]{.lettrine}t nunc quid tibi vis in via Ægýpti, ut bibas aquam túrbidam? et quid tibi cum via Assyriórum, ut bibas aquam flúminis? Arguet te malítia tua, et avérsio tua increpábit te. Scito, et vide quia malum et amárum est reliquísse te Dóminum Deum tuum, et non esse timórem mei apud te, dicit Dóminus Deus exercítuum. A sǽculo confregísti jugum meum, rupísti víncula mea, et dixísti : Non sérviam. In omni enim colle sublími, et sub omni ligno frondóso tu prosternebáris méretrix. Ego autem plantávi te víneam eléctam, omne semen verum : quómodo ergo convérsa es mihi in pravum, vínea aliéna?, <!-- sic: for aliéna? --> Si láveris te nitro, et multiplicáveris tibi herbam borith, maculáta es in iniquitáte tua <!-- brev_2-9.pdf p. 37 = p. 437 -->[]{#pg-437} coram me, dicit Dóminus Deus.
+[E]{.lettrine}t nunc quid tibi vis in via Ægýpti, ut bibas aquam túrbidam? et quid tibi cum via Assyriórum, ut bibas aquam flúminis? Arguet te malítia tua, et avérsio tua increpábit te. Scito, et vide quia malum et amárum est reliquísse te Dóminum Deum tuum, et non esse timórem mei apud te, dicit Dóminus Deus exercítuum. A sǽculo confregísti jugum meum, rupísti víncula mea, et dixísti : Non sérviam. In omni enim colle sublími, et sub omni ligno frondóso tu prosternebáris méretrix. Ego autem plantávi te víneam eléctam, omne semen verum : quómodo ergo convérsa es mihi in pravum, vínea aliéna? <!-- corr: printed aliéna?, --> Si láveris te nitro, et multiplicáveris tibi herbam borith, maculáta es in iniquitáte tua <!-- brev_2-9.pdf p. 37 = p. 437 -->[]{#pg-437} coram me, dicit Dóminus Deus.
 
 ℟. Fratres mei elongavérunt se a me : et noti mei \* Quasi aliéni recessérunt a me. ℣. Dereliquérunt me próximi mei, et qui me novérunt. — Quasi.
 
@@ -157,7 +157,7 @@ Quo lavántur flúmine!
 Crux fidélis, inter omnes \
 Arbor una nóbilis : \
 Silva talem nulla profert \
-Fronde, flore, gérmine <!-- sic: the colon is wanting in the print --> \
+Fronde, flore, gérmine : <!-- corr: printed gérmine --> \
 Dulce ferrum, dulce lignum, \
 Dulce pondus sústinent.
 

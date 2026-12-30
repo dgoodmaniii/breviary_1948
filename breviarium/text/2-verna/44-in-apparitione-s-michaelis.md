@@ -458,7 +458,7 @@ Bénedic, ánima mea, Dómino : \* et noli oblivísci omnes retributiónes ejus.
 
 Qui propitiátur ómnibus iniquitátibus tuis : \* qui sanat omnes infirmitátes tuas.
 
-Qui rédimit de intéritu vitam tuam : \* qui corónat te in misericórdias et miseratiónibus. <!-- sic: for misericórdia -->
+Qui rédimit de intéritu vitam tuam : \* qui corónat te in misericórdia et miseratiónibus. <!-- corr: printed misericórdias -->
 
 Qui replet in bonis desidérium tuum : \* renovábitur ut áquilæ juvéntus tua :
 

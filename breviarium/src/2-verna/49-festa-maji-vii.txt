@@ -40,7 +40,7 @@ Ant: Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in 
 
 [Te Deum laudámus.](#te-deum)
 
-{In III Hocturno <!-- sic: for Nocturno --> Homilia in Ev.} [Símile erit regnum cælórum decem virgínibus,](#homilia-simile-erit-regnum-caelorum) {[de Communi Virg. 1 loco. [141]](#homilia-simile-erit-regnum-caelorum)}
+{In III Nocturno <!-- corr: printed Hocturno --> Homilia in Ev.} [Símile erit regnum cælórum decem virgínibus,](#homilia-simile-erit-regnum-caelorum) {[de Communi Virg. 1 loco. [141]](#homilia-simile-erit-regnum-caelorum)}
 
 {Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.}
 

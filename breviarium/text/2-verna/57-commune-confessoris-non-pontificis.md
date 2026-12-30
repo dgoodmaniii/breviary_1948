@@ -36,7 +36,7 @@ Scándere sedes.
 [Si non est dies obitus (quod indicant in Proprio litteræ]{.rubric} m. t. v.[) dicatur :]{.rubric}
 
 Hac die lætus méruit suprémos \
-Laudis honóres <!-- sic: for honóres. -->
+Laudis honóres. <!-- corr: printed honóres -->
 
 Qui pius, prudens, húmilis, pudícus, \
 Sóbriam duxit sine labe vitam, \
@@ -580,7 +580,7 @@ Amen.
 [Lectio vii]{.lesson} [Cap. 19, 27-29]{.citation}
 :::
 
-[I]{.lettrine}n illo témpore : Dixit Petrus ad Jesum : Ecce nos relíquimus ómnia, et secuti <!-- sic: no accent --> sumus te : quid ergo erit nobis? Et réliqua.
+[I]{.lettrine}n illo témpore : Dixit Petrus ad Jesum : Ecce nos relíquimus ómnia, et secúti <!-- corr: printed secuti --> sumus te : quid ergo erit nobis? Et réliqua.
 
 ::: heading
 [Homilía sancti Hierónymi Presbýteri]{.source}

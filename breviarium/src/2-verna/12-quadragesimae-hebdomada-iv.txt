@@ -106,7 +106,7 @@
 / Quam læta adúrat cáritas.
 
 / Quo fonte manávit nefas,
-/ Fluent perénnes lácrimæ <!-- sic: the comma is wanting in the print -->
+/ Fluent perénnes lácrimæ, <!-- corr: printed lácrimæ -->
 / Si virga pæniténtiæ
 / Cordis rigórem cónterat.
 
@@ -442,7 +442,7 @@ Ant: Illi ergo * hómines, cum vidíssent quod fécerat Jesus signum, intra se d
 
 {Antiphonæ et Psalmi [de Sabbato, ut in Psalterio. 332](#psalterium-sabbato-ad-vesperas)}
 
-= capitulum: Capit. ; citation: Hebr. 6, 11-12 <!-- sic: for 9, 11-12 -->
+= capitulum: Capit. ; citation: Hebr. 9, 11-12 <!-- corr: printed 6, 11-12 -->
 
 ^F^ratres : Christus assístens Póntifex futurórum bonórum, per ámplius ⟦416⟧ et perféctius tabernáculum non manu factum, id est, non hujus creatiónis : neque per sánguinem hircórum, aut vitulórum, sed per próprium sánguinem introívit semel in Sancta, ætérna redemptióne invénta.
 

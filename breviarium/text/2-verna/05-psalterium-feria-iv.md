@@ -47,7 +47,7 @@ Hostis locum tyránnidi.
 Flectámus iram víndicem, \
 Plorémus ante Júdicem, \
 Clamémus ore súpplici, \
-Dicámus omnes cernui <!-- sic: for cérnui --> :
+Dicámus omnes cérnui <!-- corr: printed cernui --> :
 
 Nostris malis offéndimus \
 Tuam, Deus, cleméntiam : \
@@ -239,7 +239,7 @@ Omnis glória ejus fíliæ Regis ab intus, \* in fímbriis áureis circumamícta
 
 Adducéntur Regi vírgines post eam : \* próximæ ejus afferéntur tibi.
 
-Afferéntur in lætítia et exsultatióne : adducéntur in templum Regis. <!-- sic: no asterisk printed -->
+Afferéntur in lætítia et exsultatióne : \* adducéntur in templum Regis. <!-- corr: printed exsultatióne : adducéntur (no asterisk) -->
 
 Pro pátribus tuis nati sunt tibi fílii : \* constítues eos príncipes super omnem terram.
 
@@ -1174,7 +1174,7 @@ Tua redúcti déxtera.
 
 [Pater noster](01-ordinarium.md#pater-noster), [quod dicitur a solo Hebdomadario totum clara voce, usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Ego dixi : Dómine, miserére mei. ℟. Sana ánimam meam, quia peccávi tibi. ℣. Convértere, Dómine, úsquequo? ℟. Et deprecábilis esto super servos tuos. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Sacerdótes tui induántur justítiam. ℟. Et sancti tui exsúltent. ℣. Orémus pro beatíssimo Papa nostro [N.]{.rubric} ℟. Dóminus consérvet eum, et vivíficet eum, et beátum fáciat eum in terra, et non tradat eum in ánimam inimicórum ejus. ℣. Orémus et pro Antístite nostro [N.]{.rubric} ℟. Stet et pascat in fortitúdine tua, Dómine, in sublimitáte nóminis tui.
 
-℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, sperántes in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos, <!-- sic: for nos. --> ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, <!-- brev_2-4.pdf p. 35 = p. 185 -->[]{#pg-185} ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, sperántes in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos. <!-- corr: printed nos, --> ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, <!-- brev_2-4.pdf p. 35 = p. 185 -->[]{#pg-185} ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
 [Reliqua [ut in Ordinario. 13](01-ordinarium.md#ordinarium-ad-laudes-post-canticum)]{.rubric}
 
@@ -1437,7 +1437,7 @@ Lætámini, justi, in Dómino : \* et confitémini memóriæ sanctificatiónis e
 [Tempore Paschali]{.variant}
 :::
 
-℟. [br.]{.responsory} Christe, Fili Dei vivi, miserére nobis, \* <!-- brev_2-4.pdf p. 39 = p. 189 -->[]{#pg-189} Allelúja, allelúja. Christe. ℣. _Qui surrexísti a mortuis._ <!-- sic: for mórtuis --> Allelúja, allelúja. Glória Patri. Christe. ℣. Exsúrge, Christe, ádjuva nos, allelúja. ℟. Et líbera nos propter nomen tuum, allelúja.
+℟. [br.]{.responsory} Christe, Fili Dei vivi, miserére nobis, \* <!-- brev_2-4.pdf p. 39 = p. 189 -->[]{#pg-189} Allelúja, allelúja. Christe. ℣. _Qui surrexísti a mórtuis._ <!-- corr: printed mortuis. --> Allelúja, allelúja. Glória Patri. Christe. ℣. Exsúrge, Christe, ádjuva nos, allelúja. ℟. Et líbera nos propter nomen tuum, allelúja.
 
 ::: heading
 [Preces dominicales et feriales]{#feria-quarta-preces-ad-primam .preces} [(si dicendæ sint)]{.rubric}
@@ -1724,7 +1724,7 @@ Quóniam nequítiæ in habitáculis eórum : \* in médio eórum.
 [Psalmus 54, ii]{#psalmus-54-ii .psalm}
 :::
 
-[E]{.lettrine}go autem ad Deum clamávi : et Dóminus salvábit me. <!-- sic: no asterisk printed -->
+[E]{.lettrine}go autem ad Deum clamávi : \* et Dóminus salvábit me. <!-- corr: printed clamávi : et (no asterisk) -->
 
 Véspere, et mane, et merídie narrábo et annuntiábo : \* et exáudiet vocem meam.
 
@@ -1991,7 +1991,7 @@ Et dicet homo : Si útique est fructus justo : \* útique <!-- brev_2-4.pdf p. 4
 :::
 
 ::: heading
-[Capit.]{.capitulum} [1 Cor. 16, 20-22 <!-- sic: for 15, 20-22 -->]{.citation}
+[Capit.]{.capitulum} [1 Cor. 15, 20-22 <!-- corr: printed 16, 20-22 -->]{.citation}
 :::
 
 [C]{.lettrine}hristus resurréxit a mórtuis primítiæ dormiéntium : quóniam <!-- brev_2-4.pdf p. 49 = p. 199 -->[]{#pg-199} quidem per hóminem mors, et per hóminem resurréctio mortuórum. Et sicut in Adam omnes moriúntur, ita et in Christo omnes vivificabúntur.
@@ -2413,7 +2413,7 @@ Amen.
 :::
 
 ::: heading
-[Capitulum]{.capitulum} [Jer. 21, 20 <!-- sic: for 11, 20 -->]{.citation}
+[Capitulum]{.capitulum} [Jer. 11, 20 <!-- corr: printed 21, 20 -->]{.citation}
 :::
 
 [T]{.lettrine}u autem, Dómine Sábaoth, qui júdicas juste, et probas renes et corda, vídeam ultiónem tuam ex eis : tibi enim revelávi causam meam, Dómine, Deus meus.

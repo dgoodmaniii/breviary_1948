@@ -285,7 +285,7 @@ Ant: Sancti et justi, in Dómino gaudéte, allelúja : vos elégit Deus in hered
 
 {Deinde Commemoratio S. Pudentianæ Virg. :}
 
-Ant: Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja <!-- sic: full stop wanting -->
+Ant: Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja. <!-- corr: printed allelúja -->
 
 ℣. [Spécie tua et.](#versus-specie-tua)
 
@@ -327,7 +327,7 @@ Ant: Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in 
 ^I^n illo témpore : Venit Jesus in partes Cæsaréæ Philíppi, et interrogábat discípulos suos, dicens : Quem dicunt hómines esse Fílium hóminis? Et réliqua.
 
 = source: Homilía sancti Leónis Papæ
-= citation: Sermo 2 in anivettario <!-- sic: for anniversario --> assumpt. suæ, ante medium
+= citation: Sermo 2 in anniversario <!-- corr: printed anivettario --> assumpt. suæ, ante medium
 
 ^^C^um, sicut evangélica lectióne reserátum est, interrogásset Dóminus discípulos, quem ipsum (multis divérsa opinántibus) créderent; respondissétque beátus Petrus, dicens : Tu es Christus Fílius Dei vivi; Dóminus ait : Beátus es, Simon Bar-Jona, quia caro ⟦992⟧ et sanguis non revelávit tibi, sed Pater meus, qui in cælis est : et ego dico tibi, quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam, et portæ ínferi non prævalébunt advérsus eam. Et tibi dabo claves regni cælórum : et quodcúmque ligáveris super terram, erit ligátum et in cælis : et quodcúmque sólveris super terram, erit solútum et in cælis. Manet ergo disposítio veritátis, et beátus Petrus, in accépta fortitúdine petræ persevérans, suscépta Ecclésiæ gubernácula non relíquit.
 

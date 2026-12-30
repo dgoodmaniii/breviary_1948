@@ -290,7 +290,7 @@ Kýrie, eléison. Christe, eléison. Kýrie, eléison.
 
 [Ant.]{.antiphon} María Virgo assúmpta est.
 
-[Ps. 119]{.rubric} [Ad Dóminum cum tribulárer [119;]{.rubric}](03-psalterium-feria-ii.md#psalmus-119) <!-- sic: 119; the Psalm is on p. 116 --> [Ps. 120]{.rubric} [Levávi óculos meos](03-psalterium-feria-ii.md#psalmus-120) [et Ps. 121]{.rubric} [Lætátus sum [ibid.]{.rubric}](03-psalterium-feria-ii.md#psalmus-121)
+[Ps. 119]{.rubric} [Ad Dóminum cum tribulárer [116;]{.rubric}](03-psalterium-feria-ii.md#psalmus-119) <!-- corr: printed 119; --> [Ps. 120]{.rubric} [Levávi óculos meos](03-psalterium-feria-ii.md#psalmus-120) [et Ps. 121]{.rubric} [Lætátus sum [ibid.]{.rubric}](03-psalterium-feria-ii.md#psalmus-121)
 
 [Ant.]{.antiphon} María Virgo assúmpta est ad æthǽreum thálamum, in quo Rex regum stelláto sedet sólio.
 

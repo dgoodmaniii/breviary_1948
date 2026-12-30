@@ -66,7 +66,7 @@
 
 ℣. [Diffúsa est grátia.](58-commune-virginum.md#versus-diffusa-est-gratia)
 
-[Ad Magnif.]{.rubric} [Ant.]{.antiphon} <!-- sic: for Ad Bened. --> Date ei \* de fructu mánuum suárum, et laudent eam in portis ópera ejus, allelúja.
+[Ad Bened.]{.rubric} [Ant.]{.antiphon} <!-- corr: printed Ad Magnif. --> Date ei \* de fructu mánuum suárum, et laudent eam in portis ópera ejus, allelúja.
 
 ::: heading
 [Oratio]{#oratio-s-margaritae-reginae-ad-laudes .oration}

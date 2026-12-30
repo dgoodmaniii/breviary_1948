@@ -278,7 +278,7 @@ In sæculórum sǽcula.
 
 Fundátur exsultatióne univérsæ terræ mons Sion, \* látera Aquilónis, cívitas Regis magni.
 
-Deus in dóminus <!-- sic: for dómibus --> ejus cognoscétur, \* cum suscípiet eam.
+Deus in dómibus <!-- corr: printed dóminus --> ejus cognoscétur, \* cum suscípiet eam.
 
 Quóniam ecce reges terræ congregáti sunt : \* convenérunt in unum.
 
@@ -316,7 +316,7 @@ Et justi epuléntur, et exsúltent in conspéctu Dei : \* et delecténtur in læ
 
 Cantáte Deo, psalmum dícite nómini ejus : \* iter fácite ei, qui ascéndit <!-- brev_2-14.pdf p. 9 = p. 659 -->[]{#pg-659} super occásum : Dóminus nomen illi.
 
-Exsultáte in conspéctu ejus : \* turbabúntur a fácie ejus, patris orphanórum, et júdicis viduárum, <!-- sic: for viduárum. -->
+Exsultáte in conspéctu ejus : \* turbabúntur a fácie ejus, patris orphanórum, et júdicis viduárum. <!-- corr: printed viduárum, -->
 
 Deus in loco sancto suo : \* Deus qui inhabitáre facit uníus moris in domo :
 
@@ -666,7 +666,7 @@ In sæculórum sǽcula.
 [AD NONAM]{#dominica-pentecostes-ad-nonam .hour}
 :::
 
-[Ant.]{.antiphon} Loquebántur \* váriis linguis Apóstoli magnália Dei, allelúja, allelúja, allelúja <!-- sic: for allelúja. -->
+[Ant.]{.antiphon} Loquebántur \* váriis linguis Apóstoli magnália Dei, allelúja, allelúja, allelúja. <!-- corr: printed allelúja -->
 
 ::: heading
 [Capitulum]{#dominica-pentecostes-capitulum-judaei-quoque .capitulum} [Act. 2, 11]{.citation}
@@ -802,7 +802,7 @@ Montes exsultavérunt ut aríetes, \* et colles sicut agni óvium.
 
 Quid est tibi, mare, quod fugísti : \* et tu, Jordánis, quia convérsus es retrórsum?
 
-Montes, exsultástis sicut aríetes, \* et colles, sicut agni óvium. <!-- sic: for óvium? -->
+Montes, exsultástis sicut aríetes, \* et colles, sicut agni óvium? <!-- corr: printed óvium. -->
 
 A fácie Dómini mota est terra, \* a fácie Dei Jacob.
 
@@ -1031,7 +1031,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[Ad Bened.]{.rubric} [Ant.]{.antiphon} Ego sum óstium, \* dicit Dóminus : per me si quis introíerit, salvábitur, et páscua invéniet, allelúja <!-- sic: for allelúja. -->
+[Ad Bened.]{.rubric} [Ant.]{.antiphon} Ego sum óstium, \* dicit Dóminus : per me si quis introíerit, salvábitur, et páscua invéniet, allelúja. <!-- corr: printed allelúja -->
 
 ::: heading
 [Oratio]{.oration}
@@ -1044,7 +1044,7 @@ Te Deum laudámus.
 ::: heading
 [Feria IV Quatuor Temporum Pentecostes]{#feria-iv-quatuor-temporum-pentecostes .day}
 
-[Semiduplex [658 <!-- sic: for 656 -->](#dominica-pentecostes)]{.rank}
+[Semiduplex [656 <!-- corr: printed 658 -->](#dominica-pentecostes)]{.rank}
 :::
 
 ℣. Repléti sunt omnes Spíritu Sancto, allelúja. ℟. Et cœpérunt loqui, allelúja.
@@ -1099,7 +1099,7 @@ Te Deum.
 [Oratio]{.oration}
 :::
 
-[M]{.lettrine}entes nostras, quæsumus <!-- sic: for quǽsumus -->, Dómine, Paráclitus, qui a te procédit, illúminet : et indúcat in omnem, sicut tuus promísit Fílius, veritátem : Qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti Deus.
+[M]{.lettrine}entes nostras, quǽsumus <!-- corr: printed quæsumus -->, Dómine, Paráclitus, qui a te procédit, illúminet : et indúcat in omnem, sicut tuus promísit Fílius, veritátem : Qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti Deus.
 
 <!-- brev_2-14.pdf p. 26 = p. 676 -->[]{#pg-676}
 

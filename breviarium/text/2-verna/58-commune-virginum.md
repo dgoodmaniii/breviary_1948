@@ -131,7 +131,7 @@ Mille pœnárum génera expavéscens, \
 Sánguine effúso méruit serénum \
 Scándere cælum.
 
-Hujus orátu <!-- sic: no comma --> Deus alme, nobis \
+Hujus orátu, <!-- corr: printed orátu --> Deus alme, nobis \
 Débitas pœnas scélerum remítte; \
 Ut tibi puro resonémus almum \
 Péctore carmen.
@@ -329,7 +329,7 @@ Quis est iste Rex glóriæ? \* Dóminus virtútum ipse est Rex glóriæ.
 
 [S]{.lettrine}i quis autem turpem se vidéri exístimat super vírgine sua, quod sit superadúlta, et ita opórtet fíeri; quod vult fáciat : non peccat, si nubat. Nam qui státuit in corde suo firmus, non habens necessitátem, potestátem autem habens suæ voluntátis, et hoc judicávit in corde suo, serváre vírginem suam, bene facit. Igitur et qui matrimónio jungit vírginem suam, bene facit; et qui non jungit, mélius facit. Múlier alligáta est legi quanto témpore vir ejus vivit. Quod si dormíerit vir ejus, liberáta est : cui vult nubat, tantum in Dómino. Beátior autem erit, si sic permánserit, secúndum meum consílium; puto autem quod et ego Spíritum Dei hábeam.
 
-℟. Spécie tua et pulchritúdine tua \* Inténde, próspere procéde, et regna. [(T. P.]{.rubric} Allelúja.[)]{.rubric} ℣. Diffúsa est grátia in lábiis tuis, proptérea benedíxit te Deus in ætérnum. — Inténde. Glória Inténde. <!-- sic: for Glória Patri. Inténde. -->
+℟. Spécie tua et pulchritúdine tua \* Inténde, próspere procéde, et regna. [(T. P.]{.rubric} Allelúja.[)]{.rubric} ℣. Diffúsa est grátia in lábiis tuis, proptérea benedíxit te Deus in ætérnum. — Inténde. Glória Patri. Inténde. <!-- corr: printed Glória Inténde. -->
 
 ::: heading
 [In II Nocturno]{#commune-virginum-in-ii-nocturno .nocturn}
@@ -661,7 +661,7 @@ Judicábit orbem terrárum in justítia, \* et pópulos in æquitáte.
 
 [3]{.antiphon} Hæc est quæ nescívit \* torum in delícto : habébit fructum in respectióne animárum sanctárum. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
-[4]{.antiphon} Veni, elécta mea, \* et ponam in te thronum meum. [(T. P.]{.rubric} Allelúja[)]{.rubric} <!-- sic: no full stop printed -->
+[4]{.antiphon} Veni, elécta mea, \* et ponam in te thronum meum. [(T. P.]{.rubric} Allelúja.[)]{.rubric} <!-- corr: printed Allelúja, no full stop -->
 
 [5]{.antiphon} Ista est speciósa \* inter fílias Jerúsalem. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 

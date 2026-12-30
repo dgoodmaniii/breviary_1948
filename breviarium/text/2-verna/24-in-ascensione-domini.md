@@ -558,7 +558,7 @@ Te Deum laudámus.
 
 [1]{.antiphon} Viri Galilǽi, \* quid aspícitis in cælum? Hic Jesus, qui assúmptus est a vobis in cælum, sic véniet, allelúja.
 
-[[Psalmi de Domin. 1 loco. 72]{.rubric}](02-psalterium-dominica.md#psalterium-dominica-ad-laudes) <!-- sic: for 49 -->
+[[Psalmi de Domin. 1 loco. 49]{.rubric}](02-psalterium-dominica.md#psalterium-dominica-ad-laudes) <!-- corr: printed 72 -->
 
 <!-- brev_2-13.pdf p. 12 = p. 612 -->[]{#pg-612}
 
@@ -571,7 +571,7 @@ Te Deum laudámus.
 [5]{.antiphon} Vidéntibus illis, \* elevátus est, et nubes suscépit eum in cælo, allelúja.
 
 ::: heading
-[Capitulum]{#in-ascensione-domini-capitulum-primum-quidem .capitulum} [Act. 5, 1-2 <!-- sic: for 1, 1-2 -->]{.citation}
+[Capitulum]{#in-ascensione-domini-capitulum-primum-quidem .capitulum} [Act. 1, 1-2 <!-- corr: printed 5, 1-2 -->]{.citation}
 :::
 
 [P]{.lettrine}rimum quidem sermónem feci de ómnibus, o Theóphile, quæ cœpit Jesus fácere et docére usque in diem, qua præcípiens Apóstolis per Spíritum Sanctum, quos elégit, assúmptus est.
@@ -603,7 +603,7 @@ Dites beáto lúmine.
 [¶ Sequens Conclusio numquam mutatur.]{.rubric}
 
 Tu, dux ad astra, et sémita, \
-Sis metas <!-- sic: for meta --> nostris córdibus, \
+Sis meta <!-- corr: printed metas --> nostris córdibus, \
 Sis lacrimárum gáudium, \
 Sis dulce vitæ prǽmium.
 
@@ -823,7 +823,7 @@ Te Deum.
 [Lectio ii]{.lesson}
 :::
 
-[U]{.lettrine}num vero hoc non láteat vos, caríssimi, quia unus dies apud Dóminum sicut mille anni, et mille anni sicut dies unus. Non tardat Dóminus promissiónem suam, sicut quidam exístimant : sed patiénter agit propter vos, nolens áliquos períre, sed omnes ad pœniténtiam revérti. Advéniet autem dies Dómini ut fur : in quo cæli magno ímpetu tránsiet <!-- sic: for tránsient -->, eleménta vero calóre solvéntur, terra autem, et quæ in ipsa sunt ópera, exuréntur. Cum ígitur hæc ómnia dissolvénda sint, quales opórtet vos esse in sanctis conversatiónibus et pietátibus, exspectántes et properántes in advéntum diéi Dómini, per quem cæli ardéntes solvéntur, et eleménta ignis ardóre tabéscent? Novos vero cælos et novam terram <!-- brev_2-13.pdf p. 19 = p. 619 -->[]{#pg-619} secúndum promíssa ipsíus exspectámus, in quibus justítia hábitat.
+[U]{.lettrine}num vero hoc non láteat vos, caríssimi, quia unus dies apud Dóminum sicut mille anni, et mille anni sicut dies unus. Non tardat Dóminus promissiónem suam, sicut quidam exístimant : sed patiénter agit propter vos, nolens áliquos períre, sed omnes ad pœniténtiam revérti. Advéniet autem dies Dómini ut fur : in quo cæli magno ímpetu tránsient <!-- corr: printed tránsiet -->, eleménta vero calóre solvéntur, terra autem, et quæ in ipsa sunt ópera, exuréntur. Cum ígitur hæc ómnia dissolvénda sint, quales opórtet vos esse in sanctis conversatiónibus et pietátibus, exspectántes et properántes in advéntum diéi Dómini, per quem cæli ardéntes solvéntur, et eleménta ignis ardóre tabéscent? Novos vero cælos et novam terram <!-- brev_2-13.pdf p. 19 = p. 619 -->[]{#pg-619} secúndum promíssa ipsíus exspectámus, in quibus justítia hábitat.
 
 ℟. Omnis pulchritúdo Dómini exaltáta est super sídera : \* Spécies ejus in núbibus cæli, et nomen ejus in ætérnum pérmanet, allelúja. ℣. A summo cælo egréssio ejus, et occúrsus ejus usque ad summum ejus. — Spécies.
 

@@ -650,7 +650,7 @@ Læténtur cæli, et exsúltet terra : commoveátur mare, et plenitúdo ejus : \
 
 Tunc exsultábunt ómnia ligna silvárum a fácie Dómini, quia venit : \* quóniam venit judicáre terram.
 
-Judicábit orbem terræ in æquitáte, \* et pópulos in veritáte tua. <!-- sic: p. 136 has sua -->
+Judicábit orbem terræ in æquitáte, \* et pópulos in veritáte sua. <!-- corr: printed tua. -->
 
 [Ant.]{.antiphon} Cantáte Dómino, et benedícite nómini ejus.
 
@@ -1385,7 +1385,7 @@ Judicábit orbem terræ in æquitáte, \* et pópulos in veritáte sua.
 
 [Confíteor. Misereátur. Indulgéntiam.](01-ordinarium.md#confessio-ad-primam)
 
-℣. Dignáre, Dómine, die isto. ℟. Sine peccáto nos custódire <!-- sic: for custodíre -->. ℣. Miserére nostri, Dómine. ℟. Miserére nostri. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+℣. Dignáre, Dómine, die isto. ℟. Sine peccáto nos custodíre <!-- corr: printed custódire -->. ℣. Miserére nostri, Dómine. ℟. Miserére nostri. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
 ℣. Dóminus vobíscum.
 

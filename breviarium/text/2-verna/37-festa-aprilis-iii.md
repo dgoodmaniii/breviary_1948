@@ -198,7 +198,7 @@
 
 [Oratio]{.rubric} [Gregem tuum, [ut supra.]{.rubric}](#oratio-ss-soteris-et-caji)
 
-[In III Nocturno Lectiones]{.rubric} <!-- sic: for II Nocturno --> [Quibus ego,](55-commune-martyrum-tempore-paschali.md#lectiones-quibus-ego) [[de Communi Martyrum Tempore Paschali 2 loco. [82]](55-commune-martyrum-tempore-paschali.md#lectiones-quibus-ego)]{.rubric}
+[In II Nocturno Lectiones]{.rubric} <!-- corr: printed III Nocturno --> [Quibus ego,](55-commune-martyrum-tempore-paschali.md#lectiones-quibus-ego) [[de Communi Martyrum Tempore Paschali 2 loco. [82]](55-commune-martyrum-tempore-paschali.md#lectiones-quibus-ego)]{.rubric}
 
 [¶ Pro hoc Festo simplificato non dicitur ix Lectio.]{.rubric}
 

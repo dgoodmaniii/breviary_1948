@@ -40,7 +40,7 @@
 
 [S]{.lettrine}uper ómnia autem hæc, caritátem habéte, quod est vínculum perfectiónis : et pax Christi exsúltet in córdibus vestris, in qua et vocáti estis in uno córpore : et grati estóte. Verbum Christi hábitet in vobis abundánter, in omni sapiéntia, docéntes, et commonéntes vosmetípsos, psalmis, hymnis, et cánticis spirituálibus, in grátia cantántes in córdibus vestris Deo. Omne, quodcúmque fácitis in verbo aut in ópere, ómnia in nómine Dómini Jesu Christi, grátias agéntes Deo et Patri per ipsum.
 
-℟. Cum transísset sábbatum, María Madgaléne <!-- sic: for Magdaléne -->, et María Jacóbi, et Salóme emérunt arómata, \* Ut veniéntes úngerent Jesum, allelúja, allelúja. ℣. Et valde mane una <!-- brev_2-11.pdf p. 24 = p. 524 -->[]{#pg-524} sabbatórum véniunt ad monuméntum, orto jam sole. — Ut veniéntes úngerent Jesum, allelúja, allelúja. Glória Patri. Ut.
+℟. Cum transísset sábbatum, María Magdaléne <!-- corr: printed Madgaléne -->, et María Jacóbi, et Salóme emérunt arómata, \* Ut veniéntes úngerent Jesum, allelúja, allelúja. ℣. Et valde mane una <!-- brev_2-11.pdf p. 24 = p. 524 -->[]{#pg-524} sabbatórum véniunt ad monuméntum, orto jam sole. — Ut veniéntes úngerent Jesum, allelúja, allelúja. Glória Patri. Ut.
 
 ::: heading
 [In II Nocturno]{#dominica-in-albis-in-ii-nocturno .nocturn}
@@ -279,7 +279,7 @@ Amen.
 
 [[Oratio Dominicæ præcedentis. 527]{.rubric}](#oratio-praesta-quaesumus-dominica-in-albis-ad-laudes)
 
-[Et tam in Laudibus quam in Vesperis, usque ad Laudes Vigiliæ Ascensionis inclusive, fit [Commemoratio de Cruce](01-ordinarium.md#commemoratio-de-cruce-ad-laudes), justa <!-- sic: for juxta --> propriam Rubricam in Ordinario.]{.rubric}
+[Et tam in Laudibus quam in Vesperis, usque ad Laudes Vigiliæ Ascensionis inclusive, fit [Commemoratio de Cruce](01-ordinarium.md#commemoratio-de-cruce-ad-laudes), juxta <!-- corr: printed justa --> propriam Rubricam in Ordinario.]{.rubric}
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Pax vobis, \* ego sum, allelúja : nolíte timére, allelúja.
 

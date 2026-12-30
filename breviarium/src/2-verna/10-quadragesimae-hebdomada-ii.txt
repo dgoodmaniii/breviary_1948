@@ -442,7 +442,7 @@ Ant: Visiónem quam vidístis, * némini dixéritis, donec a mórtuis resúrgat 
 
 = capitulum: Capitulum ; citation: Ephes. 5, 1-2
 
-^F^ratres : Estóte imitatóres Dei, sicut fílii caríssimi : et ambuláte in ⟦378⟧ dilectióne, sicut et Christus diléxit nos, et trádidit semetípsum pro nobis oblatiónem et hóstiam Dei <!-- sic: for Deo --> in odórem suavitátis.
+^F^ratres : Estóte imitatóres Dei, sicut fílii caríssimi : et ambuláte in ⟦378⟧ dilectióne, sicut et Christus diléxit nos, et trádidit semetípsum pro nobis oblatiónem et hóstiam Deo <!-- corr: printed Dei --> in odórem suavitátis.
 
 = hymn: Hymnus
 

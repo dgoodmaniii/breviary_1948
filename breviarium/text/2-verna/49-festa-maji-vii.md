@@ -58,7 +58,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[In III Hocturno <!-- sic: for Nocturno --> Homilia in Ev.]{.rubric} [Símile erit regnum cælórum decem virgínibus,](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum) [[de Communi Virg. 1 loco. [141]](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum)]{.rubric}
+[In III Nocturno <!-- corr: printed Hocturno --> Homilia in Ev.]{.rubric} [Símile erit regnum cælórum decem virgínibus,](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum) [[de Communi Virg. 1 loco. [141]](58-commune-virginum.md#homilia-simile-erit-regnum-caelorum)]{.rubric}
 
 [Feria II Rogationum et in Vigilia Ascensionis ix Lectio de Homilia Feriæ et fit ejus Commemoratio ad Laudes.]{.rubric}
 

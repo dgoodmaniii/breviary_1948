@@ -137,7 +137,7 @@ Amen.
 
 [Pro II Lect.]{.rubric} [Bened.]{.blessing} Ipsa Virgo vírginum intercédat pro nobis ad Dóminum. ℟. Amen.
 
-[Per III Lect.]{.rubric} <!-- sic: Per for Pro --> [Bened.]{.blessing} Per Vírginem matrem concédat nobis Dóminus salútem et pacem. ℟. Amen.
+[Pro III Lect.]{.rubric} <!-- corr: printed Per --> [Bened.]{.blessing} Per Vírginem matrem concédat nobis Dóminus salútem et pacem. ℟. Amen.
 
 [Post III Lectionem dicitur Hymnus]{.rubric} [Te Deum.](01-ordinarium.md#te-deum)
 

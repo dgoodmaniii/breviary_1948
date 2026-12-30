@@ -1,7 +1,7 @@
 ⟦471⟧
 
 = day: Feria sexta in Parasceve #feria-vi-in-parasceve
-= rank: Duplex II classis <!-- sic: for I classis -->
+= rank: Duplex I classis <!-- corr: printed II classis -->
 = hour: AD MATUTINUM #feria-vi-in-parasceve-ad-matutinum
 = nocturn: In I Nocturno #feria-vi-in-parasceve-in-i-nocturno
 
@@ -45,7 +45,7 @@ Ant: Divisérunt sibi * vestiménta mea, et super vestem meam misérunt sortem.
 
 ^D^eus, Deus meus, réspice in me : quare me dereliquísti? * longe a salúte mea verba delictórum meórum.
 
-⟦472⟧Deus meus, clamábo per diem, * et non exáudies : <!-- sic: two asterisks --> * et nocte, et non ad insipiéntiam mihi.
+⟦472⟧Deus meus, clamábo per diem, et non exáudies : <!-- corr: printed diem, * et --> * et nocte, et non ad insipiéntiam mihi.
 
 Tu autem in sancto hábitas, * laus Israël.
 
@@ -378,7 +378,7 @@ Ant: Ab insurgéntibus in me * líbera me, Dómine, quia occupavérunt ánimam m
 
 = psalm: Psalmus 58 #feria-vi-in-parasceve-psalmus-58
 
-^^E^ripe me de inimícis meis. <!-- sic: for meis, --> Deus meus : * et ab insurgéntibus in me líbera me.
+^^E^ripe me de inimícis meis, <!-- corr: printed meis. --> Deus meus : * et ab insurgéntibus in me líbera me.
 
 Eripe me de operántibus iniquitátem : * et de viris sánguinum salva me.
 
@@ -558,7 +558,7 @@ Pater noster {secreto.}
 
 {Ad Bened.} Ant: Posuérunt * super caput ejus causam ipsíus scriptam : Jesus Nazarénus, Rex Judæórum.
 
-[{Cantisum} <!-- sic: for Canticum --> Benedíctus. {464}](#feria-v-in-coena-domini-benedictus)
+[{Canticum} <!-- corr: printed Cantisum --> Benedíctus. {464}](#feria-v-in-coena-domini-benedictus)
 
 Ant: Christus factus est pro nobis obédiens usque ad mortem, mortem autem crucis.
 

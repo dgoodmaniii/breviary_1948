@@ -914,7 +914,7 @@ Priúsquam montes fíerent, aut formarétur terra et orbis : \* a sǽculo et usq
 
 Ne avértas hóminem in humilitátem : \* et dixísti : Convertímini, fílii hóminum.
 
-Quóniam mille anni ante óculos tuos, \* tamquam dies hestérna, quæ prætériit, <!-- sic: comma -->
+Quóniam mille anni ante óculos tuos, \* tamquam dies hestérna, quæ prætériit. <!-- corr: printed prætériit, -->
 
 Et custódia in nocte, \* quæ pro níhilo habéntur, eórum anni erunt.
 
@@ -1134,7 +1134,7 @@ Tua redúcti déxtera.
 
 [Pater noster](01-ordinarium.md#pater-noster), [quod dicitur a solo Hebdomadario totum clara voce, usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Ego dixi : Dómine, miserére mei. ℟. Sana ánimam meam, quia peccávi tibi. ℣. Convértere, Dómine, úsquequo? ℟. Et deprecábilis esto super servos tuos. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Sacerdótes tui induántur justítiam. ℟. Et sancti tui exsúltent. ℣. Orémus pro beatíssimo Papa nostro [N.]{.rubric} ℟. Dóminus consérvet eum, et vivíficet eum, et beátum fáciat eum in terra, et non tradat eum in ánimam inimicórum ejus. ℣. Orémus et pro Antístite nostro [N.]{.rubric} ℟. Stet et pascat in fortitúdine tua, Dómine, in sublimitáte nóminis tui.
 
-℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, speránres <!-- sic: for sperántes --> in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, <!-- brev_2-5.pdf p. 30 = p. 230 -->[]{#pg-230} ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, sperántes <!-- corr: printed speránres --> in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, <!-- brev_2-5.pdf p. 30 = p. 230 -->[]{#pg-230} ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
 [Reliqua [ut in Ordinario. 13](01-ordinarium.md#ordinarium-ad-laudes-post-canticum)]{.rubric}
 
@@ -1389,7 +1389,7 @@ Flúmina plaudent manu, simul montes exsultábunt a conspéctu Dómini : \* quó
 [Tempore Paschali]{.variant}
 :::
 
-℟. [br.]{.responsory} Christe, Fili Dei vivi, miserére nobis, \* Allelúja, allelúja. Christe. ℣. _Qui surrexísti a mortuis._ <!-- sic: for mórtuis --> Allelúja, allelúja. Glória Patri. Christe. ℣. Exsúrge, Christe, ádjuva nos, allelúja. ℟. Et líbera nos propter nomen tuum, allelúja.
+℟. [br.]{.responsory} Christe, Fili Dei vivi, miserére nobis, \* Allelúja, allelúja. Christe. ℣. _Qui surrexísti a mórtuis._ <!-- corr: printed mortuis. --> Allelúja, allelúja. Glória Patri. Christe. ℣. Exsúrge, Christe, ádjuva nos, allelúja. ℟. Et líbera nos propter nomen tuum, allelúja.
 
 ::: heading
 [Preces dominicales et feriales]{#feria-quinta-preces-ad-primam .preces} [(si dicendæ sint)]{.rubric}
@@ -1481,7 +1481,7 @@ Orémus.
 [Tempore Paschali]{.variant}
 :::
 
-[S]{.lettrine}i consurrexístis cum Christo, quæ sursum sunt quǽrite, tibi Christus <!-- sic: for ubi Christus --> est in déxtera Dei sedens : quæ sursum sunt sápite, non quæ super terram.
+[S]{.lettrine}i consurrexístis cum Christo, quæ sursum sunt quǽrite, ubi Christus <!-- corr: printed tibi Christus --> est in déxtera Dei sedens : quæ sursum sunt sápite, non quæ super terram.
 
 ::: heading
 [E Proprio Sanctorum]{.section}
@@ -2531,7 +2531,7 @@ Amen.
 ::: heading
 [Canticum Simeonis]{.canticle}
 
-[Luc 2, <!-- sic: for Luc. --> 29-32]{.citation}
+[Luc. 2, <!-- corr: printed Luc 2, --> 29-32]{.citation}
 :::
 
 [N]{.lettrine}unc dimíttis servum tuum, Dómine, \* secúndum verbum tuum in pace :
@@ -2542,7 +2542,7 @@ Quod parásti \* ante fáciem ómnium populórum,
 
 Lumen ad revelatiónem géntium, \* et glóriam plebis tuæ Israël.
 
-[Ant.]{.antiphon} []{#ant-feria-v-24-salva-nos}Salva nos, Dómine, vigilántes, custódi nos dormiéntes; ut vigilémus cum Christo, et requiéscamus <!-- sic: for requiescámus --> in pace. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
+[Ant.]{.antiphon} []{#ant-feria-v-24-salva-nos}Salva nos, Dómine, vigilántes, custódi nos dormiéntes; ut vigilémus cum Christo, et requiescámus <!-- corr: printed requiéscamus --> in pace. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
 ::: heading
 [Preces]{.preces} [(si dicendæ sint)]{.rubric}

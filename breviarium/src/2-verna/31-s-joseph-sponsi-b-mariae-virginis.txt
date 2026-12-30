@@ -11,7 +11,7 @@
 
 {ant|3} Cum esset desponsáta * Mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu Sancto. {(T. P.} Allelúja.{)}
 
-{ant|4} <!-- sic: the number 4 is not printed -->Joseph vir ejus, * cum esset justus, et nollet eam tradúcere, vóluit occúlte dimíttere eam. {(T. P.} Allelúja.{)}
+{ant|4} <!-- corr: printed without the number 4 -->Joseph vir ejus, * cum esset justus, et nollet eam tradúcere, vóluit occúlte dimíttere eam. {(T. P.} Allelúja.{)}
 
 {ant|5} Angelus Dómini * appáruit Joseph, dicens : Joseph, fili David, noli timére accípere Maríam cónjugem tuam; quod enim in ea natum est, de Spíritu Sancto est : páriet autem fílium, et vocábis nomen ejus Jesum. {(T. P.} Allelúja.{)}
 
@@ -566,7 +566,7 @@ Ant: Descéndit Jesus * cum eis, et venit Názareth, et erat súbditus illis. {(
 
 / Nobis, summa Trias, parce precántibus,
 / Da Joseph méritis sídera scándere;
-/ Ut tamdem <!-- sic: for tandem --> líceat nos tibi pérpetim
+/ Ut tandem <!-- corr: printed tamdem --> líceat nos tibi pérpetim
 / Gratum prómere cánticum. Amen.
 
 ℣. Glória et divítiæ in domo ejus. {(T. P.} Allelúja.{)} ℟. Et justítia ejus manet in sǽculum sǽculi. {(T. P.} Allelúja.{)}

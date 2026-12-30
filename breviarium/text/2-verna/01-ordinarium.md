@@ -172,7 +172,7 @@ Amen.
 
 []{#invitatorium-hodie-si-vocem}[Invitat.]{.invitatory} Hódie, si vocem Dómini audiéritis, \* Nolíte obduráre corda vestra. [Ps. 94]{.psalm} [Veníte.](#psalmus-94)
 
-[In quarto Psalmi versu non dicitur :]{.rubric} Hódie, si vocem ejus audiéritis, nolíte obduráre corda vestra; [sed, post repetitum a Choro Invitatorium, statim snbjungitur <!-- sic: for subjungitur --> :]{.rubric} Sicut in exacerbatióne.
+[In quarto Psalmi versu non dicitur :]{.rubric} Hódie, si vocem ejus audiéritis, nolíte obduráre corda vestra; [sed, post repetitum a Choro Invitatorium, statim subjungitur <!-- corr: printed snbjungitur --> :]{.rubric} Sicut in exacerbatióne.
 
 [In fine autem hujus Psalmi non dicitur]{.rubric} Glória Patri [toto Passionis Tempore, quando fit Officium Dominicæ aut Feriæ; sed repetitur Invitatorium, ut alias, in fine. Quod etiam servatur in Responsoriis ad Matutinum et in Responsoriis brevibus ad Horas minores.]{.rubric}
 
@@ -555,7 +555,7 @@ In te, Dómine, sperávi : \* non confúndar in ætérnum.
 
 [Dicto]{.rubric} Te Deum, [aut ultimo Responsorio, statim incipiuntur Laudes a Versu]{.rubric} Deus, in adjutórium, [[ut infra](#ordinarium-ad-laudes).]{.rubric}
 
-In privata vero recilatione <!-- sic: for recitatione --> [Matutinum a Laudibus separari potest; quo in casu, post Hymnum]{.rubric} Te Deum, [vel post ultimum Responsorium, dicitur :]{.rubric}
+In privata vero recitatione <!-- corr: printed recilatione --> [Matutinum a Laudibus separari potest; quo in casu, post Hymnum]{.rubric} Te Deum, [vel post ultimum Responsorium, dicitur :]{.rubric}
 
 ℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.
 
@@ -605,7 +605,7 @@ In publica vero recitatione [Matutinum in Choro a Laudibus separari non potest.]
 
 [C]{.lettrine}lama, ne cesses, quasi tuba exálta vocem tuam, et annúntia pópulo meo scélera eórum, et dómui Jacob peccáta eórum. ℟. Deo grátias.
 
-[¶ Sic respondetur in fine omnium Capitulum. <!-- sic: for Capitulorum -->]{.rubric}
+[¶ Sic respondetur in fine omnium Capitulorum. <!-- corr: printed Capitulum. -->]{.rubric}
 
 [In Officio tamen dominicali et feriali dicitur sequens Hymnus et Versus :]{.rubric}
 
@@ -765,10 +765,10 @@ Amen.
 ::: heading
 [Canticum Zachariæ]{#benedictus .canticle}
 
-[Luc. 1, 68-69]{.citation}
+[Luc. 1, 68-79]{.citation}
 :::
 
-<!-- sic: Luc. 1, 68-69; the canticle is Luc. 1, 68-79 -->
+<!-- corr: printed 68-69 -->
 
 [B]{.lettrine}enedíctus † Dóminus, Deus Israël, \* quia visitávit, et fecit redemptiónem plebis suæ :
 
@@ -1762,7 +1762,7 @@ Orémus.
 
 [A]{.lettrine} cunctis nos, quǽsumus, Dómine, mentis et córporis defénde perículis : et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto [N.]{.rubric} et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte. Per eúmdem Dóminum. ℟. Amen.
 
-[¶ In hac Oratione, ad litteram N., exprimitur nomen <!-- brev_2-1.pdf p. 34 = p. 34 -->[]{#pg-34} Titularis propriæ Ecclesiæ, dummodo Titulus non sit Persona divina vel Mysterium Domini, aut de ipso ratione Festi factum non fuerit Officium vel Commemoratio, aut illius nomen non sit in eadem Suffragii Oratione expressum; ac nomina sanctorum Angelorum et sancti Joannis Baptistæ, si Titulares fuerint, præponuntur nomini sancti Joseph. In hisce autem omnibus casius <!-- sic: for casibus --> omittuntur verba]{.rubric} atque beáto N.
+[¶ In hac Oratione, ad litteram N., exprimitur nomen <!-- brev_2-1.pdf p. 34 = p. 34 -->[]{#pg-34} Titularis propriæ Ecclesiæ, dummodo Titulus non sit Persona divina vel Mysterium Domini, aut de ipso ratione Festi factum non fuerit Officium vel Commemoratio, aut illius nomen non sit in eadem Suffragii Oratione expressum; ac nomina sanctorum Angelorum et sancti Joannis Baptistæ, si Titulares fuerint, præponuntur nomini sancti Joseph. In hisce autem omnibus casibus <!-- corr: printed casius --> omittuntur verba]{.rubric} atque beáto N.
 
 [Tempore autem Paschali, a Feria II post Dominicam in Albis usque ad Feriam III Rogationum inclusive, in Officio semiduplici aut simplici tam de Tempore quam de Sanctis, nisi habita sit Commemoratio Duplicis, etiam concurrentis, vel factum fuerit Officium aut Commemoratio cujusvis Octavæ, loco Suffragii, fit sequens]{.rubric}
 
@@ -1926,7 +1926,7 @@ Lumen ad revelatiónem géntium, \* et glóriam plebis tuæ Israël.
 
 ℣. Benedíctus es, Dómine, Deus patrum nostrórum. ℟. Et laudábilis et gloriósus in sǽcula. ℣. Benedicámus Patrem et Fílium cum Sancto Spíritu. ℟. Laudémus, et superexaltémus eum in sǽcula. ℣. Benedíctus es, Dómine, in firmaménto cæli. ℟. Et laudábilis, et gloriósus, et superexaltátus in sǽcula. ℣. Benedícat et custódiat nos omnípotens et miséricors Dóminus. ℟. Amen. ℣. Dignáre, Dómine, nocte ista. ℟. Sine peccáto nos custodíre. ℣. Miserére nostri, Dómine. ℟. Miserére nostri. ℣. Fiat misericórdia <!-- brev_2-1.pdf p. 38 = p. 38 -->[]{#pg-38} tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
-[Absolutis Precibus, vel, si Preces locum non habeant, repetita Antiphona post Magnificat <!-- sic: for Nunc dimittis -->, statim dicitur :]{.rubric}
+[Absolutis Precibus, vel, si Preces locum non habeant, repetita Antiphona post Nunc dimittis <!-- corr: printed post Magnificat -->, statim dicitur :]{.rubric}
 
 []{#ordinarium-ad-completorium-oratio}℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.
 

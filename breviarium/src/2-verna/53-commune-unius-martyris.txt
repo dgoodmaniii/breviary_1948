@@ -85,7 +85,7 @@
 
 = variant: Pro Doctore :
 
-℟. In médio Ecclésiæ apéruit os ejus. * Et implévit eum Dóminus spíritu sapiéntiæ et intellectus. <!-- sic: for intelléctus --> ℣. Jucunditátem et exultatiónem <!-- sic: for exsultatiónem --> thesaurizávit super eum. — Et implévit. Glória Patri. Et implévit.
+℟. In médio Ecclésiæ apéruit os ejus. * Et implévit eum Dóminus spíritu sapiéntiæ et intelléctus. <!-- corr: printed intellectus. --> ℣. Jucunditátem et exsultatiónem <!-- corr: printed exultatiónem --> thesaurizávit super eum. — Et implévit. Glória Patri. Et implévit.
 
 = variant: Pro pluribus Pont. Conf. :
 
@@ -124,7 +124,7 @@
 
 Ego dixi in excéssu meo : * Omnis homo mendax.
 
-Quid retríbuam Dómino, * pro ómnibus, quæ retríbuit mihi <!-- sic: no question mark printed -->
+Quid retríbuam Dómino, * pro ómnibus, quæ retríbuit mihi? <!-- corr: printed mihi -->
 
 Cálicem salutáris accípiam : * et nomen Dómini invocábo.
 
@@ -194,7 +194,7 @@ Ant: Volo, Pater, ut, ubi ego sum, illic sit et miníster meus.
 = variant: Pro Martyre non Pontifice
 = oration: 3 — Oratio #commune-unius-martyris-oratio-3
 
-^P^ræsta, quǽsumus, omnípotens Deus : ut, qui beáti {N} <!-- sic: no full stop printed --> Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.
+^P^ræsta, quǽsumus, omnípotens Deus : ut, qui beáti {N.} <!-- corr: printed N --> Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.
 
 = oration: 4 — Alia Oratio #commune-unius-martyris-oratio-4
 
@@ -716,7 +716,7 @@ Ant: Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, all
 {[Completorium de Dominica.](#psalterium-dominica-ad-completorium)}
 
 = variant: II ALIÆ LECTIONES ; rubric: pro uno Martyre #commune-unius-martyris-aliae-lectiones
-= nocturn: In I Nocturno <!-- sic: for In II Nocturno --> #commune-unius-martyris-2-loco-in-ii-nocturno
+= nocturn: In II Nocturno <!-- corr: printed In I Nocturno --> #commune-unius-martyris-2-loco-in-ii-nocturno
 
 = source: De Expositióne sancti Ambrósii Epíscopi in Psalmum centésimum décimum octávum ; citation: Sermo 21
 

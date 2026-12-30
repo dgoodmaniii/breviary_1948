@@ -98,7 +98,7 @@ Amen.
 
 [A]{.lettrine image="../../images/initials/A.png"}djuvántes autem exhortámur, ne in vácuum grátiam Dei recipiátis. Ait enim : Témpore accépto exaudívi te, et in die salútis adjúvi te. Ecce nunc tempus acceptábile, ecce nunc dies salútis. Némini dantes ullam offensiónem, ut non vituperétur ministérium nostrum : sed in ómnibus exhibeámus nosmetípsos sicut Dei minístros in multa patiéntia, in tribulatiónibus, in necessitátibus, in angústiis, in plagis, in carcéribus, in seditiónibus, in labóribus, in vigíliis, in jejúniis, in castitáte, in sciéntia, in longanimitáte, in suavitáte, in Spíritu Sancto, in caritáte non ficta, in verbo veritátis, in virtúte Dei, per arma justítiæ a dextris, et a sinístris, per glóriam, et ignobilitátem, per infámiam, et bonam famam; ut seductóres, et veráces, sicut qui ignóti, et cógniti : quasi moriéntes, et ecce vívimus : ut castigáti, et non mortificáti : quasi tristes, semper autem gaudéntes : sicut <!-- brev_2-7.pdf p. 41 = p. 341 -->[]{#pg-341} egéntes, multos autem locupletántes : tamquam nihil habéntes, et ómnia possidéntes.
 
-℟. Ecce nunc tempus acceptábile, ecce nunc dies salútis : commendémus nosmetípsos in multa patiéntia, in jejúniis multis, \* Per arma justítiæ virtútis Dei. ℣. In ómnibus exhibeámus nosmetípsos sicut Dei minístros in multa patiéntia, in jejúniis multis. — Per Dóminum. <!-- sic: for Per. -->
+℟. Ecce nunc tempus acceptábile, ecce nunc dies salútis : commendémus nosmetípsos in multa patiéntia, in jejúniis multis, \* Per arma justítiæ virtútis Dei. ℣. In ómnibus exhibeámus nosmetípsos sicut Dei minístros in multa patiéntia, in jejúniis multis. — Per. <!-- corr: printed Per Dóminum. -->
 
 ::: heading
 [Lectio ii]{.lesson}

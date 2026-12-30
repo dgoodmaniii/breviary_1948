@@ -81,7 +81,7 @@ Te Deum laudámus.
 
 = hour: AD LAUDES #dominica-iv-post-pascha-ad-laudes
 
-[{Ant.} Alleluja <!-- sic: for Allelúja --> {cum Psalmis de Dominica 1 loco. 49}](#psalterium-dominica-ad-laudes)
+[{Ant.} Allelúja <!-- corr: printed Alleluja --> {cum Psalmis de Dominica 1 loco. 49}](#psalterium-dominica-ad-laudes)
 
 = capitulum: Capitulum ; citation: Jac. 1, 17 #dominica-iv-post-pascha-capitulum
 
@@ -391,7 +391,7 @@ Te Deum laudámus.
 / O vera cæli víctima,
 / Subjécta cui sunt tártara,
 / Solúta mortis víncula,
-/ Recépta vitæ prǽmia, <!-- sic: for prǽmia. -->
+/ Recépta vitæ prǽmia. <!-- corr: printed prǽmia, -->
 
 / Victor, subáctis ínferis,
 / Trophǽa Christus éxplicat;

@@ -337,7 +337,7 @@ Ant: Ædificávit Deus sanctifícium suum in terra.
 
 Ant: Allelúja, allelúja, allelúja.
 
-℣. Deus sucitávit <!-- sic: for suscitávit --> Christum a mórtuis, allelúja. ℟. Ut fides nostra et spes esset in Deo, allelúja.
+℣. Deus suscitávit <!-- corr: printed sucitávit --> Christum a mórtuis, allelúja. ℟. Ut fides nostra et spes esset in Deo, allelúja.
 
 {abs|Absolutio.} [Ipsíus píetas et.](#absolutio-ipsius-pietas)
 
@@ -747,7 +747,7 @@ Ecce enim, veritátem dilexísti : * incérta et occúlta sapiéntiæ tuæ manif
 
 Aspérges me hyssópo, et mundábor : * lavábis me, et super nivem dealbábor.
 
-Audítui meo dabis gaudium <!-- sic: no accent --> et lætítiam : * et exsultábunt ossa humiliáta.
+Audítui meo dabis gáudium <!-- corr: printed gaudium --> et lætítiam : * et exsultábunt ossa humiliáta.
 
 Avérte fáciem tuam a peccátis meis : * et omnes iniquitátes meas dele.
 
@@ -781,7 +781,7 @@ Ant: Anxiátus est super me * spíritus meus, in me turbátum est cor meum.
 
 = psalm: Psalmus 142
 
-^D^ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem ⟦268⟧ meam in virtúte <!-- sic: veritáte, p. 263 --> tua : * exáudi me in tua justítia.
+^D^ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem ⟦268⟧ meam in veritáte <!-- corr: printed virtúte --> tua : * exáudi me in tua justítia.
 
 Et non intres in judícium cum servo tuo : * quia non justificábitur in conspéctu tuo omnis vivens.
 
@@ -1136,7 +1136,7 @@ Tu parásti directiónes : * judícium et justítiam in Jacob tu fecísti.
 
 Exaltáte Dóminum, Deum nostrum, et adoráte ⟦275⟧ scabéllum pedum ejus : * quóniam sanctum est.
 
-Móyses et Aaron in saserdótibus <!-- sic: for sacerdótibus --> ejus : * et Sámuel inter eos, qui ínvocant nomen ejus :
+Móyses et Aaron in sacerdótibus <!-- corr: printed saserdótibus --> ejus : * et Sámuel inter eos, qui ínvocant nomen ejus :
 
 Invocábant Dóminum, et ipse exaudiébat eos : * in colúmna nubis loquebátur ad eos.
 
@@ -1174,7 +1174,7 @@ Exaltáte Dóminum, Deum nostrum, et adoráte in monte sancto ejus : * quóniam 
 
 = variant: Tempore Paschali
 
-℟. {br|br.} Christe, Fili Dei vivi, miserére nobis, * Allelúja, allelúja. Christe. ℣. _Qui surrexísti a mortuis._ <!-- sic: for mórtuis --> Allelúja, allelúja. Glória Patri. Christe. ℣. Exsúrge, Christe, ádjuva nos, allelúja. ℟. Et líbera nos propter nomen tuum, allelúja.
+℟. {br|br.} Christe, Fili Dei vivi, miserére nobis, * Allelúja, allelúja. Christe. ℣. _Qui surrexísti a mórtuis._ <!-- corr: printed mortuis. --> Allelúja, allelúja. Glória Patri. Christe. ℣. Exsúrge, Christe, ádjuva nos, allelúja. ℟. Et líbera nos propter nomen tuum, allelúja.
 
 = preces: Preces dominicales et feriales ; rubric: (si dicendæ sint) #feria-sexta-preces-ad-primam
 
@@ -1526,7 +1526,7 @@ Sicut lætántium ómnium * habitátio est in te.
 
 Ant: Commendémus nosmetípsos in multa patiéntia, in jejúniis multis, per arma justítiæ.
 
-= capitulum: Capitulum ; citation: Is. 45, 7 <!-- sic: for 55, 7 -->
+= capitulum: Capitulum ; citation: Is. 55, 7 <!-- corr: printed 45, 7 -->
 
 ^D^erelínquat ímpius viam suam, et vir iníquus cogitatiónes suas, et revertátur ad Dóminum, et miserébitur ejus, et ad Deum nostrum, quóniam multus est ad ignoscéndum.
 

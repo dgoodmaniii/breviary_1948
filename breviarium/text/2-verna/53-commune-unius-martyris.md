@@ -126,7 +126,7 @@
 [Pro Doctore :]{.variant}
 :::
 
-℟. In médio Ecclésiæ apéruit os ejus. \* Et implévit eum Dóminus spíritu sapiéntiæ et intellectus. <!-- sic: for intelléctus --> ℣. Jucunditátem et exultatiónem <!-- sic: for exsultatiónem --> thesaurizávit super eum. — Et implévit. Glória Patri. Et implévit.
+℟. In médio Ecclésiæ apéruit os ejus. \* Et implévit eum Dóminus spíritu sapiéntiæ et intelléctus. <!-- corr: printed intellectus. --> ℣. Jucunditátem et exsultatiónem <!-- corr: printed exultatiónem --> thesaurizávit super eum. — Et implévit. Glória Patri. Et implévit.
 
 ::: heading
 [Pro pluribus Pont. Conf. :]{.variant}
@@ -176,7 +176,7 @@
 
 Ego dixi in excéssu meo : \* Omnis homo mendax.
 
-Quid retríbuam Dómino, \* pro ómnibus, quæ retríbuit mihi <!-- sic: no question mark printed -->
+Quid retríbuam Dómino, \* pro ómnibus, quæ retríbuit mihi? <!-- corr: printed mihi -->
 
 Cálicem salutáris accípiam : \* et nomen Dómini invocábo.
 
@@ -260,7 +260,7 @@ Amen.
 [3 — Oratio]{#commune-unius-martyris-oratio-3 .oration}
 :::
 
-[P]{.lettrine}ræsta, quǽsumus, omnípotens Deus : ut, qui beáti [N]{.rubric} <!-- sic: no full stop printed --> Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.
+[P]{.lettrine}ræsta, quǽsumus, omnípotens Deus : ut, qui beáti [N.]{.rubric} <!-- corr: printed N --> Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.
 
 ::: heading
 [4 — Alia Oratio]{#commune-unius-martyris-oratio-4 .oration}
@@ -890,7 +890,7 @@ Amen.
 ::: heading
 [II ALIÆ LECTIONES]{#commune-unius-martyris-aliae-lectiones .variant} [pro uno Martyre]{.rubric}
 
-[In I Nocturno <!-- sic: for In II Nocturno -->]{#commune-unius-martyris-2-loco-in-ii-nocturno .nocturn}
+[In II Nocturno <!-- corr: printed In I Nocturno -->]{#commune-unius-martyris-2-loco-in-ii-nocturno .nocturn}
 :::
 
 ::: heading

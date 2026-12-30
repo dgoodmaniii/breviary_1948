@@ -28,7 +28,7 @@
 {Si non est dies obitus (quod indicant in Proprio litteræ} m. t. v.{) dicatur :}
 
 / Hac die lætus méruit suprémos
-/ Laudis honóres <!-- sic: for honóres. -->
+/ Laudis honóres. <!-- corr: printed honóres -->
 
 / Qui pius, prudens, húmilis, pudícus,
 / Sóbriam duxit sine labe vitam,
@@ -435,7 +435,7 @@
 
 = lesson: Lectio vii ; citation: Cap. 19, 27-29
 
-^I^n illo témpore : Dixit Petrus ad Jesum : Ecce nos relíquimus ómnia, et secuti <!-- sic: no accent --> sumus te : quid ergo erit nobis? Et réliqua.
+^I^n illo témpore : Dixit Petrus ad Jesum : Ecce nos relíquimus ómnia, et secúti <!-- corr: printed secuti --> sumus te : quid ergo erit nobis? Et réliqua.
 
 = source: Homilía sancti Hierónymi Presbýteri
 = citation: Liber 3 in Matth. cap. 19

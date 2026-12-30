@@ -36,7 +36,7 @@
 [AD MATUTINUM]{#commune-apostolorum-ad-matutinum .hour}
 :::
 
-[[Omnia ut in Communi pro Tempore Paschali notatur.](#commune-apostolorum-tempore-paschali-ad-matutinum) [7 <!-- sic: no closing bracket printed -->]{.rubric}
+[[Omnia ut in Communi pro Tempore Paschali notatur.](#commune-apostolorum-tempore-paschali-ad-matutinum) [7] <!-- corr: printed [7 -->]{.rubric}
 
 ::: heading
 [AD LAUDES]{#commune-apostolorum-ad-laudes .hour} [et per Horas, Añæ]{.rubric}
@@ -173,7 +173,7 @@ Amen.
 
 Donec ponam inimícos tuos, \* scabéllum pedum tuórum.
 
-Virgam virtútis tuæ emíttet Dóminus ex Sion : \* domináre in médio inimicórum tuórum <!-- sic: no full stop printed -->
+Virgam virtútis tuæ emíttet Dóminus ex Sion : \* domináre in médio inimicórum tuórum. <!-- corr: printed tuórum -->
 
 Tecum princípium in die virtútis tuæ in splendóribus sanctórum : \* ex útero ante lucíferum génui te.
 
@@ -704,7 +704,7 @@ Sic psalmum dicam nómini tuo in sǽculum sǽculi : \* ut reddam vota mea de die
 
 [Ant.]{.antiphon} Dedísti hereditátem timéntibus nomen tuum, Dómine.
 
-[Ant.]{.antiphon} Annuntiavérunt \* opéra <!-- sic: for ópera --> Dei, et facta ejus intellexérunt.
+[Ant.]{.antiphon} Annuntiavérunt \* ópera <!-- corr: printed opéra --> Dei, et facta ejus intellexérunt.
 
 ::: heading
 [Psalmus 63]{#commune-apostolorum-tempore-paschali-psalmus-63 .psalm}
@@ -974,7 +974,7 @@ Exaltáte Dóminum, Deum nostrum, et adoráte in monte sancto ejus : \* quóniam
 [Lectio ix]{.lesson}
 :::
 
-[E]{.lettrine}x occasione <!-- sic: no accent --> hujus senténtiæ quidam introdúcunt mille annos post resurrectiónem, dicéntes, tunc nobis céntuplum ómnium rerum quas dimísimus, et vitam ætérnam esse reddéndam; non intelligéntes, quod, si in céteris digna sit repromíssio, in uxóribus appáreat turpitúdo, ut, qui unam pro Dómino dimíserit, centum recípiat in futúro. Sensus ergo iste est : Qui carnália pro Salvatóre dimíserit, spirituália recípiet; quæ comparatióne et mérito sui ita erunt, quasi si parvo número centenárius númerus comparétur.
+[E]{.lettrine}x occasióne <!-- corr: printed occasione --> hujus senténtiæ quidam introdúcunt mille annos post resurrectiónem, dicéntes, tunc nobis céntuplum ómnium rerum quas dimísimus, et vitam ætérnam esse reddéndam; non intelligéntes, quod, si in céteris digna sit repromíssio, in uxóribus appáreat turpitúdo, ut, qui unam pro Dómino dimíserit, centum recípiat in futúro. Sensus ergo iste est : Qui carnália pro Salvatóre dimíserit, spirituália recípiet; quæ comparatióne et mérito sui ita erunt, quasi si parvo número centenárius númerus comparétur.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
@@ -1549,7 +1549,7 @@ Amen.
 [Homilia 17 in Evang.]{.citation}
 :::
 
-[D]{.lettrine image="../../images/initials/D.png"}óminus et Salvátor noster, fratres caríssimi, aliquándo nos sermónibus, aliquándo vero opéribus ádmonet. Ipsa étenim facta ejus præcépta sunt : quia, dum áliquid tácitus facit, quid ágere debeámus innotéscit. Ecce enim, binos in prædicatiónem discípulos mittit : quia duo sunt præcépta caritátis, Dei vidélicet amor, et próximi : et minus quam inter duos cáritas habéri non potest. Nemo enim próprie ad semetípsum habére caritátem dícitur : sed diléctio in álterum tendit, ut cáritas esse possit <!-- sic: no full stop printed -->
+[D]{.lettrine image="../../images/initials/D.png"}óminus et Salvátor noster, fratres caríssimi, aliquándo nos sermónibus, aliquándo vero opéribus ádmonet. Ipsa étenim facta ejus præcépta sunt : quia, dum áliquid tácitus facit, quid ágere debeámus innotéscit. Ecce enim, binos in prædicatiónem discípulos mittit : quia duo sunt præcépta caritátis, Dei vidélicet amor, et próximi : et minus quam inter duos cáritas habéri non potest. Nemo enim próprie ad semetípsum habére caritátem dícitur : sed diléctio in álterum tendit, ut cáritas esse possit. <!-- corr: printed possit -->
 
 ::: heading
 [Pro Evangelistis T. P.]{.variant}

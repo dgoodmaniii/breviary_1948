@@ -124,7 +124,7 @@ Te Deum laudámus.
 
 = capitulum: Capitulum ; citation: 1 Petri 4, 7-8
 
-^C^aríssimi : Estóte prudéntes, et vigiláte in oratiónibus. Ante ómnia autem mútuam in vobismetípsis caritátem contínuam habéntes, quia cáritas óperit multitúdinem peccatórum <!-- sic: for peccatórum. -->
+^C^aríssimi : Estóte prudéntes, et vigiláte in oratiónibus. Ante ómnia autem mútuam in vobismetípsis caritátem contínuam habéntes, quia cáritas óperit multitúdinem peccatórum. <!-- corr: printed peccatórum -->
 
 = hymn: Hymnus
 
@@ -522,7 +522,7 @@ Te Deum laudámus.
 
 = lesson: Lectio vii ; citation: Cap. 16, 14-20
 
-^I^n illo tempore <!-- sic: for témpore --> : Recumbéntibus úndecim discípulis, appáruit illis Jesus : et exprobrávit incredulitátem eórum et durítiam cordis, quia iis, qui ⟦645⟧ víderant eum resurrexísse, non credidérunt. Et réliqua.
+^I^n illo témpore <!-- corr: printed tempore --> : Recumbéntibus úndecim discípulis, appáruit illis Jesus : et exprobrávit incredulitátem eórum et durítiam cordis, quia iis, qui ⟦645⟧ víderant eum resurrexísse, non credidérunt. Et réliqua.
 
 = source: De Homilía sancti Gregórii Papæ
 = citation: Eadem Homilia 29

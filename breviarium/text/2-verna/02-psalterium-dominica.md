@@ -268,7 +268,7 @@ Et nunc, reges, intellígite : \* erudímini, qui judicátis terram.
 
 Servíte Dómino in timóre : \* et exsultáte ei cum tremóre.
 
-Apprehéndite disciplínam, nequándo irascátur Dóminus, \* et pereátis de via justa <!-- sic: no full stop printed -->
+Apprehéndite disciplínam, nequándo irascátur Dóminus, \* et pereátis de via justa. <!-- corr: printed justa -->
 
 <!-- brev_2-1.pdf p. 45 = p. 45 -->[]{#pg-45}Cum exárserit in brevi ira ejus, \* beáti omnes qui confídunt in eo.
 
@@ -588,7 +588,7 @@ Quóniam justus Dóminus, et justítias diléxit : \* æquitátem vidit vultus e
 
 [Ant.]{.antiphon} Allelúja, \* allelúja, allelúja.
 
-[Sub quæ <!-- sic: for qua --> sola Antiphona]{.rubric} Allelúja [dicuntur omnes Psalmi cum Cantico usque ad Capitulum, etiam in Feriis.]{.rubric}
+[Sub qua <!-- corr: printed quæ --> sola Antiphona]{.rubric} Allelúja [dicuntur omnes Psalmi cum Cantico usque ad Capitulum, etiam in Feriis.]{.rubric}
 
 [¶ Antiphona cum Psalmis assignata adhibetur semper extra Octavam Ascensionis quando fit Officium de qualibet Dominica minori ac de majori Dominica in Albis.]{.rubric}
 
@@ -651,10 +651,10 @@ Rex vero lætábitur in Deo, laudabúntur omnes qui jurant in eo : \* quia obstr
 ::: heading
 [Canticum trium Puerorum]{#canticum-trium-puerorum .canticle} [4]{.order}
 
-[Dan. 3, 37-38 et 56]{.citation}
+[Dan. 3, 57-88 et 56]{.citation}
 :::
 
-<!-- sic: for 57-88 et 56 -->
+<!-- corr: printed 37-38 et 56 -->
 
 [B]{.lettrine}enedícite, ómnia ópera Dómini, Dómino : \* laudáte et superexaltáte eum in sǽcula.
 
@@ -780,7 +780,7 @@ Illumináre his, qui in ténebris, et in umbra mortis sedent : \* ad dirigéndos
 
 ℣. [Deus, in adjutórium.](01-ordinarium.md#deus-in-adjutorium)
 
-[Antiphonæ de Laudibus Dominicæ currentis, ut in Proprio de Tempore]{.rubric} <!-- sic: no full stop printed -->
+[Antiphonæ de Laudibus Dominicæ currentis, ut in Proprio de Tempore.]{.rubric} <!-- corr: printed Tempore -->
 
 ::: heading
 [Psalmus 50]{#psalmus-50 .psalm}
@@ -915,10 +915,10 @@ Rex vero lætábitur in Deo, laudabúntur omnes qui jurant in eo : \* quia obstr
 ::: heading
 [Canticum trium Puerorum]{#canticum-trium-puerorum-benedictus-es .canticle}
 
-[Dan. 3, 53-57]{.citation}
+[Dan. 3, 52-57]{.citation}
 :::
 
-<!-- sic: for 52-57 -->
+<!-- corr: printed 53-57 -->
 
 [B]{.lettrine}enedíctus es, Dómine, Deus patrum nostrórum : \* et laudábilis, et gloriósus, et superexaltátus in sǽcula.
 
@@ -2381,4 +2381,4 @@ Orémus.
 
 [Pater](01-ordinarium.md#pater-noster), [Ave](01-ordinarium.md#ave-maria) [et]{.rubric} [Credo.](01-ordinarium.md#credo)
 
-[¶ Psalmi de Dominica superius appositi dicuntur ad Completorium, etiam in ultimo triduo Majoris Hebdomadæ atque in Festo et per Octavam Paschatis usque ad Feriam VI inclusive, servato quidem ritu, qui in Proprio de Tempore indicatur : itemque dicuntur, adhibita simul Antiphona juxta diversitatem Temporis assignata, post utrasque Vesperas in [Dominica infra Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#dominica-infra-octavam-ascensionis-ad-matutinum), in [Feria VI post Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#feria-vi-post-octavam-ascensionis-ad-matutinum), in Duplicibus I vel II classis, in Festis novem Lectionem <!-- sic: for Lectionum --> Domini, beatæ <!-- brev_2-2.pdf p. 30 = p. 80 -->[]{#pg-80} Mariæ Virginis, Angelorum, sancti Joannis Baptistæ, sancti Joseph, Apostolorum, Evangelistarum, et per Octavas privilegiatas; si tamen præcedentes I Vesperæ de eis integræ vel saltem a Capitulo sint celebratæ, ac II Vesperæ de ipsis integræ fuerint persolutæ.]{.rubric}
+[¶ Psalmi de Dominica superius appositi dicuntur ad Completorium, etiam in ultimo triduo Majoris Hebdomadæ atque in Festo et per Octavam Paschatis usque ad Feriam VI inclusive, servato quidem ritu, qui in Proprio de Tempore indicatur : itemque dicuntur, adhibita simul Antiphona juxta diversitatem Temporis assignata, post utrasque Vesperas in [Dominica infra Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#dominica-infra-octavam-ascensionis-ad-matutinum), in [Feria VI post Octavam Ascensionis](25-dominica-infra-octavam-ascensionis.md#feria-vi-post-octavam-ascensionis-ad-matutinum), in Duplicibus I vel II classis, in Festis novem Lectionum <!-- corr: printed Lectionem --> Domini, beatæ <!-- brev_2-2.pdf p. 30 = p. 80 -->[]{#pg-80} Mariæ Virginis, Angelorum, sancti Joannis Baptistæ, sancti Joseph, Apostolorum, Evangelistarum, et per Octavas privilegiatas; si tamen præcedentes I Vesperæ de eis integræ vel saltem a Capitulo sint celebratæ, ac II Vesperæ de ipsis integræ fuerint persolutæ.]{.rubric}

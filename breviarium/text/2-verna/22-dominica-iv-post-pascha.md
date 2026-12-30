@@ -120,7 +120,7 @@ Te Deum laudámus.
 [AD LAUDES]{#dominica-iv-post-pascha-ad-laudes .hour}
 :::
 
-[[Ant.]{.rubric} Alleluja <!-- sic: for Allelúja --> [cum Psalmis de Dominica 1 loco. 49]{.rubric}](02-psalterium-dominica.md#psalterium-dominica-ad-laudes)
+[[Ant.]{.rubric} Allelúja <!-- corr: printed Alleluja --> [cum Psalmis de Dominica 1 loco. 49]{.rubric}](02-psalterium-dominica.md#psalterium-dominica-ad-laudes)
 
 ::: heading
 [Capitulum]{#dominica-iv-post-pascha-capitulum .capitulum} [Jac. 1, 17]{.citation}
@@ -514,7 +514,7 @@ Sinceritátis ázyma.
 O vera cæli víctima, \
 Subjécta cui sunt tártara, \
 Solúta mortis víncula, \
-Recépta vitæ prǽmia, <!-- sic: for prǽmia. -->
+Recépta vitæ prǽmia. <!-- corr: printed prǽmia, -->
 
 Victor, subáctis ínferis, \
 Trophǽa Christus éxplicat; \

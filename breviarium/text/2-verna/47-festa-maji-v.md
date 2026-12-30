@@ -360,7 +360,7 @@ Amen.
 
 [Deinde Commemoratio S. Pudentianæ Virg. :]{.rubric}
 
-[Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja <!-- sic: full stop wanting -->
+[Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum, allelúja. <!-- corr: printed allelúja -->
 
 ℣. [Spécie tua et.](58-commune-virginum.md#versus-specie-tua)
 
@@ -423,7 +423,7 @@ Amen.
 ::: heading
 [Homilía sancti Leónis Papæ]{.source}
 
-[Sermo 2 in anivettario <!-- sic: for anniversario --> assumpt. suæ, ante medium]{.citation}
+[Sermo 2 in anniversario <!-- corr: printed anivettario --> assumpt. suæ, ante medium]{.citation}
 :::
 
 [C]{.lettrine image="../../images/initials/C.png"}um, sicut evangélica lectióne reserátum est, interrogásset Dóminus discípulos, quem ipsum (multis divérsa opinántibus) créderent; respondissétque beátus Petrus, dicens : Tu es Christus Fílius Dei vivi; Dóminus ait : Beátus es, Simon Bar-Jona, quia caro <!-- brev_2-20.pdf p. 42 = p. 992 -->[]{#pg-992} et sanguis non revelávit tibi, sed Pater meus, qui in cælis est : et ego dico tibi, quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam, et portæ ínferi non prævalébunt advérsus eam. Et tibi dabo claves regni cælórum : et quodcúmque ligáveris super terram, erit ligátum et in cælis : et quodcúmque sólveris super terram, erit solútum et in cælis. Manet ergo disposítio veritátis, et beátus Petrus, in accépta fortitúdine petræ persevérans, suscépta Ecclésiæ gubernácula non relíquit.

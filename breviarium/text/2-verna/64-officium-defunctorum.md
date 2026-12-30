@@ -440,7 +440,7 @@ Neque habitábit juxta te malígnus : \* neque permanébunt injústi ante óculo
 
 Odísti omnes, qui operántur iniquitátem : \* perdes omnes, qui loquúntur mendácium.
 
-Virum sánguinum et dolósum abominábitur Dóminus : \* ego autem in multitúdine misericórdiæ tuæ, <!-- sic: comma for full stop -->
+Virum sánguinum et dolósum abominábitur Dóminus : \* ego autem in multitúdine misericórdiæ tuæ. <!-- corr: printed tuæ, -->
 
 Introíbo in domum tuam : \* adorábo ad templum sanctum tuum in timóre tuo.
 

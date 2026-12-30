@@ -146,7 +146,7 @@ Dirumpámus víncula eórum : * et projiciámus a nobis jugum ipsórum.
 
 Qui hábitat in cælis, irridébit eos : * et Dóminus subsannábit eos.
 
-Tunc loquébar <!-- sic: for loquétur --> ad eos in ira sua, * et in furóre suo conturbábit eos.
+Tunc loquétur <!-- corr: printed loquébar --> ad eos in ira sua, * et in furóre suo conturbábit eos.
 
 Ego autem constitútus sum Rex ab eo super Sion montem sanctum ejus, * prǽdicans præcéptum ejus.
 
@@ -602,7 +602,7 @@ Ant: Lux perpétua lucébit Sanctis tuis, Dómine, et ætérnitas témporum, all
 
 ⟦C68⟧
 
-= variant: Si non fuerint Pontifiecs <!-- sic: for Pontifices -->
+= variant: Si non fuerint Pontifices <!-- corr: printed Pontifiecs -->
 = oration: 2 — Oratio
 
 ^D^eus, qui nos concédis sanctórum Mártyrum tuórum {N.} et {N.} natalítia cólere : da nobis in ætérna beatitúdine de eórum societáte gaudére. Per Dóminum.

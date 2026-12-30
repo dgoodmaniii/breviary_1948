@@ -369,7 +369,7 @@ def table(lines, stem, k):
     tab = f'\\begin{{tabular}}{{{spec}}}\n' + body([up]) + '\n' + body(cells[1:]) + '\n\\end{tabular}'
     if n == 14:
         tab = '\\rotatebox{90}{' + tab + '}'
-    return '\\begin{widetable}' + (r'\scriptsize' if n == 10 else r'\tabcolsep=2.1pt' if n == 14 else '') + head + '\n' + tab + '\n\\end{widetable}'
+    return '\\begin{widetable}' + (r'\scriptsize\tabcolsep=2.1pt' if n == 10 else r'\tabcolsep=2.1pt' if n == 14 else '') + head + '\n' + tab + '\n\\end{widetable}'
 
 
 PIC = dict(headpiece='headpiece', picture='illustration')

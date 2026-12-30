@@ -370,9 +370,7 @@ Sacrifícium Deo spíritus contribulátus : \* cor contrítum, et humiliátum, D
 
 Benígne fac, Dómine, in bona voluntáte tua Sion : \* ut ædificéntur muri Jerúsalem.
 
-Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : \* tunc impónent super altáre tuum vítulos.
-
-<!-- brev_4-3.pdf p. 39 = p. 139 -->[]{#pg-139}
+Tunc acceptábis sacrifícium justítiæ, oblatiónes, <!-- brev_4-3.pdf p. 39 = p. 139 -->[]{#pg-139} et holocáusta : \* tunc impónent super altáre tuum vítulos.
 
 [Ant.]{.antiphon} Acceptábis sacrifícium justítiæ super altáre tuum, Dómine.
 
@@ -1153,6 +1151,8 @@ Orémus.
 [D]{.lettrine}ómine, Deus omnípotens, qui ad princípium hujus diéi nos perveníre fecísti : tua nos hódie salva virtúte; ut in hac die ad nullum declinémus peccátum, sed semper ad tuam justítiam faciéndam nostra procédant elóquia, dirigántur cogitatiónes et ópera. Per Dóminum. ℟. Amen.
 
 ℣. Dóminus vobíscum.
+
+℣. Benedicámus Dómino.
 
 [Deinde in Choro legitur Martyrologium. Postea Hebdomadarius dicit :]{.rubric}
 

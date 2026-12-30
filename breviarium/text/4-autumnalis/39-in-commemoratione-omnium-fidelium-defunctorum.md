@@ -40,7 +40,7 @@ Orémus.
 [Oratio]{#oratio-commemoratione-omnium-fidelium-defunctorum .oration}
 :::
 
-[F]{.lettrine}idélium, Deus, ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum : ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur : Qui vivis et regnas. ℟. Amen.
+[F]{.lettrine}idélium, Deus, ómnium cónditor et redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum : ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur : Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.
 
 ℣. Réquiem ætérnam dona eis, Dómine. ℟. Et lux perpétua lúceat eis.
 

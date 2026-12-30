@@ -110,11 +110,11 @@ Amen.
 [AD MATUTINUM]{#commune-non-virginum-ad-matutinum .hour}
 :::
 
-[Invitat.]{.invitatory} Laudémus Deum nostrum \* In confessióne beátæ [N.]{.rubric}
+[Invitat.]{.invitatory} Laudémus Deum nostrum \* In confessióne beátæ [N.]{.rubric} [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
 [Si fuerint plures non Virg. :]{.rubric}
 
-[Invitat.]{.invitatory} Laudémus Deum nostrum \* In confessióne beatárum [N.]{.rubric} et [N.]{.rubric} [Ps. 94]{.rubric} [Veníte, exsultémus.](01-ordinarium.md#psalmus-94)
+[Invitat.]{.invitatory} Laudémus Deum nostrum \* In confessióne beatárum [N.]{.rubric} et [N.]{.rubric} [(T. P.]{.rubric} Allelúja.[)]{.rubric} [Ps. 94]{.rubric} [Veníte, exsultémus.](01-ordinarium.md#psalmus-94)
 
 ::: heading
 [Hymnus]{.hymn}

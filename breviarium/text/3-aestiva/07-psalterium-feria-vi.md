@@ -409,6 +409,10 @@ Et cognóscant quia nomen tibi Dóminus : \* tu solus Altíssimus in omni terra.
 
 [In feriali Officio et in Festis :]{.rubric} ℣. Cognóscant quia nomen tibi Dóminus. ℟. Tu solus Altíssimus super omnem terram.
 
+::: heading
+[In Officio novem Lectionum]{.office}
+:::
+
 [Absolutio.]{.absolution} [A vínculis.](01-ordinarium.md#absolutio-a-vinculis)
 
 [Bened. 7]{.blessing} [Evangélica léctio.](01-ordinarium.md#benedictiones-iii-nocturni) [8]{.blessing} [In Festis Domini :]{.rubric} [Divínum auxílium.](01-ordinarium.md#benedictio-viii) [In Festis B. M. V. :]{.rubric} [Cujus festum cólimus, ipsa Virgo.](01-ordinarium.md#benedictio-viii) [In Festis Sanctorum :]{.rubric} [Cujus [(vel]{.rubric} Quorum [aut]{.rubric} Quarum[)]{.rubric} festum cólimus.](01-ordinarium.md#benedictio-viii) [9]{.blessing} [Ad societátem.](01-ordinarium.md#benedictio-ix) [(]{.rubric}[Per evangélica dicta.](01-ordinarium.md#benedictio-ix)[)]{.rubric}

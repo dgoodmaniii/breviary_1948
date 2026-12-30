@@ -378,6 +378,8 @@ Ant: Ne táceas, Deus, quóniam inimíci tui extulérunt caput.
 
 {In feriali Officio et in Festis :} ℣. Cognóscant quia nomen tibi Dóminus. ℟. Tu solus Altíssimus super omnem terram.
 
+= office: In Officio novem Lectionum
+
 {abs|Absolutio.} [A vínculis.](#absolutio-a-vinculis)
 
 {ben|Bened. 7} [Evangélica léctio.](#benedictiones-iii-nocturni) {ben|8} {In Festis Domini :} [Divínum auxílium.](#benedictio-viii) {In Festis B. M. V. :} [Cujus festum cólimus, ipsa Virgo.](#benedictio-viii) {In Festis Sanctorum :} [Cujus {(vel} Quorum {aut} Quarum{)} festum cólimus.](#benedictio-viii) {ben|9} [Ad societátem.](#benedictio-ix) {(}[Per evangélica dicta.](#benedictio-ix){)}

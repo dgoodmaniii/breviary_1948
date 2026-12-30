@@ -7,9 +7,9 @@
 
 ℣. [Deus, in adjutórium.](#deus-in-adjutorium)
 
-{Invitatorium et Hymnus dicuntur quotidie de Feria currenti, ut in Psalterio hic et alibi apponuntur.}
-
 = variant: In Officio feriali
+
+{Invitatorium et Hymnus dicuntur quotidie de Feria currenti, ut in Psalterio hic et alibi apponuntur.}
 
 @invitatorium-venite-exsultemus@{inv|Invitat.} Veníte, * Exsultémus Dómino. {ps|Ps. 94} [Veníte, exsultémus.](#psalmus-94)
 

@@ -1183,6 +1183,8 @@ Orémus.
 
 ℣. Dóminus vobíscum.
 
+℣. Benedicámus Dómino.
+
 [Deinde in Choro legitur Martyrologium. Postea Hebdomadarius dicit :]{.rubric}
 
 ℣. Pretiósa in conspéctu Dómini. ℟. Mors Sanctórum ejus.

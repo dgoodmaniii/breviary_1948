@@ -940,6 +940,8 @@ Orémus.
 
 ℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.
 
+℣. Benedicámus Dómino. ℟. Deo grátias.
+
 ℣. Fidélium ánimæ per misericórdiam Dei requiéscant in pace. ℟. Amen.
 
 [Deinde dicitur tantum]{.rubric} [Pater noster](#pater-noster) [secreto, nisi sequatur alia Hora.]{.rubric}

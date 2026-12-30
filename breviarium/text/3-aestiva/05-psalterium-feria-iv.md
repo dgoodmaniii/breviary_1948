@@ -1150,6 +1150,8 @@ Orémus.
 
 ℣. Dóminus vobíscum.
 
+℣. Benedicámus Dómino.
+
 [In Choro Martyrologium :]{.rubric}
 
 ℣. Pretiósa in conspéctu Dómini. ℟. Mors Sanctórum ejus.

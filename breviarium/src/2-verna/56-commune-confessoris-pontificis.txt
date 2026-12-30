@@ -614,7 +614,7 @@ Ant: Dómine, iste Sanctus habitábit in tabernáculo tuo, operátus est ⟦C96�
 
 ℣. Justum dedúxit Dóminus per vias rectas. {(T. P.} Allelúja.{)} ℟. Et osténdit illi regnum Dei. {(T. P.} Allelúja.{)}
 
-@commune-confessoris-pontificis-antiphona-amavit@{Ad Magnif.} Ant: Amávit eum Dóminus, * et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.
+@commune-confessoris-pontificis-antiphona-amavit@{Ad Magnif.} Ant: Amávit eum Dóminus, * et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum. {(T. P.} Allelúja.{)}
 
 {Sequens Antiphona dicitur ad Magnificat in II Vesperis pro solis Summis Pontificibus. Si vero agenda sit Commemoratio alterius Summi Pontificis, sumitur Antiphona} [Amávit,](#commune-confessoris-pontificis-antiphona-amavit) {ut supra.}
 

@@ -1885,7 +1885,7 @@ Spera in Deo, quóniam adhuc confitébor illi : \* salutáre vultus mei, et Deus
 
 [C]{.lettrine}hristus resurréxit a mórtuis primítiæ dormiéntium : quóniam quidem per hóminem mors, et per hóminem resurréctio mortuórum. Et sicut in Adam omnes moriúntur, ita et in Christo omnes vivificabúntur.
 
-℟. [br.]{.responsory} Surréxit Dóminus vere, \* Allelúja, allelúja. Surréxit. ℣. Et appáruit Simóni. Allelúja, allelúja. Glória Patri. Surréxit.
+℟. [br.]{.responsory} Surréxit Dóminus vere, \* Allelúja, allelúja. Surréxit Dóminus vere, allelúja, allelúja. ℣. Et appáruit Simóni. Allelúja, allelúja. Glória Patri. Surréxit.
 
 ℣. Gavísi sunt discípuli, allelúja. ℟. Viso Dómino, allelúja.
 

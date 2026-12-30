@@ -739,7 +739,7 @@ Amen.
 
 ℣. Justum dedúxit Dóminus per vias rectas. [(T. P.]{.rubric} Allelúja.[)]{.rubric} ℟. Et osténdit illi regnum Dei. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
-[]{#commune-confessoris-pontificis-antiphona-amavit}[Ad Magnif.]{.rubric} [Ant.]{.antiphon} Amávit eum Dóminus, \* et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.
+[]{#commune-confessoris-pontificis-antiphona-amavit}[Ad Magnif.]{.rubric} [Ant.]{.antiphon} Amávit eum Dóminus, \* et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum. [(T. P.]{.rubric} Allelúja.[)]{.rubric}
 
 [Sequens Antiphona dicitur ad Magnificat in II Vesperis pro solis Summis Pontificibus. Si vero agenda sit Commemoratio alterius Summi Pontificis, sumitur Antiphona]{.rubric} [Amávit,](#commune-confessoris-pontificis-antiphona-amavit) [ut supra.]{.rubric}
 

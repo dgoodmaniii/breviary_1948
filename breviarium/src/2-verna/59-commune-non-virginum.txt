@@ -86,11 +86,11 @@
 
 = hour: AD MATUTINUM #commune-non-virginum-ad-matutinum
 
-{inv|Invitat.} Laudémus Deum nostrum * In confessióne beátæ {N.}
+{inv|Invitat.} Laudémus Deum nostrum * In confessióne beátæ {N.} {(T. P.} Allelúja.{)}
 
 {Si fuerint plures non Virg. :}
 
-{inv|Invitat.} Laudémus Deum nostrum * In confessióne beatárum {N.} et {N.} {Ps. 94} [Veníte, exsultémus.](#psalmus-94)
+{inv|Invitat.} Laudémus Deum nostrum * In confessióne beatárum {N.} et {N.} {(T. P.} Allelúja.{)} {Ps. 94} [Veníte, exsultémus.](#psalmus-94)
 
 = hymn: Hymnus
 

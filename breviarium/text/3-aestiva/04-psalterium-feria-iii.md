@@ -1063,6 +1063,8 @@ Orémus.
 
 ℣. Benedicámus Dómino.
 
+[In Choro Martyrologium.]{.rubric}
+
 ℣. Pretiósa in conspéctu Dómini. ℟. Mors Sanctórum ejus.
 
 [Et absolute, sine]{.rubric} Orémus :

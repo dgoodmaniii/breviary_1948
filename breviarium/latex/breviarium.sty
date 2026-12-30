@@ -213,13 +213,10 @@
   \par\init@lines=#1\relax
   \settowidth\init@wd{#2}\advance\init@wd 1.6pt
   \hangindent\init@wd \hangafter-#1\relax
-  \ifnum#1>2 \clubpenalties3 \@M\@M\z@ \else \clubpenalties2 \@M\z@ \fi % keep its lines together
+  \clubpenalties2 \@M\z@                                % keep its lines together
   \noindent \kern\init@shift
   \hbox to \z@{\hss\smash{\lower\numexpr#1-1\relax\baselineskip\hbox{#2}}\kern1.6pt}}
 \newcommand\Initial[1]{\init@start2{\gothic\fontsize{23}{23}\selectfont\color{rubric}#1}}
-% where the 1948 edition has a woodcut: the same Gothic, over three lines.  #2, the
-% name of the old picture in images/initials/, is not used.
-\newcommand\CutInitial[2]{\init@start3{\gothic\fontsize{38}{38}\selectfont\color{rubric}#1}}
 % a paragraph shorter than its initial is filled up with blank lines
 \newcommand\EndInitial{\par
   \ifnum\prevgraf<\init@lines

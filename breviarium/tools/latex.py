@@ -275,7 +275,7 @@ def initial(b):
     if not m:
         return '', '', b
     seen['initial'] += 1
-    cmd = rf'\CutInitial{{{m[4]}}}{{{m[4]}{m[5] or ""}}}' if m[3] else rf'\Initial{{{m[4]}}}'
+    cmd = rf'\Initial{{{m[4]}}}'                        # woodcuts of the 1948 edition too
     return m[1], cmd + ('*~' if m[2] else ''), b[m.end():]
 
 

@@ -224,6 +224,18 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 4 Autumnalis | [Psalterium: Feria V](text/4-autumnalis/06-psalterium-feria-v.md) | 169–202 | done |
 | 4 Autumnalis | [Psalterium: Feria VI](text/4-autumnalis/07-psalterium-feria-vi.md) | 203–240 | done |
 | 4 Autumnalis | [Psalterium: Sabbato](text/4-autumnalis/08-psalterium-sabbato.md) | 240–277 | done |
+| 4 Autumnalis | [Dominicæ I–II Septembris](text/4-autumnalis/09-dominicae-i-ii-septembris.md) | 278–298 | done |
+| 4 Autumnalis | [Dominicæ III–V Septembris; Quatuor Tempora](text/4-autumnalis/10-dominicae-iii-v-septembris.md) | 298–331 | done |
+| 4 Autumnalis | [Dominicæ I–II Octobris](text/4-autumnalis/11-dominicae-i-ii-octobris.md) | 331–353 | done |
+| 4 Autumnalis | [Dominicæ III–IV Octobris](text/4-autumnalis/12-dominicae-iii-iv-octobris.md) | 353–374 | done |
+| 4 Autumnalis | [Dominica V Octobris](text/4-autumnalis/13-dominica-v-octobris.md) | 374–383 | done |
+| 4 Autumnalis | [Dominica I Novembris](text/4-autumnalis/14-dominica-i-novembris.md) | 384–394 | done |
+| 4 Autumnalis | [Dominica II Novembris](text/4-autumnalis/15-dominica-ii-novembris.md) | 394–404 | done |
+| 4 Autumnalis | [Dominica III Novembris](text/4-autumnalis/16-dominica-iii-novembris.md) | 404–415 | done |
+| 4 Autumnalis | [Dominica IV Novembris](text/4-autumnalis/17-dominica-iv-novembris.md) | 416–425 | done |
+| 4 Autumnalis | [Dominica V Novembris](text/4-autumnalis/18-dominica-v-novembris.md) | 425–434 | done |
+| 4 Autumnalis | [Homiliæ et Orationes in Dominicis post Pentecosten](text/4-autumnalis/19-homiliae-post-pentecosten.md) | 434–466 | done |
+| 4 Autumnalis | [Proprium Sanctorum: Festa Augusti](text/4-autumnalis/20-festa-augusti.md) | 467–476 | done |
 | 4 Autumnalis | the rest | | to do |
 
 The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. The scan of volume 3 likewise begins at p. 1 and ends at p. [280]. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

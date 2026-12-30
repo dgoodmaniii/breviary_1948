@@ -1,6 +1,6 @@
 # Misprints and irregularities kept as printed (*sic*)
 
-Every place marked `<!-- sic: … -->` in the transcription, 468 in all. Each one has been checked by eye against the scan. The text follows the print; the note says what was expected or what is irregular. **[sic]** stands right after the place. Page numbers in brackets belong to the Common of Saints and the appendices. Many pages are printed from the same plates in several volumes, so the same misprint often returns.
+Every place marked `<!-- sic: … -->` in the transcription, 467 in all. Each one has been checked by eye against the scan. The text follows the print; the note says what was expected or what is irregular. **[sic]** stands right after the place. Page numbers in brackets belong to the Common of Saints and the appendices. Many pages are printed from the same plates in several volumes, so the same misprint often returns.
 
 ## Volume 1, Pars Hiemalis (129)
 
@@ -261,7 +261,7 @@ Every place marked `<!-- sic: … -->` in the transcription, 468 in all. Each on
 | [268] | [Ordo Commendationis animæ](text/2-verna/67-ordo-commendationis-animae.md) | … Offeréntes. Deinde Kýrie, eléison, Christe, eléison. Kýrie. eléison. **[sic]** | comma and full stop so printed |
 | [305] | [Benedictiones variæ; Formulæ brevissimæ](text/2-verna/72-benedictiones-variae-et-formulae-brevissimae.md) | … rubric: impertiendæ Tertiariis sæcularibus in confessionali #formula-absolutionis-generalis Auctoritate **[sic]** a Summis Pontifícibus mihi | no accent |
 
-## Volume 3, Pars Æstiva (144)
+## Volume 3, Pars Æstiva (143)
 
 | Page | Section | Text as printed | Note |
 |---|---|---|---|
@@ -337,7 +337,6 @@ Every place marked `<!-- sic: … -->` in the transcription, 468 in all. Each on
 | 611 | [Festa Junii : 2–11 Junii](text/3-aestiva/22-festa-junii-i.md) | … vicérunt regna : operáti sunt justítiam. — Quórum **[sic]**. Glória Patri. Quorum. | for Quorum |
 | 628 | [Festa Junii : 12–18 Junii](text/3-aestiva/23-festa-junii-ii.md) | … fidélis, supra multa te constítuam, intra in gaúdium **[sic]** Dómini tui. | for gáudium |
 | 632 | [Festa Junii : 19–23 Junii](text/3-aestiva/24-festa-junii-iii.md) | … allátum divínum Panem, quem ore súmere nequíbat, pectóri **[sic]** saltem extérius admovéret. Quod | for péctori |
-| 632 | [Festa Junii : 19–23 Junii](text/3-aestiva/24-festa-junii-iii.md) | … habébant. Quare, cum Astásius comes in bellum profícisci **[sic]** vellet, hanc occasiónem perdéndi | for proficísci |
 | 638 | [Festa Junii : 19–23 Junii](text/3-aestiva/24-festa-junii-iii.md) | … ℣. Justum dedúxit. Ad Bened. Ant: Euge, seve **[sic]** bone * et fidélis, | for serve |
 | 649 | [In Nativitate S. Joannis Baptistæ](text/3-aestiva/25-in-nativitate-s-joannis-baptistae.md) | … diébus Jóakim fílii Josíæ regis Juda, usque da **[sic]** consummatiónem undécimi anni Sedecíæ | for ad |
 | 650 | [In Nativitate S. Joannis Baptistæ](text/3-aestiva/25-in-nativitate-s-joannis-baptistae.md) | … vidébo : * quóniam non Deus volens uniquitátem **[sic]** tu es. | for iniquitátem |

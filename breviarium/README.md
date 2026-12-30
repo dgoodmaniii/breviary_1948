@@ -6,6 +6,8 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 
 The PDFs are in `pdf/`: one for each volume, and `breviarium-0-praeliminaria.pdf`, which holds the front matter of volume 1 and, once only, the offices and prayers printed at the end of all four (the Little Office and the grace at meals with the parts proper to each season). Keep the five in the same folder: their links go from one to another, and a page in another volume is given with its name (Præl., Hiem., Vern., Æst., Aut.). Outside the Psalter, a psalm that stands there word for word is given by its opening words and page. The Markdown keeps the arrangement of the printed book.
 
+The sources of the PDFs are in `latex/`: `latex/<volume>/*.tex` are written from `src/` by `python3 tools/latex.py` (do not edit them), and all the typography is in `latex/breviarium.sty`, where every kind of heading is an instance of LaTeX's `heading` template (`\DeclareInstance`, `\EditInstance`). `latex/make.sh` typesets them (LuaLaTeX, TeX Live 2026 or later). Page numbers in cross-references are those of the new setting.
+
 ## State of the work
 
 | Volume | Section | Printed pages | State |

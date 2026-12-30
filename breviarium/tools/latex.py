@@ -194,6 +194,25 @@ def inline(s, gothic=False):
     return Run(s, gothic).go()
 
 
+# Crosses where he who prays signs himself.  The print has none in these places; its general rubrics
+# ask for one on the lips and for the great one (XIII, 1; XV, 2), use for the one on the heart.
+SIGNS = {'☩': r'\signself{}', '✚': r'\signlips{}', '☨': r'\signheart{}'}
+ADJUTORIUM = re.compile(r'\d+-(ordinarium|psalterium|sabbato-sancto|dominica-resurrectionis)')   # at Prime and Compline
+
+
+def signs(b, stem):
+    n = [0] * 4
+    # not where the verse is part of a responsory, said to be left out, or among the Preces
+    b, n[0] = re.subn(r'((?:^\^D\^|^@domine-labia-mea@\^D\^|℣\. \[?D)ómine, lábia mea)(?=\.| apéries\.)', r'\1 ✚', b, flags=re.M)
+    b, n[1] = re.subn(r'(℣\. \[?Deus,?) (?=in adjutórium(?:\.| meum inténde\. ℟\. (?:⟦\d+⟧ ?)?Dómine, ad adjuvándum me (?:⟦\d+⟧ ?)?festína\.(?! \{Et dicitur ter| ℣\. Sanctus Deus)))', r'\1 ☩ ', b)
+    if ADJUTORIUM.match(stem):
+        b, n[2] = re.subn(r'(℣\. Adjutórium) (?=nostrum(?:\.| in nómine Dómini))', r'\1 ☩ ', b)
+    b, n[3] = re.subn(r'(℣\. Convérte nos,) (?=Deus(?:\.|, salutáris))', r'\1 ☨ ', b)
+    for k, x in zip(('labia', 'Deus in adj.', 'Adjutorium', 'Converte'), n):
+        seen['cross: ' + k] += x
+    return b
+
+
 class Run:
     def __init__(self, s, gothic):
         self.s, self.g = s, gothic
@@ -236,6 +255,10 @@ class Run:
                 n = 'Vbar' if c == '℣' else 'Rbar'
                 m = re.compile(r'(.\.) ?|.').match(s, i)
                 out.append(rf'\{n}~' if m[1] and m[0][-1] == ' ' else rf'\{n}{{}}' if m[1] else rf'\{n[0]}sign{{}}')
+            elif c in SIGNS:
+                out.append(SIGNS[c])
+                i += 1
+                continue
             elif c == '✠':
                 out.append(r'\crux{}')
                 i += 1
@@ -383,6 +406,7 @@ def block(b, stem, k):
     b = re.sub(r'\s*<!--.*?-->', '', b, flags=re.S).strip()
     if not b:
         return ''
+    b = signs(b, stem)
     b = re.sub(r'^\{(\^\w\^)', r'\1{', b)              # an initial that opens a rubric
     lead = ''
     while m := re.match(r'⟦([^⟧]+)⟧\s*(?=$|[=/|!-] )', b):

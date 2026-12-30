@@ -1,0 +1,1 @@
+`Symbola_hint.ttf`: Symbola 9.17 by George Douros, from Ubuntu's package `fonts-symbola` 2.60-1.1. "Fonts are free for any use; they may be opened, edited, modified, regenerated, packaged and redistributed." The three crosses of the edition are taken from it.

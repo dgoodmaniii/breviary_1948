@@ -48,8 +48,7 @@
 / Sis meta nostris córdibus,
 / Sis lacrimárum gáudium,
 / Sis dulce vitæ prǽmium.
-
-/- Amen.
+/ Amen.
 
 ℣. Ascéndit Deus in jubilatióne, allelúja. ℟. Et Dóminus in voce tubæ, allelúja.
 
@@ -69,8 +68,7 @@
 / Qui victor in cælum redis,
 / Cum Patre, et almo Spíritu,
 / In sempitérna sǽcula.
-
-/- Amen.
+/ Amen.
 
 = hour: AD MATUTINUM #in-ascensione-domini-ad-matutinum
 
@@ -117,8 +115,7 @@
 / Qui victor in cælum redis,
 / Cum Patre, et almo Spíritu,
 / In sempitérna sǽcula.
-
-/- Amen.
+/ Amen.
 
 = nocturn: In I Nocturno #in-ascensione-domini-in-i-nocturno
 
@@ -534,8 +531,7 @@ Te Deum laudámus.
 / Sis meta <!-- corr: printed metas --> nostris córdibus,
 / Sis lacrimárum gáudium,
 / Sis dulce vitæ prǽmium.
-
-/- Amen.
+/ Amen.
 
 ℣. Dóminus in cælo, allelúja. ℟. Parávit sedem suam, allelúja.
 

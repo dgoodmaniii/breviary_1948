@@ -189,9 +189,8 @@ Credámus omni témpore.
 Deo Patri sit glória, \
 Et Fílio qui a mórtuis \
 Surréxit, ac Paráclito, \
-In sæculórum sǽcula.
-
-/- Amen.
+In sæculórum sǽcula. \
+Amen.
 
 [Sic terminantur omnes Hymni usque ad Nonam Sabbati sequentis inclusive.]{.rubric}
 
@@ -260,9 +259,8 @@ Joéle teste cómprobans.
 <!-- brev_2-14.pdf p. 8 = p. 658 -->[]{#pg-658}Deo Patri sit glória, \
 Et Fílio, qui a mórtuis \
 Surréxit, ac Paráclito, \
-In sæculórum sǽcula.
-
-/- Amen.
+In sæculórum sǽcula. \
+Amen.
 
 ::: heading
 [Ad Nocturnum]{#dominica-pentecostes-ad-nocturnum .nocturn}
@@ -573,9 +571,8 @@ Et da quiéta témpora.
 Deo Patri sit glória, \
 Et Fílio, qui a mórtuis \
 Surréxit, ac Paráclito, \
-In sæculórum sǽcula.
-
-/- Amen.
+In sæculórum sǽcula. \
+Amen.
 
 ℣. Repléti sunt omnes Spíritu Sancto, allelúja. ℟. Et cœpérunt loqui, allelúja.
 
@@ -638,9 +635,8 @@ Credámus omni témpore.
 Deo Patri sit glória, \
 Et Fílio, qui a mórtuis \
 Surréxit, ac Paráclito, \
-In sæculórum sǽcula.
-
-/- Amen.
+In sæculórum sǽcula. \
+Amen.
 
 [Ant.]{.antiphon} Spíritus Dómini \* replévit orbem terrárum, allelúja.
 
@@ -893,9 +889,8 @@ Credámus omni témpore.
 Deo Patri sit glória, \
 Et Fílio, qui a mórtuis \
 Surréxit, ac Paráclito, \
-In sæculórum sǽcula.
-
-/- Amen.
+In sæculórum sǽcula. \
+Amen.
 
 ℣. Loquebántur váriis linguis Apóstoli, allelúja. ℟. Magnália Dei, allelúja.
 

@@ -55,9 +55,8 @@ Dites beáto lúmine.
 Tu, dux ad astra et sémita, \
 Sis meta nostris córdibus, \
 Sis lacrimárum gáudium, \
-Sis dulce vitæ prǽmium.
-
-/- Amen.
+Sis dulce vitæ prǽmium. \
+Amen.
 
 ℣. Ascéndit Deus in jubilatióne, allelúja. ℟. Et Dóminus in voce tubæ, allelúja.
 
@@ -78,9 +77,8 @@ Sis dulce vitæ prǽmium.
 Jesu, tibi sit glória, \
 Qui victor in cælum redis, \
 Cum Patre, et almo Spíritu, \
-In sempitérna sǽcula.
-
-/- Amen.
+In sempitérna sǽcula. \
+Amen.
 
 ::: heading
 [AD MATUTINUM]{#in-ascensione-domini-ad-matutinum .hour}
@@ -130,9 +128,8 @@ Reddas corónas pérditas.
 Jesu, tibi sit glória, \
 Qui victor in cælum redis, \
 Cum Patre, et almo Spíritu, \
-In sempitérna sǽcula.
-
-/- Amen.
+In sempitérna sǽcula. \
+Amen.
 
 ::: heading
 [In I Nocturno]{#in-ascensione-domini-in-i-nocturno .nocturn}
@@ -605,9 +602,8 @@ Dites beáto lúmine.
 Tu, dux ad astra, et sémita, \
 Sis meta <!-- corr: printed metas --> nostris córdibus, \
 Sis lacrimárum gáudium, \
-Sis dulce vitæ prǽmium.
-
-/- Amen.
+Sis dulce vitæ prǽmium. \
+Amen.
 
 ℣. Dóminus in cælo, allelúja. ℟. Parávit sedem suam, allelúja.
 

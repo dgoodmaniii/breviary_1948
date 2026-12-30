@@ -398,7 +398,11 @@ def block(b, stem, k):
     if lines[0].startswith('/ ') or lines[0] == '/':
         lines = [re.sub(r'^(⟦[^⟧]+⟧)?/ ?', r'\1', ln) for ln in lines]
         pre, init, lines[0] = initial(lines[0])
-        body = '\\\\\n'.join(inline(lower(ln) if k else body1(ln, init)) for k, ln in enumerate(lines))
+        body = [inline(lower(ln) if k else body1(ln, init)) for k, ln in enumerate(lines)]
+        if len(lines) <= 12 and 'eléison' not in b:     # a stanza is one paragraph; litanies keep their lines
+            seen['stanza'] += 1
+            return lead + inline(pre) + init + '\\versebar\n'.join(body) + ('\\EndInitial' if init else '')
+        body = '\\\\\n'.join(body)
         return lead + '\\begin{verse*}\n' + inline(pre) + (init or r'\versestart ') + body + ('\\EndInitial' if init else '') + '\n\\end{verse*}'
     if lines[0].startswith('| '):
         return lead + table(lines, stem, k)

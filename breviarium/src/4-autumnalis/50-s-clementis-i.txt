@@ -1,0 +1,225 @@
+= day: Die 23 Novembris #dies-23-novembris
+= feast: S. Clementis I ; rubric: Papæ et Mart. [[29]](#commune-unius-martyris) #s-clementis-i
+= rank: Duplex
+= hour: IN I VESPERIS #s-clementis-i-in-i-vesperis
+
+{Si I Vesperæ dicendæ sint integræ,} [{Añæ erunt de Laudibus 846;}](#s-clementis-i-ad-laudes) [{Psalmi ut in I Vesperis de Communi Apostolorum. [3]}](#commune-apostolorum)
+
+= capitulum: Capitulum ; citation: Jac. 1, 12
+
+^B^eátus vir, qui suffert tentatiónem : quóniam, cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se.
+
+= hymn: Hymnus #hymnus-deus-tuorum-militum-s-clementis
+
+/ ^D^eus, tuórum mílitum
+/ Sors et coróna, prǽmium,
+/ Laudes canéntes Mártyris
+/ Absólve nexu críminis.
+
+/ ^H^ic nempe mundi gáudia
+/ Et blanda fraudum pábula
+/ Imbúta felle députans,
+/ Pervénit ad cæléstia.
+
+/ ^P^œnas cucúrrit fórtiter
+/ Et sústulit viríliter,
+/ Fundénsque pro te sánguinem,
+/ Ætérna dona póssidet.
+
+/ ^O^b hoc precátu súpplici
+/ Te póscimus, piíssime :
+/ In hoc triúmpho Mártyris
+/ Dimítte noxam sérvulis.
+
+/ * ^L^aus et perénnis glória
+/ Patri sit, atque Fílio,
+/ Sancto simul Paráclito,
+/ In sempitérna sǽcula. Amen.
+
+℣. [Glória et honóre.](#versus-gloria-et-honore)
+
+{Ad Magnif.} Ant: Orémus omnes * ad Dóminum Jesum Christum, ut Confessóribus suis fontis venam apériat.
+
+= oration: Oratio #oratio-s-clementis-i
+
+^G^regem tuum, Pastor ætérne, placátus inténde : et per beátum Cleméntem Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastórem. Per Dóminum.
+
+@commemoratio-s-caeciliae@{Et fit Commem. [præced.](#s-caeciliae) :}
+
+Ant: Virgo gloriósa semper Evangélium Christi gerébat in péctore suo, et non diébus neque nóctibus a collóquiis divínis et oratióne cessábat.
+
+℣. [Diffúsa est grátia.](#versus-diffusa-est-gratia)
+
+⟦843⟧
+
+= oration: Oratio
+
+^D^eus, qui nos ánnua beátæ Cæcíliæ Vírginis et Mártyris tuæ solemnitáte lætíficas : da, ut, quam venerámur offício, étiam piæ conversatiónis sequámur exémplo. (Per Dóminum.)
+
+@s-felicitatis@{Deinde Commem. S. Felicitatis Mart. :}
+
+Ant: Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
+
+℣. [Spécie tua et.](#versus-specie-tua)
+
+= oration: Oratio #oratio-s-felicitatis
+
+^P^ræsta, quǽsumus, omnípotens Deus : ut, beátæ Felicitátis Mártyris tuæ solémnia recenséntes, méritis ipsíus protegámur et précibus. Per Dóminum.
+
+{Completorium de Feria.}
+
+= nocturn: In II Nocturno #s-clementis-i-in-ii-nocturno
+
+= lesson: Lectio iv
+
+^^C^lemens, Románus, Faustíni fílius, de regióne Cǽlii montis, discípulus beáti Petri, cujus méminit Paulus scribens ad Philippénses : Etiam rogo et te, germáne compar, ádjuva illas quæ mecum laboravérunt in Evangélio, cum Cleménte et céteris adjutóribus meis, quorum nómina sunt in libro vitæ. Hic septem Urbis regiónes divísit septem notáriis, síngulas síngulis attríbuens, qui passiónes Mártyrum et res ab eis gestas, diligentíssime conquisítas, lítteris mandárent. Multa scripsit et ipse accuráte et salutáriter, quibus christiánam religiónem illustrávit.
+
+℟. Oránte sancto Cleménte, appáruit ei Agnus Dei, * De sub cujus pede fons vivus emánat : flúminis ímpetus lætíficat civitátem Dei. ℣. Vidi supra montem Agnum stantem. — De.
+
+= lesson: Lectio v
+
+^C^um autem doctrína ac vitæ sanctitáte multos ad Christi fidem convérteret, a Trajáno imperatóre relegátus est trans mare Pónticum in solitúdine urbis Chersónæ, in qua duo míllia Christianórum réperit, qui ab eódem Trajáno condemnáti fúerant. Qui cum in eruéndis et secándis marmóribus aquæ penúria laborárent, Clemens, facta oratióne, in vicínum collem ascéndit, in cujus jugo vidit Agnum déxtero pede fontem aquæ dulcis, qui inde scatébat, attingéntem; ubi omnes sitim explevérunt. Eóque miráculo multi infidéles, ad Christi fidem convérsi, ⟦844⟧ Cleméntis étiam sanctitátem venerári cœpérunt.
+
+℟. Omnes una voce dixérunt : Ora pro nobis, sancte Clemens; * Ut digni efficiámur promissiónibus Christi. ℣. Non meis méritis ad vos me misit Dóminus vestris corónis partícipem fíeri. — Ut.
+
+= lesson: Lectio vi
+
+^Q^uibus concitátus Trajánus, misit illuc qui Cleméntem, alligáta ad ejus collum ánchora, in profúndum dejícerent. Quod cum factum esset, Christiánis ad littus orántibus, mare ad tria milliária recéssit; eóque illi accedéntes, ædículam marmóream in templi formam et intus arcam lapídeam, ubi Mártyris corpus cónditum erat, et juxta illud ánchoram qua mersus fúerat, invenérunt. Quo miráculo íncolæ permóti, Christi fidem suscepérunt. Ejus corpus póstea Romam, Nicoláo primo Pontífice, translátum, in ecclésia ipsíus sancti Cleméntis cónditum est. Ecclésia étiam in eo ínsulæ loco unde divínitus fons manárat, ejúsdem nómine dedicáta est. Vixit in pontificátu annos novem, menses sex, dies sex. Fecit ordinatiónes duas mense Decémbri, quibus creávit presbýteros decem, diáconos duos, epíscopos per divérsa loca quíndecim.
+
+℟. Dedísti, Dómine, habitáculum Mártyri tuo Cleménti in mari, in modum templi marmórei angélicis mánibus præparátum : * Iter præbens pópulo terræ, ut enárrent mirabília tua. ℣. Dedísti, Dómine, Sanctis tuis viam in mari, et in flumínibus sémitam. — Iter. Glória Patri. Iter.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^C^lemens Románus discípulus beáti Petri, septem Urbis regiónes divísit septem notáriis, síngulas síngulis attríbuens, qui passiónes Mártyrum et res ab eis gestas, diligentíssime conquisítas, lítteris mandárent. Multa scripsit et ipse accuráte et salutáriter, quibus christiánam religiónem illustrávit. Cum autem doctrína ac vitæ sanctitáte multos ad Christi fidem convérteret, a Trajáno imperatóre relegátus est trans mare Pónticum in solitúdine urbis Chersónæ, in qua duo míllia Christianórum réperit, qui ab eódem Trajáno ⟦845⟧ condemnáti fúerant. Cum multos ibi infidéles ad Christi fidem convertísset, jussu ejúsdem imperatóris alligáta ad ejus collum ánchora, in mare præcipitátus, martýrio coronátus est. Ejus corpus, Nicoláo primo Pontífice Romam translátum, in ecclésia, quæ ejus nómine ántea fúerat dicáta, honorífice recónditum est. [Te Deum.](#te-deum)
+
+= nocturn: In III Nocturno #s-clementis-i-in-iii-nocturno
+
+= source: Léctio sancti Evangélii secúndum Matthǽum
+
+= lesson: Lectio vii ; citation: Cap. 16, 13-19
+
+^I^n illo témpore : Venit Jesus in partes Cæsaréæ Philíppi, et interrogábat discípulos suos, dicens : Quem dicunt hómines esse Fílium hóminis? Et réliqua.
+
+= source: Homilía sancti Leónis Papæ
+= citation: Sermo 2 in anniversario assumpt. suæ, ante medium
+
+^^C^um, sicut evangélica lectióne reserátum est, interrogásset Dóminus discípulos, quem ipsum (multis divérsa opinántibus) créderent; respondissétque beátus Petrus, dicens : Tu es Christus Fílius Dei vivi; Dóminus ait : Beátus es, Simon Bar-Jona, quia caro et sanguis non revelávit tibi, sed Pater meus, qui in cælis est : et ego dico tibi, quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam, et portæ ínferi non prævalébunt advérsus eam. Et tibi dabo claves regni cælórum : et quodcúmque ligáveris super terram, erit ligátum et in cælis : et quodcúmque sólveris super terram, erit solútum et in cælis. Manet ergo disposítio veritátis, et beátus Petrus, in accépta fortitúdine petræ persevérans, suscépta Ecclésiæ gubernácula non relíquit.
+
+℟. Coróna áurea super caput ejus, * Expréssa signo sanctitátis, glória honóris, et opus fortitúdinis. ℣. Quóniam prævenísti eum in benedictiónibus dulcédinis, posuísti in cápite ejus corónam de lápide pretióso. — Expréssa.
+
+= lesson: Lectio viii
+
+^I^n univérsa namque Ecclésia, Tu es Christus Fílius Dei vivi, quotídie Petrus dicit; et omnis lingua, quæ confitétur Dóminum, magistério hujus vocis imbúitur. Hæc fides diábolum vincit et captivórum ejus víncula dissólvit. Hæc érutos mundo, ínserit cælo, et portæ ínferi advérsus eam prævalére non possunt. Tanta ⟦846⟧ enim divínitus soliditáte muníta est, ut eam neque hærética umquam corrúmpere právitas, nec pagána potúerit superáre perfídia. His ítaque modis, dilectíssimi, rationábili obséquio celebrétur hodiérna festívitas : ut in persóna humilitátis meæ ille intelligátur, ille honorétur, in quo et ómnium pastórum sollicitúdo, cum commendatárum sibi óvium custódia persevérat, et cujus étiam dígnitas in indígno heréde non déficit.
+
+℟. Hic est vere Martyr, qui pro Christi nómine sánguinem suum fudit : * Qui minas júdicum non tímuit, nec terrénæ dignitátis glóriam quæsívit, sed ad cæléstia regna pervénit. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei. — Qui. Glória Patri. Qui.
+
+{Si ix Lectio alicujus Officii commemorati dicenda non sit, sumatur} [{Lectio} Cum ergo cohortatiónes {de Communi. [28¹]}](#lectio-cum-ergo-cohortationes)
+
+= variant: Pro S. Felicitate Mart.
+
+= source: Sermo sancti Gregórii Papæ
+= citation: Homilia 3 in Evangelia
+
+= lesson: Lectio ix
+
+^B^eáta Felícitas, cujus hódie natalítia celebrámus, septem fílios sic post se tímuit vivos in carne relínquere, sicut carnáles paréntes solent metúere ne mórtuos præmíttant. In persecutiónis enim labóre deprehénsa, filiórum corda in amóre supérnæ pátriæ prædicándo roborávit; et parturívit spíritu quos carne pepérerat, ut prædicatióne páreret Deo quos carne pepérerat mundo. Numquid ergo hanc féminam Mártyrem díxerim? Sed plus quam Mártyrem; quæ, septem pignóribus ad regnum præmíssis, tot ante se mórtuos transmísit. Ad pœnam prima venit, sed pervénit octáva.
+
+Te Deum laudámus.
+
+= hour: AD LAUDES #s-clementis-i-ad-laudes
+
+{ant|Ant. 1} Oránte * sancto Cleménte, appáruit ei Agnus Dei.
+
+[{Psalmi de Dominica. 37}](#psalterium-dominica-ad-laudes)
+
+{ant|2} Non meis méritis * ad vos me misit Dóminus, vestris corónis partícipem fíeri.
+
+{ant|3} Vidi supra montem * Agnum stantem, de sub cujus pede fons vivus emánat.
+
+{ant|4} De sub cujus pede * fons vivus emánat : flúminis ímpetus lætíficat civitátem Dei.
+
+{ant|5} Omnes gentes * per gyrum credidérunt Christo Dómino.
+
+⟦847⟧
+
+= capitulum: Capitulum ; citation: Jac. 1, 12 #s-clementis-i-capitulum-ad-laudes
+
+^B^eátus vir, qui suffert tentatiónem : quóniam cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se.
+
+= hymn: Hymnus #hymnus-invicte-martyr-s-clementis
+
+/ ^I^nvícte Martyr, únicum
+/ Patris secútus Fílium,
+/ Victis triúmphas hóstibus,
+/ Victor fruens cæléstibus.
+
+/ ^T^ui precátus múnere
+/ Nostrum reátum dílue,
+/ Arcens mali contágium,
+/ Vitæ repéllens tǽdium.
+
+/ ^S^olúta sunt jam víncula
+/ Tui sacráti córporis :
+/ Nos solve vinclis sǽculi,
+/ Dono supérni Núminis.
+
+/ * ^D^eo Patri sit glória,
+/ Ejúsque soli Fílio,
+/ Cum Spíritu Paráclito,
+/ Nunc et per omne sǽculum. Amen.
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+{Ad Bened.} Ant: Cum iter ad mare cepísset, * pópulus voce magna clamábat : Dómine Jesu Christe, salva illum; et Clemens cum lácrimis dicébat : Súscipe, Pater, spíritum meum.
+
+= oration: Oratio
+
+^G^regem tuum, Pastor ætérne, placátus inténde : et per beátum Cleméntem Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastórem. Per Dóminum.
+
+{Et fit Com. [S. Felicitatis](#s-felicitatis) M. :}
+
+Ant: Date ei de fructu mánuum suárum, et laudent eam in portis ópera ejus.
+
+℣. [Diffúsa est grátia.](#versus-diffusa-est-gratia)
+
+= oration: Oratio
+
+^P^ræsta, quǽsumus, omnípotens Deus : ut, beátæ Felicitátis Mártyris tuæ solémnia recenséntes, méritis ipsíus protegámur et précibus. Per Dóminum nostrum.
+
+{Ad Horas, Aña et Psalmi de Feria; ad Primam} [{Lectio br.} Justus, {ut infra ad Nonam.}](#s-clementis-i-ad-nonam)
+
+{Sicubi autem hoc Festum sub ritu duplici I vel II classis recolatur, [Antiphonæ de Laudibus, ut supra 846,](#s-clementis-i-ad-laudes) cum [Psalmis de Dominica ut in Festis.](#ad-horas-psalmi-de-dominica-ad-primam-tamen-ut-in-festis)}
+
+= hour: AD TERTIAM #s-clementis-i-ad-tertiam
+
+[{Capit.} Beátus vir, {ut supra.}](#s-clementis-i-capitulum-ad-laudes)
+
+℟. {br|br.} Glória et honóre * Coronásti eum, Dómine. Glória et. ℣. Et constituísti eum super ópera mánuum tuárum. Coronásti. Glória Patri. Glória et. ℣. Posuísti, Dómine, super caput ejus. ℟. Corónam de lápide pretióso.
+
+⟦848⟧
+
+= hour: AD SEXTAM #s-clementis-i-ad-sextam
+
+= capitulum: Capitulum ; citation: Eccli. 15, 3
+
+^C^ibávit illum pane vitæ et intelléctus, et aqua sapiéntiæ salutáris potávit illum Dóminus, Deus noster.
+
+℟. {br|br.} Posuísti, Dómine, * Super caput ejus. Posuísti. ℣. Corónam de lápide pretióso. Super. Glória Patri. Posuísti. ℣. Magna est glória ejus in salutári tuo. ℟. Glóriam et magnum decórem impónes super eum.
+
+= hour: AD NONAM #s-clementis-i-ad-nonam
+
+= capitulum: Capitulum ; citation: Eccli. 39, 6
+
+^J^ustus cor suum trádidit ad vigilándum dilúculo ad Dóminum, qui fecit illum, et in conspéctu Altíssimi deprecábitur.
+
+℟. {br|br.} Magna est glória ejus * In salutári tuo. Magna est. ℣. Glóriam et magnum decórem impónes super eum. In. Glória Patri. Magna est. ℣. Justus ut palma florébit. ℟. Sicut cedrus Líbani multiplicábitur.
+
+= hour: IN II VESPERIS #s-clementis-i-in-ii-vesperis
+
+[{Añæ de Laud. 846;}](#s-clementis-i-ad-laudes) [{Psalmi ut in I Vesperis de Communi Apost. [3],}](#commune-apostolorum) {sed loco ultimi} [{Ps. 115} Crédidi. {[18]}](#psalmus-115-commune-apostolorum-ii)
+
+{A Capitulo fit de [sequenti](#s-joannis-a-cruce), Commemoratio præcedentis et [S. Chrysogoni](#s-chrysogoni) Martyris.}
+
+{Si II Vesperæ dicendæ sint integræ, [Capitulum et Hymnus de I Vesperis 842;](#s-clementis-i-in-i-vesperis) Versus et Ant. ad Magnificat, [ut infra.](#commemoratio-s-clementis)}

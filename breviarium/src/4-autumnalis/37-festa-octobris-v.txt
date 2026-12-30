@@ -44,7 +44,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-℣. [Justum dedúxit.](#versus-justum-deduxit)
+℣. [Justus ut palma.](#versus-justus-ut-palma)
 
 {Ad Bened.} Ant: Qui odit * ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -189,7 +189,7 @@ Te Deum laudámus.
 
 {Officium fit de Feria, ut in Ordinario et Psalterio, præter Lectiones quæ dicuntur de} [{Homilia in Ev.} Descéndens Jesus, {ut in Communi plurimorum Martyrum 2 loco [66],}](#homilia-descendens-jesus) {cum Responsoriis tamen de Feria currenti ut in Proprio de Tempore, et Oratione, ut infra.}
 
-{Ad Nocturnum vero in Feria IV tres ultimæ Antiphonæ cum suis Psalmis, et ad Laudes in qualibet Feria Antiphonæ omnes et Psalmi sumuntur de 2 loco; ad Primam additur quartus Psalmus, ut in Psalterio notatur, et ad omnes Horas dicuntur [Preces feriales, ut in Ordinario.](#PRECES)}
+{Ad Nocturnum vero in Feria IV tres ultimæ Antiphonæ cum suis Psalmis, et ad Laudes in qualibet Feria Antiphonæ omnes et Psalmi sumuntur de 2 loco; ad Primam additur quartus Psalmus, ut in Psalterio notatur, et ad omnes Horas dicuntur [Preces feriales, ut in Ordinario.](#preces-ad-laudes)}
 
 = oration: Oratio #oratio-in-vigilia-omnium-sanctorum
 

@@ -256,6 +256,20 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 4 Autumnalis | [In Festo Omnium Sanctorum](text/4-autumnalis/38-in-festo-omnium-sanctorum.md) | 722–737 | done |
 | 4 Autumnalis | [In Commemoratione Omnium Fidelium Defunctorum](text/4-autumnalis/39-in-commemoratione-omnium-fidelium-defunctorum.md) | 737–755 | done |
 | 4 Autumnalis | [Infra Octavam Omnium Sanctorum](text/4-autumnalis/40-infra-octavam-omnium-sanctorum.md) | 755–774 | done |
+| 4 Autumnalis | [In Dedicatione Archibasilicæ Ss. Salvatoris](text/4-autumnalis/41-in-dedicatione-archibasilicae.md) | 775–778 | done |
+| 4 Autumnalis | [S. Andreæ Avellini](text/4-autumnalis/42-s-andreae-avellini.md) | 779–783 | done |
+| 4 Autumnalis | [S. Martini](text/4-autumnalis/43-s-martini.md) | 783–796 | done |
+| 4 Autumnalis | [Festa Novembris I](text/4-autumnalis/44-festa-novembris-i.md) | 797–801 | done |
+| 4 Autumnalis | [Festa Novembris II](text/4-autumnalis/45-festa-novembris-ii.md) | 802–816 | done |
+| 4 Autumnalis | [In Dedicatione Basilicarum Ss. Petri et Pauli](text/4-autumnalis/46-in-dedicatione-basilicarum.md) | 816–819 | done |
+| 4 Autumnalis | [Festa Novembris III](text/4-autumnalis/47-festa-novembris-iii.md) | 819–825 | done |
+| 4 Autumnalis | [In Præsentatione B. Mariæ Virginis](text/4-autumnalis/48-in-praesentatione-b-mariae-virginis.md) | 825–828 | done |
+| 4 Autumnalis | [S. Cæciliæ](text/4-autumnalis/49-s-caeciliae.md) | 828–842 | done |
+| 4 Autumnalis | [S. Clementis I](text/4-autumnalis/50-s-clementis-i.md) | 842–848 | done |
+| 4 Autumnalis | [Festa Novembris IV](text/4-autumnalis/51-festa-novembris-iv.md) | 848–855 | done |
+| 4 Autumnalis | [Festa Novembris V](text/4-autumnalis/52-festa-novembris-v.md) | 855–861 | done |
+| 4 Autumnalis | [S. Andreæ Apostoli](text/4-autumnalis/53-s-andreae-apostoli.md) | 861–874 | done |
+| 4 Autumnalis | [Festum Decembris: S. Bibianæ](text/4-autumnalis/54-festum-decembris.md) | 875–877 | done |
 | 4 Autumnalis | the rest | | to do |
 
 The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. The scan of volume 3 likewise begins at p. 1 and ends at p. [280]. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

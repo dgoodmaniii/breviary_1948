@@ -616,4 +616,4 @@ Te Deum laudámus.
 
 [P]{.lettrine}ræsta, quǽsumus, omnípotens Deus : ut, qui gloriósos Mártyres fortes in sua confessióne cognóvimus, pios apud te in nostra intercessióne sentiámus. Per Dóminum.
 
-[Vesperæ de sequenti<!-- ref pending: #in-dedicatione-archibasilicae-sanctissimi-salvatoris, p. ? -->, Commemoratio tantum præcedentis.]{.rubric}
+[Vesperæ de [sequenti](41-in-dedicatione-archibasilicae.md#in-dedicatione-archibasilicae-sanctissimi-salvatoris), Commemoratio tantum præcedentis.]{.rubric}

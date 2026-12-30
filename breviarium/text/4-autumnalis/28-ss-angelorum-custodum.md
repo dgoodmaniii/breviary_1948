@@ -692,7 +692,7 @@ Per Angelos custódiat. Amen.
 [Capit.]{.capitulum} [Exodi 23, 22-23]{.citation}
 :::
 
-[Q]{.lettrine}uod, si audíeris vocem ejus et féceris ómnia quæ loquor, inimícus ero inimícis tuis et afflígam affligéntes te. Prædecétque <!-- sic: for Præcedétque --> te Angelus meus.
+[Q]{.lettrine}uod, si audíeris vocem ejus et féceris ómnia quæ loquor, inimícus ero inimícis tuis et afflígam affligéntes te. Præcedétque <!-- corr: printed Prædecétque --> te Angelus meus.
 
 ℟. [br.]{.responsory} In conspéctu Angelórum \* Psallam tibi, Deus meus. In. ℣. Adorábo ad templum sanctum tuum, et confitébor nómini tuo. Psallam. Glória Patri. In. ℣. Adoráte Deum. ℟. Omnes Angeli ejus.
 

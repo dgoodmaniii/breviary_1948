@@ -621,7 +621,7 @@ Indúlgeas precántibus,
 Tui sacri qua nóminis \
 Conféssor almus cláruit : \
 Hujus celébrat ánnua \
-Devóta plebs solémnia <!-- sic: for solémnia. -->
+Devóta plebs solémnia. <!-- corr: printed solémnia -->
 
 Qui rite mundi gáudia \
 Hujus cadúca réspuens, \

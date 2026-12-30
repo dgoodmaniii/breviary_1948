@@ -196,7 +196,7 @@ Et exaudívit de templo sancto suo vocem meam : \* et clamor meus in conspéctu 
 
 Commóta est, et contrémuit terra : \* fundaménta móntium conturbáta sunt, et commóta sunt, quóniam irátus est eis.
 
-Ascéndit fumus in ira ejus : \* et ignis a fácie ejus exársit : \* carbónes succénsi sunt ab eo. <!-- sic: two asterisks printed -->
+Ascéndit fumus in ira ejus : et ignis a fácie ejus exársit : \* carbónes succénsi sunt ab eo. <!-- corr: printed ira ejus : \* et -->
 
 Inclinávit cælos, et descéndit : \* et calígo sub pédibus ejus.
 
@@ -1712,7 +1712,7 @@ Non det in commotiónem pedem tuum : \* neque dormítet qui custódit te.
 
 Ecce, non dormitábit neque dórmiet, \* qui custódit Israël.
 
-Dóminus custódit te, Dóminus protéctio tua, \* super mánum <!-- sic: for manum --> déxteram tuam.
+Dóminus custódit te, Dóminus protéctio tua, \* super manum <!-- corr: printed mánum --> déxteram tuam.
 
 Per diem sol non uret te : \* neque luna per noctem.
 

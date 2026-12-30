@@ -738,7 +738,7 @@ Amen.
 
 [Ant.]{.antiphon} Dum esset Rex \* in accúbitu suo, nardus mea dedit odórem suavitátis.
 
-[In ℟. br., etiam per Octavas communes, dicitur]{.rubric} ℟. <!-- sic: for ℣. --> Qui natus es de María Vírgine.
+[In ℟. br., etiam per Octavas communes, dicitur]{.rubric} ℣. <!-- corr: printed ℟. --> Qui natus es de María Vírgine.
 
 ::: heading
 [AD TERTIAM]{#commune-festorum-b-mariae-virginis-ad-tertiam .hour}

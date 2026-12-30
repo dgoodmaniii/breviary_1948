@@ -877,7 +877,7 @@ Adhǽsi testimóniis tuis, Dómine : \* noli me confúndere.
 
 Viam mandatórum tuórum cucúrri, \* cum dilatásti cor meum.
 
-[¶ Si Athanasianum Symbolum omittatur, expletis Psalmis præcedentibus, statim diciur <!-- sic: for dicitur --> Antiphona, [ut infra.](#ant-dominica-alleluja-confitemini)]{.rubric}
+[¶ Si Athanasianum Symbolum omittatur, expletis Psalmis præcedentibus, statim dicitur <!-- corr: printed diciur --> Antiphona, [ut infra.](#ant-dominica-alleluja-confitemini)]{.rubric}
 
 [Sequens Symbolum dicitur in Dominicis post Pentecosten, quando fit Officium de Dominica ut in Psalterio, neque ulla Commemoratio Officii duplicis vel Octavæ recurrit.]{.rubric}
 
@@ -1639,7 +1639,7 @@ Errávi, sicut ovis, quæ périit : \* quære servum tuum, quia mandáta tua non
 
 [E]{.lettrine}mpti enim estis prétio magno. Glorificáte et portáte Deum in córpore vestro.
 
-℟. [br.]{.responsory} Clamávi in toto corde meo : \* Exáudi me, Dómine. Clámavi. <!-- sic: Clámavi for Clamávi --> ℣. Justificatiónes tuas requíram. Exáudi. Glória Patri. <!-- brev_4-2.pdf p. 9 = p. 59 -->[]{#pg-59} Clamávi. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
+℟. [br.]{.responsory} Clamávi in toto corde meo : \* Exáudi me, Dómine. Clamávi. <!-- corr: printed Clámavi. --> ℣. Justificatiónes tuas requíram. Exáudi. Glória Patri. <!-- brev_4-2.pdf p. 9 = p. 59 -->[]{#pg-59} Clamávi. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
 
 [Oratio conveniens.]{.rubric}
 

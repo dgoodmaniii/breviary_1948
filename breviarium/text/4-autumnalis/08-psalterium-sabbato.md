@@ -168,7 +168,7 @@ Ut custódiant justificatiónes ejus, \* et legem ejus requírant.
 [In Festis novem Lectionum :]{.office}
 :::
 
-℣. Memor fuit Dóminus verbi sancti tui <!-- sic: for sui -->. ℟. Quod locútus est ad Abraham, púerum suum.
+℣. Memor fuit Dóminus verbi sancti sui <!-- corr: printed tui -->. ℟. Quod locútus est ad Abraham, púerum suum.
 
 [Absolutio.]{.absolution} [Exáudi, Dómine.](01-ordinarium.md#absolutio-exaudi-domine)
 
@@ -465,7 +465,7 @@ Quis sápiens et custódiet hæc? \* et intélliget misericórdias Dómini?
 [Ant.]{.antiphon} Fílii Sion \* exsúltent in Rege suo.
 
 ::: heading
-[Psalmus 140 <!-- sic: for 149 -->]{#psalmus-149-sabbato .psalm}
+[Psalmus 149 <!-- corr: printed 140 -->]{#psalmus-149-sabbato .psalm}
 :::
 
 [C]{.lettrine image="../../images/initials/C.png"}antáte Dómino cánticum novum : \* laus ejus in ecclésia sanctórum.
@@ -556,7 +556,7 @@ Lætábitur justus in Dómino, et sperábit in eo, \* et laudabúntur omnes rect
 
 [Ant.]{.antiphon} Lætábitur justus in Dómino, et sperábit in eo.
 
-[Ant.]{.antiphon} Osténde nobis, Dómine, \* lumen <!-- sic: for lucem --> miseratiónum tuárum.
+[Ant.]{.antiphon} Osténde nobis, Dómine, \* lucem <!-- corr: printed lumen --> miseratiónum tuárum.
 
 ::: heading
 [Canticum Ecclesiastici]{#canticum-ecclesiastici .canticle}
@@ -685,7 +685,7 @@ Tibi soli peccávi, et malum coram te feci : \* ut justificéris in sermónibus 
 
 Ecce enim, in iniquitátibus concéptus sum : \* et in peccátis concépit me mater mea.
 
-Ecce enim, veritátem dilexísti : \* incérta et occúlta sapiéntiæ <!-- sic: tuæ omitted --> manifestásti mihi.
+Ecce enim, veritátem dilexísti : \* incérta et occúlta sapiéntiæ tuæ <!-- corr: printed sapiéntiæ --> manifestásti mihi.
 
 Aspérges me hyssópo, et mundábor : \* lavábis me, et super nivem dealbábor.
 
@@ -1070,7 +1070,7 @@ Dóminus scit cogitatiónes hóminum, \* quóniam vanæ sunt.
 [Psalmus 93, ii]{#psalmus-93-ii .psalm}
 :::
 
-[B]{.lettrine}eátus homo, quem tu erudíeris, Dómine \* : et <!-- sic: for Dómine : \* et --> de lege tua docúeris eum,
+[B]{.lettrine}eátus homo, quem tu erudíeris, Dómine : \* et <!-- corr: printed Dómine \* : et --> de lege tua docúeris eum,
 
 Ut mítiges ei a diébus malis : \* donec fodiátur peccatóri fóvea.
 
@@ -1228,7 +1228,7 @@ Orémus.
 [Oratio]{.oration}
 :::
 
-[S]{.lettrine}ancta María, et ómnes <!-- sic: for omnes --> Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum. ℟. Amen.
+[S]{.lettrine}ancta María, et omnes <!-- corr: printed ómnes --> Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum. ℟. Amen.
 
 ℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. [Et dicitur ter; ultimo additur :]{.rubric} Glória Patri. Sicut erat.
 

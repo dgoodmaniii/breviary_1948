@@ -694,7 +694,7 @@ Ecce enim, veritátem dilexísti : \* incérta et occúlta sapiéntiæ tuæ mani
 
 Aspérges me hyssópo, et mundábor : \* lavábis me, et super nivem dealbábor.
 
-Audítui meo dabis gaudium <!-- sic: no accent --> et lætítiam : \* et exsultábunt ossa humiliáta.
+Audítui meo dabis gáudium <!-- corr: printed gaudium --> et lætítiam : \* et exsultábunt ossa humiliáta.
 
 Avérte fáciem tuam a peccátis meis : \* et omnes iniquitátes meas dele.
 
@@ -726,7 +726,7 @@ Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : \* tunc 
 [Psalmus 142]{#psalmus-142-feria-vi .psalm}
 :::
 
-[D]{.lettrine}ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem meam in virtúte <!-- sic: for veritáte --> tua : \* exáudi me in tua justítia.
+[D]{.lettrine}ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem meam in veritáte <!-- corr: printed virtúte --> tua : \* exáudi me in tua justítia.
 
 Et non intres in judícium cum servo tuo : \* quia non justificábitur in conspéctu tuo omnis vivens.
 
@@ -1091,7 +1091,7 @@ Tu parásti directiónes : \* judícium et justítiam in Jacob tu fecísti.
 
 Exaltáte Dóminum, Deum nostrum, et adoráte <!-- brev_4-5.pdf p. 22 = p. 222 -->[]{#pg-222} scabéllum pedum ejus : \* quóniam sanctum est.
 
-Móyses et Aaron in saserdótibus <!-- sic: for sacerdótibus --> ejus : \* et Sámuel inter eos, qui ínvocant nomen ejus :
+Móyses et Aaron in sacerdótibus <!-- corr: printed saserdótibus --> ejus : \* et Sámuel inter eos, qui ínvocant nomen ejus :
 
 Invocábant Dóminum, et ipse exaudiébat eos : \* in colúmna nubis loquebátur ad eos.
 
@@ -1678,7 +1678,7 @@ Benedíctus Dóminus in ætérnum : \* fiat, fiat.
 :::
 
 ::: heading
-[Capit.]{.capitulum} [1 Petri 1 17-19 <!-- sic: comma omitted -->]{.citation}
+[Capit.]{.capitulum} [1 Petri 1, 17-19 <!-- corr: printed 1 17-19 -->]{.citation}
 :::
 
 [I]{.lettrine}n timóre incolátus vestri témpore conversámini : sciéntes quod non corruptibílibus auro vel argénto redémpti estis, sed pretióso sánguine quasi Agni immaculáti Christi.
@@ -1833,7 +1833,7 @@ Cadent in retiáculo ejus peccatóres : \* singuláriter sum ego donec tránseam
 
 [Ant.]{.antiphon} Dómine, clamávi ad te, exáudi me.
 
-[Ant.]{.antiphon} Educ de custódia \* animam <!-- sic: no accent --> meam, Dómine, ad confiténdum nómini tuo.
+[Ant.]{.antiphon} Educ de custódia \* ánimam <!-- corr: printed animam --> meam, Dómine, ad confiténdum nómini tuo.
 
 ::: heading
 [Psalmus 141]{#psalmus-141 .psalm}

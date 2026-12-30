@@ -152,7 +152,7 @@ Omnia subjecísti sub pédibus ejus, \* oves et boves univérsas : ínsuper et p
 
 Vólucres cæli, et pisces maris, \* qui perámbulant sémitas maris.
 
-Dómine, Dóminus noster, \* quam admirábile est nomen tuum un <!-- sic: for in --> univérsa terra!
+Dómine, Dóminus noster, \* quam admirábile est nomen tuum in <!-- corr: printed un --> univérsa terra!
 
 [Ant.]{.antiphon} Angelus Gábriel nuntiávit Maríæ : et concépit de Spíritu Sancto.
 

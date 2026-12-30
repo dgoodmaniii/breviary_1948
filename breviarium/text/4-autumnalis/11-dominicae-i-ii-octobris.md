@@ -284,7 +284,7 @@
 
 [E]{.lettrine}t vidit Judas et fratres ejus quia multiplicáta sunt mala et exércitus applicábant ad fines eórum, et cognovérunt verba regis, quæ mandávit pópulo fácere in intéritum et consummatiónem, et dixérunt unusquísque ad próximum suum : Erigámus dejectiónem pópuli nostri et pugnémus pro pópulo nostro et sanctis nostris. Et congregátus est convéntus, ut essent paráti in prǽlium et ut orárent et péterent misericórdiam et miseratiónes. Et Jerúsalem non habitabátur, sed erat sicut desértum : non erat qui ingrederétur et egrederétur de natis ejus, et sanctum conculcabátur, et fílii alienigenárum erant in arce : ibi erat habitátio géntium, et abláta est volúptas a Jacob, et defécit ibi tíbia et cíthara.
 
-℟. Refúlsit sol in clýpeos áureos, et resplenduérunt montes ab eis : \* Et fortitúdo géntium dissipáta est. ℣. Erat enim exércitus magnus valde et fortis : et appropiávit Judas et exércitus ejus in prǽlio <!-- sic: no full stop printed --> — Et.
+℟. Refúlsit sol in clýpeos áureos, et resplenduérunt montes ab eis : \* Et fortitúdo géntium dissipáta est. ℣. Erat enim exércitus magnus valde et fortis : et appropiávit Judas et exércitus ejus in prǽlio. <!-- corr: printed prǽlio --> — Et.
 
 ::: heading
 [Lectio ii]{.lesson}
@@ -364,7 +364,7 @@
 [Lectio iv]{.lesson} [Lib. 18, c. 45]{.citation}
 :::
 
-[P]{.lettrine image="../../images/initials/P.png"}osteáquam gens Judǽa cœpit non habére prophétas, proculdúbio detérior facta est, eo scílicet témpore, quo se sperábat instauráto templo post captivitátem, quæ fuit in Babylónia, futúram esse meliórem. Sic quippe intelligébat pópulus ille carnális, quod prænuntiátum est per Aggǽum prophétam dicéntem : Magna erit glória domus istíus novíssimæ, plus quam primæ. Quod de novo testaménto dictum esse, paulo supérius demonstrávit, ubi ait apérte Christum promíttens : Et movébo omnes gentes, et véniet Desiderátus cuntis <!-- sic: for cunctis --> géntibus.
+[P]{.lettrine image="../../images/initials/P.png"}osteáquam gens Judǽa cœpit non habére prophétas, proculdúbio detérior facta est, eo scílicet témpore, quo se sperábat instauráto templo post captivitátem, quæ fuit in Babylónia, futúram esse meliórem. Sic quippe intelligébat pópulus ille carnális, quod prænuntiátum est per Aggǽum prophétam dicéntem : Magna erit glória domus istíus novíssimæ, plus quam primæ. Quod de novo testaménto dictum esse, paulo supérius demonstrávit, ubi ait apérte Christum promíttens : Et movébo omnes gentes, et véniet Desiderátus cunctis <!-- corr: printed cuntis --> géntibus.
 
 ℟. Impetum inimicórum ne timuéritis : mémores estóte quómodo salvi facti sunt patres nostri : \* Et nunc clamémus in cælum, et miserébitur nostri Deus noster. ℣. Mementóte mirabílium ejus, quæ fecit pharaóni et exercítui ejus in Mari Rubro. — Et.
 
@@ -380,7 +380,7 @@
 [Lectio vi]{.lesson}
 :::
 
-[D]{.lettrine}eínde Ptolemǽus Lagi fílius, post Alexándri mortem captívos inde in Ægýptum tránstulit, quos <!-- brev_4-7.pdf p. 45 = p. 345 -->[]{#pg-345} ejus succéssor Ptolemǽus Philadélphus benevolentíssime inde dimísit : per quem factum est, ut Septuagínta intérpretum Scriptúras haberémus. Deínde contríti sunt bellis, quæ in Machabæórum libris explicántur. Post hæc capti a rege Alexandríæ Prolemǽo <!-- sic: for Ptolemǽo --> qui est appellátus Epíphanes, inde ab Antíocho rege Sýriæ multis et gravíssimis malis ad idóla colénda compúlsi : templúmque ipsum replétum sacrílegis superstitiónibus géntium, quod tamen dux eórum strenuíssimus Judas, qui étiam Machabǽus dictus est, Antíochi dúcibus pulsis, ab omni illa idololatríæ contaminatióne mundávit.
+[D]{.lettrine}eínde Ptolemǽus Lagi fílius, post Alexándri mortem captívos inde in Ægýptum tránstulit, quos <!-- brev_4-7.pdf p. 45 = p. 345 -->[]{#pg-345} ejus succéssor Ptolemǽus Philadélphus benevolentíssime inde dimísit : per quem factum est, ut Septuagínta intérpretum Scriptúras haberémus. Deínde contríti sunt bellis, quæ in Machabæórum libris explicántur. Post hæc capti a rege Alexandríæ Ptolemǽo <!-- corr: printed Prolemǽo --> qui est appellátus Epíphanes, inde ab Antíocho rege Sýriæ multis et gravíssimis malis ad idóla colénda compúlsi : templúmque ipsum replétum sacrílegis superstitiónibus géntium, quod tamen dux eórum strenuíssimus Judas, qui étiam Machabǽus dictus est, Antíochi dúcibus pulsis, ab omni illa idololatríæ contaminatióne mundávit.
 
 ℟. Tua est poténtia, tuum regnum, Dómine : tu es super omnes gentes : \* Da pacem, Dómine, in diébus nostris. ℣. Creátor ómnium, Deus, terríbilis et fortis, justus et miséricors. — Da. Glória Patri. Da.
 
@@ -461,7 +461,7 @@
 :::
 
 ::: heading
-[De libro primo Machabǽórum <!-- sic: for Machabæórum -->]{.source}
+[De libro primo Machabæórum <!-- corr: printed Machabǽórum -->]{.source}
 :::
 
 ::: heading

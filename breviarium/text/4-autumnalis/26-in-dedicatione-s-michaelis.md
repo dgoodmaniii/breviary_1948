@@ -95,7 +95,7 @@ Per Angelos custódiat. Amen.
 
 ℣. In conspéctu Angelórum psallam tibi, Deus meus. ℟. Adorábo ad templum sanctum tuum, et confitébor nómini tuo.
 
-[Ad Magnif.]{.rubric} [Ant.]{.antiphon} Princeps gloriosíssime, \* Míchaël Archángele, esto memor nostri : \* <!-- sic: a second asterisk --> hic et ubíque semper precáre pro nobis Fílium Dei, allelúja, allelúja.
+[Ad Magnif.]{.rubric} [Ant.]{.antiphon} Princeps gloriosíssime, \* Míchaël Archángele, esto memor nostri : <!-- corr: printed nostri : \* --> hic et ubíque semper precáre pro nobis Fílium Dei, allelúja, allelúja.
 
 ::: heading
 [Oratio]{#oratio-in-dedicatione-s-michaelis .oration}

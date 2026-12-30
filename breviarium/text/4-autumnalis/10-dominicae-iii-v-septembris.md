@@ -266,7 +266,7 @@
 [Lectio ii]{.lesson}
 :::
 
-[S]{.lettrine}i ergo recta ópera ágimus, quibus opiniónis bone <!-- sic: for bonæ --> odóre Ecclésiam <!-- brev_4-7.pdf p. 8 = p. 308 -->[]{#pg-308} respergámus, quid in Dómini córpore, nisi unguéntum fúndimus? Sed secus pedes Jesu múlier stetit : contra pedes enim Dómini stétimus, cum in peccátis pósiti ejus itinéribus renitebámur. Sed si ad veram pœniténtiam post peccáta convértimur, jam retro secus pedes stamus; quia ejus vestígia séquimur, quem impugnabámus. Lácrimis múlier pedes ejus rigat : quod nos quoque veráciter ágimus, si quibúslibet últimis membris Dómini per compassiónis afféctum inclinámur, si sanctis ejus in tribulatióne compátimur, si eórum tristítiam, nostram putámus.
+[S]{.lettrine}i ergo recta ópera ágimus, quibus opiniónis bonæ <!-- corr: printed bone --> odóre Ecclésiam <!-- brev_4-7.pdf p. 8 = p. 308 -->[]{#pg-308} respergámus, quid in Dómini córpore, nisi unguéntum fúndimus? Sed secus pedes Jesu múlier stetit : contra pedes enim Dómini stétimus, cum in peccátis pósiti ejus itinéribus renitebámur. Sed si ad veram pœniténtiam post peccáta convértimur, jam retro secus pedes stamus; quia ejus vestígia séquimur, quem impugnabámus. Lácrimis múlier pedes ejus rigat : quod nos quoque veráciter ágimus, si quibúslibet últimis membris Dómini per compassiónis afféctum inclinámur, si sanctis ejus in tribulatióne compátimur, si eórum tristítiam, nostram putámus.
 
 ℟. Benedícite Deum cæli et coram ómnibus vivéntibus confitémini ei, \* Quia fecit vobíscum misericórdiam suam. ℣. Ipsum benedícite et cantáte illi : et enarráte ómnia mirabília ejus. — Quia.
 
@@ -468,7 +468,7 @@
 
 [E]{.lettrine}t induérunt se sacerdótes cilíciis, et infántes prostravérunt contra fáciem templi Dómini, et altáre Dómini operuérunt cilício; et clamavérunt ad Dóminum Deum Israël unanímiter, ne daréntur in prædam infántes eórum, et uxóres eórum in divisiónem, et civitátes eórum in extermínium, et sancta eórum in pollutiónem, et fíerent oppróbrium Géntibus. Tunc Elíachim sacérdos Dómini magnus circuívit omnem Israël allocutúsque est eos dicens : Scitóte quóniam exáudiet Dóminus preces vestras, si manéntes permanséritis in jejúniis et oratiónibus in conspéctu Dómini.
 
-℟. Benedícat te Dóminus in virtúte sua, qui per te ad nihílum <!-- sic: for níhilum --> redégit inimícos nostros : \* Ut non defíciat laus tua de ore hóminum. ℣. Benedíctus <!-- brev_4-7.pdf p. 15 = p. 315 -->[]{#pg-315} Dóminus qui creávit cælum et terram; quia hódie nomen tuum ita magnificávit. — Ut. Glória Patri. Ut.
+℟. Benedícat te Dóminus in virtúte sua, qui per te ad níhilum <!-- corr: printed nihílum --> redégit inimícos nostros : \* Ut non defíciat laus tua de ore hóminum. ℣. Benedíctus <!-- brev_4-7.pdf p. 15 = p. 315 -->[]{#pg-315} Dóminus qui creávit cælum et terram; quia hódie nomen tuum ita magnificávit. — Ut. Glória Patri. Ut.
 
 ::: heading
 [FERIA TERTIA]{#hebdomada-iv-septembris-feria-iii .day}
@@ -680,7 +680,7 @@
 
 [I]{.lettrine image="../../images/initials/I.png"}n diébus Assuéri, qui regnávit ab India usque Æthiópiam super centum vigínti septem províncias, quando sedit in sólio regni sui, Susan cívitas regni ejus exórdium fuit. Tértio ígitur anno impérii sui, fecit grande convívium cunctis princípibus et púeris suis fortíssimis Persárum et Medórum ínclytis et præféctis provinciárum coram se, ut osténderet divítias glóriæ regni sui, ac magnitúdinem atque jactántiam poténtiæ suæ, multo témpore, centum vidélicet et octogínta diébus.
 
-℟. Dómine, mi Rex omnípotens, in dicióne tua cuncta sunt pósita, et non est qui possit resístere voluntáti tuæ : \* Líbera nos propter nomen tuum <!-- sic: no full stop printed --> ℣. Exáudi oratiónem nostram, et convérte luctum nostrum in gáudium. — Líbera.
+℟. Dómine, mi Rex omnípotens, in dicióne tua cuncta sunt pósita, et non est qui possit resístere voluntáti tuæ : \* Líbera nos propter nomen tuum. <!-- corr: printed tuum --> ℣. Exáudi oratiónem nostram, et convérte luctum nostrum in gáudium. — Líbera.
 
 ::: heading
 [Lectio ii]{.lesson}

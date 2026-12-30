@@ -46,7 +46,7 @@
 
 [E]{.lettrine}t ambulábunt gentes in lúmine ejus, et reges terræ áfferent glóriam suam et honórem in illam. Et portæ ejus non claudéntur per diem, nox enim non erit illic. Et áfferent glóriam et honórem géntium in illam. Non intrábit in eam áliquod coinquinátum aut abominatiónem fáciens et mendácium, nisi qui scripti sunt in libro vitæ Agni.
 
-℟. Bénedic, Dómine, domum istam, quam ædificávi nómine <!-- sic: for nómini --> tuo : veniéntium in loco isto \* Exáudi preces in excélso sólio glóriæ tuæ. ℣. Dómine, si convérsus fúerit pópulus tuus, et oráverit ad sanctuárium tuum. — Exáudi. Glória Patri. Exáudi.
+℟. Bénedic, Dómine, domum istam, quam ædificávi nómini <!-- corr: printed nómine --> tuo : veniéntium in loco isto \* Exáudi preces in excélso sólio glóriæ tuæ. ℣. Dómine, si convérsus fúerit pópulus tuus, et oráverit ad sanctuárium tuum. — Exáudi. Glória Patri. Exáudi.
 
 ::: heading
 [In II Nocturno]{#in-dedicatione-basilicarum-ss-petri-et-pauli-in-ii-nocturno .nocturn}

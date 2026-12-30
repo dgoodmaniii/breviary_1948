@@ -62,7 +62,7 @@ Dómine, in unióne illíus divínæ intentiónis, qua ipse in terris laudes Deo
 
 []{#deus-in-adjutorium}℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína.
 
-[]{#gloria-patri}Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Allelúia. <!-- sic: for Allelúja -->
+[]{#gloria-patri}Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Allelúja. <!-- corr: printed Allelúia. -->
 
 [Postea dicitur conveniens Invitatorium, quod ante Psalmum bis integrum recitatur, et ad singulos ejusdem Psalmi versus vel integrum vel dimidiatum ab Asterisco \* alternis vicibus, ut infra, repetitur.]{.rubric}
 
@@ -664,7 +664,7 @@ Amen.
 
 [Deinde Hebdomadarius facit Confessionem cum Absolutione, eamque Chorus repetit, [ut infra post feriales Preces](#confessio-ad-primam).]{.rubric}
 
-[In Feriis vero Quatuor Temporum Septemdris <!-- sic: for Septembris --> atque in omnibus Vigiliis, si ad Laudes recitatæ fuerint [preces](#preces-ad-laudes), post Responsorium breve dicuntur flexis genibus sequentes Preces feriales :]{.rubric}
+[In Feriis vero Quatuor Temporum Septembris <!-- corr: printed Septemdris --> atque in omnibus Vigiliis, si ad Laudes recitatæ fuerint [preces](#preces-ad-laudes), post Responsorium breve dicuntur flexis genibus sequentes Preces feriales :]{.rubric}
 
 []{#preces-feriales-ad-primam}[K]{.lettrine}ýrie, eléison. Christe, eléison. Kýrie, eléison.
 
@@ -1350,7 +1350,7 @@ Orémus.
 
 [Absoluta vero Antiphona finali cum suis Versu et Oratione, concluditur :]{.rubric}
 
-℣. Divínum auxílium máneat semper nobíscum <!-- sic: no full stop printed --> ℟. Amen.
+℣. Divínum auxílium máneat semper nobíscum. <!-- corr: printed nobíscum --> ℟. Amen.
 
 <!-- brev_4-1.pdf p. 30 = p. 30 -->[]{#pg-30}
 

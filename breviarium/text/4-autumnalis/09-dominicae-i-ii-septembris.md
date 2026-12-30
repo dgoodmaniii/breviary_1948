@@ -202,7 +202,7 @@
 
 [Q]{.lettrine}uare non in vulva mórtuus sum? egréssus ex útero non statim périi? quare excéptus génibus? cur lactátus ubéribus? Nunc enim dórmiens silérem et somno meo requiéscerem cum régibus et consúlibus terræ, qui ædíficant sibi solitúdines, aut cum princípibus, qui póssident aurum et replent domos suas argénto; aut sicut abortívum <!-- brev_4-6.pdf p. 35 = p. 285 -->[]{#pg-285} abscónditum non subsísterem, vel qui concépti non vidérunt lucem.
 
-℟. Quare detraxístis sermónibus veritátis? ad increpándum verba compónitis et subvértere nitímini amícum vestrum : \* Verúmtamen quæ cogitástis, expléte. ℣. Quod justum est, judicáte; et non inveniétis in lingua mea iniquitátem. — Verúmtamen. Glória Patri. Verúmtátem. <!-- sic: for Verúmtamen -->
+℟. Quare detraxístis sermónibus veritátis? ad increpándum verba compónitis et subvértere nitímini amícum vestrum : \* Verúmtamen quæ cogitástis, expléte. ℣. Quod justum est, judicáte; et non inveniétis in lingua mea iniquitátem. — Verúmtamen. Glória Patri. Verúmtamen. <!-- corr: printed Verúmtátem. -->
 
 ::: heading
 [FERIA QUINTA]{#hebdomada-i-septembris-feria-v .day}
@@ -378,13 +378,13 @@
 
 [I]{.lettrine}n Scriptúra sancta millenárius númerus pro universitáte solet intélligi. Hinc étenim Psalmísta ait : Verbi, quod mandávit in mille generatiónes : cum profécto constet, quod ab ipso mundi exórdio usque ad Redemptóris advéntum per Evangelístam non ámplius quam septuagínta et septem propágines numeréntur. Quid ergo in millenário número nisi ad proferéndam novam sóbolem perfécta univérsitas præscítæ generatiónis exprímitur? Hinc et per Joánnem dícitur : Et regnábunt cum eo mille annis; quia vidélicet regnum sanctæ Ecclésiæ universitátis perfectióne solidátur.
 
-℟. Páucitas diérum meórum finiétur brevi; dimítte me, Dómine, ut plangam páululum dólorem <!-- sic: for dolórem --> meum, \* Antequam vadam ad terram tenebrósam et opértam mortis calígine. ℣. Manus tuæ, Dómine, fecérunt me, et plasmavérunt me totum in circúitu; et sic repénte præcípitas me? — Antequam.
+℟. Páucitas diérum meórum finiétur brevi; dimítte me, Dómine, ut plangam páululum dolórem <!-- corr: printed dólorem --> meum, \* Antequam vadam ad terram tenebrósam et opértam mortis calígine. ℣. Manus tuæ, Dómine, fecérunt me, et plasmavérunt me totum in circúitu; et sic repénte præcípitas me? — Antequam.
 
 ::: heading
 [Lectio vi]{.lesson}
 :::
 
-[Q]{.lettrine}uia vero monas décies multiplicáta in denárium dúcitur, denárius per semetípsum ductus in centenárium dilatátur, qui rusus <!-- sic: for rursus --> per denárium ductus in millenárium ténditur; cum ab uno incípimus, ut ad millenárium veniámus, quid hoc loco uníus appellatióne, nisi bene vivéndi inítium? quid millenárii númeri amplitúdine, nisi ejúsdem bonæ vitæ perféctio designátur? Cum Deo autem conténdere, est, non ei tribúere, <!-- brev_4-6.pdf p. 41 = p. 291 -->[]{#pg-291} sed sibi glóriam suæ virtútis arrogáre. Sed sanctus vir conspíciat, quia et qui summa jam dona percépit, si de accéptis extóllitur, cuncta quæ accéperat, amíttit.
+[Q]{.lettrine}uia vero monas décies multiplicáta in denárium dúcitur, denárius per semetípsum ductus in centenárium dilatátur, qui rursus <!-- corr: printed rusus --> per denárium ductus in millenárium ténditur; cum ab uno incípimus, ut ad millenárium veniámus, quid hoc loco uníus appellatióne, nisi bene vivéndi inítium? quid millenárii númeri amplitúdine, nisi ejúsdem bonæ vitæ perféctio designátur? Cum Deo autem conténdere, est, non ei tribúere, <!-- brev_4-6.pdf p. 41 = p. 291 -->[]{#pg-291} sed sibi glóriam suæ virtútis arrogáre. Sed sanctus vir conspíciat, quia et qui summa jam dona percépit, si de accéptis extóllitur, cuncta quæ accéperat, amíttit.
 
 ℟. Non abscóndas me, Dómine, a fácie tua : manum tuam longe fac a me, \* Et formído tua non me térreat. ℣. Córripe me, Dómine, in misericórdia, non in furóre tuo, ne forte ad níhilum rédigas me. — Et. Glória Patri. Et.
 

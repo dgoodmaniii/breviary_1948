@@ -134,7 +134,7 @@ Kýrie, eléison. Christe, eléison. Kýrie, eléison.
 
 [P]{.lettrine}récibus et méritis beátæ Maríæ semper Vírginis et ómnium Sanctórum, perdúcat nos Dóminus ad regna cælórum. ℟. Amen.
 
-℣. Jube. <!-- sic: for Jube, --> domne, benedícere. [Bened.]{.blessing} Nos cum prole pia benedícat Virgo María. ℟. Amen.
+℣. Jube, <!-- corr: printed Jube. --> domne, benedícere. [Bened.]{.blessing} Nos cum prole pia benedícat Virgo María. ℟. Amen.
 
 ::: heading
 [Lectio i]{.lesson} [Eccli. 24, 11-13]{.citation}

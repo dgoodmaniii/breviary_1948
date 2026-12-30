@@ -66,7 +66,7 @@ Tibi dicáta insígnia : \
 Domósque subde cívium.
 
 [J]{.lettrine}esu, tibi sit glória, \
-Qui scepta <!-- sic: for sceptra --> mundi témperas, \
+Qui sceptra <!-- corr: printed scepta --> mundi témperas, \
 Cum Patre, et almo Spíritu, \
 In sempitérna sǽcula. Amen.
 

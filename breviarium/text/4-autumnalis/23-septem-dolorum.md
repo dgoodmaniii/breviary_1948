@@ -190,7 +190,7 @@ Dómini est salus : \* et super pópulum tuum benedíctio tua.
 
 Quóniam ecce peccatóres intendérunt arcum, paravérunt sagíttas suas in pháretra, \* ut sagíttent in obscúro rectos corde.
 
-Quóniam quæ perfecísti, dextruxérunt <!-- sic: for destruxérunt --> : \* justus autem quid fecit?
+Quóniam quæ perfecísti, destruxérunt <!-- corr: printed dextruxérunt --> : \* justus autem quid fecit?
 
 Dóminus in templo sancto suo, \* Dóminus in cælo sedes ejus :
 

@@ -278,7 +278,7 @@ Te Deum laudámus.
 
 [A]{.lettrine image="../../images/initials/A.png"}d hanc ígitur óperum salutárium deléctet nos perveníre palmam. Libénter ac prompte certémus; omnes in agóne justítiæ, Deo et Christo spectánte, currámus; et, qui sǽculo et mundo majóres esse jam cœ́pimus, cursum nostrum nulla sǽculi cupiditáte tardémus. Si expedítos, si céleres in óperis agóne curréntes, dies nos últimus invénerit, nusquam Dóminus méritis nostris déerit remunerátor.
 
-℟. Abstérget Deus omnem lácrimam ab óculis Sanctórum : et jam non erit ámplius neque luctus, neque clamor, sed nec ullus dolor, \* Quóniam prióra transiérunt. ℣. Non esúrient, neque sítient ámplius, neque cadent <!-- sic: for cadet --> super illos sol neque ullus æstus. — Quóniam.
+℟. Abstérget Deus omnem lácrimam ab óculis Sanctórum : et jam non erit ámplius neque luctus, neque clamor, sed nec ullus dolor, \* Quóniam prióra transiérunt. ℣. Non esúrient, neque sítient ámplius, neque cadet <!-- corr: printed cadent --> super illos sol neque ullus æstus. — Quóniam.
 
 ::: heading
 [Lectio v]{.lesson}

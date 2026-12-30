@@ -306,6 +306,6 @@ The pictures of all four volumes are already extracted (`images/`, listed by sca
 - `src/*/pending.tsv`: link targets on pages not yet transcribed.
 - `CONVENTIONS.md`: markup and notation.
 - `SIC.md`: list of the misprints kept as printed, by volume and page.
-- `CORRIGENDA.md`: list of the misprints corrected in the text (volume 1), with the reading of the print.
+- `CORRIGENDA.md`: list of the misprints corrected in the text, with the reading of the print.
 - `tools/reuse.py`: fills in text that the book prints again, once compared with the new page (see `CONVENTIONS.md`).
 - `tools/images.py`: cuts and cleans the pictures.

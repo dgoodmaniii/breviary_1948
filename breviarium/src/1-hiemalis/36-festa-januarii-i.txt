@@ -117,7 +117,7 @@ Ant: Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa t
 
 ⟦757⟧
 
-= oration: Oratio ; oration: [C 1](#commune-confessoris-non-pontificis-oratio-4) <!-- sic: C 1, for C 4 as on p. 762 -->
+= oration: Oratio ; oration: [C 4](#commune-confessoris-non-pontificis-oratio-4) <!-- corr: printed [C 1] -->
 
 ^I^ntercéssio nos, quǽsumus, Dómine, beáti Mauri Abbátis comméndet : ut quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
 
@@ -385,7 +385,7 @@ Ant: Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in 
 
 = lesson: Lectio ii
 
-^I^n quo exsultábitis, módicum nunc si opórtet contristári in váriis tentatiónibus : ut probátio vestræ fídei multo pretiósior auro (quod per ignem probátur) inveniátur in ⟦767⟧ laudem, et glóriam, et honorem <!-- sic: for honórem -->, in revelatióne Jesu Christi : quem cum non vidéritis, dilígitis : in quem nunc quoque non vidéntes créditis : credéntes autem exsultábitis lætítia inenarrábili et glorificáta : reportántes finem fídei vestræ, salútem animárum.
+^I^n quo exsultábitis, módicum nunc si opórtet contristári in váriis tentatiónibus : ut probátio vestræ fídei multo pretiósior auro (quod per ignem probátur) inveniátur in ⟦767⟧ laudem, et glóriam, et honórem <!-- corr: printed honorem -->, in revelatióne Jesu Christi : quem cum non vidéritis, dilígitis : in quem nunc quoque non vidéntes créditis : credéntes autem exsultábitis lætítia inenarrábili et glorificáta : reportántes finem fídei vestræ, salútem animárum.
 
 ℟. Si díligis me, Simon Petre, pasce oves meas. Dómine, tu nosti quia amo te, * Et ánimam meam pono pro te. ℣. Si oportúerit me mori tecum, non te negábo. — Et.
 

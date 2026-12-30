@@ -1466,10 +1466,10 @@ Orémus.
 [S]{.lettrine}aulus autem multo magis convalescébat, et confundébat Judǽos, qui habitábant Damásci, affírmans, quóniam hic est Christus.
 
 ::: heading
-[In Puricatione B. M. V.]{#lectio-brevis-in-purificatione .feast}
+[In Purificatione B. M. V.]{#lectio-brevis-in-purificatione .feast}
 :::
 
-<!-- sic: Puricatione for Purificatione -->
+<!-- corr: printed Puricatione -->
 
 [E]{.lettrine}t placébit Dómino sacrifícium Juda et Jerúsalem sicut dies sǽculi <!-- brev_1-4.pdf p. 1 = p. 62 -->[]{#pg-62} et sicut anni antíqui, dicit Dóminus omnípotens.
 
@@ -1775,7 +1775,7 @@ In ætérnum non oblivíscar justificatiónes tuas : \* quia in ipsis vivificás
 
 Tuus sum ego, salvum me fac : \* quóniam justificatiónes tuas exquisívi.
 
-Me exspectavérunt peccatóres ut pérderent me : \* testimónia tua intelléxi <!-- sic: no full stop printed -->
+Me exspectavérunt peccatóres ut pérderent me : \* testimónia tua intelléxi. <!-- corr: printed intelléxi -->
 
 Omnis consummatiónis vidi finem : \* latum mandátum tuum nimis.
 
@@ -2019,7 +2019,7 @@ Errávi, sicut ovis, quæ périit : \* quære servum tuum, quia mandáta tua non
 
 [E]{.lettrine}mpti enim estis prétio magno. Glorificáte et portáte Deum in córpore vestro.
 
-℟. [br.]{.responsory} Clamávi in toto corde meo : \* Exáudi me, Dómine. Clámavi. <!-- sic: Clámavi for Clamávi --> ℣. Justificatiónes tuas requíram. Exáudi. Glória Patri. Clamávi. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
+℟. [br.]{.responsory} Clamávi in toto corde meo : \* Exáudi me, Dómine. Clamávi. <!-- corr: printed Clámavi --> ℣. Justificatiónes tuas requíram. Exáudi. Glória Patri. Clamávi. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
 
 [Oratio conveniens.]{.rubric}
 
@@ -2237,7 +2237,7 @@ Audi preces cum flétibus.
 
 Ne mens graváta crímine, \
 Vitæ sit exsul múnere, \
-Dum nil pérenne <!-- sic: for perénne --> cógitat, \
+Dum nil perénne <!-- corr: printed pérenne --> cógitat, \
 Seséque culpis ílligat.
 
 Cæléste pulset óstium : \
@@ -2459,7 +2459,7 @@ Orémus.
 
 ℣. Dóminus vobíscum.
 
-℣. Benedicámus Dómino <!-- sic: no full stop printed -->
+℣. Benedicámus Dómino. <!-- corr: printed Dómino -->
 
 <!-- brev_1-4.pdf p. 17 = p. 78 -->[]{#pg-78}[Benedictio]{.blessing} Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus. ℟. Amen.
 

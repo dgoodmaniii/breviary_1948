@@ -395,7 +395,7 @@ Ant: Cæcus magis * ac magis clamábat, ut eum Dóminus illumináret.
 
 = lesson: Lectio iii
 
-^N^on ergo absúrde Matthǽus, étiam quod vulgo possit intélligi, per álios facto accéssu centuriónis ad Dóminum, compéndio dícere vóluit : Accéssit ad eum centúrio. Verúmtamen non negligénter intuénda est étiam sancti Evangelístæ altitúdo mýsticæ locutiónis, secúndum quam scriptum est in Psalmo : Accédite ad eum, et, <!-- sic: comma after et --> illuminámini. Proínde quia fidem centuriónis, qua vere accéditur ad Jesum, ipse ita laudávit, ut díceret : Non invéni tantam fidem in Israël : ipsum pótius accessísse ad Christum dícere vóluit prudens Evangelísta, quam illos, per quos verba sua míserat.
+^N^on ergo absúrde Matthǽus, étiam quod vulgo possit intélligi, per álios facto accéssu centuriónis ad Dóminum, compéndio dícere vóluit : Accéssit ad eum centúrio. Verúmtamen non negligénter intuénda est étiam sancti Evangelístæ altitúdo mýsticæ locutiónis, secúndum quam scriptum est in Psalmo : Accédite ad eum, et <!-- corr: printed et, --> illuminámini. Proínde quia fidem centuriónis, qua vere accéditur ad Jesum, ipse ita laudávit, ut díceret : Non invéni tantam fidem in Israël : ipsum pótius accessísse ad Christum dícere vóluit prudens Evangelísta, quam illos, per quos verba sua míserat.
 
 ℟. Tentávit Dóminus Abraham, et dixit ad eum : * Tolle fílium tuum, quem díligis, Isaac, et offer illum ibi in holocáustum super unum móntium, quem díxero tibi. ℣. Vocátus quoque a Dómino, respóndit, Adsum : et ait ei Dóminus. — Tolle. Glória. Tolle.
 
@@ -495,6 +495,6 @@ Ant: Cæcus magis * ac magis clamábat, ut eum Dóminus illumináret.
 
 = oration: Oratio
 
-^A^désto, Dómine, supplicatiónibus nostris : et concéde; ut hoc solémne jejúnium, quod animábus corporibúsque curándis salúbriter institútum est, devóto servítio celebrémus <!-- sic: no full stop --> Per Dóminum.
+^A^désto, Dómine, supplicatiónibus nostris : et concéde; ut hoc solémne jejúnium, quod animábus corporibúsque curándis salúbriter institútum est, devóto servítio celebrémus. <!-- corr: printed celebrémus --> Per Dóminum.
 
 ! 1-16-07-t1.png | tailpiece | Ornamental rule

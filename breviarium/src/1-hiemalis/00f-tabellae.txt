@@ -315,7 +315,7 @@ Scire tamen oportet quæ sint [Dominicæ](#dominicae-majores) et [Feriæ majores
 
 @tabella-occurrentiae-3@3. Officium de 1, com. de 2.
 
-@tabella-occurrentiae-4@4. Offi ium <!-- sic: for Officium, the c dropped out --> de 2, com. de 1.
+@tabella-occurrentiae-4@4. Officium <!-- corr: printed Offi ium --> de 2, com. de 1.
 
 @tabella-occurrentiae-5@5. Offic. de 1, translatio de 2.
 

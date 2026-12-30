@@ -613,7 +613,7 @@ Perfúnde cunas sánguine.
 Quid próficit tantum nefas? \
 Quid crimen Heródem juvat? \
 Unus tot inter fúnera \
-Impúne Christus tóllitur <!-- sic: no full stop printed -->
+Impúne Christus tóllitur. <!-- corr: printed tóllitur -->
 
 Jesu, tibi sit glória, \
 Qui natus es de Vírgine, \
@@ -626,10 +626,10 @@ Amen.
 
 [De Jeremía Prophéta]{.source}
 
-[Lectio i]{.lesson} [Cap. 34, 15-29]{.citation}
+[Lectio i]{.lesson} [Cap. 31, 15-23]{.citation}
 :::
 
-[H]{.lettrine image="../../images/initials/H.png"}æc dicit Dóminus : Vox in excélso audíta est lamentatiónis, luctus, et fletus Rachel plorántis fílios suos, et noléntis consolári super eis, quia non sunt. Hæc dicit Dóminus : Quiéscat vox tua a plorátu, et óculi tui a lácrimis : quia est merces óperi tuo, ait Dóminus : et reverténtur de terra inimíci. Et est spes novíssimis tuis, ait Dóminus : et reverténtur fílii ad términos suos. <!-- sic: the citation is printed Cap. 34, 15-29, for Cap. 31, 15-23 -->
+[H]{.lettrine image="../../images/initials/H.png"}æc dicit Dóminus : Vox in excélso audíta est lamentatiónis, luctus, et fletus Rachel plorántis fílios suos, et noléntis consolári super eis, quia non sunt. Hæc dicit Dóminus : Quiéscat vox tua a plorátu, et óculi tui a lácrimis : quia est merces óperi tuo, ait Dóminus : et reverténtur de terra inimíci. Et est spes novíssimis tuis, ait Dóminus : et reverténtur fílii ad términos suos. <!-- corr: printed Lectio i, Cap. 34, 15-29 -->
 
 ℟. Centum quadragínta quátuor míllia, qui empti sunt de terra, hi sunt qui cum muliéribus non sunt coinquináti : \* Vírgines enim permansérunt, ídeo regnant cum Deo, et Agnus Dei cum illis. ℣. Isti sunt qui venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni. — Vírgines.
 
@@ -779,7 +779,7 @@ Amen.
 
 [Ant.]{.antiphon} Glória in excélsis Deo, et in terra pax homínibus bonæ voluntátis, allelúja, allelúja.
 
-℣. Notum fecit Dóminus, allelúja. ℟. Salutáre suum. allelúja. <!-- sic: suum. for suum, -->
+℣. Notum fecit Dóminus, allelúja. ℟. Salutáre suum, allelúja. <!-- corr: printed suum. -->
 
 ::: heading
 [Oratio]{.oration}

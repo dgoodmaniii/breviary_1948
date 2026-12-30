@@ -234,7 +234,7 @@ Quis est iste Rex glóriæ? \* Dóminus fortis et potens : Dóminus potens in pr
 
 Attóllite portas, príncipes, vestras, et elevámini, portæ æternáles : \* et introíbit Rex glóriæ.
 
-Quis est iste Rex glóriæ? <!-- sic: no asterisk printed --> Dóminus virtútum ipse est Rex glóriæ.
+Quis est iste Rex glóriæ? \* <!-- corr: printed glóriæ? Dóminus (no asterisk) --> Dóminus virtútum ipse est Rex glóriæ.
 
 [Ant.]{.antiphon} Confitémini Dómino, et invocáte nomen ejus : mementóte, quóniam excélsum est nomen ejus.
 

@@ -49,7 +49,7 @@
 :::
 
 ::: heading
-[Lectio vii]{.lesson} [Cap. 26-28 <!-- sic: for 1, 26-28 -->]{.citation}
+[Lectio vii]{.lesson} [Cap. 1, 26-28 <!-- corr: printed Cap. 26-28 -->]{.citation}
 :::
 
 [I]{.lettrine}n illo témpore : Missus est Angelus Gábriel a Deo in civitátem Galilǽæ cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph, de domo David, et nomen Vírginis María. Et réliqua.
@@ -178,7 +178,7 @@
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
-[Ad Laudes, post Commemorationem Feriæ, fit Commemoratio S. Melchiadis Papæ et Mart :]{.rubric} <!-- sic: no full stop after Mart -->
+[Ad Laudes, post Commemorationem Feriæ, fit Commemoratio S. Melchiadis Papæ et Mart. :]{.rubric} <!-- corr: printed Mart : -->
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam. ℣. [Justus ut palma.](45-commune-unius-martyris.md#versus-justus-ut-palma)
 

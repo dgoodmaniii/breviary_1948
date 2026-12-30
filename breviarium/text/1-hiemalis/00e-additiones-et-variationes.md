@@ -60,7 +60,7 @@ e) [Proprietas Festorum.]{.quotation} Dicitur Festum alicujus loci proprium, si 
 
 []{#variationes-iii-4}4 Octavæ vero Duplicium II classis sunt Octavæ simplices, et celebrantur tantum in ipsa die Octava, sub ritu quidem Simplici, nisi pariter a nobiliori Officio impediantur : nil autem fit de eis infra Octavam.
 
-[]{#variationes-iii-5}5 De Octavis quæ non sunt in Breviario Romano, ninil <!-- sic: for nihil --> fit a die 17 Decembris ad Vigiliam Nativitatis Domini, a Feria IV Cinerum ad Dominicam in Albis, et a Vigilia Pentecostes ad Festum Ssmæ Trinitatis, semper inclusive.
+[]{#variationes-iii-5}5 De Octavis quæ non sunt in Breviario Romano, nihil <!-- corr: printed ninil --> fit a die 17 Decembris ad Vigiliam Nativitatis Domini, a Feria IV Cinerum ad Dominicam in Albis, et a Vigilia Pentecostes ad Festum Ssmæ Trinitatis, semper inclusive.
 
 ::: heading
 [Tit. IV. — De Festorum occurrentia accidentali eorumque translatione]{#variationes-iv .title}

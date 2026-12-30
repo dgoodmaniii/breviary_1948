@@ -42,7 +42,7 @@
 [Oratio]{.oration}
 :::
 
-[G]{.lettrine}regem tuum, Pastor ætérne, placátus inténde, et per beátum Melchíadem Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastorem. <!-- sic: no accent --> Per Dóminum.
+[G]{.lettrine}regem tuum, Pastor ætérne, placátus inténde, et per beátum Melchíadem Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastórem. <!-- corr: printed pastorem --> Per Dóminum.
 
 [Et nihil fit de Octava Conceptionis, neque in crastinum.]{.rubric}
 

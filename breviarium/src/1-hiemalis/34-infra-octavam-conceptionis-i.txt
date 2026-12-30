@@ -29,7 +29,7 @@
 
 = source: Léctio sancti Evangélii secúndum Lucam
 
-= lesson: Lectio vii ; citation: Cap. 26-28 <!-- sic: for 1, 26-28 -->
+= lesson: Lectio vii ; citation: Cap. 1, 26-28 <!-- corr: printed Cap. 26-28 -->
 
 ^I^n illo témpore : Missus est Angelus Gábriel a Deo in civitátem Galilǽæ cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph, de domo David, et nomen Vírginis María. Et réliqua.
 
@@ -120,7 +120,7 @@ Ant: Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis ⟦720
 
 [Te Deum laudámus.](#te-deum)
 
-{Ad Laudes, post Commemorationem Feriæ, fit Commemoratio S. Melchiadis Papæ et Mart :} <!-- sic: no full stop after Mart -->
+{Ad Laudes, post Commemorationem Feriæ, fit Commemoratio S. Melchiadis Papæ et Mart. :} <!-- corr: printed Mart : -->
 
 Ant: Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam. ℣. [Justus ut palma.](#versus-justus-ut-palma)
 

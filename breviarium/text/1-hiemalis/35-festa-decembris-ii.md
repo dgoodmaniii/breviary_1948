@@ -101,7 +101,7 @@ Témporis ævo. Amen.
 
 [Q]{.lettrine}uam cum Paschásius interrogásset, Estne in te Spíritus Sanctus? respóndit : Caste et pie vivéntes templum sunt Spíritus Sancti. At ille : Jubébo te ad lupánar duci, ut te Spíritus Sanctus déserat. Cui virgo : Si invítam jússeris violári, cástitas mihi duplicábitur ad corónam. Quare Paschásius ira inflammátus, Lúciam eo trahi jussit, ubi ejus virgínitas violarétur : sed divínitus factum est, ut firma virgo ita consísteret, ut nulla vi de loco dimovéri posset. Quam ob rem præféctus circum ipsam, pice, resína, ac fervénti óleo perfúsam, ignem accéndi imperávit : sed cum ne flamma quidem eam lǽderet, multis torméntis excruciátæ guttur gládio transfígitur. Quo vúlnere accépto, Lúcia prædícens Ecclésiæ tranquillitátem, quæ futúra erat Diocletiáno et Maximiáno mórtuis, Idibus Decémbris spíritum Deo réddidit. Cujus corpus Syracúsis sepúltum, deínde Constantinópolim, postrémo Venétias translátum est.
 
-<!-- brev_1-17.pdf p. 23 = p. 734 -->[]{#pg-734} ℟. Grata facta est a Dómino in certámine, quia apud Deum et apud hómines glorificáta est : in conspéctu príncipis loquebátur sapiéntiam : \* Et Dóminus ómnium diléxit eam. ℣. Adjuvábit eam Deus vulto suo <!-- sic: for vultu --> : Deus in médio ejus, non commovébitur. — Et. Glória Patri. Et.
+<!-- brev_1-17.pdf p. 23 = p. 734 -->[]{#pg-734} ℟. Grata facta est a Dómino in certámine, quia apud Deum et apud hómines glorificáta est : in conspéctu príncipis loquebátur sapiéntiam : \* Et Dóminus ómnium diléxit eam. ℣. Adjuvábit eam Deus vultu suo <!-- corr: printed vulto --> : Deus in médio ejus, non commovébitur. — Et. Glória Patri. Et.
 
 ::: heading
 [Pro hoc Festo simplificato]{.variant}
@@ -401,7 +401,7 @@ Amen.
 [Duplex majus]{.rank} [[701](33-in-conceptione-immaculata.md#in-conceptione-immaculata)]{.rank}
 :::
 
-[In I Nocturno Lectiones de Scriptura occurrenti; sed in [Feria IV Quatuor Temporum](11-adventus-hebdomada-iii.md#feria-iv-quatuor-temporum-adventus)]{.rubric} [Serpens erat,](33-in-conceptione-immaculata.md#in-conceptione-immaculata-in-i-nocturno) [cum suis Responsoris [ut in Festo 704,](33-in-conceptione-immaculata.md#in-conceptione-immaculata-in-i-nocturno) nisi resumendæ aut anticipandæ sint Lectiones de Scriptura impeditæ.]{.rubric} <!-- sic: Responsoris, for Responsoriis -->
+[In I Nocturno Lectiones de Scriptura occurrenti; sed in [Feria IV Quatuor Temporum](11-adventus-hebdomada-iii.md#feria-iv-quatuor-temporum-adventus)]{.rubric} [Serpens erat,](33-in-conceptione-immaculata.md#in-conceptione-immaculata-in-i-nocturno) [cum suis Responsoriis [ut in Festo 704,](33-in-conceptione-immaculata.md#in-conceptione-immaculata-in-i-nocturno) nisi resumendæ aut anticipandæ sint Lectiones de Scriptura impeditæ.]{.rubric} <!-- corr: printed Responsoris -->
 
 ::: heading
 [In II Nocturno]{#in-octava-conceptionis-in-ii-nocturno .nocturn}
@@ -661,7 +661,7 @@ Amen.
 
 ℟. Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam : \* Quorum doctrína fulget Ecclésia, ut sole luna. ℣. Sancti per fidem vicérunt regna : operáti sunt justítiam. — Quorum. Glória Patri. Quorum.
 
-[In Quatuot Temporibus ix Lectio de Homilia Feriæ; alias]{.rubric} <!-- sic: Quatuot, for Quatuor -->
+[In Quatuor Temporibus ix Lectio de Homilia Feriæ; alias]{.rubric} <!-- corr: printed Quatuot -->
 
 ::: heading
 [Lectio ix]{.lesson}

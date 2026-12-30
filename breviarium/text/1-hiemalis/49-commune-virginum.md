@@ -129,7 +129,7 @@ Mille pœnárum génera expavéscens, \
 Sánguine effúso méruit serénum \
 Scándere cælum.
 
-Hujus orátu <!-- sic: no comma --> Deus alme, nobis \
+Hujus orátu, <!-- corr: printed orátu --> Deus alme, nobis \
 Débitas pœnas scélerum remítte; \
 Ut tibi puro resonémus almum \
 Péctore carmen.

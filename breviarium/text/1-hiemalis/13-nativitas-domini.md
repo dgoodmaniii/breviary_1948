@@ -134,7 +134,7 @@ Amen.
 [Oratio]{.oration}
 :::
 
-[D]{.lettrine}eus, qui nos redemptiónis nostræ ánnua exspectatióne lætíficas : præsta; ut Unigénitum tuum, quem Redemptórem læti suscípimus, veniéntem quoque júdicem secúri videámus, Dóminum nostrum Jesum Chritum, <!-- sic: for Christum --> Fílium tuum : Qui tecum vivit.
+[D]{.lettrine}eus, qui nos redemptiónis nostræ ánnua exspectatióne lætíficas : præsta; ut Unigénitum tuum, quem Redemptórem læti suscípimus, veniéntem quoque júdicem secúri videámus, Dóminum nostrum Jesum Christum, <!-- corr: printed Chritum --> Fílium tuum : Qui tecum vivit.
 
 ::: heading
 [AD SEXTAM]{#vigilia-nativitatis-ad-sextam .hour}

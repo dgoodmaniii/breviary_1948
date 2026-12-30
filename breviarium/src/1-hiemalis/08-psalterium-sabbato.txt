@@ -196,7 +196,7 @@ Ant: Edúxit Deus pópulum suum in exsultatióne, et eléctos suos in lætítia.
 
 = office: In Festis novem Lectionum :
 
-℣. Memor fuit Dóminus verbi sancti tui <!-- sic: for sui -->. ℟. Quod locútus est ad Abraham, púerum suum.
+℣. Memor fuit Dóminus verbi sancti sui <!-- corr: printed tui -->. ℟. Quod locútus est ad Abraham, púerum suum.
 
 {abs|Absolutio.} [Exáudi, Dómine.](#absolutio-exaudi-domine)
 
@@ -558,7 +558,7 @@ Lætábitur justus in Dómino, et sperábit in eo, * et laudabúntur omnes recti
 
 Ant: Lætábitur justus in Dómino, et sperábit in eo.
 
-Ant: Osténde nobis, Dómine, * lumen <!-- sic: lucem, p. 289 --> miseratiónum tuárum.
+Ant: Osténde nobis, Dómine, * lucem <!-- corr: printed lumen --> miseratiónum tuárum.
 
 = canticle: Canticum Ecclesiastici #canticum-ecclesiastici
 = citation: Eccli. 36, 1-16
@@ -676,7 +676,7 @@ Tibi soli peccávi, et malum coram te feci : * ut justificéris in sermónibus t
 
 Ecce enim, in iniquitátibus concéptus sum : * et in peccátis concépit me mater mea.
 
-Ecce enim, veritátem dilexísti : * incérta et occúlta sapiéntiæ <!-- sic: tuæ omitted --> manifestásti mihi.
+Ecce enim, veritátem dilexísti : * incérta et occúlta sapiéntiæ tuæ <!-- corr: printed sapiéntiæ, without tuæ --> manifestásti mihi.
 
 Aspérges me hyssópo, et mundábor : * lavábis me, et super nivem dealbábor.
 
@@ -1104,7 +1104,7 @@ Dóminus scit cogitatiónes hóminum, * quóniam vanæ sunt.
 
 = psalm: Psalmus 93, ii
 
-^B^eátus homo, quem tu erudíeris, Dómine * : et <!-- sic: for Dómine : * et --> de lege tua docúeris eum,
+^B^eátus homo, quem tu erudíeris, Dómine : * et <!-- corr: printed Dómine * : et --> de lege tua docúeris eum,
 
 Ut mítiges ei a diébus malis : * donec fodiátur peccatóri fóvea.
 
@@ -1252,7 +1252,7 @@ Orémus.
 
 = oration: Oratio
 
-^S^ancta María, et ómnes <!-- sic: for omnes --> Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et ⟦302⟧ regnat in sǽcula sæculórum. ℟. Amen.
+^S^ancta María, et omnes <!-- corr: printed ómnes --> Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et ⟦302⟧ regnat in sǽcula sæculórum. ℟. Amen.
 
 ℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. {Et dicitur ter; ultimo additur :} Glória Patri. Sicut erat.
 
@@ -1292,7 +1292,7 @@ Orémus.
 
 = feast: Pro Oct. Ss. Innocentium
 
-^H^i empti sunt ex homínibus primítiæ Deo et Agno, et in ore ipsórum non est invéntum mendácium : * <!-- sic --> sine mácula enim sunt ante thronum Dei.
+^H^i empti sunt ex homínibus primítiæ Deo et Agno, et in ore ipsórum non est invéntum mendácium : <!-- corr: printed mendácium : * --> sine mácula enim sunt ante thronum Dei.
 
 ⟦303⟧
 
@@ -1458,7 +1458,7 @@ Ipsi períbunt, tu autem pérmanes : * et omnes sicut vestiméntum veteráscent.
 
 Fílii servórum tuórum habitábunt : * et semen eórum in sǽculum dirigétur.
 
-{Per Annum :} Ant: Clamor meus, Dómine, ad te pervéniat : * non avértas fáciem tuam a me <!-- sic: no full stop printed -->
+{Per Annum :} Ant: Clamor meus, Dómine, ad te pervéniat : * non avértas fáciem tuam a me. <!-- corr: printed a me -->
 
 = season: In Officio feriali Adventus
 
@@ -1468,7 +1468,7 @@ Fílii servórum tuórum habitábunt : * et semen eórum in sǽculum dirigétur.
 
 = capitulum: Capitulum ; citation: Jer. 23, 5
 
-^E^cce dies véniunt, dicit Dóminus, et suscitábo David germen justum : et regnábit rex, et sápiens erit : * <!-- sic --> et fáciet judícium et justítiam in terra.
+^E^cce dies véniunt, dicit Dóminus, et suscitábo David germen justum : et regnábit rex, et sápiens erit : <!-- corr: printed erit : * --> et fáciet judícium et justítiam in terra.
 
 ℟. {br|br.} Veni ad liberándum nos, * Dómine, Deus virtútum. Veni. ℣. Osténde fáciem tuam, et salvi érimus. Dómine. Glória Patri. Veni. ℣. Timébunt gentes nomen tuum, Dómine. ℟. Et omnes reges terræ glóriam tuam.
 

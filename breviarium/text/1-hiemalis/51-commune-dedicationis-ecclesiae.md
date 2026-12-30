@@ -1066,7 +1066,7 @@ Amen.
 [Lectio v]{.lesson}
 :::
 
-[N]{.lettrine}on tibi viléscat, quod ait, Saccum meum : ibi erat inclúsum prétium tuum. Conscidísti saccum meum. Evásimus ad saccum istum. Conscidísti saccum meum. In passióne conscíssus est. Quómodo ergo Deo Patri dícitur : Conscidísti saccum meum? Quómodo Patri dicátur, vis audíre : Concidísti <!-- sic: for Conscidísti --> saccum meum? Quia próprio Fílio non pepércit, sed pro nobis ómnibus trádidit illum. Fecit enim per Judǽos nesciéntes, unde redimeréntur sciéntes et confunderéntur negántes. Nésciunt enim quid boni nobis operáti sunt malo suo. Suspénsus est saccus, et quasi lætátus est ímpius. Conscídit saccum láncea persecútor, et fudit prétium nostrum Redémptor.
+[N]{.lettrine}on tibi viléscat, quod ait, Saccum meum : ibi erat inclúsum prétium tuum. Conscidísti saccum meum. Evásimus ad saccum istum. Conscidísti saccum meum. In passióne conscíssus est. Quómodo ergo Deo Patri dícitur : Conscidísti saccum meum? Quómodo Patri dicátur, vis audíre : Conscidísti <!-- corr: printed Concidísti --> saccum meum? Quia próprio Fílio non pepércit, sed pro nobis ómnibus trádidit illum. Fecit enim per Judǽos nesciéntes, unde redimeréntur sciéntes et confunderéntur negántes. Nésciunt enim quid boni nobis operáti sunt malo suo. Suspénsus est saccus, et quasi lætátus est ímpius. Conscídit saccum láncea persecútor, et fudit prétium nostrum Redémptor.
 
 ℟. O quam metuéndus est locus iste : \* Vere non est hic áliud, nisi domus Dei et porta cæli. ℣. Hæc est domus Dómini fírmiter ædificáta, bene fundáta est supra firmam petram. — Vere.
 

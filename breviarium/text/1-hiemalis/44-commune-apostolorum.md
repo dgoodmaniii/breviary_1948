@@ -1105,7 +1105,7 @@ Amen.
 [Lectio ix]{.lesson}
 :::
 
-[E]{.lettrine}t Paulus, qui tértius décimus est Apóstolus, judicándi sorte privábitur? cum ipse dicat : Nescítis, quóniam ángelos <!-- brev_1-22.pdf p. 7 = p. [24] -->[]{#pg-C24} judicábimus, quanto magis sæculária? Sciéndum namque est, omnes, qui, ad exémplum Apostolórum, sua reliquérunt ómnia et secúti sunt Christum, júdices sum <!-- sic: for cum --> eo ventúros, sicut étiam omne mortálium genus esse judicándum. Quia enim duodenário sæpe número solet in Scriptúris univérsitas designári, per duódecim sedes Apostolórum, ómnium numerósitas judicántium, et, per duódecim tribus Israël, univérsitas eórum, qui judicándi sunt, osténditur.
+[E]{.lettrine}t Paulus, qui tértius décimus est Apóstolus, judicándi sorte privábitur? cum ipse dicat : Nescítis, quóniam ángelos <!-- brev_1-22.pdf p. 7 = p. [24] -->[]{#pg-C24} judicábimus, quanto magis sæculária? Sciéndum namque est, omnes, qui, ad exémplum Apostolórum, sua reliquérunt ómnia et secúti sunt Christum, júdices cum <!-- corr: printed sum --> eo ventúros, sicut étiam omne mortálium genus esse judicándum. Quia enim duodenário sæpe número solet in Scriptúris univérsitas designári, per duódecim sedes Apostolórum, ómnium numerósitas judicántium, et, per duódecim tribus Israël, univérsitas eórum, qui judicándi sunt, osténditur.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 

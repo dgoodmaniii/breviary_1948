@@ -441,7 +441,7 @@ Dómine, Dóminus noster, \* quam admirábile est nomen tuum in univérsa terra!
 [Lectio ix]{.lesson}
 :::
 
-[H]{.lettrine}odie natális est Vírginis, integritátem sequámur. Natális est Mártyris, hóstias immolémus. Natális est sanctæ Agnétis, miréntur viri, non despérent párvuli, stúpeant nuptæ, imiténtur innúptæ. Sed quid dignum ea loqui póssumus, cujus ne nomen quidem vácuum laudis est? Devótio supra ætátem, virtus supra natúram : ut mihi videátur non hóminis habuísse nomen, sed oráculum Mártyris, quod indicávit quid esset futúra. Nomen Vírginis títulus est pudóris. Appellábo Mártyrem : prædicávi satis. Prolíxa laudátio est, quæ non quǽritur, sed tenétur. Nemo est laudábilior, quam qui ab ómnibus laudári potest. Quot hómines, tot præcónes, qui Mártyrem prǽdicant, dum loquúntur. <!-- sic: laudábilior, for laudabílior as in Lectio iv --> Hæc trédecim annórum martýrium fecísse tráditur. Quo detestabílior crudélitas quæ nec minúsculæ pepércit ætáti; immo magna vis fídei, quæ étiam ab illa testimónium invénit ætáte.
+[H]{.lettrine}odie natális est Vírginis, integritátem sequámur. Natális est Mártyris, hóstias immolémus. Natális est sanctæ Agnétis, miréntur viri, non despérent párvuli, stúpeant nuptæ, imiténtur innúptæ. Sed quid dignum ea loqui póssumus, cujus ne nomen quidem vácuum laudis est? Devótio supra ætátem, virtus supra natúram : ut mihi videátur non hóminis habuísse nomen, sed oráculum Mártyris, quod indicávit quid esset futúra. Nomen Vírginis títulus est pudóris. Appellábo Mártyrem : prædicávi satis. Prolíxa laudátio est, quæ non quǽritur, sed tenétur. Nemo est laudabílior, quam qui ab ómnibus laudári potest. Quot hómines, tot præcónes, qui Mártyrem prǽdicant, dum loquúntur. <!-- corr: printed laudábilior --> Hæc trédecim annórum martýrium fecísse tráditur. Quo detestabílior crudélitas quæ nec minúsculæ pepércit ætáti; immo magna vis fídei, quæ étiam ab illa testimónium invénit ætáte.
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
@@ -535,7 +535,7 @@ Sonuérunt, et turbátæ sunt aquæ eórum : \* conturbáti sunt montes in forti
 
 Flúminis ímpetus lætíficat civitátem Dei : \* sanctificávit tabernáculum suum Altíssimus.
 
-Deus in médio ejus, non commovébitur : \* adjuvábit eum <!-- sic: for eam --> Deus mane dilúculo.
+Deus in médio ejus, non commovébitur : \* adjuvábit eam <!-- corr: printed adjuvábit eum --> Deus mane dilúculo.
 
 Conturbátæ sunt gentes, et inclináta sunt regna : \* dedit vocem suam, mota est terra.
 
@@ -979,6 +979,6 @@ Amen.
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-[Oratio]{.rubric} [Infirmitátem, [ut supra. 799]{.rubric}](#oratio-s-timothei) <!-- sic: 799, for 796 -->
+[Oratio]{.rubric} [Infirmitátem, [ut supra. 796]{.rubric}](#oratio-s-timothei) <!-- corr: printed ut supra. 799 -->
 
 [Vesperæ de sequenti, Com. S. Petri Ap. et præcedentis.]{.rubric}

@@ -1,8 +1,8 @@
 = day: Die 22 Februarii
-= feast: In Cathedra S. Petri Ap. Antiochæ #in-cathedra-s-petri-antiochiae
+= feast: In Cathedra S. Petri Ap. Antiochiæ #in-cathedra-s-petri-antiochiae
 = rank: Duplex majus
 
-{Omnia [ut in Communi Confessoris Pontificis [69],](#commune-confessoris-pontificis) præter ea quæ hic habentur propria.} <!-- sic: Antiochæ, for Antiochiæ -->
+{Omnia [ut in Communi Confessoris Pontificis [69],](#commune-confessoris-pontificis) præter ea quæ hic habentur propria.} <!-- corr: printed Antiochæ -->
 
 = hour: IN I VESPERIS #in-cathedra-s-petri-antiochiae-in-i-vesperis
 
@@ -276,7 +276,7 @@ Ant: O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Petre, divínæ legis 
 
 ^D^a, quǽsumus, omnípotens Deus : ut beáti Matthíæ, Apóstoli tui, quam prævenímus, veneránda solémnitas, et devotiónem nobis áugeat, et salútem. Per Dóminum.
 
-{Vesperæ de sequenti. Quod si sequenti die occurrat Feria IV Cinerum, Vesperæ dicuntur de Feria III post Quadragesimam et tum in eis tum ad Completorium adhibentur Preces feriales, ut in Ordinario.} <!-- sic: post Quadragesimam, for post Quinquagesimam -->
+{Vesperæ de sequenti. Quod si sequenti die occurrat Feria IV Cinerum, Vesperæ dicuntur de Feria III post Quinquagesimam et tum in eis tum ad Completorium adhibentur Preces feriales, ut in Ordinario.} <!-- corr: printed post Quadragesimam -->
 
 = day: DIE 24 FEBRUARII VEL 25 IN ANNO BISSEXTILI
 = feast: S. Matthiæ ; rubric: Apostoli #s-matthiae
@@ -393,7 +393,7 @@ Ant: O Doctor óptime, * Ecclésiæ sanctæ lumen, beáte Petre, divínæ legis 
 
 ^I^nter céteras virtútes christiánam humilitátem et obediéntiam máxime diléxit : nam inter omnes se mínimum exístimans, abjectíssima quæque ministéria domus cúpide affectábat, et antístitum suórum non modo jussa, sed et optáta diligentíssime perficiébat. Idem, refrenátis sénsibus ⟦919⟧ et vitæ asperitáte usus, illibátum retínuit florem virginitátis ac plane mundo crucifíxus únice Deo vixit, íntima Dómini sui fruítus consuetúdine. Ita brevem vitæ cursum, tot virtútibus nobilitátum confíciens, Insulæ in Aprútio, caritátis incéndio vérius quam vi morbi consúmptus, divinǽque Matris ope recreátus, placidíssimo éxitu ad Súperos evolávit, anno millésimo octingentésimo sexagésimo secúndo, ætátis suæ vigésimo quarto. Eum deínceps, a Deo miráculis illustrátum, Pius Papa décimus Cǽlitum beatórum número accénsuit. Benedíctus vero décimus quintus, Póntifex Máximus, anno millésimo nongentésimo vigésimo, post cónditum Institútum a Passióne ducentésimo, in solemnitáte Ascensiónis Dómini, beáto júveni Sanctórum honóres decrévit; et Pius undécimus ejus Offícium et Missam ad univérsam Ecclésiam exténdit.
 
-℟. Iste homo perfécit ómnia quæ lócutus <!-- sic: for locútus --> est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : * Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
+℟. Iste homo perfécit ómnia quæ locútus <!-- corr: printed lócutus --> est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : * Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
 
 = variant: Pro hoc Festo simplificato
 

@@ -539,10 +539,10 @@ Amen.
 ::: heading
 [Canticum Zachariæ]{#benedictus .canticle}
 
-[Luc. 1, 68-69]{.citation}
+[Luc. 1, 68-79]{.citation}
 :::
 
-<!-- sic: Luc. 1, 68-69; the canticle is Luc. 1, 68-79 -->
+<!-- corr: printed 68-69 -->
 
 [B]{.lettrine}enedíctus † Dóminus, Deus Israël, \* quia visitávit, et fecit redemptiónem plebis suæ :
 
@@ -616,7 +616,7 @@ Orémus.
 [Oratio]{.oration}
 :::
 
-[A]{.lettrine} cunctis nos, quǽsumus, Dómine, mentis et corpóris <!-- sic: for córporis --> defénde perículis : et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto [N.]{.rubric} et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte. Per eúmdem Dóminum nostrum. ℟. Amen.
+[A]{.lettrine} cunctis nos, quǽsumus, Dómine, mentis et córporis <!-- corr: printed corpóris --> defénde perículis : et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto [N.]{.rubric} et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte. Per eúmdem Dóminum nostrum. ℟. Amen.
 
 [¶ In hac Oratione, ad litteram N., exprimitur nomen Titularis propriæ Ecclesiæ, dummodo Titulus non sit Persona divina vel Mysterium Domini, aut de ipso ratione Vigiliæ vel Festi factum non fuerit Officium vel Commemoratio, aut illius nomen non sit in eadem Suffragii Oratione expressum; ac nomina sanctorum Angelorum et sancti Joannis Baptistæ, si Titulares fuerint, præponuntur nomini sancti Joseph. In hisce autem omnibus casibus omittuntur verba]{.rubric} atque beáto N.
 
@@ -632,7 +632,7 @@ Orémus.
 [Oratio]{.oration}
 :::
 
-[A]{.lettrine} cunctis nos, quǽsumus, Dómine, mentis et corpóris <!-- sic: for córporis --> defénde perículis : et, intercedénte beáto Joseph, cum beátis Apóstolis <!-- brev_1-3.pdf p. 3 = p. 14 -->[]{#pg-14} tuis Petro et Paulo, atque beáto [N.]{.rubric} et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte. Per Dóminum. ℟. Amen.
+[A]{.lettrine} cunctis nos, quǽsumus, Dómine, mentis et córporis <!-- corr: printed corpóris --> defénde perículis : et, intercedénte beáto Joseph, cum beátis Apóstolis <!-- brev_1-3.pdf p. 3 = p. 14 -->[]{#pg-14} tuis Petro et Paulo, atque beáto [N.]{.rubric} et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte. Per Dóminum. ℟. Amen.
 
 [Post ultimam Orationem additur :]{.rubric}
 
@@ -918,7 +918,7 @@ Amen.
 
 [In Officio dominicali : In Dominicis [Septuagesimæ](28-hebdomada-septuagesimae.md#dominica-in-septuagesima-ad-tertiam), [Sexagesimæ](29-hebdomada-sexagesimae.md#dominica-in-sexagesima-ad-tertiam) et [Quinquagesimæ](30-hebdomada-quinquagesimae.md#dominica-in-quinquagesima-ad-tertiam), Antiphona et Capitulum ut in Proprio de Tempore.]{.rubric}
 
-[In Dominicis per Annum minoribuc <!-- sic: for minoribus -->, extra Octavam Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-tertiam), et dicitur sequens]{.rubric}
+[In Dominicis per Annum minoribus <!-- corr: printed minoribuc -->, extra Octavam Nativitatis, Antiphona [ut in Psalterio](02-psalterium-dominica.md#psalterium-dominica-ad-tertiam), et dicitur sequens]{.rubric}
 
 <!-- brev_1-3.pdf p. 10 = p. 21 -->[]{#pg-21}
 
@@ -1042,7 +1042,7 @@ Amen.
 
 [N]{.lettrine}emini quidquam debeátis, nisi ut ínvicem diligátis : qui enim díligit próximum, legem implévit.
 
-℟. [br.]{.responsory} Benedícam Dóminum \* In omni témpore. Benedícam. ℣. Semper laus ejus in ore meo. In. Glória Patri. Benedícam. ℣. Dóminus regit me, et nihil mihi déerit. ℟. In loco páscuæ ibi me collocavit. <!-- sic: for collocávit -->
+℟. [br.]{.responsory} Benedícam Dóminum \* In omni témpore. Benedícam. ℣. Semper laus ejus in ore meo. In. Glória Patri. Benedícam. ℣. Dóminus regit me, et nihil mihi déerit. ℟. In loco páscuæ ibi me collocávit. <!-- corr: printed collocavit -->
 
 ::: heading
 [Tempore Adventus]{#ordinarium-ad-sextam-tempore-adventus .season}

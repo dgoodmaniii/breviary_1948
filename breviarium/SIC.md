@@ -1,140 +1,17 @@
 # Misprints and irregularities kept as printed (*sic*)
 
-Every place marked `<!-- sic: … -->` in the transcription, 467 in all. Each one has been checked by eye against the scan. The text follows the print; the note says what was expected or what is irregular. **[sic]** stands right after the place. Page numbers in brackets belong to the Common of Saints and the appendices. Many pages are printed from the same plates in several volumes, so the same misprint often returns.
+Every place marked `<!-- sic: … -->` in the transcription, 342 in all. Each one has been checked by eye against the scan. The text follows the print; the note says what was expected or what is irregular. **[sic]** stands right after the place. Page numbers in brackets belong to the Common of Saints and the appendices. Many pages are printed from the same plates in several volumes, so the same misprint often returns.
 
-## Volume 1, Pars Hiemalis (129)
+## Volume 1, Pars Hiemalis (4)
+
+The other 125 are corrected in the text: see [CORRIGENDA.md](CORRIGENDA.md).
 
 | Page | Section | Text as printed | Note |
 |---|---|---|---|
-| iv | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | … quibus alias Officium divinum Romanæ Ecclesiæ ritu diei **[sic]** consuevit, aut debet : | for dici |
-| vj | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | … Romæ apud S. Petrum, anno Incarnationis Domini MDLVIII **[sic]** septimo Idus Julii, Pontificatus | for MDLXVIII |
-| viij | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | … attentio instauratur **[sic]** | no full stop |
 | viij | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | … aliis Venerabilibus Fratribus piisque viris admotæ sunt. Nos **[sic]** equidem concedendum duximus, cauto | full stop before Nos |
 | xvij | [De anno et ejus partibus; Paschal tables; movable feasts 2027–2057](text/1-hiemalis/00b-de-anno-et-ejus-partibus.md) | … Dominicalis b, quæ in tabula reperitur a regione **[sic]** Epactæ x. Quare sumenda | for e regione |
-| xviij | [De anno et ejus partibus; Paschal tables; movable feasts 2027–2057](text/1-hiemalis/00b-de-anno-et-ejus-partibus.md) | … perspicuum fiet pro annis 4088 et 3784. Exempil **[sic]** gratia : Anno 2096 | for Exempli |
-| xxiv | [Kalendarium](text/1-hiemalis/00c-kalendarium.md) | … Hilarii Ep., Conf. et Eccl. Doct., dupl. Com **[sic]** S. Felicis Presb. et | for Com. |
-| xxvj | [Kalendarium](text/1-hiemalis/00c-kalendarium.md) | … ¦ d ¦ viij ¦ 8 ¦ s. **[sic]** Joannis de Deo Conf., | for S. |
-| xxx | [Kalendarium](text/1-hiemalis/00c-kalendarium.md) | … ¦ S. Jacobi Ap., dupl. II class. Com **[sic]** S. Christophori Mart. ¦ | for Com. |
-| xxxij | [Kalendarium](text/1-hiemalis/00c-kalendarium.md) | … Thomæ de Villanova Ep. et Conf., dupl. Com **[sic]** Ss. Mauritii et Soc. | for Com. |
-| xlj | [Rubricæ generales Breviarii](text/1-hiemalis/00d-rubricae-generales.md) | … Duplicibus primæ classis (non tamen in die Octava) **[sic]**. cum Commemoratione Octavæ. | full stop after the bracket |
-| lxxv | [Additiones et Variationes in Rubricis Breviarii](text/1-hiemalis/00e-additiones-et-variationes.md) | … Octavis quæ non sunt in Breviario Romano, ninil **[sic]** fit a die 17 | for nihil |
-| lxxxviij | [Duæ Tabellæ; Notanda in præcedentes Tabellas](text/1-hiemalis/00f-tabellae.md) | … de 1, com. de 2. 4. Offi ium **[sic]** de 2, com. de | for Officium, the c dropped out |
-| 11 | [Ordinarium divini Officii](text/1-hiemalis/01-ordinarium.md) | … Antiphona convenienti sequens Canticum Zachariæ Luc. 1, 68-69 **[sic]** | Luc. 1, 68-69; the canticle is Luc. 1, 68-79 |
-| 13 | [Ordinarium divini Officii](text/1-hiemalis/01-ordinarium.md) | … A cunctis nos, quǽsumus, Dómine, mentis et corpóris **[sic]** defénde perículis : et, | for córporis |
-| 13 | [Ordinarium divini Officii](text/1-hiemalis/01-ordinarium.md) | … A cunctis nos, quǽsumus, Dómine, mentis et corpóris **[sic]** defénde perículis : et, | for córporis |
-| 20 | [Ordinarium divini Officii](text/1-hiemalis/01-ordinarium.md) | … Proprio de Tempore. In Dominicis per Annum minoribuc **[sic]**, extra Octavam Nativitatis, | for minoribus |
-| 23 | [Ordinarium divini Officii](text/1-hiemalis/01-ordinarium.md) | … déerit. ℟. In loco páscuæ ibi me collocavit. **[sic]** | for collocávit |
-| 61 | [Psalterium: Dominica](text/1-hiemalis/02-psalterium-dominica.md) | … hic est Christus. In Puricatione B. M. V. **[sic]** | Puricatione for Purificatione |
-| 66 | [Psalterium: Dominica](text/1-hiemalis/02-psalterium-dominica.md) | … ut pérderent me : * testimónia tua intelléxi **[sic]** | no full stop printed |
-| 70 | [Psalterium: Dominica](text/1-hiemalis/02-psalterium-dominica.md) | … corde meo : * Exáudi me, Dómine. Clámavi. **[sic]** ℣. Justificatiónes tuas requíram. | Clámavi for Clamávi |
-| 74 | [Psalterium: Dominica](text/1-hiemalis/02-psalterium-dominica.md) | … Vitæ sit exsul múnere, / Dum nil pérenne **[sic]** cógitat, | for perénne |
-| 77 | [Psalterium: Dominica](text/1-hiemalis/02-psalterium-dominica.md) | … ℟. Amen. ℣. Dóminus vobíscum. ℣. Benedicámus Dómino **[sic]** | no full stop printed |
-| 82 | [Psalterium: Feria secunda](text/1-hiemalis/03-psalterium-feria-ii.md) | … exársit : * carbónes succénsi sunt ab eo. **[sic]** | two asterisks printed |
 | 102 | [Psalterium: Feria secunda](text/1-hiemalis/03-psalterium-feria-ii.md) | … timébit cor meum. Si exsúrgat advérsum me prǽlium, **[sic]** * in hoc ego | elsewhere prœ́lium |
-| 111 | [Psalterium: Feria secunda](text/1-hiemalis/03-psalterium-feria-ii.md) | … custódit te, Dóminus protéctio tua, * super mánum **[sic]** déxteram tuam. | for manum |
-| 117 | [Psalterium: Feria secunda](text/1-hiemalis/03-psalterium-feria-ii.md) | … Antiphona finalis B. M. V. ℣. Divínum auxílium **[sic]** | no full stop printed |
 | 125 | [Psalterium: Feria tertia](text/1-hiemalis/04-psalterium-feria-iii.md) | … amóris. In Festis Sanctorum : Bened. 1 Illic **[sic]** nos benedícat, qui sine | for Ille |
-| 125 | [Psalterium: Feria tertia](text/1-hiemalis/04-psalterium-feria-iii.md) | … in æquitáte, * et pópulos in veritáte tua. **[sic]** | p. 136 has sua |
-| 134 | [Psalterium: Feria tertia](text/1-hiemalis/04-psalterium-feria-iii.md) | … Dóminus cornu salútis in domo David, púeri tui. **[sic]** | p. 128 has sui |
-| 138 | [Psalterium: Feria tertia](text/1-hiemalis/04-psalterium-feria-iii.md) | … Dómine, die isto. ℟. Sine peccáto nos custódire **[sic]**. ℣. Miserére nostri, | for custodíre |
-| 143 | [Psalterium: Feria tertia](text/1-hiemalis/04-psalterium-feria-iii.md) | … fíliæ Sion. Capitulum · Jer. 2, 23, 5 **[sic]** | for Jer. 23, 5 |
-| 151 | [Psalterium: Feria tertia](text/1-hiemalis/04-psalterium-feria-iii.md) | … tuére eos. ℣. Dómine, Deus virtútum, convérte nos, **[sic]** ℟. Et osténde fáciem | for nos. |
-| 157 | [Psalterium: Feria quarta](text/1-hiemalis/05-psalterium-feria-iv.md) | … lætítia et exsultatióne : adducéntur in templum Regis. **[sic]** | no asterisk printed |
-| 169 | [Psalterium: Feria quarta](text/1-hiemalis/05-psalterium-feria-iv.md) | … * et tibi reddétur votum in Jerúsalem. Exaudi **[sic]** oratiónem meam : * | no accent |
-| 173 | [Psalterium: Feria quarta](text/1-hiemalis/05-psalterium-feria-iv.md) | … tuére eos. ℣. Dómine, Deus virtútum, convérte nos, **[sic]** ℟. Et osténde fáciem | for nos. |
-| 179 | [Psalterium: Feria quarta](text/1-hiemalis/05-psalterium-feria-iv.md) | … mea Dóminum, quóniam éruis sustinéntes te, et líbera **[sic]** eos de manu angústiæ, | for líberas |
-| 181 | [Psalterium: Feria quarta](text/1-hiemalis/05-psalterium-feria-iv.md) | … * Præsta, Pater piíssime, / Patríque compar Unice **[sic]** | no comma |
-| 182 | [Psalterium: Feria quarta](text/1-hiemalis/05-psalterium-feria-iv.md) | … ad Deum clamávi : et Dóminus salvábit me. **[sic]** | no asterisk printed |
-| 182 | [Psalterium: Feria quarta](text/1-hiemalis/05-psalterium-feria-iv.md) | … et regnábit rex, et sápiens erit : * **[sic]** et fáciet judícium et | asterisk printed |
-| 196 | [Psalterium: Feria quinta](text/1-hiemalis/06-psalterium-feria-v.md) | … Júdicis / Damnábit igni nóxios, / Et vos **[sic]** amíca débitum | for vox |
-| 196 | [Psalterium: Feria quinta](text/1-hiemalis/06-psalterium-feria-v.md) | … / Vultu Dei sed cómpotes / Cæli fruátur **[sic]** gáudiis. | for fruámur |
-| 201 | [Psalterium: Feria quinta](text/1-hiemalis/06-psalterium-feria-v.md) | … suis. ℟. Deus Israël dabit virtútem plebi tuæ. **[sic]** | plebi suæ in the psalm |
-| 208 | [Psalterium: Feria quinta](text/1-hiemalis/06-psalterium-feria-v.md) | … óculos tuos, * tamquam dies hestérna, quæ prætériit, **[sic]** | comma |
-| 213 | [Psalterium: Feria quinta](text/1-hiemalis/06-psalterium-feria-v.md) | … ℟. Salvos fac servos tuos, Deus meus, speránres **[sic]** in te. ℣. Pro | for sperántes |
-| 214 | [Psalterium: Feria quinta](text/1-hiemalis/06-psalterium-feria-v.md) | … Oculíve peccent lúbrici, / Ne noxa corpus ínquinet, **[sic]** | comma |
-| 230 | [Psalterium: Feria quinta](text/1-hiemalis/06-psalterium-feria-v.md) | … ínferi / Treménte curvántur genu. / Te deprecántur **[sic]** últimæ | for deprecámur |
-| 231 | [Psalterium: Feria quinta](text/1-hiemalis/06-psalterium-feria-v.md) | … Armis supérnæ grátiæ / Defénde nos ab ómnibus. **[sic]** | for hóstibus |
-| 246 | [Psalterium: Feria sexta](text/1-hiemalis/07-psalterium-feria-vi.md) | … Canticum Isaiæ Is. 45, 15-16 **[sic]** | for 15-26 |
-| 248 | [Psalterium: Feria sexta](text/1-hiemalis/07-psalterium-feria-vi.md) | … et super nivem dealbábor. Audítui meo dabis gaudium **[sic]** et lætítiam : * | no accent |
-| 249 | [Psalterium: Feria sexta](text/1-hiemalis/07-psalterium-feria-vi.md) | … meam : áuribus pércipe obsecratiónem meam in virtúte **[sic]** tua : * exáudi | veritáte, p. 244 |
-| 252 | [Psalterium: Feria sexta](text/1-hiemalis/07-psalterium-feria-vi.md) | … meum. In Adventu Capitulum · Is. 58, 1 **[sic]** | for 2, 3 |
-| 256 | [Psalterium: Feria sexta](text/1-hiemalis/07-psalterium-feria-vi.md) | … quóniam sanctum est. Móyses et Aaron in saserdótibus **[sic]** ejus : * et | for sacerdótibus |
-| 259 | [Psalterium: Feria sexta](text/1-hiemalis/07-psalterium-feria-vi.md) | … in mane, et salus nostra in témpore tribulatióne **[sic]**. Tu autem. | for tribulatiónis |
-| 281 | [Psalterium: Sabbato](text/1-hiemalis/08-psalterium-sabbato.md) | … : ℣. Memor fuit Dóminus verbi sancti tui **[sic]**. ℟. Quod locútus | for sui |
-| 288 | [Psalterium: Sabbato](text/1-hiemalis/08-psalterium-sabbato.md) | … in eo. Ant: Osténde nobis, Dómine, * lumen **[sic]** miseratiónum tuárum. | lucem, p. 289 |
-| 290 | [Psalterium: Sabbato](text/1-hiemalis/08-psalterium-sabbato.md) | … veritátem dilexísti : * incérta et occúlta sapiéntiæ **[sic]** manifestásti mihi. | tuæ omitted |
-| 298 | [Psalterium: Sabbato](text/1-hiemalis/08-psalterium-sabbato.md) | … homo, quem tu erudíeris, Dómine * : et **[sic]** de lege tua docúeris | for Dómine : * et |
-| 301 | [Psalterium: Sabbato](text/1-hiemalis/08-psalterium-sabbato.md) | … sine Orémus : Oratio Sancta María, et ómnes **[sic]** Sancti intercédant pro nobis | for omnes |
-| 302 | [Psalterium: Sabbato](text/1-hiemalis/08-psalterium-sabbato.md) | … ore ipsórum non est invéntum mendácium : * **[sic]** sine mácula enim sunt | asterisk so printed |
-| 306 | [Psalterium: Sabbato](text/1-hiemalis/08-psalterium-sabbato.md) | … : * non avértas fáciem tuam a me **[sic]** | no full stop printed |
-| 306 | [Psalterium: Sabbato](text/1-hiemalis/08-psalterium-sabbato.md) | … et regnábit rex, et sápiens erit : * **[sic]** et fáciet judícium et | asterisk so printed |
-| 319 | [Proprium de Tempore: Advent, week I](text/1-hiemalis/09-adventus-hebdomada-i.md) | … * et omnes Sancti ejus cum eo * **[sic]** et erit in die | for eo : |
-| 327 | [Proprium de Tempore: Advent, week I](text/1-hiemalis/09-adventus-hebdomada-i.md) | … ℣. Roráte, cæli, désuper, et nubes pluant justum, **[sic]** ℟. Aperiátur terra, et | for justum. |
-| 331 | [Proprium de Tempore: Advent, week I](text/1-hiemalis/09-adventus-hebdomada-i.md) | … Nunc ergo, habitatóres Jerúsalem, et viri Juda, judicáta **[sic]** inter me et víneam | for judicáte |
-| 339 | [Proprium de Tempore: Advent, week II](text/1-hiemalis/10-adventus-hebdomada-ii.md) | … Psalmi de Dominica 1 loco. 40 **[sic]** | 40; Lauds of Sunday begin on p. 44, as p. 324 has it |
-| 373 | [Proprium de Tempore: Advent, week IV](text/1-hiemalis/12-adventus-hebdomada-iv.md) | … dicenda sit Ant. Nolíte timére, vel (23 Dec., **[sic]** Ant. Ecce compléta. 367 | for Dec.) |
-| 379 | [Proprium de Tempore: Advent, week IV](text/1-hiemalis/12-adventus-hebdomada-iv.md) | … dicenda sit Ant. Ecce compléta, ut infra. 367 **[sic]** | for ut supra |
-| 384 | [Proprium de Tempore: Vigil and Nativity of the Lord](text/1-hiemalis/13-nativitas-domini.md) | … quoque júdicem secúri videámus, Dóminum nostrum Jesum Chritum, **[sic]** Fílium tuum : Qui | for Christum |
-| 420 | [Proprium de Tempore: St Stephen, St John, Holy Innocents](text/1-hiemalis/14-stephanus-joannes-innocentes.md) | … Unus tot inter fúnera / Impúne Christus tóllitur **[sic]** | no full stop printed |
-| 420 | [Proprium de Tempore: St Stephen, St John, Holy Innocents](text/1-hiemalis/14-stephanus-joannes-innocentes.md) | … Dóminus : et reverténtur fílii ad términos suos. **[sic]** | the citation is printed Cap. 34, 15-29, for Cap. 31, 15-23 |
-| 424 | [Proprium de Tempore: St Stephen, St John, Holy Innocents](text/1-hiemalis/14-stephanus-joannes-innocentes.md) | … ℣. Notum fecit Dóminus, allelúja. ℟. Salutáre suum. **[sic]** allelúja. | suum. for suum, |
-| 443 | [Proprium de Tempore: Sunday within the Octave, St Thomas, sixth day, St Silvester](text/1-hiemalis/15-infra-octavam-nativitatis.md) | … credunt in eum : non enim est distínctio. **[sic]** | the citation is printed Cap. 3, 19-21, for 19-31 |
-| 464 | [Proprium de Tempore: Most Holy Name of Jesus](text/1-hiemalis/17-sanctissimi-nominis-jesu.md) | … introíbit Rex glóriæ. Quis est iste Rex glóriæ? **[sic]** Dóminus virtútum ipse est | no asterisk printed |
-| 477 | [Proprium de Tempore: 2–5 January, Octave days and Vigil of the Epiphany](text/1-hiemalis/18-a-die-2-ad-5-januarii.md) | … br. Glória et honóre * Coronásti eum, Dómine, **[sic]** Glória et. ℣. Et | Dómine, for Dómine. before Glória et |
-| 489 | [Proprium de Tempore: 2–5 January, Octave days and Vigil of the Epiphany](text/1-hiemalis/18-a-die-2-ad-5-januarii.md) | … médio duórum animálium. — Jacébat Glória Patri. Jacébat. **[sic]** | no full stop printed after the first Jacébat |
-| 491 | [Proprium de Tempore: 2–5 January, Octave days and Vigil of the Epiphany](text/1-hiemalis/18-a-die-2-ad-5-januarii.md) | … Dóminus, * Allelúja, allelúja. Notum. ℣. Salutáre suum, **[sic]** Allelúja, allelúja. Glória Patri. | suum, for suum. |
-| 587 | [Proprium de Tempore: Sunday IV after the Epiphany and its week](text/1-hiemalis/25-hebdomada-iv-post-epiphaniam.md) | … DOMINICA IV POST EPIPHANIAM Semiduples **[sic]** | Semiduples for Semiduplex |
-| 607 | [Proprium de Tempore: Sunday V after the Epiphany and its week](text/1-hiemalis/26-hebdomada-v-post-epiphaniam.md) | … árgue cum omni império. Nemo te contémnat. Admone **[sic]** illos princípibus et potestátibus | for Admóne |
-| 664 | [Proprium de Tempore: Quinquagesima Sunday, Ash Wednesday and the days after](text/1-hiemalis/30-hebdomada-quinquagesimae.md) | … est in Psalmo : Accédite ad eum, et, **[sic]** illuminámini. Proínde quia fidem | comma after et |
-| 668 | [Proprium de Tempore: Quinquagesima Sunday, Ash Wednesday and the days after](text/1-hiemalis/30-hebdomada-quinquagesimae.md) | … corporibúsque curándis salúbriter institútum est, devóto servítio celebrémus **[sic]** Per Dóminum. | no full stop |
-| 670 | [Proprium Sanctorum: Rubrics, and the feasts of November (S. Silvester, S. Saturninus, S. Andrew)](text/1-hiemalis/31-festa-novembris.md) | … De Vigilia S. Andreæ Apostoli nihil fit Officio. **[sic]** | in Officio, p. 700 |
-| 683 | [Proprium Sanctorum: Rubrics, and the feasts of November (S. Silvester, S. Saturninus, S. Andrew)](text/1-hiemalis/31-festa-novembris.md) | … eórum, et in fines orbis terræ verba eórum. **[sic]** | Rom. 10, 10-18 for 16-18 |
-| 718 | [Proprium Sanctorum: Within the Octave of the Immaculate Conception (9–12 December); St Damasus](text/1-hiemalis/34-infra-octavam-conceptionis-i.md) | … Evangélii secúndum Lucam Lectio vii · Cap. 26-28 **[sic]** | for 1, 26-28 |
-| 723 | [Proprium Sanctorum: Within the Octave of the Immaculate Conception (9–12 December); St Damasus](text/1-hiemalis/34-infra-octavam-conceptionis-i.md) | … fit Commemoratio S. Melchiadis Papæ et Mart : **[sic]** | no full stop after Mart |
-| 734 | [Proprium Sanctorum: St Lucy, Octave of the Immaculate Conception, St Eusebius, St Thomas (13–21 December)](text/1-hiemalis/35-festa-decembris-ii.md) | … diléxit eam. ℣. Adjuvábit eam Deus vulto suo **[sic]** : Deus in médio | for vultu |
-| 742 | [Proprium Sanctorum: St Lucy, Octave of the Immaculate Conception, St Eusebius, St Thomas (13–21 December)](text/1-hiemalis/35-festa-decembris-ii.md) | … IV Quatuor Temporum Serpens erat, cum suis Responsoris **[sic]** ut in Festo 704, | Responsoris, for Responsoriis |
-| 752 | [Proprium Sanctorum: St Lucy, Octave of the Immaculate Conception, St Eusebius, St Thomas (13–21 December)](text/1-hiemalis/35-festa-decembris-ii.md) | … justítiam. — Quorum. Glória Patri. Quorum. In Quatuot **[sic]** Temporibus ix Lectio de | Quatuot, for Quatuor |
-| 757 | [Proprium Sanctorum: Festa Januarii, 14–19 Jan. (S. Hilarii – Ss. Marii et Soc.)](text/1-hiemalis/36-festa-januarii-i.md) | … Oratio · C 1 **[sic]** | C 1, for C 4 as on p. 762 |
-| 767 | [Proprium Sanctorum: Festa Januarii, 14–19 Jan. (S. Hilarii – Ss. Marii et Soc.)](text/1-hiemalis/36-festa-januarii-i.md) | … probátur) inveniátur in laudem, et glóriam, et honorem **[sic]**, in revelatióne Jesu | for honórem |
-| 784 | [Proprium Sanctorum: Festa Januarii, 20–24 Jan. (Ss. Fabiani et Sebastiani – S. Timothei)](text/1-hiemalis/37-festa-januarii-ii.md) | … quæ non quǽritur, sed tenétur. Nemo est laudábilior **[sic]**, quam qui ab | laudábilior, for laudabílior as in Lectio iv |
-| 786 | [Proprium Sanctorum: Festa Januarii, 20–24 Jan. (Ss. Fabiani et Sebastiani – S. Timothei)](text/1-hiemalis/37-festa-januarii-ii.md) | … médio ejus, non commovébitur : * adjuvábit eum **[sic]** Deus mane dilúculo. | for eam |
-| 798 | [Proprium Sanctorum: Festa Januarii, 20–24 Jan. (Ss. Fabiani et Sebastiani – S. Timothei)](text/1-hiemalis/37-festa-januarii-ii.md) | … Oratio Infirmitátem, ut supra. 799 **[sic]** | 799, for 796 |
-| 823 | [Proprium Sanctorum: Festa Januarii, 25–31 Jan. (In Conversione S. Pauli – S. Joannis Bosco)](text/1-hiemalis/38-festa-januarii-iii.md) | … et terréna, triúmphans, divítias cælo cóndidit, ore manu. **[sic]** | for Hic vir, despíciens … cóndidit ore, manu |
-| 829 | [Proprium Sanctorum: Festa Januarii, 25–31 Jan. (In Conversione S. Pauli – S. Joannis Bosco)](text/1-hiemalis/38-festa-januarii-iii.md) | … Ant: Similábo eum * viro sapiénti, qui ædificavit **[sic]** domum suam supra petram. | for ædificávit |
-| 841 | [Proprium Sanctorum: Festa Februarii, 1–4 Feb. (S. Ignatii – S. Andreæ Corsini)](text/1-hiemalis/39-festa-februarii-i.md) | … ménstrui, et sexagínta sex diébus manébit in sanguine **[sic]** purificatiónis suæ. | for sánguine |
-| 844 | [Proprium Sanctorum: Festa Februarii, 1–4 Feb. (S. Ignatii – S. Andreæ Corsini)](text/1-hiemalis/39-festa-februarii-i.md) | … Et statim véniet ad templum sanctum suum Dóminátor **[sic]**, quem vos quǽritis, | for Dominátor |
-| 850 | [Proprium Sanctorum: Festa Februarii, 5–10 Feb. (S. Agathæ – S. Scholasticæ)](text/1-hiemalis/40-festa-februarii-ii.md) | … ad portas paradísi coronávit eum. ℣. Jústum dedúxit. **[sic]** | for Justum |
-| 853 | [Proprium Sanctorum: Festa Februarii, 5–10 Feb. (S. Agathæ – S. Scholasticæ)](text/1-hiemalis/40-festa-februarii-ii.md) | … orta natálibus, ab ignóbili gaudens trahebátur a cárcerem. **[sic]** — Quasi. | for ad cárcerem |
-| 857 | [Proprium Sanctorum: Festa Februarii, 5–10 Feb. (S. Agathæ – S. Scholasticæ)](text/1-hiemalis/40-festa-februarii-ii.md) | … Sicília nobílibus paréntibus nata, in persecutióne Décii imperátoris, **[sic]** Cátanæ gloriósum martýrium fecit. | for imperatóris |
-| 857 | [Proprium Sanctorum: Festa Februarii, 5–10 Feb. (S. Agathæ – S. Scholasticæ)](text/1-hiemalis/40-festa-februarii-ii.md) | … ubi paulo post migrávit in cælum, Nonis Februarii. **[sic]** | for Februárii |
-| 858 | [Proprium Sanctorum: Festa Februarii, 5–10 Feb. (S. Agathæ – S. Scholasticæ)](text/1-hiemalis/40-festa-februarii-ii.md) | … conspéctu ejus malígnus : * timéntes autem Dóminus **[sic]** gloríficat : | for Dóminum |
-| 863 | [Proprium Sanctorum: Festa Februarii, 5–10 Feb. (S. Agathæ – S. Scholasticæ)](text/1-hiemalis/40-festa-februarii-ii.md) | … Nocturno Lectio iv Titum Creténsium epíscopum, vix Páuli **[sic]** Apóstoli verbo christiánæ fídei | for Pauli |
-| 866 | [Proprium Sanctorum: Festa Februarii, 5–10 Feb. (S. Agathæ – S. Scholasticæ)](text/1-hiemalis/40-festa-februarii-ii.md) | … et íterum per noctem in ecclésia beáto Appollinári, **[sic]** quod Dei servus illi | for Apollinári |
-| 872 | [Proprium Sanctorum: Festa Februarii, 5–10 Feb. (S. Agathæ – S. Scholasticæ)](text/1-hiemalis/40-festa-februarii-ii.md) | … Cyríllum Confessórem tuum atque Pontíficem divínæ maternitátis beatíssímæ **[sic]** Vírginis Maríæ assertórem invíctum | for beatíssimæ |
-| 902 | [Proprium Sanctorum: Festa Februarii, 11–18 Feb. (In Apparitione B. M. V. Immaculatæ – S. Simeonis)](text/1-hiemalis/41-festa-februarii-iii.md) | … petram. Oratio · C 1 Infirmitátem nostram réspíce, **[sic]** omnípotens Deus : et, | for réspice |
-| 903 | [Proprium Sanctorum: Festa Februarii, 22–28 Feb. (In Cathedra S. Petri Antiochiæ – S. Gabrielis a Virgine Perdolente)](text/1-hiemalis/42-festa-februarii-iv.md) | … 22 Februarii In Cathedra S. Petri Ap. Antiochæ **[sic]** #in-cathedra-s-petri-antiochiae | Antiochæ, for Antiochiæ |
-| 914 | [Proprium Sanctorum: Festa Februarii, 22–28 Feb. (In Cathedra S. Petri Antiochiæ – S. Gabrielis a Virgine Perdolente)](text/1-hiemalis/42-festa-februarii-iv.md) | … Cinerum, Vesperæ dicuntur de Feria III post Quadragesimam **[sic]** et tum in eis | post Quadragesimam, for post Quinquagesimam |
-| 919 | [Proprium Sanctorum: Festa Februarii, 22–28 Feb. (In Cathedra S. Petri Antiochiæ – S. Gabrielis a Virgine Perdolente)](text/1-hiemalis/42-festa-februarii-iv.md) | … exténdit. ℟. Iste homo perfécit ómnia quæ lócutus **[sic]** est ei Deus, et | for locútus |
-| 931 | [Proprium Sanctorum: Festa Martii, 4–12 Mart. (S. Casimiri – S. Gregorii I)](text/1-hiemalis/43-festa-martii.md) | … Gregório décimo ad Concílium Lugdunénse, in monastério Fóssæ **[sic]** Novæ in morbum íncidit, | for Fossæ |
-| 942 | [Proprium Sanctorum: Festa Martii, 4–12 Mart. (S. Casimiri – S. Gregorii I)](text/1-hiemalis/43-festa-martii.md) | … creátus, Constantinópolim a Pelágio Pontífice ad Tibérium Contantínum **[sic]** imperatórem legátus míttitur : | for Constantínum |
-| [24] | [Commune Sanctorum: In Vigiliis Apostolorum, Commune Apostolorum et Evangelistarum](text/1-hiemalis/44-commune-apostolorum.md) | … reliquérunt ómnia et secúti sunt Christum, júdices sum **[sic]** eo ventúros, sicut étiam | for cum |
-| [28-3] | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/1-hiemalis/45-commune-unius-martyris.md) | … Et implévit eum Dóminus spíritu sapiéntiæ et intellectus. **[sic]** ℣. Jucunditátem et exultatiónem | for intelléctus |
-| [28-3] | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/1-hiemalis/45-commune-unius-martyris.md) | … spíritu sapiéntiæ et intellectus. ℣. Jucunditátem et exultatiónem **[sic]** thesaurizávit super eum. — | for exsultatiónem |
-| [33] | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/1-hiemalis/45-commune-unius-martyris.md) | … nihil subtráxerim utílium, quóminus annuntiárem vobis, et docérent **[sic]** vos públice, et per | for docérem |
-| [37] | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/1-hiemalis/45-commune-unius-martyris.md) | … 10 In Dómino confído : quómodo dícitis ánimæ **[sic]** : * Tránsmigra in | for ánimæ meæ |
-| [43] | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/1-hiemalis/45-commune-unius-martyris.md) | … in Psalmum centésimum décimum octávum · Sermo 21 **[sic]** | In I Nocturno, for In II Nocturno |
-| [51] | [Commune Sanctorum: plurimorum Martyrum](text/1-hiemalis/46-commune-plurimorum-martyrum.md) | … : * et Dóminus subsannábit eos. Tunc loquébar **[sic]** ad eos in ira | for loquétur |
-| [81] | [Commune Sanctorum: Confessoris Pontificis, Doctorum](text/1-hiemalis/47-commune-confessoris-pontificis.md) | … / Hujus celébrat ánnua / Devóta plebs solémnia **[sic]** | for solémnia. |
-| [88] | [Commune Sanctorum: Confessoris Pontificis, Doctorum](text/1-hiemalis/47-commune-confessoris-pontificis.md) | … quinque superlucrátus sum. — Intra in gáudium Domini **[sic]** tui. | for Dómini |
-| [94] | [Commune Sanctorum: Confessoris non Pontificis, Abbatum](text/1-hiemalis/48-commune-confessoris-non-pontificis.md) | … Hac die lætus méruit suprémos / Laudis honóres **[sic]** | for honóres. |
-| [113] | [Commune Sanctorum: Virginum](text/1-hiemalis/49-commune-virginum.md) | … méruit serénum / Scándere cælum. / Hujus orátu **[sic]** Deus alme, nobis | no comma |
-| [132] | [Commune Sanctorum: non Virginum](text/1-hiemalis/50-commune-non-virginum.md) | … 2 loco cum suis Responsoriis. 126 Pro nce **[sic]** Virgine nec Mart. ut | for nec |
-| [137] | [Commune Sanctorum: non Virginum](text/1-hiemalis/50-commune-non-virginum.md) | … Capit. Confitébor. 136 **[sic]** | [136[ |
-| [164] | [Commune Sanctorum: Dedicationis Ecclesiæ](text/1-hiemalis/51-commune-dedicationis-ecclesiae.md) | … meum? Quómodo Patri dicátur, vis audíre : Concidísti **[sic]** saccum meum? Quia próprio | for Conscidísti |
-| [215] | [Officium Defunctorum](text/1-hiemalis/55-officium-defunctorum.md) | … : * ego autem in multitúdine misericórdiæ tuæ, **[sic]** | comma for full stop |
-| [249] | [Ordo Commendationis animæ](text/1-hiemalis/58-ordo-commendationis-animae.md) | … Offeréntes. Deinde Kýrie, eléison, Christe, eléison. Kýrie. eléison. **[sic]** | comma and full stop so printed |
-| [256] | [Appendix: In Translatione almæ Domus B. M. V.](text/1-hiemalis/61-appendix-translatio-almae-domus.md) | … protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastorem. **[sic]** Per Dóminum. | no accent |
-| [295] | [Benedictiones variæ; Formulæ brevissimæ](text/1-hiemalis/64-benedictiones-variae-et-formulae-brevissimae.md) | … rubric: impertiendæ Tertiariis sæcularibus in confessionali #formula-absolutionis-generalis Auctoritate **[sic]** a Summis Pontifícibus mihi | no accent |
 
 ## Volume 2, Pars Verna (120)
 

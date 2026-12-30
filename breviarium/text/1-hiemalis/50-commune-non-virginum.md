@@ -142,7 +142,7 @@ Témporis ævo. Amen.
 
 [Pro Martyre tantum Lectiones]{.rubric} [Confitébor,](49-commune-virginum.md#lectiones-confitebor-2) [ut in Communi Virginum 2 loco cum suis Responsoriis. [[126]](49-commune-virginum.md#lectiones-confitebor-2)]{.rubric}
 
-[Pro nce <!-- sic: for nec --> Virgine nec Mart. ut sequuntur :]{.rubric}
+[Pro nec <!-- corr: printed nce --> Virgine nec Mart. ut sequuntur :]{.rubric}
 
 ::: heading
 [De Parábolis Salomónis]{#lectiones-mulierem-fortem .source}
@@ -392,7 +392,7 @@ Amen.
 [Pro Martyre tantum]{.variant}
 :::
 
-[Capit.]{.rubric} [Confitébor. [[136]]{.rubric}](#commune-non-virginum-capitulum-ad-laudes-pro-martyre) <!-- sic: [136[ -->
+[Capit.]{.rubric} [Confitébor. [[136]]{.rubric}](#commune-non-virginum-capitulum-ad-laudes-pro-martyre) <!-- corr: printed [136[ -->
 
 ::: heading
 [Pro nec Virgine nec Mart.]{.variant}

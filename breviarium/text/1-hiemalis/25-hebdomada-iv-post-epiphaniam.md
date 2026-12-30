@@ -1,10 +1,10 @@
 ::: heading
 [DOMINICA IV POST EPIPHANIAM]{#dominica-iv-post-epiphaniam .day}
 
-[Semiduples]{.rank}
+[Semiduplex]{.rank}
 :::
 
-<!-- sic: Semiduples for Semiduplex -->
+<!-- corr: printed Semiduples -->
 
 ::: heading
 [In I Nocturno]{#dominica-iv-post-epiphaniam-in-i-nocturno .nocturn}

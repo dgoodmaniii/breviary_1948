@@ -143,7 +143,7 @@ Amen.
 
 [[Capit.]{.capitulum} [ut ad Laudes.](#in-octava-s-stephani-capitulum)]{.rubric}
 
-℟. [br.]{.responsory} Glória et honóre \* Coronásti eum, Dómine, Glória et. ℣. Et constituísti eum super ópera <!-- brev_1-12.pdf p. 17 = p. 478 -->[]{#pg-478} mánuum tuárum. Coronásti. Glória Patri. Glória et. ℣. Posuísti, Dómine, super caput ejus. ℟. Corónam de lápide pretióso. <!-- sic: Dómine, for Dómine. before Glória et -->
+℟. [br.]{.responsory} Glória et honóre \* Coronásti eum, Dómine. Glória et. ℣. Et constituísti eum super ópera <!-- brev_1-12.pdf p. 17 = p. 478 -->[]{#pg-478} mánuum tuárum. Coronásti. Glória Patri. Glória et. ℣. Posuísti, Dómine, super caput ejus. ℟. Corónam de lápide pretióso. <!-- corr: printed Coronásti eum, Dómine, -->
 
 ::: heading
 [AD SEXTAM]{#in-octava-s-stephani-ad-sextam .hour}
@@ -667,7 +667,7 @@ Amen.
 
 [O]{.lettrine} Mirácula, o prodígia, fratres mei! Natúræ jura mutántur in hómine; Deus náscitur, virgo sine viro gravidátur, viri nésciam sermo Dei marítat : simul facta est mater et virgo; mater facta, sed incorrúpta; virgo habens fílium, nésciens virum; semper clausa, sed non infœcúnda. Solus enim sine peccáto est natus, quem sine viríli compléxu non concupiscéntia carnis, sed obediéntia génuit mentis.
 
-℟. Benedícta et venerábilis es, Virgo María, quæ sine tactu pudóris invénta es Mater Salvatóris : \* Jacébat in præsépio, et fulgébat in cælo. ℣. Dómine, audívi audítum tuum, et tímui : considerávi ópera tua, et expávi : in médio duórum animálium. — <!-- brev_1-12.pdf p. 28 = p. 489 -->[]{#pg-489} Jacébat Glória Patri. Jacébat. <!-- sic: no full stop printed after the first Jacébat -->
+℟. Benedícta et venerábilis es, Virgo María, quæ sine tactu pudóris invénta es Mater Salvatóris : \* Jacébat in præsépio, et fulgébat in cælo. ℣. Dómine, audívi audítum tuum, et tímui : considerávi ópera tua, et expávi : in médio duórum animálium. — <!-- brev_1-12.pdf p. 28 = p. 489 -->[]{#pg-489} Jacébat. Glória Patri. Jacébat. <!-- corr: printed Jacébat Glória -->
 
 ::: heading
 [In III Nocturno]{.nocturn}
@@ -818,7 +818,7 @@ Amen.
 
 [A]{.lettrine}t ubi venit plenitúdo témporis, misit Deus Fílium suum factum ex mulíere, factum sub lege : ut eos, qui sub lege erant, redímeret : ut adoptiónem filiórum reciperémus.
 
-℟. [br.]{.responsory} Notum fecit Dóminus, \* Allelúja, allelúja. Notum. ℣. Salutáre suum, Allelúja, allelúja. Glória Patri. Notum. ℣. Vidérunt omnes fines terræ, allelúja. ℟. Salutáre Dei nostri, allelúja. <!-- sic: suum, for suum. -->
+℟. [br.]{.responsory} Notum fecit Dóminus, \* Allelúja, allelúja. Notum. ℣. Salutáre suum. Allelúja, allelúja. Glória Patri. Notum. ℣. Vidérunt omnes fines terræ, allelúja. ℟. Salutáre Dei nostri, allelúja. <!-- corr: printed Salutáre suum, -->
 
 ::: heading
 [AD NONAM]{#vigilia-epiphaniae-ad-nonam .hour}

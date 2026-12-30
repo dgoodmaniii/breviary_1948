@@ -46,13 +46,13 @@ Cæli volúptas ímpleat.
 
 Ut, cum tribúnal Júdicis \
 Damnábit igni nóxios, \
-Et vos <!-- sic: for vox --> amíca débitum \
+Et vox <!-- corr: printed vos --> amíca débitum \
 Vocábit ad cælum pios;
 
 Non esca flammárum nigros \
 Volvámur inter túrbines, \
 Vultu Dei sed cómpotes \
-Cæli fruátur <!-- sic: for fruámur --> gáudiis.
+Cæli fruámur <!-- corr: printed fruátur --> gáudiis.
 
 <!-- brev_1-6.pdf p. 36 = p. 197 -->[]{#pg-197}Patri, simúlque Fílio, \
 Tibíque, Sancte Spíritus, \
@@ -306,7 +306,7 @@ Mirábilis Deus in sanctis suis, Deus Israël ipse dabit virtútem, et fortitúd
 [In Festis novem Lectionum :]{.office}
 :::
 
-℣. Mirábilis Deus in sanctis suis. ℟. Deus Israël dabit virtútem plebi tuæ. <!-- sic: plebi suæ in the psalm -->
+℣. Mirábilis Deus in sanctis suis. ℟. Deus Israël dabit virtútem plebi suæ. <!-- corr: printed tuæ. -->
 
 [Absolutio.]{.absolution} [Ipsíus píetas et.](01-ordinarium.md#absolutio-ipsius-pietas)
 
@@ -758,7 +758,7 @@ Priúsquam montes fíerent, aut formarétur terra et orbis : \* a sǽculo et usq
 
 Ne avértas hóminem in humilitátem : \* et dixísti : Convertímini, fílii hóminum.
 
-Quóniam mille anni ante óculos tuos, \* tamquam dies hestérna, quæ prætériit, <!-- sic: comma -->
+Quóniam mille anni ante óculos tuos, \* tamquam dies hestérna, quæ prætériit. <!-- corr: printed prætériit, -->
 
 Et custódia in nocte, \* quæ pro níhilo habéntur, eórum anni erunt.
 
@@ -980,7 +980,7 @@ Amen.
 
 [Pater noster](01-ordinarium.md#pater-noster), [quod dicitur a solo Hebdomadario totum clara voce, usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Ego dixi : Dómine, miserére mei. <!-- brev_1-7.pdf p. 2 = p. 213 -->[]{#pg-213} ℟. Sana ánimam meam, quia peccávi tibi. ℣. Convértere, Dómine, úsquequo? ℟. Et deprecábilis esto super servos tuos. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Sacerdótes tui induántur justítiam. ℟. Et sancti tui exsúltent. ℣. Orémus pro beatíssimo Papa nostro [N.]{.rubric} ℟. Dóminus consérvet eum, et vivíficet eum, et beátum fáciat eum in terra, et non tradat eum in ánimam inimicórum ejus. ℣. Orémus et pro Antístite nostro [N.]{.rubric} ℟. Stet et pascat in fortitúdine tua, Dómine, in sublimitáte nóminis tui.
 
-℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, speránres <!-- sic: for sperántes --> in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, sperántes <!-- corr: printed speránres --> in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
 [Reliqua [ut in Ordinario. 12](01-ordinarium.md#ordinarium-ad-laudes-oratio)]{.rubric}
 
@@ -1011,7 +1011,7 @@ Volvámus obscúrum nihil.
 Sic tota decúrrat dies, \
 Ne lingua mendax, ne manus \
 Oculíve peccent lúbrici, \
-Ne noxa corpus ínquinet, <!-- sic: comma -->
+Ne noxa corpus ínquinet. <!-- corr: printed ínquinet, -->
 
 Speculátor astat désuper, \
 Qui nos diébus ómnibus, \
@@ -2042,10 +2042,10 @@ Noménque cum primum sonat, \
 Et cǽlites et ínferi \
 Treménte curvántur genu.
 
-Te deprecántur <!-- sic: for deprecámur --> últimæ \
+Te deprecámur <!-- corr: printed deprecántur --> últimæ \
 Magnum diéi Júdicem, \
 <!-- brev_1-7.pdf p. 20 = p. 231 -->[]{#pg-231}Armis supérnæ grátiæ \
-Defénde nos ab ómnibus. <!-- sic: for hóstibus -->
+Defénde nos ab hóstibus. <!-- corr: printed ómnibus -->
 
 Virtus, honor, laus, glória \
 Deo Patri cum Fílio, \

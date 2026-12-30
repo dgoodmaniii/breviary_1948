@@ -255,7 +255,7 @@ Tribus honor unus. Amen.
 [Lectio ii]{.lesson} [Cap. 12, 1-8]{.citation}
 :::
 
-[L]{.lettrine}ocútus est Dóminus ad Móysen, dicens : Lóquere fíliis Israël, et dices ad eos : Múlier, si suscépto sémine pepérerit másculum, immúnda erit septem diébus juxta dies separatiónis ménstruæ. Et die octávo circumcidétur <!-- brev_1-19.pdf p. 30 = p. 841 -->[]{#pg-841} infántulus : ipsa vero trigínta tribus diébus manébit in sánguine purificatiónis suæ. Omne sanctum non tanget, nec ingrediétur in Sanctuárium, donec impleántur dies purificatiónis suæ. Sin autem féminam pepérerit, immúnda erit duábus hebdomádibus juxta ritum fluxus ménstrui, et sexagínta sex diébus manébit in sanguine <!-- sic: for sánguine --> purificatiónis suæ.
+[L]{.lettrine}ocútus est Dóminus ad Móysen, dicens : Lóquere fíliis Israël, et dices ad eos : Múlier, si suscépto sémine pepérerit másculum, immúnda erit septem diébus juxta dies separatiónis ménstruæ. Et die octávo circumcidétur <!-- brev_1-19.pdf p. 30 = p. 841 -->[]{#pg-841} infántulus : ipsa vero trigínta tribus diébus manébit in sánguine purificatiónis suæ. Omne sanctum non tanget, nec ingrediétur in Sanctuárium, donec impleántur dies purificatiónis suæ. Sin autem féminam pepérerit, immúnda erit duábus hebdomádibus juxta ritum fluxus ménstrui, et sexagínta sex diébus manébit in sánguine <!-- corr: printed sanguine --> purificatiónis suæ.
 
 ℟. Postquam impléti sunt dies purgatiónis Maríæ secúndum legem Móysi, tulérunt Jesum in Jerúsalem, ut sísterent eum Dómino, \* Sicut scriptum est in lege Dómini : Quia omne masculínum adapériens vulvam, sanctum Dómino vocábitur. ℣. Obtulérunt pro eo Dómino par túrturum aut duos pullos columbárum. — Sicut.
 
@@ -363,7 +363,7 @@ Tribus honor unus. Amen.
 [Capitulum]{#in-purificatione-b-m-v-capitulum .capitulum} [Malach. 3, 1]{.citation}
 :::
 
-[E]{.lettrine}cce ego mitto Angelum meum, et præparábit viam ante fáciem meam. Et statim véniet ad templum sanctum suum Dóminátor <!-- sic: for Dominátor -->, quem vos quǽritis, et Angelus Testaménti, quem vos vultis.
+[E]{.lettrine}cce ego mitto Angelum meum, et præparábit viam ante fáciem meam. Et statim véniet ad templum sanctum suum Dominátor <!-- corr: printed Dóminátor -->, quem vos quǽritis, et Angelus Testaménti, quem vos vultis.
 
 ::: heading
 [Hymnus]{#hymnus-o-gloriosa-virginum-in-purificatione-b-m-v .hymn}

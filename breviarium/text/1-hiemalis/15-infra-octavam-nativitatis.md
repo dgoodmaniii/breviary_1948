@@ -638,10 +638,10 @@ Amen.
 
 [De Epístola ad Romános]{.source}
 
-[Lectio i]{.lesson} [Cap. 3, 19-21]{.citation}
+[Lectio i]{.lesson} [Cap. 3, 19-31]{.citation}
 :::
 
-[S]{.lettrine image="../../images/initials/S.png"}cimus autem quóniam quæcúmque lex lóquitur, iis, qui in lege sunt, lóquitur : ut omne os obstruátur, et súbditus fiat omnis mundus Deo : quia ex opéribus <!-- brev_1-11.pdf p. 32 = p. 443 -->[]{#pg-443} legis non justificábitur omnis caro coram illo. Per legem enim cognítio peccáti. Nunc autem sine lege justítia Dei manifestáta est : testificáta a lege et prophétis. Justítia autem Dei per fidem Jesu Christi in omnes, et super omnes, qui credunt in eum : non enim est distínctio. <!-- sic: the citation is printed Cap. 3, 19-21, for 19-31 -->
+[S]{.lettrine image="../../images/initials/S.png"}cimus autem quóniam quæcúmque lex lóquitur, iis, qui in lege sunt, lóquitur : ut omne os obstruátur, et súbditus fiat omnis mundus Deo : quia ex opéribus <!-- brev_1-11.pdf p. 32 = p. 443 -->[]{#pg-443} legis non justificábitur omnis caro coram illo. Per legem enim cognítio peccáti. Nunc autem sine lege justítia Dei manifestáta est : testificáta a lege et prophétis. Justítia autem Dei per fidem Jesu Christi in omnes, et super omnes, qui credunt in eum : non enim est distínctio. <!-- corr: printed Lectio i, Cap. 3, 19-21 -->
 
 ℟. Hódie nobis de cælo pax vera descéndit : \* Hódie per totum mundum mellíflui facti sunt cæli. ℣. Hódie illúxit nobis dies redemptiónis novæ, reparatiónis antíquæ, felicitátis ætérnæ. — Hódie per.
 

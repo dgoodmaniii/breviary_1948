@@ -62,7 +62,7 @@ Amen.
 
 [Ant.]{.antiphon} Amávit eum Dóminus, et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.
 
-℣. [Jústum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit) <!-- sic: for Justum -->
+℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit) <!-- corr: printed Jústum -->
 
 ::: heading
 [Oratio]{.oration}
@@ -223,7 +223,7 @@ Dómini est salus : \* et super pópulum tuum benedíctio tua.
 
 [L]{.lettrine}audábit usque ad mortem ánima mea Dóminum, et vita mea appropínquans erat in inférno deórsum. Circumdedérunt me úndique, et non erat qui adjuváret. Respíciens eram ad adjutórium hóminum, et non erat. Memoráta sum misericórdiæ tuæ, Dómine, et operatiónis tuæ, quæ a sǽculo sunt : quóniam éruis sustinéntes te, Dómine, et líberas eos de mánibus géntium.
 
-℟. Agatha lætíssime et gloriánter ibat ad cárcerem, \* Quasi ad épulas invitáta; et agónem suum Dómino précibus commendábat. ℣. Nobilíssimis orta natálibus, ab ignóbili gaudens trahebátur a cárcerem. <!-- sic: for ad cárcerem --> — Quasi.
+℟. Agatha lætíssime et gloriánter ibat ad cárcerem, \* Quasi ad épulas invitáta; et agónem suum Dómino précibus commendábat. ℣. Nobilíssimis orta natálibus, ab ignóbili gaudens trahebátur ad cárcerem. <!-- corr: printed a cárcerem --> — Quasi.
 
 ::: heading
 [Lectio iii]{.lesson}
@@ -363,7 +363,7 @@ Dómine, Dóminus noster, \* quam admirábile est nomen tuum in univérsa terra!
 [Lectio ix]{.lesson}
 :::
 
-[A]{.lettrine}gatha, in Sicília nobílibus paréntibus nata, in persecutióne Décii imperátoris, <!-- sic: for imperatóris --> Cátanæ gloriósum martýrium fecit. Nam cum Quintiánus, Sicíliæ prætor, ómnibus modis ejus pudicítiam frustra tentásset, Agatha, superstitiónis christiánæ nómine comprehénsa, primum cólaphis cǽditur, dein admótis candéntibus láminis in equúleo torquétur, tum ei mamílla abscínditur. Mox conjécta in víncula, a beáto Petro Apóstolo, noctu ei apparénti, sanátur. Rursum evocáta a prætóre et in Christi confessióne persevérans, in acútis téstulis et candéntibus carbónibus ei subjéctis volutátur. Sed ob ingéntem terræmótum veheménter commóta civitáte, Quintiánus, véritus pópuli tumúltum, eam semimórtuam clam redúci ímperat in cárcerem; ubi paulo post migrávit in cælum, Nonis Februarii. <!-- sic: for Februárii -->
+[A]{.lettrine}gatha, in Sicília nobílibus paréntibus nata, in persecutióne Décii imperatóris, <!-- corr: printed imperátoris --> Cátanæ gloriósum martýrium fecit. Nam cum Quintiánus, Sicíliæ prætor, ómnibus modis ejus pudicítiam frustra tentásset, Agatha, superstitiónis christiánæ nómine comprehénsa, primum cólaphis cǽditur, dein admótis candéntibus láminis in equúleo torquétur, tum ei mamílla abscínditur. Mox conjécta in víncula, a beáto Petro Apóstolo, noctu ei apparénti, sanátur. Rursum evocáta a prætóre et in Christi confessióne persevérans, in acútis téstulis et candéntibus carbónibus ei subjéctis volutátur. Sed ob ingéntem terræmótum veheménter commóta civitáte, Quintiánus, véritus pópuli tumúltum, eam semimórtuam clam redúci ímperat in cárcerem; ubi paulo post migrávit in cælum, Nonis Februárii. <!-- corr: printed Februarii -->
 
 [Te Deum laudámus.](01-ordinarium.md#te-deum)
 
@@ -409,7 +409,7 @@ Qui lóquitur veritátem in corde suo, \* qui non egit dolum in lingua sua :
 
 Nec fecit próximo suo malum, \* et oppróbrium non accépit advérsus próximos suos.
 
-Ad níhilum dedúctus est in conspéctu ejus malígnus : \* timéntes autem Dóminus <!-- sic: for Dóminum --> gloríficat :
+Ad níhilum dedúctus est in conspéctu ejus malígnus : \* timéntes autem Dóminum <!-- corr: printed autem Dóminus --> gloríficat :
 
 Qui jurat próximo suo, et non décipit, \* qui pecúniam suam non dedit ad usúram, et múnera super innocéntem non accépit.
 
@@ -649,7 +649,7 @@ Amen.
 [Lectio iv]{.lesson}
 :::
 
-[T]{.lettrine image="../../images/initials/T.png"}itum Creténsium epíscopum, vix Páuli <!-- sic: for Pauli --> Apóstoli verbo christiánæ fídei sacraméntis mysteriísque excúltum, ea sanctitátis luce Ecclésiæ tunc vagiénti effulsísse compértum est, ut inter ejúsdem Doctóris géntium discípulos merúerit cooptári. Ascítus in partem óneris prædicatiónis, ádeo evangelizándi ardóre, et fidelitáte Paulo éxstitit carus, ut ipse, cum venísset Tróadem propter Evangélium Christi, testátus sit non habuísse réquiem spirítui suo, eo quod Titum fratrem suum ibi non invénerit. Et paulo post Macedóniam petens, rursus suam in eum caritátem ita éxprimit : Sed qui consolátur húmiles, consolátus est nos Deus in advéntu Titi.
+[T]{.lettrine image="../../images/initials/T.png"}itum Creténsium epíscopum, vix Pauli <!-- corr: printed Páuli --> Apóstoli verbo christiánæ fídei sacraméntis mysteriísque excúltum, ea sanctitátis luce Ecclésiæ tunc vagiénti effulsísse compértum est, ut inter ejúsdem Doctóris géntium discípulos merúerit cooptári. Ascítus in partem óneris prædicatiónis, ádeo evangelizándi ardóre, et fidelitáte Paulo éxstitit carus, ut ipse, cum venísset Tróadem propter Evangélium Christi, testátus sit non habuísse réquiem spirítui suo, eo quod Titum fratrem suum ibi non invénerit. Et paulo post Macedóniam petens, rursus suam in eum caritátem ita éxprimit : Sed qui consolátur húmiles, consolátus est nos Deus in advéntu Titi.
 
 ℟. Invéni David servum meum, óleo sancto meo unxi eum : \* Manus enim mea auxiliábitur ei. ℣. Nihil profíciet inimícus in eo, et fílius iniquitátis non nocébit ei. — Manus.
 
@@ -769,7 +769,7 @@ Amen.
 [Lectio iv]{.lesson}
 :::
 
-[R]{.lettrine image="../../images/initials/R.png"}omuáldus, Ravénnæ, Sérgio patre, nóbili génere natus, adoléscens in propínquum monastérium Classénse pœniténtiæ causa secéssit; ubi religiósi hóminis sermóne ad pietátis stúdium veheméntius incénsus, viso étiam semel et íterum per noctem in ecclésia beáto Appollinári, <!-- sic: for Apollinári --> quod Dei servus illi futúrum promíserat, mónachus effícitur. Mox ad Marínum, vitæ sanctitáte ac severióre disciplína in fínibus Venetórum eo témpore célebrem, se cóntulit, ut ad arctam et sublímem perfectiónis viam eo magístro ac duce uterétur.
+[R]{.lettrine image="../../images/initials/R.png"}omuáldus, Ravénnæ, Sérgio patre, nóbili génere natus, adoléscens in propínquum monastérium Classénse pœniténtiæ causa secéssit; ubi religiósi hóminis sermóne ad pietátis stúdium veheméntius incénsus, viso étiam semel et íterum per noctem in ecclésia beáto Apollinári, <!-- corr: printed Appollinári --> quod Dei servus illi futúrum promíserat, mónachus effícitur. Mox ad Marínum, vitæ sanctitáte ac severióre disciplína in fínibus Venetórum eo témpore célebrem, se cóntulit, ut ad arctam et sublímem perfectiónis viam eo magístro ac duce uterétur.
 
 ℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : \* Et dedit illi claritátem ætérnam. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei. — Et.
 
@@ -933,7 +933,7 @@ Amen.
 [Oratio]{.oration}
 :::
 
-[D]{.lettrine}eus, qui beátum Cyríllum Confessórem tuum atque Pontíficem divínæ maternitátis beatíssímæ <!-- sic: for beatíssimæ --> Vírginis Maríæ assertórem invíctum effecísti : concéde, ipso intercedénte; ut, qui vere eam Genitrícem Dei crédimus, matérna ejúsdem protectióne salvémur. Per eúmdem Dóminum.
+[D]{.lettrine}eus, qui beátum Cyríllum Confessórem tuum atque Pontíficem divínæ maternitátis beatíssimæ <!-- corr: printed beatíssímæ --> Vírginis Maríæ assertórem invíctum effecísti : concéde, ipso intercedénte; ut, qui vere eam Genitrícem Dei crédimus, matérna ejúsdem protectióne salvémur. Per eúmdem Dóminum.
 
 [Et fit Com., præcedentis :]{.rubric}
 

@@ -150,7 +150,7 @@ Omnis glória ejus fíliæ Regis ab intus, \* in fímbriis áureis circumamícta
 
 Adducéntur Regi vírgines post eam : \* próximæ ejus afferéntur tibi.
 
-Afferéntur in lætítia et exsultatióne : adducéntur in templum Regis. <!-- sic: no asterisk printed -->
+Afferéntur in lætítia et exsultatióne : \* adducéntur in templum Regis. <!-- corr: printed exsultatióne : adducéntur (no asterisk) -->
 
 Pro pátribus tuis nati sunt tibi fílii : \* constítues eos príncipes super omnem terram.
 
@@ -816,7 +816,7 @@ Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : \* tunc 
 
 [T]{.lettrine}e decet hymnus, Deus, in Sion : \* et tibi reddétur votum in Jerúsalem.
 
-Exaudi <!-- sic: no accent --> oratiónem meam : \* ad te omnis caro véniet.
+Exáudi <!-- corr: printed Exaudi --> oratiónem meam : \* ad te omnis caro véniet.
 
 Verba iniquórum prævaluérunt super nos : \* et impietátibus nostris tu propitiáberis.
 
@@ -1010,7 +1010,7 @@ Amen.
 
 [Pater noster](01-ordinarium.md#pater-noster), [quod dicitur a solo Hebdomadario totum clara voce, usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Ego dixi : Dómine, miserére mei. ℟. Sana ánimam meam, quia peccávi tibi. ℣. Convértere, Dómine, úsquequo? ℟. Et deprecábilis esto super servos tuos. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Sacerdótes tui induántur justítiam. ℟. Et sancti tui exsúltent. ℣. Orémus pro beatíssimo Papa nostro [N.]{.rubric} ℟. Dóminus consérvet eum, et vivíficet eum, et beátum fáciat eum in terra, et non tradat eum in ánimam inimicórum ejus. ℣. Orémus et pro Antístite nostro [N.]{.rubric} ℟. Stet et pascat in fortitúdine tua, Dómine, in sublimitáte nóminis tui.
 
-℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona <!-- brev_1-6.pdf p. 12 = p. 173 -->[]{#pg-173} faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, sperántes in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos, <!-- sic: for nos. --> ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona <!-- brev_1-6.pdf p. 12 = p. 173 -->[]{#pg-173} faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, sperántes in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos. <!-- corr: printed convérte nos, --> ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
 [Reliqua [ut in Ordinario. 13](01-ordinarium.md#ordinarium-ad-laudes-oratio)]{.rubric}
 
@@ -1376,7 +1376,7 @@ Orémus.
 [Pro S. Agnete et S. Agatha]{.feast}
 :::
 
-[L]{.lettrine}audábit usque ad mortem ánima mea Dóminum, quóniam éruis sustinéntes te, et líbera <!-- sic: for líberas --> eos de manu angústiæ, Dómine, Deus noster.
+[L]{.lettrine}audábit usque ad mortem ánima mea Dóminum, quóniam éruis sustinéntes te, et líberas <!-- corr: printed et líbera --> eos de manu angústiæ, Dómine, Deus noster.
 
 ::: heading
 [E Communi Sanctorum]{.section}
@@ -1479,7 +1479,7 @@ Confessiónem pérsonent, \
 Accéndat ardor próximos.
 
 \* Præsta, Pater piíssime, \
-Patríque compar Unice <!-- sic: no comma --> \
+Patríque compar Unice, <!-- corr: printed Unice --> \
 Cum Spíritu Paráclito \
 Regnans per omne sǽculum. \
 Amen.
@@ -1554,7 +1554,7 @@ Quóniam nequítiæ in habitáculis eórum : \* in médio eórum.
 [Psalmus 54, ii]{#psalmus-54-ii .psalm}
 :::
 
-[E]{.lettrine}go autem ad Deum clamávi : et Dóminus salvábit me. <!-- sic: no asterisk printed -->
+[E]{.lettrine}go autem ad Deum clamávi : \* et Dóminus salvábit me. <!-- corr: printed clamávi : et (no asterisk) -->
 
 Véspere, et mane, et merídie narrábo et annuntiábo : \* et exáudiet vocem meam.
 
@@ -1588,7 +1588,7 @@ Viri sánguinum, et dolósi non dimidiábunt dies suos : \* ego autem sperábo i
 [Capitulum]{.capitulum} [Jer. 23, 5]{.citation}
 :::
 
-[E]{.lettrine}cce, dies véniunt, dicit Dóminus, et suscitábo David germen justum : et regnábit rex, et sápiens erit : \* <!-- sic: asterisk printed --> et fáciet judícium et justítiam in terra.
+[E]{.lettrine}cce, dies véniunt, dicit Dóminus, et suscitábo David germen justum : et regnábit rex, et sápiens erit : <!-- corr: printed erit : \* --> et fáciet judícium et justítiam in terra.
 
 ℟. [br.]{.responsory} Veni ad liberándum nos, \* Dómine, Deus virtútum. Veni. ℣. Osténde fáciem tuam, et salvi érimus. Dómine. Glória Patri. Veni. ℣. Timébunt <!-- brev_1-6.pdf p. 22 = p. 183 -->[]{#pg-183} gentes nomen tuum, Dómine. ℟. Et omnes reges terræ glóriam tuam.
 

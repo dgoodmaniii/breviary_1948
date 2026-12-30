@@ -604,7 +604,7 @@ Justítia ante eum ambulábit : \* et ponet in via gressus suos.
 ::: heading
 [Canticum Isaiæ]{#canticum-isaiae-vere-tu-es .canticle}
 
-[Is. 45, 15-16 <!-- sic: for 15-26 -->]{.citation}
+[Is. 45, 15-26 <!-- corr: printed 15-16 -->]{.citation}
 :::
 
 [V]{.lettrine}ere tu es Deus abscónditus, \* Deus Israël, Salvátor.
@@ -756,7 +756,7 @@ Ecce enim, veritátem dilexísti : \* incérta et occúlta sapiéntiæ tuæ mani
 
 Aspérges me hyssópo, et mundábor : \* lavábis me, et super nivem dealbábor.
 
-Audítui meo dabis gaudium <!-- sic: no accent --> et lætítiam : \* et exsultábunt ossa humiliáta.
+Audítui meo dabis gáudium <!-- corr: printed gaudium --> et lætítiam : \* et exsultábunt ossa humiliáta.
 
 Avérte fáciem tuam a peccátis meis : \* et omnes iniquitátes meas dele.
 
@@ -792,7 +792,7 @@ Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : \* tunc 
 [Psalmus 142]{#psalmus-142-feria-vi .psalm}
 :::
 
-[D]{.lettrine}ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem meam in virtúte <!-- sic: veritáte, p. 244 --> tua : \* exáudi me in tua justítia.
+[D]{.lettrine}ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem meam in veritáte <!-- corr: printed virtúte --> tua : \* exáudi me in tua justítia.
 
 Et non intres in judícium cum servo tuo : \* quia non justificábitur in conspéctu tuo omnis vivens.
 
@@ -977,7 +977,7 @@ Non fecit táliter omni natióni : \* et judícia sua non manifestávit eis.
 :::
 
 ::: heading
-[Capitulum]{.capitulum} [Is. 58, 1 <!-- sic: for 2, 3 -->]{.citation}
+[Capitulum]{.capitulum} [Is. 2, 3 <!-- corr: printed Is. 58, 1 -->]{.citation}
 :::
 
 [V]{.lettrine}eníte, et ascendámus ad montem Dómini, et ad domum Dei Jacob, et docébit nos vias suas, et ambulábimus in sémitis ejus : quia de Sion exíbit lex, et verbum Dómini de Jerúsalem.
@@ -1229,7 +1229,7 @@ Tu parásti directiónes : \* judícium et justítiam in Jacob tu fecísti.
 
 Exaltáte Dóminum, Deum nostrum, et adoráte scabéllum pedum ejus : \* quóniam sanctum est.
 
-Móyses et Aaron in saserdótibus <!-- sic: for sacerdótibus --> ejus : \* et Sámuel inter eos, qui ínvocant nomen ejus :
+Móyses et Aaron in sacerdótibus <!-- corr: printed saserdótibus --> ejus : \* et Sámuel inter eos, qui ínvocant nomen ejus :
 
 Invocábant Dóminum, et ipse exaudiébat eos : \* in colúmna nubis loquebátur ad eos.
 
@@ -1355,7 +1355,7 @@ Orémus.
 [Tempore Adventus]{.season}
 :::
 
-[D]{.lettrine}ómine, miserére nostri : te enim exspectávimus : esto bráchium nostrum in mane, et salus nostra in témpore tribulatióne <!-- sic: for tribulatiónis -->. [Tu autem.](01-ordinarium.md#tu-autem-domine)
+[D]{.lettrine}ómine, miserére nostri : te enim exspectávimus : esto bráchium nostrum in mane, et salus nostra in témpore tribulatiónis <!-- corr: printed tribulatióne -->. [Tu autem.](01-ordinarium.md#tu-autem-domine)
 
 ::: heading
 [Per Annum]{.season}

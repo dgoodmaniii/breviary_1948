@@ -1,7 +1,7 @@
 = day: DOMINICA IV POST EPIPHANIAM #dominica-iv-post-epiphaniam
-= rank: Semiduples
+= rank: Semiduplex
 
-<!-- sic: Semiduples for Semiduplex -->
+<!-- corr: printed Semiduples -->
 
 = nocturn: In I Nocturno #dominica-iv-post-epiphaniam-in-i-nocturno
 

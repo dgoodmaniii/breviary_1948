@@ -1023,7 +1023,7 @@ Per univérsa æternitátis sǽcula. Amen.
 
 [Et fit Com. præcedentis :]{.rubric}
 
-[Ant.]{.antiphon} Hic vir despíciens mundum et terréna, triúmphans, divítias cælo cóndidit, ore manu. <!-- sic: for Hic vir, despíciens … cóndidit ore, manu -->
+[Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu. <!-- corr: printed Hic vir despíciens mundum et terréna, triúmphans, divítias cælo cóndidit, ore manu. -->
 
 ℣. [Justum dedúxit.](47-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
@@ -1266,7 +1266,7 @@ Quo clemens ánimos beas. Amen.
 
 ℣. [Amávit eum Dóminus.](47-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
-[Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificavit <!-- sic: for ædificávit --> domum suam supra petram.
+[Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit <!-- corr: printed ædificavit --> domum suam supra petram.
 
 ::: heading
 [Oratio]{.oration}

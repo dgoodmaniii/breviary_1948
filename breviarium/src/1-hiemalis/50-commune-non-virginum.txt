@@ -114,7 +114,7 @@
 
 {Pro Martyre tantum Lectiones} [Confitébor,](#lectiones-confitebor-2) {ut in Communi Virginum 2 loco cum suis Responsoriis. [[126]](#lectiones-confitebor-2)}
 
-{Pro nce <!-- sic: for nec --> Virgine nec Mart. ut sequuntur :}
+{Pro nec <!-- corr: printed nce --> Virgine nec Mart. ut sequuntur :}
 
 = source: De Parábolis Salomónis #lectiones-mulierem-fortem
 
@@ -302,7 +302,7 @@
 
 = variant: Pro Martyre tantum
 
-{Capit.} [Confitébor. {[136]}](#commune-non-virginum-capitulum-ad-laudes-pro-martyre) <!-- sic: [136[ -->
+{Capit.} [Confitébor. {[136]}](#commune-non-virginum-capitulum-ad-laudes-pro-martyre) <!-- corr: printed [136[ -->
 
 = variant: Pro nec Virgine nec Mart.
 

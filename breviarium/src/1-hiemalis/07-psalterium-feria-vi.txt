@@ -546,7 +546,7 @@ Ant: Benedixísti, Dómine, terram tuam : remisísti iniquitátem plebis tuæ.
 Ant: In Dómino justificábitur, * et laudábitur omne semen Israël.
 
 = canticle: Canticum Isaiæ #canticum-isaiae-vere-tu-es
-= citation: Is. 45, 15-16 <!-- sic: for 15-26 -->
+= citation: Is. 45, 15-26 <!-- corr: printed 15-16 -->
 
 ^V^ere tu es Deus abscónditus, * Deus Israël, Salvátor.
 
@@ -685,7 +685,7 @@ Ecce enim, veritátem dilexísti : * incérta et occúlta sapiéntiæ tuæ manif
 
 Aspérges me hyssópo, et mundábor : * lavábis me, et super nivem dealbábor.
 
-Audítui meo dabis gaudium <!-- sic: no accent --> et lætítiam : * et exsultábunt ossa humiliáta.
+Audítui meo dabis gáudium <!-- corr: printed gaudium --> et lætítiam : * et exsultábunt ossa humiliáta.
 
 Avérte fáciem tuam a peccátis meis : * et omnes iniquitátes meas dele.
 
@@ -719,7 +719,7 @@ Ant> Ad te, Dómine.
 
 = psalm: Psalmus 142
 
-^D^ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem meam in virtúte <!-- sic: veritáte, p. 244 --> tua : * exáudi me in tua justítia.
+^D^ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem meam in veritáte <!-- corr: printed virtúte --> tua : * exáudi me in tua justítia.
 
 Et non intres in judícium cum servo tuo : * quia non justificábitur in conspéctu tuo omnis vivens.
 
@@ -894,7 +894,7 @@ Ant: Lauda Deum tuum, Sion, qui annúntiat judícia sua Israël.
 
 = season: In Adventu
 
-= capitulum: Capitulum ; citation: Is. 58, 1 <!-- sic: for 2, 3 -->
+= capitulum: Capitulum ; citation: Is. 2, 3 <!-- corr: printed Is. 58, 1 -->
 
 ^V^eníte, et ascendámus ad montem Dómini, et ad domum Dei Jacob, et docébit nos vias suas, et ambulábimus in sémitis ejus : quia de Sion exíbit lex, et verbum Dómini de Jerúsalem.
 
@@ -1121,7 +1121,7 @@ Tu parásti directiónes : * judícium et justítiam in Jacob tu fecísti.
 
 Exaltáte Dóminum, Deum nostrum, et adoráte scabéllum pedum ejus : * quóniam sanctum est.
 
-Móyses et Aaron in saserdótibus <!-- sic: for sacerdótibus --> ejus : * et Sámuel inter eos, qui ínvocant nomen ejus :
+Móyses et Aaron in sacerdótibus <!-- corr: printed saserdótibus --> ejus : * et Sámuel inter eos, qui ínvocant nomen ejus :
 
 Invocábant Dóminum, et ipse exaudiébat eos : * in colúmna nubis loquebátur ad eos.
 
@@ -1221,7 +1221,7 @@ Orémus.
 
 = season: Tempore Adventus
 
-^D^ómine, miserére nostri : te enim exspectávimus : esto bráchium nostrum in mane, et salus nostra in témpore tribulatióne <!-- sic: for tribulatiónis -->. [Tu autem.](#tu-autem-domine)
+^D^ómine, miserére nostri : te enim exspectávimus : esto bráchium nostrum in mane, et salus nostra in témpore tribulatiónis <!-- corr: printed tribulatióne -->. [Tu autem.](#tu-autem-domine)
 
 = season: Per Annum
 

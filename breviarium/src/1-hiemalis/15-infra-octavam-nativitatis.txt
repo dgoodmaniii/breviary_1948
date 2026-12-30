@@ -493,9 +493,9 @@ Ant: Hódie Christus natus est : hódie Salvátor appáruit : hódie in terra ca
 
 = nocturn: In I Nocturno
 = source: De Epístola ad Romános
-= lesson: Lectio i ; citation: Cap. 3, 19-21
+= lesson: Lectio i ; citation: Cap. 3, 19-31
 
-^^S^cimus autem quóniam quæcúmque lex lóquitur, iis, qui in lege sunt, lóquitur : ut omne os obstruátur, et súbditus fiat omnis mundus Deo : quia ex opéribus ⟦443⟧ legis non justificábitur omnis caro coram illo. Per legem enim cognítio peccáti. Nunc autem sine lege justítia Dei manifestáta est : testificáta a lege et prophétis. Justítia autem Dei per fidem Jesu Christi in omnes, et super omnes, qui credunt in eum : non enim est distínctio. <!-- sic: the citation is printed Cap. 3, 19-21, for 19-31 -->
+^^S^cimus autem quóniam quæcúmque lex lóquitur, iis, qui in lege sunt, lóquitur : ut omne os obstruátur, et súbditus fiat omnis mundus Deo : quia ex opéribus ⟦443⟧ legis non justificábitur omnis caro coram illo. Per legem enim cognítio peccáti. Nunc autem sine lege justítia Dei manifestáta est : testificáta a lege et prophétis. Justítia autem Dei per fidem Jesu Christi in omnes, et super omnes, qui credunt in eum : non enim est distínctio. <!-- corr: printed Lectio i, Cap. 3, 19-21 -->
 
 ℟. Hódie nobis de cælo pax vera descéndit : * Hódie per totum mundum mellíflui facti sunt cæli. ℣. Hódie illúxit nobis dies redemptiónis novæ, reparatiónis antíquæ, felicitátis ætérnæ. — Hódie per.
 

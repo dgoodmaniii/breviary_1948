@@ -160,7 +160,7 @@ Amen.
 
 [Ad Bened.]{.rubric} []{#antiphona-ave-maria-dominica-iv}[Ant.]{.antiphon} Ave, María, \* grátia plena : Dóminus tecum : benedícta tu in muliéribus, allelúja.
 
-[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec., <!-- sic: for Dec.) --> Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](11-adventus-hebdomada-iii.md#antiphona-ecce-completa-sunt-sabbato)
+[Nisi (21 Dec.) dicenda sit Ant.]{.rubric} [Nolíte timére,](11-adventus-hebdomada-iii.md#antiphona-nolite-timere-sabbato) [vel (23 Dec.) <!-- corr: printed (23 Dec., Ant. --> Ant.]{.rubric} [Ecce compléta. [367]{.rubric}](11-adventus-hebdomada-iii.md#antiphona-ecce-completa-sunt-sabbato)
 
 ::: heading
 [Oratio]{.oration}
@@ -370,7 +370,7 @@ Amen.
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Consolámini, consolámini, \* pópule meus, dicit Dóminus, Deus vester.
 
-[Nisi (die 23 Dec.) dicenda sit Ant.]{.rubric} [Ecce compléta, [ut infra. 367]{.rubric}](11-adventus-hebdomada-iii.md#antiphona-ecce-completa-sunt-sabbato) <!-- sic: for ut supra -->
+[Nisi (die 23 Dec.) dicenda sit Ant.]{.rubric} [Ecce compléta, [ut supra. 367]{.rubric}](11-adventus-hebdomada-iii.md#antiphona-ecce-completa-sunt-sabbato) <!-- corr: printed ut infra. 367 -->
 
 [Oratio]{.rubric} [Excita, [ut supra.]{.rubric}](#oratio-hebdomada-iv-adventus-feria-iv)
 

@@ -104,7 +104,7 @@
 
 [1]{.antiphon} Ecce in núbibus cæli \* Dóminus véniet cum potestáte magna, allelúja.
 
-[Psalmi de Dominica [1 loco. 40](02-psalterium-dominica.md#psalterium-dominica-ad-laudes)]{.rubric} <!-- sic: 40; Lauds of Sunday begin on p. 44, as p. 324 has it -->
+[Psalmi de Dominica [1 loco. 44](02-psalterium-dominica.md#psalterium-dominica-ad-laudes)]{.rubric} <!-- corr: printed loco. 40 -->
 
 [2]{.antiphon} Urbs fortitúdinis \* nostræ Sion, Salvátor ponétur in ea murus et antemurále : aperíte portas, quia nobíscum Deus, allelúja.
 

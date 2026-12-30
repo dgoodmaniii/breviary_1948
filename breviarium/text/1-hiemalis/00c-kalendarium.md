@@ -27,7 +27,7 @@
 | 20 | d | iij | 11 | [De VI die infra Octavam](21-infra-octavam-epiphaniae.md#die-11-januarii), semidupl. Com. [S. Hygini](21-infra-octavam-epiphaniae.md#oratio-s-hygini) Papae et Mart. |
 | 19 | e | [Prid.]{.rubric} | 12 | [De VII die infra Octavam](21-infra-octavam-epiphaniae.md#die-12-januarii), semidupl. |
 | 18 | f | [Idib.]{.rubric} | 13 | [[Octava Epiphaniæ](21-infra-octavam-epiphaniae.md#in-octava-epiphaniae),]{.rubric} dupl. maj. |
-| 17 | g | xix | 14 | [S. Hilarii](36-festa-januarii-i.md#s-hilarii) Ep., Conf. et Eccl. Doct., dupl. Com <!-- sic: for Com. --> [S. Felicis](36-festa-januarii-i.md#s-felicis-presbyteri) Presb. et Mart. |
+| 17 | g | xix | 14 | [S. Hilarii](36-festa-januarii-i.md#s-hilarii) Ep., Conf. et Eccl. Doct., dupl. Com. <!-- corr: printed dupl. Com --> [S. Felicis](36-festa-januarii-i.md#s-felicis-presbyteri) Presb. et Mart. |
 | 16 | A | xviij | 15 | [S. Pauli primi Eremitae](36-festa-januarii-i.md#s-pauli-primi-eremitae), Conf., dupl. Com. [S. Mauri](36-festa-januarii-i.md#s-mauri) Abb. |
 | 15 | b | xvij | 16 | [S. Marcelli I](36-festa-januarii-i.md#s-marcelli-i) Papae et Mart., semidupl. |
 | 14 | c | xvj | 17 | [S. Antonii](36-festa-januarii-i.md#s-antonii-abbatis) Abb., dupl. |
@@ -96,7 +96,7 @@
 | 26 | A | iij | 5 |  |
 | [25]{.nigra} 25 | b | [Prid.]{.rubric} | 6 | [Ss. Perpetuæ et Felicitatis](43-festa-martii.md#ss-perpetuae-et-felicitatis) Mm., dupl. |
 | 24 | c | [Non.]{.rubric} | 7 | [S. Thomæ de Aquino](43-festa-martii.md#s-thomae-de-aquino) Conf. et Eccl. Doct., dupl. |
-| 23 | d | viij | 8 | s. <!-- sic: for S. --> [Joannis de Deo](43-festa-martii.md#s-joannis-de-deo) Conf., dupl. |
+| 23 | d | viij | 8 | S. <!-- corr: printed s. --> [Joannis de Deo](43-festa-martii.md#s-joannis-de-deo) Conf., dupl. |
 | 22 | e | vij | 9 | [S. Franciscæ Romanæ](43-festa-martii.md#s-franciscae-romanae) Vid., dupl. |
 | 21 | f | vj | 10 | [Ss. Quadraginta](43-festa-martii.md#ss-quadraginta-martyrum) Mm., semidupl. |
 | 20 | g | v | 11 |  |
@@ -268,7 +268,7 @@
 | 5 | g | xj | 22 | S. Mariæ Magdalenæ Pœnit., dupl. |
 | 4 | A | x | 23 | S. Apollinaris Ep. et Mart., dupl. Com. S. Liborii Ep. et Conf. |
 | 3 | b | ix | 24 | Vigilia. Com. S. Christinæ Virg. et Mart. |
-| 2 | c | viij | 25 | S. Jacobi Ap., dupl. II class. Com <!-- sic: for Com. --> S. Christophori Mart. |
+| 2 | c | viij | 25 | S. Jacobi Ap., dupl. II class. Com. <!-- corr: printed class. Com --> S. Christophori Mart. |
 | 1 | d | vij | 26 | S. Annæ Matris B. M. V., dupl. II class. |
 | \* | e | vj | 27 | S. Pantaleonis Mart., simplex. |
 | 29 | f | v | 28 | Ss. Nazarii et Celsi Mm., Victoris I Papæ et Mart. ac Innocentii Papæ et Conf., semid. |
@@ -341,7 +341,7 @@
 | 5 | c | xiij | 19 | Ss. Januarii Ep. et Socior. Mm., dupl. |
 | 4 | d | xij | 20 | Ss. Eustachii et Soc. Mm., dupl. Com. Vigiliæ. |
 | 3 | e | xj | 21 | S. Matthæi Apostoli et Evangelistæ, dupl. II class. |
-| 2 | f | x | 22 | S. Thomæ de Villanova Ep. et Conf., dupl. Com <!-- sic: for Com. --> Ss. Mauritii et Soc. Mm. |
+| 2 | f | x | 22 | S. Thomæ de Villanova Ep. et Conf., dupl. Com. <!-- corr: printed dupl. Com --> Ss. Mauritii et Soc. Mm. |
 | 1 | g | ix | 23 | S. Lini Papæ et Mart., semid. Com. S. Theclæ Virg. et Mart. |
 | \* | A | viij | 24 | [B. M. V. de Mercede,]{.rubric} dupl. maj. |
 | 29 | b | vij | 25 |  |

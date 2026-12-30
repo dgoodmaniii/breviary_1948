@@ -157,7 +157,7 @@
 <!-- brev_1-17.pdf p. 46 = p. 757 -->[]{#pg-757}
 
 ::: heading
-[Oratio]{.oration} [[C 1](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4) <!-- sic: C 1, for C 4 as on p. 762 -->]{.oration}
+[Oratio]{.oration} [[C 4](48-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis-oratio-4) <!-- corr: printed [C 1] -->]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Mauri Abbátis comméndet : ut quod nostris méritis non valémus, ejus patrocínio assequámur. Per Dóminum.
@@ -520,7 +520,7 @@ Laudétur omne Trínitas per sǽculum. Amen.
 [Lectio ii]{.lesson}
 :::
 
-[I]{.lettrine}n quo exsultábitis, módicum nunc si opórtet contristári in váriis tentatiónibus : ut probátio vestræ fídei multo pretiósior auro (quod per ignem probátur) inveniátur in <!-- brev_1-18.pdf p. 6 = p. 767 -->[]{#pg-767} laudem, et glóriam, et honorem <!-- sic: for honórem -->, in revelatióne Jesu Christi : quem cum non vidéritis, dilígitis : in quem nunc quoque non vidéntes créditis : credéntes autem exsultábitis lætítia inenarrábili et glorificáta : reportántes finem fídei vestræ, salútem animárum.
+[I]{.lettrine}n quo exsultábitis, módicum nunc si opórtet contristári in váriis tentatiónibus : ut probátio vestræ fídei multo pretiósior auro (quod per ignem probátur) inveniátur in <!-- brev_1-18.pdf p. 6 = p. 767 -->[]{#pg-767} laudem, et glóriam, et honórem <!-- corr: printed honorem -->, in revelatióne Jesu Christi : quem cum non vidéritis, dilígitis : in quem nunc quoque non vidéntes créditis : credéntes autem exsultábitis lætítia inenarrábili et glorificáta : reportántes finem fídei vestræ, salútem animárum.
 
 ℟. Si díligis me, Simon Petre, pasce oves meas. Dómine, tu nosti quia amo te, \* Et ánimam meam pono pro te. ℣. Si oportúerit me mori tecum, non te negábo. — Et.
 

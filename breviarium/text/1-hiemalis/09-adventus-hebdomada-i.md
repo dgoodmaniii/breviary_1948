@@ -18,7 +18,7 @@
 
 [2]{.antiphon} Jucundáre, \* fília Sion, et exsúlta satis, fília Jerúsalem, allelúja.
 
-[3]{.antiphon} Ecce Dóminus véniet, \* et omnes Sancti ejus cum eo \* <!-- sic: for eo : --> et erit in die illa lux magna, allelúja.
+[3]{.antiphon} Ecce Dóminus véniet, \* et omnes Sancti ejus cum eo : <!-- corr: printed cum eo \* --> et erit in die illa lux magna, allelúja.
 
 [4]{.antiphon} Omnes sitiéntes, \* veníte ad aquas : quǽrite Dóminum, dum inveníri potest, allelúja.
 
@@ -351,7 +351,7 @@ Amen.
 
 [E]{.lettrine}xcita, quǽsumus, Dómine, poténtiam tuam, et veni : ut ab imminéntibus peccatórum nostrórum perículis, te mereámur protegénte éripi, te liberánte salvári : Qui vivis.
 
-℣. Roráte, cæli, désuper, et nubes pluant justum, <!-- sic: for justum. --> ℟. Aperiátur terra, et gérminet Salvatórem.
+℣. Roráte, cæli, désuper, et nubes pluant justum. <!-- corr: printed justum, --> ℟. Aperiátur terra, et gérminet Salvatórem.
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Leva, Jerúsalem, \* óculos tuos, et vide poténtiam regis : ecce Salvátor venit sólvere te a vínculo.
 
@@ -459,7 +459,7 @@ Amen.
 [Lectio ii]{.lesson} [Cap. 5, 1-7]{.citation}
 :::
 
-[C]{.lettrine}antábo dilécto meo cánticum patruélis mei víneæ suæ : Vínea facta est dilécto meo in cornu fílio ólei. Et sepívit eam, et lápides elégit ex illa, et plantávit eam eléctam, et ædificávit turrim in médio ejus, et tórcular exstrúxit in ea : et exspectávit ut fáceret uvas, et fecit labrúscas. Nunc ergo, habitatóres Jerúsalem, et viri Juda, judicáta <!-- sic: for judicáte --> inter me et víneam meam. Quid est quod débui ultra fácere víneæ meæ, et non feci ei? An quod exspectávi, ut fáceret uvas, et fecit labrúscas?
+[C]{.lettrine}antábo dilécto meo cánticum patruélis mei víneæ suæ : Vínea facta est dilécto meo in cornu fílio ólei. Et sepívit eam, et lápides elégit ex illa, et plantávit eam eléctam, et ædificávit turrim in médio ejus, et tórcular exstrúxit in ea : et exspectávit ut fáceret uvas, et fecit labrúscas. Nunc ergo, habitatóres Jerúsalem, et viri Juda, judicáte <!-- corr: printed judicáta --> inter me et víneam meam. Quid est quod débui ultra fácere víneæ meæ, et non feci ei? An quod exspectávi, ut fáceret uvas, et fecit labrúscas?
 
 ℟. Aspiciébam in visu noctis, et ecce in núbibus cæli Fílius hóminis veniébat : et datum est ei regnum, et honor : \* Et omnis pópulus, tribus, et linguæ sérvient ei. ℣. Potéstas ejus, potéstas ætérna, quæ non auferétur : et regnum ejus, quod non corrumpétur. — Et.
 

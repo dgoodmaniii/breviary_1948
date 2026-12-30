@@ -1008,7 +1008,7 @@ Exémpla patrum súbsequi. Amen.
 [Oratio]{.oration} [[C 1](45-commune-unius-martyris.md#commune-unius-martyris-oratio-1)]{.oration}
 :::
 
-[I]{.lettrine}nfirmitátem nostram réspíce, <!-- sic: for réspice --> omnípotens Deus : et, quia pondus própriæ actiónis gravat, beáti Simeónis Mártyris tui atque Pontíficis intercéssio gloriósa nos prótegat. Per Dóminum.
+[I]{.lettrine}nfirmitátem nostram réspice, <!-- corr: printed réspíce --> omnípotens Deus : et, quia pondus própriæ actiónis gravat, beáti Simeónis Mártyris tui atque Pontíficis intercéssio gloriósa nos prótegat. Per Dóminum.
 
 ::: heading
 [Lectio iii]{.lesson}

@@ -162,7 +162,7 @@ Ego, facultáte mihi ab Apostólica Sede tribúta, indulgéntiam plenáriam et r
 [Formula Absolutionis generalis]{#formula-absolutionis-generalis .title} [impertiendæ Tertiariis sæcularibus in confessionali]{.rubric}
 :::
 
-Auctoritate <!-- sic: no accent --> a Summis Pontifícibus mihi concéssa, plenáriam ómnium peccatórum tuórum indulgéntiam tibi impértior. In nómine Patris, et Fílii, ✠ et Spíritus Sancti. Amen.
+Auctoritáte <!-- corr: printed Auctoritate --> a Summis Pontifícibus mihi concéssa, plenáriam ómnium peccatórum tuórum indulgéntiam tibi impértior. In nómine Patris, et Fílii, ✠ et Spíritus Sancti. Amen.
 
 ::: heading
 [Formula ad impertiendam populo benedictionem]{#formula-ad-impertiendam-populo-benedictionem .title} [cum indulgentiæ plenariæ favore in fine concionum (Missionum Exercitiorum)]{.rubric}

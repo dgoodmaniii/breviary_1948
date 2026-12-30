@@ -163,7 +163,7 @@ Jesu, María, Joseph, in pace vobíscum dórmiam et requiéscam.
 
 []{#commendatio-animae-subvenite}℟. Subveníte, Sancti Dei, occúrrite, Angeli Dómini, \* Suscipiéntes ánimam ejus, \* Offeréntes eam in conspéctu Altíssimi. ℣. Suscípiat te Christus, qui vocávit te, et in sinum Abrahæ Angeli dedúcant te. ℟. Suscipiéntes ánimam ejus, \* Offeréntes eam in conspéctu Altíssimi. ℣. Réquiem ætérnam dona ei, Dómine : et lux perpétua lúceat ei. — Offeréntes.
 
-[Deinde]{.rubric} Kýrie, eléison, Christe, eléison. Kýrie. eléison. <!-- sic: comma and full stop so printed -->
+[Deinde]{.rubric} Kýrie, eléison, Christe, eléison. Kýrie, eléison. <!-- corr: printed Kýrie. eléison -->
 
 [Postea]{.rubric} [Pater noster](01-ordinarium.md#pater-noster) [secreto usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
 

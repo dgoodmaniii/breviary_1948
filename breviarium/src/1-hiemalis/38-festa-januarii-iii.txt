@@ -829,7 +829,7 @@ Ant: Ecce quod concupívi, * jam vídeo : quod sperávi, jam téneo : ipsi sum j
 
 {Et fit Com. præcedentis :}
 
-Ant: Hic vir despíciens mundum et terréna, triúmphans, divítias cælo cóndidit, ore manu. <!-- sic: for Hic vir, despíciens … cóndidit ore, manu -->
+Ant: Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu. <!-- corr: printed Hic vir despíciens mundum et terréna, triúmphans, divítias cælo cóndidit, ore manu. -->
 
 ℣. [Justum dedúxit.](#versus-justum-deduxit)
 
@@ -1020,7 +1020,7 @@ Ant: Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in 
 
 ℣. [Amávit eum Dóminus.](#versus-amavit-eum-dominus)
 
-{Ad Magnif.} Ant: Similábo eum * viro sapiénti, qui ædificavit <!-- sic: for ædificávit --> domum suam supra petram.
+{Ad Magnif.} Ant: Similábo eum * viro sapiénti, qui ædificávit <!-- corr: printed ædificavit --> domum suam supra petram.
 
 = oration: Oratio
 

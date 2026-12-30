@@ -12,7 +12,7 @@ Everything is marked by meaning; there are no `#` headings.
 - **Initials** are `[D]{.lettrine}ómine`. A boxed ornamental initial also names its picture: `[A]{.lettrine image="…/A.png"}`.
 - **Pictures** stand where they are printed: `![description](…){.headpiece}` or `{.tailpiece}`.
 - **Page starts** are invisible anchors `[]{#pg-12}`, after a comment naming the scan page.
-- Spelling, accents and the spaced colon are as printed. Misprints are kept, with a comment `<!-- sic: … -->`. Leaves missing from the scan are marked `<!-- lacuna: … -->`, and matter not in the print `<!-- editorial: … -->`.
+- Spelling, accents and the spaced colon are as printed. Misprints are kept, with a comment `<!-- sic: … -->`, and listed in `SIC.md`; those that have been corrected have `<!-- corr: printed … -->` with the reading of the print, and are listed in `CORRIGENDA.md`. Leaves missing from the scan are marked `<!-- lacuna: … -->`, and matter not in the print `<!-- editorial: … -->`.
 - Running heads, signature marks and colour are not recorded.
 
 ## Cross-references

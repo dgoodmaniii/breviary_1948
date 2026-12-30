@@ -460,9 +460,9 @@ In publica vero recitatione {Matutinum in Choro a Laudibus separari non potest.}
 {Recitato Versu, dicitur cum Antiphona convenienti sequens}
 
 = canticle: Canticum Zachariæ #benedictus
-= citation: Luc. 1, 68-69
+= citation: Luc. 1, 68-79
 
-<!-- sic: Luc. 1, 68-69; the canticle is Luc. 1, 68-79 -->
+<!-- corr: printed 68-69 -->
 
 ^B^enedíctus † Dóminus, Deus Israël, * quia visitávit, et fecit redemptiónem plebis suæ :
 
@@ -532,7 +532,7 @@ Orémus.
 
 = oration: Oratio
 
-^A^ cunctis nos, quǽsumus, Dómine, mentis et corpóris <!-- sic: for córporis --> defénde perículis : et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto {N.} et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte. Per eúmdem Dóminum nostrum. ℟. Amen.
+^A^ cunctis nos, quǽsumus, Dómine, mentis et córporis <!-- corr: printed corpóris --> defénde perículis : et, intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beáto Joseph, beátis Apóstolis tuis Petro et Paulo, atque beáto {N.} et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte. Per eúmdem Dóminum nostrum. ℟. Amen.
 
 {¶ In hac Oratione, ad litteram N., exprimitur nomen Titularis propriæ Ecclesiæ, dummodo Titulus non sit Persona divina vel Mysterium Domini, aut de ipso ratione Vigiliæ vel Festi factum non fuerit Officium vel Commemoratio, aut illius nomen non sit in eadem Suffragii Oratione expressum; ac nomina sanctorum Angelorum et sancti Joannis Baptistæ, si Titulares fuerint, præponuntur nomini sancti Joseph. In hisce autem omnibus casibus omittuntur verba} atque beáto N.
 
@@ -546,7 +546,7 @@ Orémus.
 
 = oration: Oratio
 
-^A^ cunctis nos, quǽsumus, Dómine, mentis et corpóris <!-- sic: for córporis --> defénde perículis : et, intercedénte beáto Joseph, cum beátis Apóstolis ⟦14⟧ tuis Petro et Paulo, atque beáto {N.} et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte. Per Dóminum. ℟. Amen.
+^A^ cunctis nos, quǽsumus, Dómine, mentis et córporis <!-- corr: printed corpóris --> defénde perículis : et, intercedénte beáto Joseph, cum beátis Apóstolis ⟦14⟧ tuis Petro et Paulo, atque beáto {N.} et ómnibus Sanctis, salútem nobis tríbue benígnus et pacem; ut, destrúctis adversitátibus et erróribus univérsis, Ecclésia tua secúra tibi sérviat libertáte. Per Dóminum. ℟. Amen.
 
 {Post ultimam Orationem additur :}
 
@@ -802,7 +802,7 @@ Orémus.
 
 {In Officio dominicali : In Dominicis [Septuagesimæ](#dominica-in-septuagesima-ad-tertiam), [Sexagesimæ](#dominica-in-sexagesima-ad-tertiam) et [Quinquagesimæ](#dominica-in-quinquagesima-ad-tertiam), Antiphona et Capitulum ut in Proprio de Tempore.}
 
-{In Dominicis per Annum minoribuc <!-- sic: for minoribus -->, extra Octavam Nativitatis, Antiphona [ut in Psalterio](#psalterium-dominica-ad-tertiam), et dicitur sequens}
+{In Dominicis per Annum minoribus <!-- corr: printed minoribuc -->, extra Octavam Nativitatis, Antiphona [ut in Psalterio](#psalterium-dominica-ad-tertiam), et dicitur sequens}
 
 ⟦21⟧
 
@@ -908,7 +908,7 @@ Orémus.
 
 ^N^emini quidquam debeátis, nisi ut ínvicem diligátis : qui enim díligit próximum, legem implévit.
 
-℟. {br|br.} Benedícam Dóminum * In omni témpore. Benedícam. ℣. Semper laus ejus in ore meo. In. Glória Patri. Benedícam. ℣. Dóminus regit me, et nihil mihi déerit. ℟. In loco páscuæ ibi me collocavit. <!-- sic: for collocávit -->
+℟. {br|br.} Benedícam Dóminum * In omni témpore. Benedícam. ℣. Semper laus ejus in ore meo. In. Glória Patri. Benedícam. ℣. Dóminus regit me, et nihil mihi déerit. ℟. In loco páscuæ ibi me collocávit. <!-- corr: printed collocavit -->
 
 = season: Tempore Adventus #ordinarium-ad-sextam-tempore-adventus
 

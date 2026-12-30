@@ -70,7 +70,7 @@
 
 [D]{.lettrine}eus, qui nos beáti Saturníni Mártyris tui concédis natalítio pérfrui : ejus nos tríbue méritis adjuvári. Per Dóminum.
 
-[¶ De Vigilia S. Andreæ Apostoli nihil fit Officio.]{.rubric} <!-- sic: in Officio, p. 700 -->
+[¶ De Vigilia S. Andreæ Apostoli nihil fit in Officio.]{.rubric} <!-- corr: printed nihil fit Officio -->
 
 ::: heading
 [Ad Laudes]{#s-saturnini-ad-laudes .hour}
@@ -656,10 +656,10 @@ Amen.
 :::
 
 ::: heading
-[Capit.]{.capitulum} [Rom. 10, 10-18]{.citation}
+[Capit.]{.capitulum} [Rom. 10, 16-18]{.citation}
 :::
 
-[I]{.lettrine}saías enim dicit : Dómine, quis crédidit audítui nostro? Ergo fides ex audítu, audítus autem per verbum Christi. Sed dico : Numquid non audiérunt? Et quidem in omnem terram exívit sonus eórum, et in fines orbis terræ verba eórum. <!-- sic: Rom. 10, 10-18 for 16-18 -->
+[I]{.lettrine}saías enim dicit : Dómine, quis crédidit audítui nostro? Ergo fides ex audítu, audítus autem per verbum Christi. Sed dico : Numquid non audiérunt? Et quidem in omnem terram exívit sonus eórum, et in fines orbis terræ verba eórum. <!-- corr: printed Rom. 10, 10-18 -->
 
 ℟. [br.]{.responsory} Nimis honoráti sunt \* Amíci tui, Deus. Nimis. ℣. Nimis confortátus est principátus eórum. Amíci. Glória Patri. Nimis honoráti. ℣. Annuntiavérunt ópera Dei. ℟. Et facta ejus intellexérunt.
 

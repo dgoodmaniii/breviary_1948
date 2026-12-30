@@ -108,7 +108,7 @@
 [Pro Pontifice Doctore :]{.variant}
 :::
 
-[]{#responsorium-in-medio-summorum-pontificum}℟. In médio Ecclésiæ apéruit os ejus, \* Et implévit eum Dóminus spíritu sapiéntiæ et intellectus. <!-- sic: for intelléctus --> ℣. Jucunditátem et exultatiónem <!-- sic: for exsultatiónem --> thesaurizávit super eum. — Et implévit. Glória Patri. Et implévit.
+[]{#responsorium-in-medio-summorum-pontificum}℟. In médio Ecclésiæ apéruit os ejus, \* Et implévit eum Dóminus spíritu sapiéntiæ et intelléctus. <!-- corr: printed intellectus --> ℣. Jucunditátem et exsultatiónem <!-- corr: printed exultatiónem --> thesaurizávit super eum. — Et implévit. Glória Patri. Et implévit.
 
 ::: heading
 [Pro pluribus Pontif. Conf. :]{.variant}
@@ -362,7 +362,7 @@ Dómini est salus : \* et super pópulum tuum benedíctio tua.
 [Lectio i]{.lesson} [Cap. 20, 17-38]{.citation}
 :::
 
-[A]{.lettrine image="../../images/initials/A.png"} Miléto Paulus mittens Ephesum, vocávit majóres natu Ecclésiæ. Qui cum veníssent ad eum, et simul essent, dixit eis : Vos scitis a prima die, qua ingréssus <!-- brev_1-22.pdf p. 20 = p. [33] -->[]{#pg-C33} sum in Asiam, quáliter vobíscum per omne tempus fúerim, sérviens Dómino cum omni humilitáte, et lácrimis, et tentatiónibus, quæ mihi accidérunt ex insídiis Judæórum : quómodo nihil subtráxerim utílium, quóminus annuntiárem vobis, et docérent <!-- sic: for docérem --> vos públice, et per domos, testíficans Judǽis, atque gentílibus in Deum pæniténtiam, et fidem in Dóminum nostrum Jesum Christum. Et nunc ecce alligátus ego spíritu, vado in Jerúsalem : quæ in ea ventúra sint mihi, ignórans : nisi quod Spíritus Sanctus per omnes civitátes mihi protestátur, dicens : Quóniam víncula et tribulatiónes Jerosólymis me manent. Sed nihil horum véreor : nec fácio ánimam meam pretiosiórem quam me, dúmmodo consúmmem cursum meum, et ministérium verbi, quod accépi a Dómino Jesu, testificári Evangélium grátiæ Dei.
+[A]{.lettrine image="../../images/initials/A.png"} Miléto Paulus mittens Ephesum, vocávit majóres natu Ecclésiæ. Qui cum veníssent ad eum, et simul essent, dixit eis : Vos scitis a prima die, qua ingréssus <!-- brev_1-22.pdf p. 20 = p. [33] -->[]{#pg-C33} sum in Asiam, quáliter vobíscum per omne tempus fúerim, sérviens Dómino cum omni humilitáte, et lácrimis, et tentatiónibus, quæ mihi accidérunt ex insídiis Judæórum : quómodo nihil subtráxerim utílium, quóminus annuntiárem vobis, et docérem <!-- corr: printed docérent --> vos públice, et per domos, testíficans Judǽis, atque gentílibus in Deum pæniténtiam, et fidem in Dóminum nostrum Jesum Christum. Et nunc ecce alligátus ego spíritu, vado in Jerúsalem : quæ in ea ventúra sint mihi, ignórans : nisi quod Spíritus Sanctus per omnes civitátes mihi protestátur, dicens : Quóniam víncula et tribulatiónes Jerosólymis me manent. Sed nihil horum véreor : nec fácio ánimam meam pretiosiórem quam me, dúmmodo consúmmem cursum meum, et ministérium verbi, quod accépi a Dómino Jesu, testificári Evangélium grátiæ Dei.
 
 ℟. Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit : \* Fundátus enim erat supra firmam petram. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Fundátus.
 
@@ -532,7 +532,7 @@ Dómine, Dóminus noster, \* quam admirábile est nomen tuum in univérsa terra!
 [Psalmus 10]{#psalmus-10-commune-unius-martyris .psalm}
 :::
 
-[I]{.lettrine image="../../images/initials/I.png"}n Dómino confído : quómodo dícitis ánimæ <!-- sic: for ánimæ meæ --> : \* Tránsmigra in montem sicut passer?
+[I]{.lettrine image="../../images/initials/I.png"}n Dómino confído : quómodo dícitis ánimæ meæ <!-- corr: printed ánimæ --> : \* Tránsmigra in montem sicut passer?
 
 Quóniam ecce peccatóres intendérunt arcum, paravérunt sagíttas suas in pháretra, \* ut sagíttent in obscúro rectos corde.
 
@@ -796,12 +796,12 @@ Amen.
 :::
 
 ::: heading
-[In I Nocturno]{#commune-unius-martyris-2-loco-in-ii-nocturno .nocturn}
+[In II Nocturno]{#commune-unius-martyris-2-loco-in-ii-nocturno .nocturn}
 
 [De Expositióne sancti Ambrósii Epíscopi in Psalmum centésimum décimum octávum]{.source} [Sermo 21]{.citation}
 :::
 
-<!-- sic: In I Nocturno, for In II Nocturno -->
+<!-- corr: printed In I Nocturno -->
 
 ::: heading
 [Lectio iv]{.lesson}

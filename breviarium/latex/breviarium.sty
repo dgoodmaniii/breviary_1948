@@ -125,7 +125,10 @@
 \copyheading{psalm}{lesson}{}
 \copyheading{canticle}{lesson}{}
 \copyheading{antiphon}{lesson}{}
-\copyheading{capitulum}{lesson}{}
+% a line of text: Capitulum at the left in small capitals, the citation at the right
+\newcommand\linestyle{\normalfont\normalsize\scshape\color{black}%
+  \leftskip\z@skip\rightskip\z@skip\parindent\z@}
+\copyheading{capitulum}{lesson}{heading-decls = \linestyle}
 \copyheading{hymn}{lesson}{}
 \copyheading{oration}{lesson}{}
 \copyheading{creed}{lesson}{}

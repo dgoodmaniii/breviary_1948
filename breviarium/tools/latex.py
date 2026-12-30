@@ -325,6 +325,8 @@ def heading(lines, span=False):
                 if cls in ('part', 'section', 'office', 'title', 'season'):
                     out.append(major())
         sep = '\n  '
+        if cls == 'capitulum':                          # printed also as Capit.: a line across the column
+            title[0], sep = 'Capitulum', '\\hfill\n  '
         out.append(rf'\heading{{{"minor-" * minor}{cls}}}{"[" + ",".join(keys) + "]" if keys else ""}{{{sep.join(title)}{label}}}')
         if below:
             out.append(rf'\under{{{" ".join(below)}}}')

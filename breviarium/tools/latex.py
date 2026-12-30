@@ -373,6 +373,7 @@ def table(lines, stem, k):
 
 
 PIC = dict(headpiece='headpiece', picture='illustration')
+SIZE = {'2-27-40.png': '[.5]'}               # the Crucifixion, at half the width of the column
 RULES = ('tailpiece', 'ornament')          # decorative rules: in the text, but not typeset
 
 
@@ -397,7 +398,7 @@ def block(b, stem, k):
         if cls in RULES:
             seen['rule left out'] += 1
             return lead.rstrip()
-        return lead + rf'\{PIC[cls]}{{{name}}}{{{inline(alt)}}}'
+        return lead + rf'\{PIC[cls]}{SIZE.get(name, "")}{{{name}}}{{{inline(alt)}}}'
     if lines[0].startswith('/ ') or lines[0] == '/':
         lines = [re.sub(r'^(⟦[^⟧]+⟧)?/ ?', r'\1', ln) for ln in lines]
         pre, init, lines[0] = initial(lines[0])

@@ -248,7 +248,7 @@
   {\centering\parindent\z@\includegraphics[width=#1\linewidth,alt={#3}]{#2}\par}%
   \addvspace{6pt plus 2pt}}
 \newcommand\headpiece[2]{\thispagestyle{plain}\picture@{1}{#1}{#2}\nobreak}
-\newcommand\illustration[2]{\picture@{1}{#1}{#2}}
+\newcommand\illustration[3][1]{\picture@{#1}{#2}{#3}}   % [part of the column's width]
 \RequirePackage{array}
 % pages of one column for wide tables, and back again
 \newcommand\singlepages{\balancedclear\onecolumn\raggedbottom}

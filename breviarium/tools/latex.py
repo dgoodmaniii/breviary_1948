@@ -351,18 +351,19 @@ def table(lines, stem, k):
             return '\n'.join('\\begin{smalltable}' + head + '\n\\begin{tabular}{@{}l*{10}{c}@{}}\n' + body(x) + '\n\\end{tabular}\n\\end{smalltable}' for x in (a, b))
         return ('\\begin{smalltable}\\small\\tabcolsep=5pt' + head + f'\n\\begin{{tabular}}{{*{{{n}}}{{c}}}}\n' + body(cells) + '\n\\end{tabular}\n\\end{smalltable}')
     if 'tabellae' in stem:
-        up = [cells[0][0]] + [rf'\upright{{{c}}}' for c in cells[0][1:]]
-        return ('\\begin{widetable}\\scriptsize' + head + f'\n\\begin{{tabular}}{{@{{}}>{{\\raggedright\\arraybackslash}}p{{78pt}}*{{{n - 1}}}{{c}}@{{}}}}\n'
+        up = [cells[0][0]] + [rf'\slanted{{{c}}}' for c in cells[0][1:]]
+        pitch, room = ('11.8pt', '62pt') if n > 12 else ('16pt', '64pt')
+        return ('\\begin{widetable}\\scriptsize\\tabcolsep=0pt' + head + f'\n\\begin{{tabular}}{{@{{}}>{{\\raggedright\\arraybackslash}}p{{78pt}}@{{\\hskip4pt}}*{{{n - 1}}}{{w{{c}}{{{pitch}}}}}@{{\\hskip{room}}}}}\n'
                 + body([up]) + '\n' + body(cells[1:]) + '\n\\end{tabular}\n\\end{widetable}')
-    up = [rf'\upright{{{c}}}' for c in cells[0]] if n > 10 else cells[0]
+    up = [rf'\slanted{{{c}}}' for c in cells[0]] if n > 10 else cells[0]
     if n == 10:
-        spec = r'@{}c>{\raggedright\arraybackslash}p{88pt}llllllcl@{}'
-        up = [rf'\upright{{{c}}}' for c in cells[0]]
+        spec = r'@{}w{c}{14pt}>{\raggedright\arraybackslash}p{88pt}llllllw{c}{14pt}l@{}'
+        up = [rf'\slanted{{{c}}}' for c in cells[0]]
     elif n == 14:
         up = [rf'\parbox[b]{{28pt}}{{\centering {c}}}' if k in (0, 1, 2, 10, 11, 13) else c for k, c in enumerate(cells[0])]
         spec = 'cccc' + 'llllll' + 'cclc'
     else:
-        spec = r'@{}c>{\raggedright\arraybackslash}p{44pt}*{' + str(n - 2) + '}{c}@{}'
+        spec = r'@{}w{c}{19pt}>{\raggedright\arraybackslash}p{44pt}*{' + str(n - 2) + r'}{w{c}{19pt}}@{\hskip20pt}'
     tab = f'\\begin{{tabular}}{{{spec}}}\n' + body([up]) + '\n' + body(cells[1:]) + '\n\\end{tabular}'
     if n == 14:
         tab = '\\rotatebox{90}{' + tab + '}'

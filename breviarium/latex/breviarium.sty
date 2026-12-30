@@ -251,7 +251,9 @@
 % pages of one column for wide tables, and back again
 \newcommand\singlepages{\balancedclear\onecolumn\raggedbottom}
 \newcommand\doublepages{\twocolumn\flushbottom}
-\newcommand\upright[1]{\rotatebox{90}{\parbox{88pt}{\raggedright\strut#1\strut}}}
+% a column heading at 45 degrees; it takes no width, so the table sets the columns' widths
+% and leaves room at the right for the last headings
+\newcommand\slanted[1]{\makebox[0pt][l]{\kern-2pt\raisebox{2pt}{\rotatebox{45}{\strut#1}}}}
 \newenvironment{smalltable}
   {\par\addvspace{5pt}\centering\parindent\z@
    \scriptsize\tabcolsep=0.9pt\renewcommand\arraystretch{1.1}}

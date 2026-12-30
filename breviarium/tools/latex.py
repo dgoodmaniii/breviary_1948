@@ -368,7 +368,8 @@ def table(lines, stem, k):
     return '\\begin{widetable}' + (r'\scriptsize' if n == 10 else r'\tabcolsep=2.1pt' if n == 14 else '') + head + '\n' + tab + '\n\\end{widetable}'
 
 
-PIC = dict(headpiece='headpiece', tailpiece='tailpiece', ornament='ornament', picture='illustration')
+PIC = dict(headpiece='headpiece', picture='illustration')
+RULES = ('tailpiece', 'ornament')          # decorative rules: in the text, but not typeset
 
 
 def block(b, stem, k):
@@ -389,6 +390,9 @@ def block(b, stem, k):
         name, cls, alt = lines[0][2:].split(' | ')
         if len(lines) > 1:
             raise SystemExit('text after a picture: ' + b[:80])
+        if cls in RULES:
+            seen['rule left out'] += 1
+            return lead.rstrip()
         return lead + rf'\{PIC[cls]}{{{name}}}{{{inline(alt)}}}'
     if lines[0].startswith('/ ') or lines[0] == '/':
         lines = [re.sub(r'^(⟦[^⟧]+⟧)?/ ?', r'\1', ln) for ln in lines]
@@ -461,7 +465,7 @@ def page_blocks(t, stem):
             if head:
                 inner.append(heading(head.split('\n'), True))
             inner += [heading(x.split('\n'), True) if x.startswith('= ') else block(x, stem, k) for x in more]
-            out.append(major() + '\n\\spanhead{%\n' + '\n'.join(inner) + f'}}{{{inline(at.recto(), True)}}}')
+            out.append(major() + '\n\\spanhead{%\n' + '\n'.join(x for x in inner if x) + f'}}{{{inline(at.recto(), True)}}}')
             src, k = rest, 0
             continue
         out.append(block(b, stem, k))

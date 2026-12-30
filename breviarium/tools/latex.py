@@ -466,6 +466,8 @@ def page_blocks(t, stem):
                 one = now
         if not one and ('| headpiece |' in b or bare.startswith('= part: ')
                         or at.mode == 'front' and bare.startswith('= section: ') and 'Pius' not in bare):
+            if bare.startswith('= part: ') and '\n' not in bare and k + 1 < len(src) and '| headpiece |' in src[k + 1]:
+                src[k:k + 2] = [src[k + 1], src[k]]     # the headpiece stands over the title, as in the other parts
             lead, head, more, rest = split_span(src, k)
             inner = [block(x, stem, k) for x in lead]
             if head:

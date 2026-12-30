@@ -135,9 +135,9 @@ Ad finem tandem tabellarum Paschalium apposita est [tabula temporaria](#tabella-
 = title: Tabula Paschalis antiqua reformata #tabula-paschalis-antiqua
 
 | Aur. num. | Cyclus Epactarum | Litt. Dom. | Septuag. | Dies Cinerum | Pascha | Ascensio | Pentecost. | Corp. Christi | Dom. p. Pent. | Dom. I Adv. |
-| 16 | xxiij |  | Jan. | Febr. | Mar. | Apr. | Maii | Maii |  |  |
+| 16 | xxiij |  | Jan. | Febr. | Mar. | Apr. | Maji | Maji |  |  |
 | 5 | xxij | d | 18 | 4 | 22 | 30 | 10 | 21 | 28 | 29 N. |
-|  | xxj | e | 19 | 5 | 23 | 1 Maii | 11 | 22 | 28 | 30 |
+|  | xxj | e | 19 | 5 | 23 | 1 Maji | 11 | 22 | 28 | 30 |
 | 13 | xx | f | 20 | 6 | 24 | 2 | 12 | 23 | 28 | 1 D. |
 | 2 | xix | g | 21 | 7 | 25 | 3 | 13 | 24 | 28 | 2 |
 |  | xviij | A | 22 | 8 | 26 | 4 | 14 | 25 | 28 | 3 |
@@ -177,40 +177,40 @@ Ad finem tandem tabellarum Paschalium apposita est [tabula temporaria](#tabella-
 = title: Tabula Paschalis nova reformata #tabula-paschalis-nova
 
 | Litt. Domin. | Cyclus Epactarum | Septuagesima | Dies Cinerum | ⟦xxj⟧ Pascha | Ascensio | Pentec. | Corpus Christi | Dom. p. Pent. | Dom. I. Adventus |
-| D | 23. | 18 Januarii | 4 Februarii | 22 Martii | 30 Aprilis | 10 Maii | 21 Maii | 28 | 29 Novembris |
-|  | 22. 21. 20. 19. 18. 17. 16. | 25 Januarii | 11 Februarii | 29 Martii | 7 Maii | 17 Maii | 28 Maii | 27 | 29 Novembris |
-|  | 15. 14. 13. 12. 11. 10. 9. | 1 Februarii | 18 Februarii | 5 Aprilis | 14 Maii | 24 Maii | 4 Junii | 26 | 29 Novembris |
-|  | 8. 7. 6. 5. 4. 3. 2. | 8 Februarii | 25 Februarii | 12 Aprilis | 21 Maii | 31 Maii | 11 Junii | 25 | 29 Novembris |
-|  | 1. *. 29. 28. 27. 26. xxv 25. 24 | 15 Februarii | 4 Martii | 19 Aprilis | 28 Maii | 7 Junii | 18 Junii | 24 | 29 Novembris |
-| E | 23. 22. | 19 Januarii | 5 Februarii | 23 Martii | 1 Maii | 11 Maii | 22 Maii | 28 | 30 Novembris |
-|  | 21. 20. 19. 18. 17. 16. 15. | 26 Januarii | 12 Februarii | 30 Martii | 8 Maii | 18 Maii | 29 Maii | 27 | 30 Novembris |
-|  | 14. 13. 12. 11. 10. 9. 8. | 2 Februarii | 19 Februarii | 6 Aprilis | 15 Maii | 25 Maii | 5 Junii | 26 | 30 Novembris |
-|  | 7. 6. 5. 4. 3. 2. 1. | 9 Februarii | 26 Februarii | 13 Aprilis | 22 Maii | 1 Junii | 12 Junii | 25 | 30 Novembris |
-|  | *. 29. 28. 27. 26. xxv 25. 24. | 16 Februarii | 5 Martii | 20 Aprilis | 29 Maii | 8 Junii | 19 Junii | 24 | 30 Novembris |
-| F | 23. 22. 21. | 20 Januarii | 6 Februarii | 24 Martii | 2 Maii | 12 Maii | 23 Maii | 28 | 1 Decembris |
-|  | 20. 19. 18. 17. 16. 15. 14. | 27 Januarii | 13 Februarii | 31 Martii | 9 Maii | 19 Maii | 30 Maii | 27 | 1 Decembris |
-|  | 13. 12. 11. 10. 9. 8. 7. | 3 Februarii | 20 Februarii | 7 Aprilis | 16 Maii | 26 Maii | 6 Junii | 26 | 1 Decembris |
-|  | 6. 5. 4. 3. 2. 1. *. | 10 Februarii | 27 Februarii | 14 Aprilis | 23 Maii | 2 Junii | 13 Junii | 25 | 1 Decembris |
-|  | 29. 28. 27. 26. xxv 25. 24. | 17 Februarii | 6 Martii | 21 Aprilis | 30 Maii | 9 Junii | 20 Junii | 24 | 1 Decembris |
-| G | 23. 22. 21. 20. | 21 Januarii | 7 Februarii | 25 Martii | 3 Maii | 13 Maii | 24 Maii | 28 | 2 Decembris |
-|  | 19. 18. 17. 16. 15. 14. 13. | 28 Januarii | 14 Februarii | 1 Aprilis | 10 Maii | 20 Maii | 31 Maii | 27 | 2 Decembris |
-|  | 12. 11. 10. 9. 8. 7. 6. | 4 Februarii | 21 Februarii | 8 Aprilis | 17 Maii | 27 Maii | 7 Junii | 26 | 2 Decembris |
-|  | 5. 4. 3. 2. 1. *. 29. | 11 Februarii | 28 Februarii | 15 Aprilis | 24 Maii | 3 Junii | 14 Junii | 25 | 2 Decembris |
-|  | 28. 27. 26. xxv 25. 24. | 18 Februarii | 7 Martii | 22 Aprilis | 31 Maii | 10 Junii | 21 Junii | 24 | 2 Decembris |
-| A | 23. 22. 21. 20. 19. | 22 Januarii | 8 Februarii | 26 Martii | 4 Maii | 14 Maii | 25 Maii | 28 | 3 Decembris |
-|  | 18. 17. 16. 15. 14. 13. 12. | 29 Januarii | 15 Februarii | 2 Aprilis | 11 Maii | 21 Maii | 1 Junii | 27 | 3 Decembris |
-|  | 11. 10. 9. 8. 7. 6. 5. | 5 Februarii | 22 Februarii | 9 Aprilis | 18 Maii | 28 Maii | 8 Junii | 26 | 3 Decembris |
-|  | 4. 3. 2. 1. *. 29. 28. | 12 Februarii | 1 Martii | 16 Aprilis | 25 Maii | 4 Junii | 15 Junii | 25 | 3 Decembris |
+| D | 23. | 18 Januarii | 4 Februarii | 22 Martii | 30 Aprilis | 10 Maji | 21 Maji | 28 | 29 Novembris |
+|  | 22. 21. 20. 19. 18. 17. 16. | 25 Januarii | 11 Februarii | 29 Martii | 7 Maji | 17 Maji | 28 Maji | 27 | 29 Novembris |
+|  | 15. 14. 13. 12. 11. 10. 9. | 1 Februarii | 18 Februarii | 5 Aprilis | 14 Maji | 24 Maji | 4 Junii | 26 | 29 Novembris |
+|  | 8. 7. 6. 5. 4. 3. 2. | 8 Februarii | 25 Februarii | 12 Aprilis | 21 Maji | 31 Maji | 11 Junii | 25 | 29 Novembris |
+|  | 1. *. 29. 28. 27. 26. xxv 25. 24 | 15 Februarii | 4 Martii | 19 Aprilis | 28 Maji | 7 Junii | 18 Junii | 24 | 29 Novembris |
+| E | 23. 22. | 19 Januarii | 5 Februarii | 23 Martii | 1 Maji | 11 Maji | 22 Maji | 28 | 30 Novembris |
+|  | 21. 20. 19. 18. 17. 16. 15. | 26 Januarii | 12 Februarii | 30 Martii | 8 Maji | 18 Maji | 29 Maji | 27 | 30 Novembris |
+|  | 14. 13. 12. 11. 10. 9. 8. | 2 Februarii | 19 Februarii | 6 Aprilis | 15 Maji | 25 Maji | 5 Junii | 26 | 30 Novembris |
+|  | 7. 6. 5. 4. 3. 2. 1. | 9 Februarii | 26 Februarii | 13 Aprilis | 22 Maji | 1 Junii | 12 Junii | 25 | 30 Novembris |
+|  | *. 29. 28. 27. 26. xxv 25. 24. | 16 Februarii | 5 Martii | 20 Aprilis | 29 Maji | 8 Junii | 19 Junii | 24 | 30 Novembris |
+| F | 23. 22. 21. | 20 Januarii | 6 Februarii | 24 Martii | 2 Maji | 12 Maji | 23 Maji | 28 | 1 Decembris |
+|  | 20. 19. 18. 17. 16. 15. 14. | 27 Januarii | 13 Februarii | 31 Martii | 9 Maji | 19 Maji | 30 Maji | 27 | 1 Decembris |
+|  | 13. 12. 11. 10. 9. 8. 7. | 3 Februarii | 20 Februarii | 7 Aprilis | 16 Maji | 26 Maji | 6 Junii | 26 | 1 Decembris |
+|  | 6. 5. 4. 3. 2. 1. *. | 10 Februarii | 27 Februarii | 14 Aprilis | 23 Maji | 2 Junii | 13 Junii | 25 | 1 Decembris |
+|  | 29. 28. 27. 26. xxv 25. 24. | 17 Februarii | 6 Martii | 21 Aprilis | 30 Maji | 9 Junii | 20 Junii | 24 | 1 Decembris |
+| G | 23. 22. 21. 20. | 21 Januarii | 7 Februarii | 25 Martii | 3 Maji | 13 Maji | 24 Maji | 28 | 2 Decembris |
+|  | 19. 18. 17. 16. 15. 14. 13. | 28 Januarii | 14 Februarii | 1 Aprilis | 10 Maji | 20 Maji | 31 Maji | 27 | 2 Decembris |
+|  | 12. 11. 10. 9. 8. 7. 6. | 4 Februarii | 21 Februarii | 8 Aprilis | 17 Maji | 27 Maji | 7 Junii | 26 | 2 Decembris |
+|  | 5. 4. 3. 2. 1. *. 29. | 11 Februarii | 28 Februarii | 15 Aprilis | 24 Maji | 3 Junii | 14 Junii | 25 | 2 Decembris |
+|  | 28. 27. 26. xxv 25. 24. | 18 Februarii | 7 Martii | 22 Aprilis | 31 Maji | 10 Junii | 21 Junii | 24 | 2 Decembris |
+| A | 23. 22. 21. 20. 19. | 22 Januarii | 8 Februarii | 26 Martii | 4 Maji | 14 Maji | 25 Maji | 28 | 3 Decembris |
+|  | 18. 17. 16. 15. 14. 13. 12. | 29 Januarii | 15 Februarii | 2 Aprilis | 11 Maji | 21 Maji | 1 Junii | 27 | 3 Decembris |
+|  | 11. 10. 9. 8. 7. 6. 5. | 5 Februarii | 22 Februarii | 9 Aprilis | 18 Maji | 28 Maji | 8 Junii | 26 | 3 Decembris |
+|  | 4. 3. 2. 1. *. 29. 28. | 12 Februarii | 1 Martii | 16 Aprilis | 25 Maji | 4 Junii | 15 Junii | 25 | 3 Decembris |
 |  | 27. 26. xxv 25. 24. | 19 Februarii | 8 Martii | 23 Aprilis | 1 Junii | 11 Junii | 22 Junii | 24 | 3 Decembris |
-| B | 23. 22. 21. 20. 19. 18. | 23 Januarii | 9 Februarii | 27 Martii | 5 Maii | 15 Maii | 26 Maii | 27 | 27 Novembris |
-|  | 17. 16. 15. 14. 13. 12. 11. | 30 Januarii | 16 Februarii | 3 Aprilis | 12 Maii | 22 Maii | 2 Junii | 26 | 27 Novembris |
-|  | 10. 9. 8. 7. 6. 5. 4. | 6 Februarii | 23 Februarii | 10 Aprilis | 19 Maii | 29 Maii | 9 Junii | 25 | 27 Novembris |
-|  | 3. 2. 1. *. 29. 28. 27. | 13 Februarii | 2 Martii | 17 Aprilis | 26 Maii | 5 Junii | 16 Junii | 24 | 27 Novembris |
+| B | 23. 22. 21. 20. 19. 18. | 23 Januarii | 9 Februarii | 27 Martii | 5 Maji | 15 Maji | 26 Maji | 27 | 27 Novembris |
+|  | 17. 16. 15. 14. 13. 12. 11. | 30 Januarii | 16 Februarii | 3 Aprilis | 12 Maji | 22 Maji | 2 Junii | 26 | 27 Novembris |
+|  | 10. 9. 8. 7. 6. 5. 4. | 6 Februarii | 23 Februarii | 10 Aprilis | 19 Maji | 29 Maji | 9 Junii | 25 | 27 Novembris |
+|  | 3. 2. 1. *. 29. 28. 27. | 13 Februarii | 2 Martii | 17 Aprilis | 26 Maji | 5 Junii | 16 Junii | 24 | 27 Novembris |
 |  | 26. xxv 25. 24. | 20 Februarii | 9 Martii | 24 Aprilis | 2 Junii | 12 Junii | 23 Junii | 23 | 27 Novembris |
-| C | 23. 22. 21. 20. 19. 18. 17. | 24 Januarii | 10 Februarii | 28 Martii | 6 Maii | 16 Maii | 27 Maii | 27 | 28 Novembris |
-|  | 16. 15. 14. 13. 12. 11. 10. | 31 Januarii | 17 Februarii | 4 Aprilis | 13 Maii | 23 Maii | 3 Junii | 26 | 28 Novembris |
-|  | 9. 8. 7. 6. 5. 4. 3. 2. | 7 Februarii | 24 Februarii | 11 Aprilis | 20 Maii | 30 Maii | 10 Junii | 25 | 28 Novembris |
-|  | 1. *. 29. 28. 27. 26. xxv | 14 Februarii | 3 Martii | 18 Aprilis | 27 Maii | 6 Junii | 17 Junii | 24 | 28 Novembris |
+| C | 23. 22. 21. 20. 19. 18. 17. | 24 Januarii | 10 Februarii | 28 Martii | 6 Maji | 16 Maji | 27 Maji | 27 | 28 Novembris |
+|  | 16. 15. 14. 13. 12. 11. 10. | 31 Januarii | 17 Februarii | 4 Aprilis | 13 Maji | 23 Maji | 3 Junii | 26 | 28 Novembris |
+|  | 9. 8. 7. 6. 5. 4. 3. 2. | 7 Februarii | 24 Februarii | 11 Aprilis | 20 Maji | 30 Maji | 10 Junii | 25 | 28 Novembris |
+|  | 1. *. 29. 28. 27. 26. xxv | 14 Februarii | 3 Martii | 18 Aprilis | 27 Maji | 6 Junii | 17 Junii | 24 | 28 Novembris |
 |  | 25. 24. | 21 Februarii | 10 Martii | 25 Aprilis | 3 Junii | 13 Junii | 24 Junii | 23 | 28 Novembris |
 
 ⟦xxij⟧

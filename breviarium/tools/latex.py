@@ -9,6 +9,7 @@ become \\pref{id}, the page of the target in the new setting.
 import re
 import sys
 from collections import Counter
+from difflib import SequenceMatcher
 
 import build
 from build import ANCHOR, LINK, PAGE, ROOT
@@ -70,7 +71,7 @@ class Place:
         for k in ('Ordinarium', 'Psalterium', 'Proprium de', 'Proprium Sanctorum', 'Commune'):
             if self.part.startswith(k):
                 return 'own' if self.OWN.match(self.stem) else k
-        return 'front' if not self.part else 'own' if self.OWN.match(self.stem) else 'Proprium Sanctorum'
+        return 'own' if self.OWN.match(self.stem) else 'front' if not self.part else 'Proprium Sanctorum'
 
     def minor(self, cls, text):
         """Headings of parts within an Hour are no larger than those of the psalms."""
@@ -475,14 +476,139 @@ def page_blocks(t, stem):
     return out
 
 
+# Offices and prayers at the end of all four volumes: once only, after the front matter.
+SHARED = re.compile(r'\d+-(officium-parvum|officium-defunctorum|psalmi-graduales|septem-psalmi|ordo-commendationis|benedictio|itinerarium|preces-ante|litaniae-et)')
+
+
 def sources():
-    """{volume: {file: text}}: the front matter of volume 1 makes a volume of its own."""
-    vols = {v: {} for v in ORDER}
+    """{volume: {file: text}}.  Volume 0 is made of the front matter of volume 1 and of the
+    offices and prayers common to all; psalms outside the Psalter become references to it."""
+    vols, end, places = {v: {} for v in ORDER}, {}, {}
     for name in ORDER[1:]:
         taken = set()
-        for f in sorted((ROOT / 'src' / name).glob('*.txt')):
-            vols[ORDER[0] if f.stem.startswith('00') else name][f.stem] = build.expand(f.stem, f.read_text(), taken)
+        files = {f.stem: build.expand(f.stem, f.read_text(), taken) for f in sorted((ROOT / 'src' / name).glob('*.txt'))}
+        old = ids(files)
+        files = refer({s: pages(x, old) for s, x in files.items()}, name)
+        for s, x in files.items():
+            if SHARED.match(s):
+                end.setdefault(re.sub(r'^\d+-', '', s), {})[name[0]] = (s, x)
+            else:
+                vols[ORDER[0] if s.startswith('00') else name][s] = x
+    vols[ORDER[0]].update(shared(end))
     return vols
+
+
+def words(blocks):
+    t = re.sub(r'\^+(\w)[^\^]*\^+', r'\1', ' '.join(blocks))
+    return build.plain(t)
+
+
+def same(a, b):
+    """The same words, but for a spelling or two (prœlio, prælio)."""
+    if abs(len(a) - len(b)) > 1:
+        return False
+    return a == b or sum(max(j - i, n - m) for op, i, j, m, n in SequenceMatcher(None, a, b, False).get_opcodes() if op != 'equal') <= 2
+
+
+def refer(files, name):
+    """Outside the Psalter, a psalm that stands there word for word is a reference to it."""
+    head = re.compile(r'(?:⟦[^⟧]+⟧)?= psalm: Psalmus (\d+)(?:, (\w+))?(?: #([\w-]+))?$')
+    stop = re.compile(r'Ant[:>]|†?\s*\{|= |! |[℣℟|/\[@]|(Glória Patri|Réquiem ætérnam)\b')
+    cut = {s: [b.strip() for b in re.split(r'\n\s*\n', x) if b.strip()] for s, x in files.items()}
+
+    def verses(bs, k):
+        n = k + 1
+        while n < len(bs) and not stop.match(re.sub(r'<!--.*?-->|⟦[^⟧]*⟧', '', bs[n], flags=re.S).strip()):
+            n += 1
+        return bs[k + 1:n]
+
+    psalter = {}                                        # number -> [(part, id, verses)]
+    for s, bs in cut.items():
+        for k, b in enumerate(bs):
+            m = head.match(b.split('\n')[-1])
+            if m and '-psalterium-' in s and m[3]:
+                v = verses(bs, k)
+                if len(words(v)) > 8:
+                    psalter.setdefault(m[1], []).append((m[2], m[3], v))
+    alias = {}
+    for s, bs in cut.items():
+        if '-psalterium-' in s or SHARED.match(s):
+            continue
+        for k, b in enumerate(bs):
+            m = head.match(b.split('\n')[-1])
+            if not m or m[1] not in psalter:
+                continue
+            v = verses(bs, k)
+            parts = {}
+            for x in psalter[m[1]]:
+                parts.setdefault(x[0], x)
+            tries = [[x] for x in psalter[m[1]] if x[0] == m[2]]
+            if not m[2] and None not in parts:
+                tries.append([parts[x] for x in ('i', 'ii', 'iii', 'iv', 'v', 'vi') if x in parts])
+            to = next((x for x in tries if same(words(sum((q[2] for q in x), [])), words(v))), None)
+            if not to:
+                left[f'{name}/{s}: Psalmus {m[1]}'] += len(v) > 3
+                continue
+            seen['psalm by reference'] += 1
+            if m[3]:
+                alias[m[3]] = to[0][1]
+            first = re.sub(r'\^+(\w)[^\^]*\^+', r'\1', PAGE.sub('', to[0][2][0]))
+            least = 2 if len(' '.join(first.split()[:2])) > 8 else 4
+            first = ' '.join(re.sub(r'[*†]', '', re.match(rf'(?:\W*\w+){{1,{least}}}[^,:;*.!?]*', first)[0]).split()[:6]).rstrip(' ,:;')
+            if len(to) == 1:
+                line = f'{{ps|Psalmus {m[1]}{", " + m[2] if m[2] else ""}}} [{first}. {{⟪{to[0][1]}⟫}}](#{to[0][1]})'
+            else:
+                line = f'{{ps|Psalmus {m[1]}}} [{first}, {{{to[0][0]}. ⟪{to[0][1]}⟫}}](#{to[0][1]}){{;}} ' + '{;} '.join(
+                    f'[{{{q[0]}. ⟪{q[1]}⟫}}](#{q[1]})' for q in to[1:])
+            above = b.split('\n')[:-1]
+            marks = PAGE.findall(b.split('\n')[-1]) + PAGE.findall(' '.join(v))
+            text = ''.join(f'⟦{x}⟧' for x in marks) + line
+            bs[k] = '\n'.join(above) + '\n\n' + text if above else text
+            bs[k + 1:k + 1 + len(v)] = [''] * len(v)
+    for s, bs in cut.items():
+        t = '\n\n'.join(b for b in bs if b)
+        files[s] = re.sub(r'(⟪|\(#)([\w-]+)(?=[⟫)])', lambda m: m[1] + alias.get(m[2], m[2]), t)
+    return files
+
+
+left = Counter()
+
+
+def change(t, *pairs):
+    for a, b in pairs:
+        if t.count(a) != 1:
+            raise SystemExit(f'{t.count(a)} times in the text: {a}')
+        t = t.replace(a, b)
+    return t
+
+
+def between(t, a, b=None):
+    i = t.index(a)
+    return t[i:t.index(b, i) if b else None].strip()
+
+
+def shared(end):
+    """The common offices, from volume 1; what the others have for their own seasons is put in."""
+    out = {}
+    for n, by in end.items():
+        stem, t = by['1']
+        v2 = by['2'][1]
+        if n.startswith('officium-parvum'):
+            lent = '{Quod dicitur extra Festum Annuntiationis a Matutino Dominicæ I Quadragesimæ usque ad Nonam Sabbati sancti inclusive.}'
+            assert lent in v2
+            t = change(t, ('usque ad Nonam Sabbati post Cineres inclusive.}', 'usque ad Nonam Sabbati post Cineres inclusive.}\n\n' + lent),
+                       ('{Ante Septuagesimam et in Festis B. Mariæ Virg. :}', '{Ante Septuagesimam, post Pascha et in Festis B. Mariæ Virg. :}'),
+                       ('{Ante Septuagesimam et in Festis B. Mariæ Virg., omisso', '{Ante Septuagesimam, post Pascha et in Festis B. Mariæ Virg., omisso'))
+            more = change(between(v2, '= season: II In Festo'), ('= season: II In', '= season: IV In'), ('= season: III Temp', '= season: V Temp'),
+                          ('I Extra Tempus Paschale', 'I Per Annum'))
+            t += '\n\n' + re.sub(r'officium-parvum-extra-tempus-paschale', 'officium-parvum-per-annum', more)
+        elif n == 'benedictio-mensae':
+            t = change(t, ('omni tempore hujus Partis Hiemalis, præterquam', 'omni tempore, præterquam'))
+            t += '\n\n' + between(v2, '= title: Feria V in Cœna')
+        elif n.startswith('preces-ante'):
+            t = v2                                      # with the Allelúja of Paschal time
+        out[stem] = t
+    return out
 
 
 def ids(files):
@@ -498,39 +624,44 @@ def ids(files):
     return old
 
 
-def outside(tex, here, there, other):
-    """Links into the other book go to its PDF."""
+def outside(tex, here, others):
+    """Links into another book go to its PDF; its name stands before the page."""
     def swap(m):
         cmd, i = m.groups()
         if i in here:
             return m[0]
-        if i not in there:
+        v = next((v for v, there in others if i in there), None)
+        if not v:
             raise SystemExit('no target ' + i)
         seen['link to another volume'] += 1
-        return rf'\{cmd}out{{{other}}}{{{i}}}'
-    return re.sub(r'\\(xref|pref)\{([^{}]+)\}', swap, tex)
+        return rf'\{cmd}out{{{v}}}{{{i}}}'
+    tex = re.sub(r'\\(xref|pref)\{([^{}]+)\}', swap, tex)
+    return re.sub(r'(\\prefout\{[^{}]+\}\{[^{}]+\}–)\\prefout', r'\1\\prefoutnum', tex)
 
 
 def volume(name, vols):
     global at
     at = Place()
-    old = ids(vols[name])
-    other = {ORDER[0]: ORDER[1], ORDER[1]: ORDER[0]}.get(name)
-    there = ids(vols[other]) if other else {}
+    here = ids(vols[name])
+    others = [(v, ids(vols[v])) for v in (ORDER if name == ORDER[0] else ORDER[:1]) if v != name]
     out = OUT / name
     out.mkdir(parents=True, exist_ok=True)
-    main, style = [], ''
-    for stem, text in vols[name].items():
-        t = pages(text, {**there, **old})
+    main, style, written = [], '', set()
+    for stem, t in vols[name].items():
         first = PAGE.search(t)
         now = 'bracketed' if first and first[1][0] == 'C' else 'arabic' if first and first[1].isdigit() else style or 'roman'
+        if name == ORDER[0] and SHARED.match(stem):
+            now = 'arabic'
         if now != style:
             main.append(rf'\start{now}')
             style = now
         tex = '\n\n'.join(b for b in page_blocks(t, stem) if b) + '\n'
-        (out / f'{stem}.tex').write_text(outside(tex, old, there, other))
+        written.add(out / f'{stem}.tex')
+        (out / f'{stem}.tex').write_text(outside(tex, here, others))
         single = 'kalendarium' in stem
         main.append((r'\singlepages' + '\n' if single else '') + rf'\input{{{name}/{stem}}}' + ('\n' + r'\doublepages' if single else ''))
+    for f in set(out.glob('*.tex')) - written:             # moved to another volume
+        f.unlink()
     title = PARS[name]
     (OUT / f'{name}.tex').write_text(rf'''% Written by tools/latex.py; the text is in {name}/, the typography in breviarium.sty.
 \DocumentMetadata{{lang=la,pdfversion=2.0,pdfstandard=ua-2,tagging=on}}
@@ -554,6 +685,7 @@ if __name__ == '__main__':
         print(v)
         volume(v, vols)
     print(dict(seen))
+    print('psalms left in full:', dict(+left))
     print('numbers kept:', kept.most_common(60))
     if ERR:
         raise SystemExit('\n'.join(ERR))

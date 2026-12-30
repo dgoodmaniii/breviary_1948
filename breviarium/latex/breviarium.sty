@@ -25,9 +25,9 @@
 % The Gothic of Yannis Haralambous, in its OpenType form.  It has no accented
 % vowels: tools/latex.py leaves the acutes out of the headings.
 \newfontfamily\gothic{ygoth.otf}[Ligatures=TeX,RawFeature={fallback=brevgothic}]
-\renewcommand\normalsize{\@setfontsize\normalsize{9}{10.8}%
+\renewcommand\normalsize{\@setfontsize\normalsize{9}{10.3}%
   \abovedisplayskip 5pt \belowdisplayskip 5pt \let\@listi\@listI}
-\renewcommand\small{\@setfontsize\small{8}{9.6}}
+\renewcommand\small{\@setfontsize\small{8}{9.2}}
 \renewcommand\footnotesize{\@setfontsize\footnotesize{7.5}{9}}
 \renewcommand\scriptsize{\@setfontsize\scriptsize{6.5}{7.8}}
 \normalsize
@@ -69,14 +69,14 @@
   headformat-instance = brev-great,
   heading-decls = \headstyle{24}{27},
   after-penalty-vspace = 0pt,
-  after-vspace = 9pt plus 2pt,
+  after-vspace = 6pt plus 2pt,
   mark-cmd = \brevmark{#1}}
 \DeclareInstance{heading}{section}{display}{
   name = section, level = 1,
   headformat-instance = brev,
   heading-decls = \headstyle{18}{20},
-  before-vspace = 16pt plus 5pt minus 3pt,
-  after-vspace = 6pt plus 1pt,
+  before-vspace = 11pt plus 5pt minus 2pt,
+  after-vspace = 4pt plus 1pt,
   mark-cmd = \brevmark{#1}}
 
 % Seasons, days, feasts, offices
@@ -84,8 +84,8 @@
   name = day, level = 2,
   headformat-instance = brev,
   heading-decls = \headstyle{14}{16},
-  before-vspace = 13pt plus 4pt minus 2pt,
-  after-vspace = 3pt plus 1pt,
+  before-vspace = 9pt plus 4pt minus 1.5pt,
+  after-vspace = 2pt plus 1pt,
   mark-cmd = \brevmark{#1}}
 
 % The Hours and what they are made of
@@ -93,21 +93,21 @@
   name = hour, level = 3,
   headformat-instance = brev,
   heading-decls = \headstyle{13}{14.5},
-  before-vspace = 10pt plus 3pt minus 2pt,
-  after-vspace = 3pt plus 1pt,
+  before-vspace = 7pt plus 3pt minus 1pt,
+  after-vspace = 2pt plus 1pt,
   mark-cmd = \brevmark{#1}}
 \DeclareInstance{heading}{nocturn}{display}{
   name = nocturn, level = 4,
   headformat-instance = brev,
   heading-decls = \headstyle{12}{13.5},
-  before-vspace = 8pt plus 3pt minus 1pt,
-  after-vspace = 2pt plus 1pt}
+  before-vspace = 5pt plus 3pt minus 1pt,
+  after-vspace = 1.5pt plus 1pt}
 \DeclareInstance{heading}{lesson}{display}{
   name = lesson, level = 5,
   headformat-instance = brev,
   heading-decls = \headstyle{11}{12.5},
-  before-vspace = 6pt plus 2pt minus 1pt,
-  after-vspace = 1.5pt plus 1pt}
+  before-vspace = 4pt plus 2pt minus .5pt,
+  after-vspace = 1pt plus .5pt}
 
 % The other classes start as copies and are then edited.
 \newcommand\copyheading[3]{%
@@ -115,7 +115,7 @@
   \EditInstance{heading}{#1}{name = #1, #3}}
 \copyheading{volume}{part}{level = -1, heading-decls = \headstyle{34}{38}}
 \copyheading{title}{section}{heading-decls = \headstyle{15}{17},
-  before-vspace = 13pt plus 4pt minus 2pt, after-vspace = 4pt plus 1pt}
+  before-vspace = 9pt plus 4pt minus 1.5pt, after-vspace = 3pt plus 1pt}
 \copyheading{order}{section}{}
 \copyheading{season}{section}{heading-decls = \headstyle{15}{17}}
 \copyheading{office}{day}{}
@@ -203,7 +203,11 @@
 \newcommand\outside@[3]{\directlua{breviarium.label("#1","#2",#3)}}
 \newcommand\xrefout[3]{\edef\@tempa{\outside@{#1}{#2}{2}}%
   \begingroup\edef\x{\endgroup\noexpand\href{breviarium-#1.pdf\#\@tempa}}\x{#3}}
-\newcommand\prefout[2]{\outside@{#1}{#2}{1}}
+% before a page of another volume stands the name of that volume
+\@namedef{vol@0-praeliminaria}{Præl.}  \@namedef{vol@1-hiemalis}{Hiem.}
+\@namedef{vol@2-verna}{Vern.}  \@namedef{vol@3-aestiva}{Æst.}  \@namedef{vol@4-autumnalis}{Aut.}
+\newcommand\prefout[2]{\@nameuse{vol@#1}~\prefoutnum{#1}{#2}}
+\newcommand\prefoutnum[2]{\outside@{#1}{#2}{1}}
 \newcommand\target[1]{\MakeLinkTarget*{#1}\label{#1}}
 \newcommand\oldpage[1]{}                                % page of the 1948 edition
 
@@ -216,7 +220,7 @@
   \clubpenalties2 \@M\z@                                % keep its lines together
   \noindent \kern\init@shift
   \hbox to \z@{\hss\smash{\lower\numexpr#1-1\relax\baselineskip\hbox{#2}}\kern1.6pt}}
-\newcommand\Initial[1]{\init@start2{\gothic\fontsize{23}{23}\selectfont\color{rubric}#1}}
+\newcommand\Initial[1]{\init@start2{\gothic\fontsize{22.3}{22.3}\selectfont\color{rubric}#1}}
 % a paragraph shorter than its initial is filled up with blank lines
 \newcommand\EndInitial{\par
   \ifnum\prevgraf<\init@lines

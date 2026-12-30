@@ -472,10 +472,8 @@ Rex vero lætábitur in Deo, laudabúntur omnes qui jurant in eo : \* quia obstr
 ::: heading
 [Canticum trium Puerorum]{#canticum-trium-puerorum .canticle} [4]{.order}
 
-[Dan. 57-88 et 56]{.citation}
+[Dan. 3, 57-88 et 56]{.citation}
 :::
-
-<!-- sic: for Dan. 3, 57-88 et 56 -->
 
 [B]{.lettrine}enedícite, ómnia ópera Dómini, Dómino : \* laudáte et superexaltáte eum in sǽcula.
 
@@ -1405,7 +1403,7 @@ In ætérnum non oblivíscar justificatiónes tuas : \* quia in ipsis vivificás
 
 Tuus sum ego, salvum me fac : \* quóniam justificatiónes tuas exquisívi.
 
-Me exspectavérunt peccatóres ut pérderent me : \* testimónia tua intelléxi <!-- sic: no full stop printed -->
+Me exspectavérunt peccatóres ut pérderent me : \* testimónia tua intelléxi.
 
 Omnis consummatiónis vidi finem : \* latum mandátum tuum nimis.
 

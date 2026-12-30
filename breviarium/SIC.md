@@ -1,6 +1,6 @@
 # Misprints and irregularities kept as printed (*sic*)
 
-Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The text follows the print; the note says what was expected or what is irregular. **[sic]** stands right after the place. Page numbers in brackets belong to the Common of Saints and the appendices. Many pages are printed from the same plates in several volumes, so the same misprint often returns.
+Every place marked `<!-- sic: … -->` in the transcription, 463 in all. Each one has been checked by eye against the scan. The text follows the print; the note says what was expected or what is irregular. **[sic]** stands right after the place. Page numbers in brackets belong to the Common of Saints and the appendices. Many pages are printed from the same plates in several volumes, so the same misprint often returns.
 
 ## Volume 1, Pars Hiemalis (129)
 
@@ -8,7 +8,7 @@ Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The tex
 |---|---|---|---|
 | iv | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | … quibus alias Officium divinum Romanæ Ecclesiæ ritu diei **[sic]** consuevit, aut debet : | for dici |
 | vj | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | … Romæ apud S. Petrum, anno Incarnationis Domini MDLVIII **[sic]** septimo Idus Julii, Pontificatus | for MDLXVIII |
-| viij | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | … attentio instauraturRegulæ fusius tractatæ interrog. 37 n. 5. **[sic]** | no full stop |
+| viij | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | … attentio instauratur **[sic]** | no full stop |
 | viij | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | … aliis Venerabilibus Fratribus piisque viris admotæ sunt. Nos **[sic]** equidem concedendum duximus, cauto | full stop before Nos |
 | xvij | [De anno et ejus partibus; Paschal tables; movable feasts 2027–2057](text/1-hiemalis/00b-de-anno-et-ejus-partibus.md) | … Dominicalis b, quæ in tabula reperitur a regione **[sic]** Epactæ x. Quare sumenda | for e regione |
 | xviij | [De anno et ejus partibus; Paschal tables; movable feasts 2027–2057](text/1-hiemalis/00b-de-anno-et-ejus-partibus.md) | … perspicuum fiet pro annis 4088 et 3784. Exempil **[sic]** gratia : Anno 2096 | for Exempli |
@@ -136,7 +136,7 @@ Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The tex
 | [256] | [Appendix: In Translatione almæ Domus B. M. V.](text/1-hiemalis/61-appendix-translatio-almae-domus.md) | … protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastorem. **[sic]** Per Dóminum. | no accent |
 | [295] | [Benedictiones variæ; Formulæ brevissimæ](text/1-hiemalis/64-benedictiones-variae-et-formulae-brevissimae.md) | … rubric: impertiendæ Tertiariis sæcularibus in confessionali #formula-absolutionis-generalis Auctoritate **[sic]** a Summis Pontifícibus mihi | no accent |
 
-## Volume 2, Pars Verna (122)
+## Volume 2, Pars Verna (119)
 
 | Page | Section | Text as printed | Note |
 |---|---|---|---|
@@ -150,17 +150,14 @@ Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The tex
 | 50 | [Psalterium: Dominica](text/2-verna/02-psalterium-dominica.md) | … Puerorum · 4 Dan. 3, 37-38 et 56 **[sic]** | for 57-88 et 56 |
 | 53 | [Psalterium: Dominica](text/2-verna/02-psalterium-dominica.md) | … Laudibus Dominicæ currentis, ut in Proprio de Tempore **[sic]** | no full stop printed |
 | 55 | [Psalterium: Dominica](text/2-verna/02-psalterium-dominica.md) | … quéntium iníqua. Canticum trium Puerorum Dan. 3, 53-57 **[sic]** | for 52-57 |
-| 69 | [Psalterium: Dominica](text/2-verna/02-psalterium-dominica.md) | … ut pérderent me : * testimónia tua intelléxi **[sic]** | no full stop printed |
 | 79 | [Psalterium: Dominica](text/2-verna/02-psalterium-dominica.md) | … I vel II classis, in Festis novem Lectionem **[sic]** Domini, beatæ Mariæ Virginis, | for Lectionum |
 | 85 | [Psalterium: Feria II](text/2-verna/03-psalterium-feria-ii.md) | … exársit : * carbónes succénsi sunt ab eo. **[sic]** | two asterisks printed |
 | 106 | [Psalterium: Feria II](text/2-verna/03-psalterium-feria-ii.md) | … timébit cor meum. Si exsúrgat advérsum me prǽlium, **[sic]** * in hoc ego | elsewhere prœ́lium |
 | 116 | [Psalterium: Feria II](text/2-verna/03-psalterium-feria-ii.md) | … custódit te, Dóminus protéctio tua, * super mánum **[sic]** déxteram tuam. | for manum |
 | 133 | [Psalterium: Feria III](text/2-verna/04-psalterium-feria-iii.md) | … in æquitáte, * et pópulos in veritáte tua. **[sic]** | p. 136 has sua |
 | 146 | [Psalterium: Feria III](text/2-verna/04-psalterium-feria-iii.md) | … Dómine, die isto. ℟. Sine peccáto nos custódire **[sic]**. ℣. Miserére nostri, | for custodíre |
-| 160 | [Psalterium: Feria III](text/2-verna/04-psalterium-feria-iii.md) | … tuére eos. ℣. Dómine, Deus virtútum, convérte nos, **[sic]** ℟. Et osténde fáciem | for nos. |
 | 166 | [Psalterium: Feria IV](text/2-verna/05-psalterium-feria-iv.md) | … / Clamémus ore súpplici, / Dicámus omnes cernui **[sic]**: | for cérnui |
 | 168 | [Psalterium: Feria IV](text/2-verna/05-psalterium-feria-iv.md) | … lætítia et exsultatióne : adducéntur in templum Regis. **[sic]** | no asterisk printed |
-| 181 | [Psalterium: Feria IV](text/2-verna/05-psalterium-feria-iv.md) | … * et tibi reddétur votum in Jerúsalem. Exaudi **[sic]** oratiónem meam : * | no accent |
 | 184 | [Psalterium: Feria IV](text/2-verna/05-psalterium-feria-iv.md) | … tuére eos. ℣. Dómine, Deus virtútum, convérte nos, **[sic]** ℟. Et osténde fáciem | for nos. |
 | 189 | [Psalterium: Feria IV](text/2-verna/05-psalterium-feria-iv.md) | … Allelúja, allelúja. Christe. ℣. Qui surrexísti a mortuis. **[sic]** Allelúja, allelúja. Glória Patri. | for mórtuis |
 | 194 | [Psalterium: Feria IV](text/2-verna/05-psalterium-feria-iv.md) | … ad Deum clamávi : et Dóminus salvábit me. **[sic]** | no asterisk printed |
@@ -232,7 +229,7 @@ Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The tex
 | 952 | [Proper of Saints: Apparition of St Michael](text/2-verna/44-in-apparitione-s-michaelis.md) | … * qui corónat te in misericórdias et miseratiónibus. **[sic]** | for misericórdia |
 | 989 | [Proper of Saints: Feasts of May (17–20 May)](text/2-verna/47-festa-maji-v.md) | … corónam, quam tibi Dóminus præparávit in ætérnum, allelúja **[sic]** | full stop wanting |
 | 991 | [Proper of Saints: Feasts of May (17–20 May)](text/2-verna/47-festa-maji-v.md) | … Homilía sancti Leónis Papæ Sermo 2 in anivettario **[sic]** assumpt. suæ, ante medium | for anniversario |
-| 999 | [Proper of Saints: Feasts of May (25–28 May)](text/2-verna/48-festa-maji-vi.md) | … #s-urbani-i Lectio ix Urbánus Románus, Alexándro Sevéro imperatóre **[sic]**, doctrína et vitæ | for imperatóre |
+| 999 | [Proper of Saints: Feasts of May (25–28 May)](text/2-verna/48-festa-maji-vi.md) | … #s-urbani-i Lectio ix Urbánus Románus, Alexándro Sevéro impeatóre **[sic]**, doctrína et vitæ | for imperatóre |
 | 1015 | [Proper of Saints: Feasts of May (29–31 May)](text/2-verna/49-festa-maji-vii.md) | … número adscrípsit. Te Deum laudámus. In III Hocturno **[sic]** Homilia in Ev. Símile | for Nocturno |
 | 1035 | [Proper of Saints: Feasts of June (10–19 June)](text/2-verna/51-festa-junii-ii.md) | … #s-margaritae-reginae-ad-laudes ℣. Diffúsa est grátia. Ad Magnif. Ant: **[sic]** Date ei * de | for Ad Bened. |
 | [2] | [Commune Sanctorum: Commune Apostolorum et Evangelistarum](text/2-verna/52-commune-apostolorum.md) | … ut in Communi pro Tempore Paschali notatur. 7 **[sic]** | no closing bracket printed |
@@ -263,15 +260,13 @@ Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The tex
 | [268] | [Ordo Commendationis animæ](text/2-verna/67-ordo-commendationis-animae.md) | … Offeréntes. Deinde Kýrie, eléison, Christe, eléison. Kýrie. eléison. **[sic]** | comma and full stop so printed |
 | [305] | [Benedictiones variæ; Formulæ brevissimæ](text/2-verna/72-benedictiones-variae-et-formulae-brevissimae.md) | … rubric: impertiendæ Tertiariis sæcularibus in confessionali #formula-absolutionis-generalis Auctoritate **[sic]** a Summis Pontifícibus mihi | no accent |
 
-## Volume 3, Pars Æstiva (146)
+## Volume 3, Pars Æstiva (142)
 
 | Page | Section | Text as printed | Note |
 |---|---|---|---|
 | 22 | [Ordinarium divini Officii](text/3-aestiva/01-ordinarium.md) | … Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu. **[sic]** Capitulum, Hymnus et Versus | full stop, for a comma |
 | 37 | [Psalterium: Dominica](text/3-aestiva/02-psalterium-dominica.md) | … trium Puerorum · 4 Dan. 57-88 et 56 **[sic]** | for Dan. 3, 57-88 et 56 |
-| 53 | [Psalterium: Dominica](text/3-aestiva/02-psalterium-dominica.md) | … ut pérderent me : * testimónia tua intelléxi **[sic]** | no full stop printed |
 | 57 | [Psalterium: Dominica](text/3-aestiva/02-psalterium-dominica.md) | … corde meo : * Exáudi me, Dómine. Clámavi. **[sic]** ℣. Justificatiónes tuas requíram. | Clámavi for Clamávi |
-| 60 | [Psalterium: Dominica](text/3-aestiva/02-psalterium-dominica.md) | … Vitæ sit exsul múnere, / Dum nil pérenne **[sic]** cógitat, | for perénne |
 | 68 | [Psalterium: Feria II](text/3-aestiva/03-psalterium-feria-ii.md) | … exársit : * carbónes succénsi sunt ab eo. **[sic]** | two asterisks printed |
 | 86 | [Psalterium: Feria II](text/3-aestiva/03-psalterium-feria-ii.md) | … timébit cor meum. Si exsúrgat advérsum me prǽlium, **[sic]** * in hoc ego | elsewhere prœ́lium |
 | 94 | [Psalterium: Feria II](text/3-aestiva/03-psalterium-feria-ii.md) | … custódit te, Dóminus protéctio tua, * super mánum **[sic]** déxteram tuam. | for manum |
@@ -290,7 +285,6 @@ Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The tex
 | 178 | [Psalterium: Feria V](text/3-aestiva/06-psalterium-feria-v.md) | … óculos tuos, * tamquam dies hestérna, quæ prætériit, **[sic]** | comma |
 | 183 | [Psalterium: Feria V](text/3-aestiva/06-psalterium-feria-v.md) | … ℟. Salvos fac servos tuos, Deus meus, speránres **[sic]** in te. ℣. Pro | for sperántes |
 | 188 | [Psalterium: Feria V](text/3-aestiva/06-psalterium-feria-v.md) | … mei, ut non derelínquat me in die tribulationis **[sic]** meæ, et in témpore | for tribulatiónis |
-| 210 | [Psalterium: Feria VI](text/3-aestiva/07-psalterium-feria-vi.md) | … Canticum Isaiæ Is. 45, 15-16 **[sic]** | for 15-26 |
 | 212 | [Psalterium: Feria VI](text/3-aestiva/07-psalterium-feria-vi.md) | … et super nivem dealbábor. Audítui meo dabis gaudium **[sic]** et lætítiam : * | no accent |
 | 213 | [Psalterium: Feria VI](text/3-aestiva/07-psalterium-feria-vi.md) | … meam : áuribus pércipe obsecratiónem meam in virtúte **[sic]** tua : * exáudi | for veritáte |
 | 220 | [Psalterium: Feria VI](text/3-aestiva/07-psalterium-feria-vi.md) | … quóniam sanctum est. Móyses et Aaron in saserdótibus **[sic]** ejus : * et | for sacerdótibus |
@@ -301,7 +295,6 @@ Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The tex
 | 255 | [Psalterium: Sabbato](text/3-aestiva/08-psalterium-sabbato.md) | … Reliqua ut in Ordinario. 19 **[sic]** | for 9 |
 | 256 | [Psalterium: Sabbato](text/3-aestiva/08-psalterium-sabbato.md) | … homo, quem tu erudíeris, Dómine * : et **[sic]** de lege tua docúeris | for Dómine : * et |
 | 259 | [Psalterium: Sabbato](text/3-aestiva/08-psalterium-sabbato.md) | … sine Orémus : Oratio Sancta María, et ómnes **[sic]** Sancti intercédant pro nobis | for omnes |
-| 263 | [Psalterium: Sabbato](text/3-aestiva/08-psalterium-sabbato.md) | … : * non avértas fáciem tuam a me **[sic]** | no full stop printed |
 | 276 | [Dominica I post Pentecosten: In Festo Ss. Trinitatis; Feriæ II–IV](text/3-aestiva/09-in-festo-ss-trinitatis.md) | … / Laudémus inter cǽlites. / Patri, simúlque Eílio **[sic]**, | for Fílio |
 | 286 | [Dominica I post Pentecosten: In Festo Ss. Trinitatis; Feriæ II–IV](text/3-aestiva/09-in-festo-ss-trinitatis.md) | … Dóminus, Deus Sábaoth : * Plena est omni **[sic]** terra glória ejus. ℣. | for omnis |
 | 309 | [In Festo Ss. Corporis Christi](text/3-aestiva/10-in-festo-ss-corporis-christi.md) | … Laudes. 308 ℟. br. Panem cæli dedit ei, **[sic]** * Allelúja, allelúja. Panem. | for eis, |
@@ -414,14 +407,12 @@ Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The tex
 | [244] | [Ordo Commendationis animæ](text/3-aestiva/63-ordo-commendationis-animae.md) | … Offeréntes. Deinde Kýrie, eléison, Christe, eléison. Kýrie. eléison. **[sic]** | comma and full stop so printed |
 | [280] | [Benedictiones variæ; Formulæ brevissimæ](text/3-aestiva/68-benedictiones-variae-et-formulae-brevissimae.md) | … rubric: impertiendæ Tertiariis sæcularibus in confessionali #formula-absolutionis-generalis Auctoritate **[sic]** a Summis Pontifícibus mihi | no accent |
 
-## Volume 4, Pars Autumnalis (76)
+## Volume 4, Pars Autumnalis (73)
 
 | Page | Section | Text as printed | Note |
 |---|---|---|---|
 | 14 | [Ordinarium divini Officii](text/4-autumnalis/01-ordinarium.md) | … feriales Preces. In Feriis vero Quatuor Temporum Septemdris **[sic]** atque in omnibus Vigiliis, | for Septembris |
-| 39 | [Psalterium: Dominica](text/4-autumnalis/02-psalterium-dominica.md) | … trium Puerorum · 4 Dan. 57-88 et 56 **[sic]** | for Dan. 3, 57-88 et 56 |
 | 45 | [Psalterium: Dominica](text/4-autumnalis/02-psalterium-dominica.md) | … Athanasianum Symbolum omittatur, expletis Psalmis præcedentibus, statim diciur **[sic]** Antiphona, ut infra. | for dicitur |
-| 55 | [Psalterium: Dominica](text/4-autumnalis/02-psalterium-dominica.md) | … ut pérderent me : * testimónia tua intelléxi **[sic]** | no full stop printed |
 | 58 | [Psalterium: Dominica](text/4-autumnalis/02-psalterium-dominica.md) | … corde meo : * Exáudi me, Dómine. Clámavi. **[sic]** ℣. Justificatiónes tuas requíram. | Clámavi for Clamávi |
 | 69 | [Psalterium: Feria II](text/4-autumnalis/03-psalterium-feria-ii.md) | … exársit : * carbónes succénsi sunt ab eo. **[sic]** | two asterisks printed |
 | 87 | [Psalterium: Feria II](text/4-autumnalis/03-psalterium-feria-ii.md) | … timébit cor meum. Si exsúrgat advérsum me prǽlium, **[sic]** * in hoc ego | elsewhere prœ́lium |
@@ -432,7 +423,6 @@ Every place marked `<!-- sic: … -->` in the transcription, 473 in all. The tex
 | 118 | [Psalterium: Feria III](text/4-autumnalis/04-psalterium-feria-iii.md) | … Dómine, die isto. ℟. Sine peccáto nos custódire **[sic]**. ℣. Miserére nostri, | for custodíre |
 | 119 | [Psalterium: Feria III](text/4-autumnalis/04-psalterium-feria-iii.md) | … patiéntia Christi. Tu autem. E Proprio de Tempore **[sic]** | for E Proprio Sanctorum |
 | 134 | [Psalterium: Feria IV](text/4-autumnalis/05-psalterium-feria-iv.md) | … lætítia et exsultatióne : adducéntur in templum Regis. **[sic]** | no asterisk printed |
-| 145 | [Psalterium: Feria IV](text/4-autumnalis/05-psalterium-feria-iv.md) | … * et tibi reddétur votum in Jerúsalem. Exaudi **[sic]** oratiónem meam : * | no accent |
 | 149 | [Psalterium: Feria IV](text/4-autumnalis/05-psalterium-feria-iv.md) | … tuére eos. ℣. Dómine, Deus virtútum, convérte nos, **[sic]** ℟. Et osténde fáciem | for nos. |
 | 155 | [Psalterium: Feria IV](text/4-autumnalis/05-psalterium-feria-iv.md) | … * Præsta, Pater piíssime, / Patríque compar Unice **[sic]** | no comma |
 | 156 | [Psalterium: Feria IV](text/4-autumnalis/05-psalterium-feria-iv.md) | … ad Deum clamávi : et Dóminus salvábit me. **[sic]** | no asterisk printed |

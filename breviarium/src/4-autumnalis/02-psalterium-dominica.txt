@@ -428,9 +428,8 @@ Ant: Benedícam te in vita mea, Dómine : et in ⟦39⟧ nómine tuo levábo man
 Ant> Tres púeri.
 
 = canticle: Canticum trium Puerorum ; order: 4 #canticum-trium-puerorum
-= citation: Dan. 57-88 et 56
+= citation: Dan. 3, 57-88 et 56
 
-<!-- sic: for Dan. 3, 57-88 et 56 -->
 
 ^B^enedícite, ómnia ópera Dómini, Dómino : * laudáte et superexaltáte eum in sǽcula.
 
@@ -1262,7 +1261,7 @@ In ætérnum non oblivíscar justificatiónes tuas : * quia in ipsis vivificást
 
 Tuus sum ego, salvum me fac : * quóniam justificatiónes tuas exquisívi.
 
-Me exspectavérunt peccatóres ut pérderent me : * testimónia tua intelléxi <!-- sic: no full stop printed -->
+Me exspectavérunt peccatóres ut pérderent me : * testimónia tua intelléxi.
 
 Omnis consummatiónis vidi finem : * latum mandátum tuum nimis.
 

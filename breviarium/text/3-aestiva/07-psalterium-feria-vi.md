@@ -542,7 +542,7 @@ Justítia ante eum ambulábit : \* et ponet in via gressus suos.
 ::: heading
 [Canticum Isaiæ]{#canticum-isaiae-vere-tu-es .canticle}
 
-[Is. 45, 15-16 <!-- sic: for 15-26 -->]{.citation}
+[Is. 45, 15-26]{.citation}
 :::
 
 [V]{.lettrine}ere tu es Deus abscónditus, \* Deus Israël, Salvátor.

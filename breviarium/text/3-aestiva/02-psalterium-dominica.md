@@ -1330,7 +1330,7 @@ In ætérnum non oblivíscar justificatiónes tuas : \* quia in ipsis vivificás
 
 Tuus sum ego, salvum me fac : \* quóniam justificatiónes tuas exquisívi.
 
-Me exspectavérunt peccatóres ut pérderent me : \* testimónia tua intelléxi <!-- sic: no full stop printed -->
+Me exspectavérunt peccatóres ut pérderent me : \* testimónia tua intelléxi.
 
 Omnis consummatiónis vidi finem : \* latum mandátum tuum nimis.
 
@@ -1770,7 +1770,7 @@ Audi preces cum flétibus.
 
 Ne mens graváta crímine, \
 Vitæ sit exsul múnere, \
-Dum nil pérenne <!-- sic: for perénne --> cógitat, \
+Dum nil perénne cógitat, \
 Seséque culpis ílligat.
 
 Cæléste pulset óstium : \

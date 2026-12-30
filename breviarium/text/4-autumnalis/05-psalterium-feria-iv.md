@@ -762,7 +762,7 @@ Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : \* tunc 
 
 [T]{.lettrine}e decet hymnus, Deus, in Sion : \* et tibi reddétur votum in Jerúsalem.
 
-Exaudi <!-- sic: no accent --> oratiónem meam : \* ad te omnis caro véniet.
+Exáudi oratiónem meam : \* ad te omnis caro véniet.
 
 Verba iniquórum prævaluérunt super nos : \* et impietátibus nostris tu propitiáberis.
 

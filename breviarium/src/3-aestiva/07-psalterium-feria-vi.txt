@@ -495,7 +495,7 @@ Ant: Benedixísti, Dómine, terram tuam : remisísti iniquitátem plebis tuæ.
 Ant: In Dómino justificábitur, * et laudábitur omne semen Israël.
 
 = canticle: Canticum Isaiæ #canticum-isaiae-vere-tu-es
-= citation: Is. 45, 15-16 <!-- sic: for 15-26 -->
+= citation: Is. 45, 15-26
 
 ^V^ere tu es Deus abscónditus, * Deus Israël, Salvátor.
 

@@ -1413,7 +1413,7 @@ Et sicut opertórium mutábis eos, et <!-- brev_3-6.pdf p. 13 = p. 263 -->[]{#pg
 
 Fílii servórum tuórum habitábunt : \* et semen eórum in sǽculum dirigétur.
 
-[Ant.]{.antiphon} []{#ant-sabbato-7-clamor-meus}Clamor meus, Dómine, ad te pervéniat : \* non avértas fáciem tuam a me <!-- sic: no full stop printed -->
+[Ant.]{.antiphon} []{#ant-sabbato-7-clamor-meus}Clamor meus, Dómine, ad te pervéniat : \* non avértas fáciem tuam a me.
 
 ::: heading
 [In Officio feriali]{.variant}

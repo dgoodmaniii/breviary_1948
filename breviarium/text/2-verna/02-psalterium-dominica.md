@@ -1701,7 +1701,7 @@ In ætérnum non oblivíscar justificatiónes tuas : \* quia in ipsis vivificás
 
 <!-- brev_2-2.pdf p. 19 = p. 69 -->[]{#pg-69}Tuus sum ego, salvum me fac : \* quóniam justificatiónes tuas exquisívi.
 
-Me exspectavérunt peccatóres ut pérderent me : \* testimónia tua intelléxi <!-- sic: no full stop printed -->
+Me exspectavérunt peccatóres ut pérderent me : \* testimónia tua intelléxi.
 
 Omnis consummatiónis vidi finem : \* latum mandátum tuum nimis.
 

@@ -401,7 +401,8 @@ def block(b, stem, k):
         body = [inline(lower(ln) if k else body1(ln, init)) for k, ln in enumerate(lines)]
         if len(lines) <= 12 and 'eléison' not in b:     # a stanza is one paragraph; litanies keep their lines
             seen['stanza'] += 1
-            return lead + inline(pre) + init + '\\versebar\n'.join(body) + ('\\EndInitial' if init else '')
+            text = re.sub(r'\\versebar\n(?=(\\oldpage\{[^}]*\})?Amen\b)', '\n', '\\versebar\n'.join(body))    # no bar before Amen
+            return lead + inline(pre) + init + text + ('\\EndInitial' if init else '')
         body = '\\\\\n'.join(body)
         return lead + '\\begin{verse*}\n' + inline(pre) + (init or r'\versestart ') + body + ('\\EndInitial' if init else '') + '\n\\end{verse*}'
     if lines[0].startswith('| '):

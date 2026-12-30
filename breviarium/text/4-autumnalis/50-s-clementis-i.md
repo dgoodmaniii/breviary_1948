@@ -1,14 +1,14 @@
 ::: heading
 [Die 23 Novembris]{#dies-23-novembris .day}
 
-[S. Clementis I]{#s-clementis-i .feast} [Papæ et Mart. [29]]{.rubric}
+[S. Clementis I]{#s-clementis-i .feast} [Papæ et Mart. [[29]](56-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Duplex]{.rank}
 
 [IN I VESPERIS]{#s-clementis-i-in-i-vesperis .hour}
 :::
 
-[Si I Vesperæ dicendæ sint integræ,]{.rubric} [[Añæ erunt de Laudibus 846;]{.rubric}](#s-clementis-i-ad-laudes) [Psalmi ut in I Vesperis de Communi Apostolorum. [3]]{.rubric}
+[Si I Vesperæ dicendæ sint integræ,]{.rubric} [[Añæ erunt de Laudibus 846;]{.rubric}](#s-clementis-i-ad-laudes) [[Psalmi ut in I Vesperis de Communi Apostolorum. [3]]{.rubric}](55-commune-apostolorum.md#commune-apostolorum)
 
 ::: heading
 [Capitulum]{.capitulum} [Jac. 1, 12]{.citation}
@@ -45,7 +45,7 @@ Patri sit, atque Fílio, \
 Sancto simul Paráclito, \
 In sempitérna sǽcula. Amen.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Orémus omnes \* ad Dóminum Jesum Christum, ut Confessóribus suis fontis venam apériat.
 
@@ -59,7 +59,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} Virgo gloriósa semper Evangélium Christi gerébat in péctore suo, et non diébus neque nóctibus a collóquiis divínis et oratióne cessábat.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 <!-- brev_4-17.pdf p. 43 = p. 843 -->[]{#pg-843}
 
@@ -73,7 +73,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](60-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-felicitatis .oration}
@@ -153,7 +153,7 @@ In sempitérna sǽcula. Amen.
 
 ℟. Hic est vere Martyr, qui pro Christi nómine sánguinem suum fudit : \* Qui minas júdicum non tímuit, nec terrénæ dignitátis glóriam quæsívit, sed ad cæléstia regna pervénit. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei. — Qui. Glória Patri. Qui.
 
-[Si ix Lectio alicujus Officii commemorati dicenda non sit, sumatur]{.rubric} [Lectio]{.rubric} Cum ergo cohortatiónes [de Communi. [28¹]]{.rubric}
+[Si ix Lectio alicujus Officii commemorati dicenda non sit, sumatur]{.rubric} [[Lectio]{.rubric} Cum ergo cohortatiónes [de Communi. [28¹]]{.rubric}](56-commune-unius-martyris.md#lectio-cum-ergo-cohortationes)
 
 ::: heading
 [Pro S. Felicitate Mart.]{.variant}
@@ -221,7 +221,7 @@ Ejúsque soli Fílio, \
 Cum Spíritu Paráclito, \
 Nunc et per omne sǽculum. Amen.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Cum iter ad mare cepísset, \* pópulus voce magna clamábat : Dómine Jesu Christe, salva illum; et Clemens cum lácrimis dicébat : Súscipe, Pater, spíritum meum.
 
@@ -235,7 +235,7 @@ Nunc et per omne sǽculum. Amen.
 
 [Ant.]{.antiphon} Date ei de fructu mánuum suárum, et laudent eam in portis ópera ejus.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}
@@ -285,7 +285,7 @@ Nunc et per omne sǽculum. Amen.
 [IN II VESPERIS]{#s-clementis-i-in-ii-vesperis .hour}
 :::
 
-[[Añæ de Laud. 846;]{.rubric}](#s-clementis-i-ad-laudes) [Psalmi ut in I Vesperis de Communi Apost. [3],]{.rubric} [sed loco ultimi]{.rubric} [Ps. 115]{.rubric} Crédidi. [[18]]{.rubric}
+[[Añæ de Laud. 846;]{.rubric}](#s-clementis-i-ad-laudes) [[Psalmi ut in I Vesperis de Communi Apost. [3],]{.rubric}](55-commune-apostolorum.md#commune-apostolorum) [sed loco ultimi]{.rubric} [[Ps. 115]{.rubric} Crédidi. [[18]]{.rubric}](55-commune-apostolorum.md#psalmus-115-commune-apostolorum-ii)
 
 [A Capitulo fit de [sequenti](51-festa-novembris-iv.md#s-joannis-a-cruce), Commemoratio præcedentis et [S. Chrysogoni](51-festa-novembris-iv.md#s-chrysogoni) Martyris.]{.rubric}
 

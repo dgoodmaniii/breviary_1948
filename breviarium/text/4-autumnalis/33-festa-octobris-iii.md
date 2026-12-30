@@ -3,12 +3,12 @@
 ::: heading
 [Die 13 Octobris]{#dies-13-octobris .day}
 
-[S. Eduardi]{#s-eduardi .feast} [Regis, Conf. [94]]{.rubric}
+[S. Eduardi]{#s-eduardi .feast} [Regis, Conf. [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Semiduplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Semiduplex ([m. t. v.](58-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -58,13 +58,13 @@
 
 Te Deum laudámus.
 
-[In III Noct. Homilia in Ev.]{.rubric} Sint lumbi vestri, [de Comm. Conf. non Pont. 1 loco. [98]]{.rubric}
+[[In III Noct. Homilia in Ev.]{.rubric} Sint lumbi vestri, [de Comm. Conf. non Pont. 1 loco. [98]]{.rubric}](59-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)
 
 ::: heading
 [AD LAUDES]{#s-eduardi-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -79,12 +79,12 @@ Te Deum laudámus.
 ::: heading
 [Die 14 Octobris]{#dies-14-octobris .day}
 
-[S. Callisti I]{#s-callisti-i .feast} [Papæ et Mart. [29]]{.rubric}
+[S. Callisti I]{#s-callisti-i .feast} [Papæ et Mart. [[29]](56-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Iste Sanctus \* pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
@@ -98,7 +98,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Deus, qui beátum, [ut supra.]{.rubric}](#oratio-s-eduardi-ad-laudes)
 
@@ -142,13 +142,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Noct. Homilia in Ev.]{.rubric} Venit Jesus, [de Comm. unius aut plurium Summorum Pontificum. [28¹]]{.rubric}
+[[In III Noct. Homilia in Ev.]{.rubric} Venit Jesus, [de Comm. unius aut plurium Summorum Pontificum. [28¹]]{.rubric}](56-commune-unius-martyris.md#homilia-venit-jesus)
 
 ::: heading
 [AD LAUDES]{#s-callisti-i-ad-laudes .hour}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -163,7 +163,7 @@ Te Deum laudámus.
 ::: heading
 [Die 15 Octobris]{#dies-15-octobris .day}
 
-[S. Teresiæ]{#s-teresiae .feast} [Virg. [111]]{.rubric}
+[S. Teresiæ]{#s-teresiae .feast} [Virg. [[111]](60-commune-virginum.md#commune-virginum)]{.rubric}
 
 [Duplex]{.rank}
 
@@ -220,7 +220,7 @@ Nunc et per omne sǽculum. Amen.
 
 [Ant.]{.antiphon} Qui vult veníre post me, ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -278,7 +278,7 @@ Nunc et per omne sǽculum. Amen.
 
 Te Deum laudámus.
 
-[In III Noct. Homilia in Ev.]{.rubric} Símile erit regnum cælórum, [de Comm. Virg. 1 loco. [122]]{.rubric}
+[[In III Noct. Homilia in Ev.]{.rubric} Símile erit regnum cælórum, [de Comm. Virg. 1 loco. [122]]{.rubric}](60-commune-virginum.md#homilia-simile-erit-regnum-caelorum)
 
 ::: heading
 [AD LAUDES]{#s-teresiae-ad-laudes .hour}
@@ -311,7 +311,7 @@ Beáti adórent órdines, \
 Et nuptiáli cántico \
 Laudent per omne sǽculum. Amen.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -327,7 +327,7 @@ Laudent per omne sǽculum. Amen.
 
 [Capit. et Hymnus ut [in I Vesperis 657,](#s-teresiae-in-i-vesperis) præter]{.rubric}
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -338,14 +338,14 @@ Laudent per omne sǽculum. Amen.
 ::: heading
 [Die 16 Octobris]{#dies-16-octobris .day}
 
-[S. Hedwigis]{#s-hedwigis .feast} [Viduæ [130]]{.rubric}
+[S. Hedwigis]{#s-hedwigis .feast} [Viduæ [[130]](61-commune-non-virginum.md#commune-non-virginum)]{.rubric}
 
 [Semiduplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Spécie tua.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua.](60-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-hedwigis .oration}
@@ -393,13 +393,13 @@ Laudent per omne sǽculum. Amen.
 
 Te Deum laudámus.
 
-[In III Noct. Homilia in Ev.]{.rubric} Símile est regnum, [de Comm. non Virg. [134]]{.rubric}
+[[In III Noct. Homilia in Ev.]{.rubric} Símile est regnum, [de Comm. non Virg. [134]]{.rubric}](61-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)
 
 ::: heading
 [AD LAUDES]{#s-hedwigis-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Date ei \* de fructu mánuum suárum, et laudent eam in portis ópera ejus.
 
@@ -414,12 +414,12 @@ Te Deum laudámus.
 ::: heading
 [Die 17 Octobris]{#dies-17-octobris .day}
 
-[S. Margaritæ Mariæ Alacoque]{#s-margaritae-mariae-alacoque .feast} [Virginis [111]]{.rubric}
+[S. Margaritæ Mariæ Alacoque]{#s-margaritae-mariae-alacoque .feast} [Virginis [[111]](60-commune-virginum.md#commune-virginum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](60-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -433,7 +433,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem, et panem otiósa non comédit.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [[Oratio]{.rubric} Deus, qui beátam, [ut supra.]{.rubric}](#oratio-s-hedwigis-ad-laudes)
 
@@ -527,7 +527,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-margaritae-mariae-alacoque-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 

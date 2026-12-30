@@ -21,7 +21,7 @@
 [5]{.antiphon} Pax vobis, \* nolíte timére : Deum benedícite, et cantáte illi.
 
 ::: heading
-[In II Vesperis]{#s-raphaelis-psalmus-137 .variant}
+[In II Vesperis]{.variant}
 :::
 
 ::: heading

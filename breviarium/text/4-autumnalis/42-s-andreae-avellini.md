@@ -3,14 +3,14 @@
 ::: heading
 [Die 10 Novembris]{#dies-10-novembris .day}
 
-[S. Andreæ Avellini]{#s-andreae-avellini .feast} [Confessoris [94]]{.rubric}
+[S. Andreæ Avellini]{#s-andreae-avellini .feast} [Confessoris [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-andreae-avellini .oration}
@@ -58,7 +58,7 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Evang.]{.rubric} Sint lumbi vestri, [de Communi Conf. non Pont. 1 loco. [98]]{.rubric}
+[[In III Nocturno Homilia in Evang.]{.rubric} Sint lumbi vestri, [de Communi Conf. non Pont. 1 loco. [98]]{.rubric}](59-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)
 
 ::: heading
 [Pro Ss. Tryphone, Respicio et Nympha Virg., Mm.]{#ss-tryphonis-respicii-et-nymphae .variant}
@@ -76,7 +76,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-andreae-avellini-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -90,7 +90,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 ::: heading
 [Oratio]{#oratio-ss-tryphonis-respicii-et-nymphae .oration}

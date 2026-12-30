@@ -6,7 +6,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Comm. Festorum B. Mariæ V. [174], præter ea quæ hic habentur propria.]{.rubric}
+[[Omnia de Comm. Festorum B. Mariæ V. [174], præter ea quæ hic habentur propria.]{.rubric}](63-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)
 
 ::: heading
 [IN I VESPERIS]{#sacratissimi-rosarii-b-mariae-virginis-in-i-vesperis .hour}
@@ -76,7 +76,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -604,7 +604,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{#oratio-s-marci .oration}
@@ -616,7 +616,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 <!-- brev_4-13.pdf p. 33 = p. 633 -->[]{#pg-633}
 

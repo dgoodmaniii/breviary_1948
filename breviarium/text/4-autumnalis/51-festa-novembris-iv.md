@@ -1,12 +1,12 @@
 ::: heading
 [Die 24 Novembris]{#dies-24-novembris .day}
 
-[S. Joannis a Cruce]{#s-joannis-a-cruce .feast} [Conf. et Eccl. Doct. [94]]{.rubric}
+[S. Joannis a Cruce]{#s-joannis-a-cruce .feast} [Conf. et Eccl. Doct. [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Duplex ([m. t. v.](58-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Joánnes, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
@@ -20,7 +20,7 @@
 
 [Ant.]{.antiphon} Dedísti, Dómine, habitáculum Mártyri tuo Cleménti in mari, in modum templi marmórei angélicis mánibus præparátum : iter præbens pópulo terræ, ut enárrent mirabília tua.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 <!-- brev_4-17.pdf p. 49 = p. 849 -->[]{#pg-849}
 
@@ -34,7 +34,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-chrysogoni .oration}
@@ -82,7 +82,7 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Vos estis sal terræ, [de Communi Doct. 1 loco. [90]]{.rubric}<!-- ref pending: #homilia-vos-estis-sal-terrae, p. ? -->
+[[In III Nocturno Homilia in Ev.]{.rubric} Vos estis sal terræ, [de Communi Doct. 1 loco. [90]]{.rubric}](58-commune-confessoris-pontificis.md#homilia-vos-estis-sal-terrae)
 
 ::: heading
 [Pro S. Chrysogono Mart.]{.variant}
@@ -100,7 +100,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-joannis-a-cruce-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -114,7 +114,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in <!-- brev_4-18.pdf p. 3 = p. 853 -->[]{#pg-853} vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -127,12 +127,12 @@ Te Deum laudámus.
 ::: heading
 [Die 25 Novembris]{#dies-25-novembris .day}
 
-[S. Catharinæ]{#s-catharinae .feast} [Virg. et Mart. [111]]{.rubric}
+[S. Catharinæ]{#s-catharinae .feast} [Virg. et Mart. [[111]](60-commune-virginum.md#commune-virginum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](60-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -146,11 +146,11 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Joánnes, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Deus, qui sanctum, [ut supra. 852]{.rubric}](#oratio-s-joannis-a-cruce-ad-laudes)
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Confitébor, [2 loco. [126]]{.rubric}
+[[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Confitébor, [2 loco. [126]]{.rubric}](60-commune-virginum.md#lectiones-confitebor-2)
 
 ::: heading
 [In II Nocturno]{#s-catharinae-in-ii-nocturno .nocturn}
@@ -192,13 +192,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum, [de Communi Virginum 1 loco. [122]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Símile erit regnum cælórum, [de Communi Virginum 1 loco. [122]]{.rubric}](60-commune-virginum.md#homilia-simile-erit-regnum-caelorum)
 
 ::: heading
 [AD LAUDES]{#s-catharinae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 

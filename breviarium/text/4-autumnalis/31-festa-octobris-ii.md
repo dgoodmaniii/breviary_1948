@@ -3,14 +3,14 @@
 ::: heading
 [Die 8 Octobris]{#dies-8-octobris .day}
 
-[S. Birgittæ]{#s-birgittae .feast} [Viduæ [130]]{.rubric}
+[S. Birgittæ]{#s-birgittae .feast} [Viduæ [[130]](61-commune-non-virginum.md#commune-non-virginum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](60-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-birgittae .oration}
@@ -58,13 +58,13 @@
 
 Te Deum laudámus.
 
-[In III Noct. Homilia in Ev.]{.rubric} Símile est regnum cælórum, [de Communi non Virg. [134]]{.rubric}
+[[In III Noct. Homilia in Ev.]{.rubric} Símile est regnum cælórum, [de Communi non Virg. [134]]{.rubric}](61-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)
 
 ::: heading
 [AD LAUDES]{#s-birgittae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Date ei \* de fructu mánuum suárum, et laudent eam in portis ópera ejus.
 
@@ -79,12 +79,12 @@ Te Deum laudámus.
 ::: heading
 [Die 9 Octobris]{#dies-9-octobris .day}
 
-[S. Joannis Leonardi]{#s-joannis-leonardi .feast} [Confessoris [94]]{.rubric}
+[S. Joannis Leonardi]{#s-joannis-leonardi .feast} [Confessoris [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -98,7 +98,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Manum suam \* apéruit ínopi, et palmas suas exténdit ad páuperem, et panem otiósa non comédit.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [[Oratio]{.rubric} Dómine, Deus noster, [ut supra. 636]{.rubric}](#oratio-s-birgittae-ad-laudes)
 
@@ -106,7 +106,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{#oratio-ss-dionysii-rustici-et-eleutherii .oration}
@@ -142,7 +142,7 @@ Te Deum laudámus.
 
 ℟. Iste homo perfécit ómnia, quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : \* Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia te vidi. Glória Patri. Quia te vidi.
 
-[In III Nocturno Homilia in Evangelium]{.rubric} Designávit Dóminus, [de Communi Evangelistarum, cum Responsoriis]{.rubric} [de Communi Confessoris non Pontificis. [27]]{.rubric}
+[In III Nocturno Homilia in Evangelium]{.rubric} [Designávit Dóminus, [de Communi Evangelistarum, cum Responsoriis]{.rubric} [de Communi Confessoris non Pontificis. [27]]{.rubric}](55-commune-apostolorum.md#homilia-designavit-dominus)
 
 ::: heading
 [Pro Ss. Dionysio Ep., Rustico et Eleutherio Mm.]{#ss-dionysii-rustici-et-eleutherii .variant}
@@ -162,7 +162,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-joannis-leonardi-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -176,7 +176,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 ::: heading
 [Oratio]{.oration}
@@ -188,7 +188,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-joannis-leonardi-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
@@ -199,14 +199,14 @@ Te Deum laudámus.
 ::: heading
 [Die 10 Octobris]{#dies-10-octobris .day}
 
-[S. Francisci Borgiæ]{#s-francisci-borgiae .feast} [Confessoris [94]]{.rubric}
+[S. Francisci Borgiæ]{#s-francisci-borgiae .feast} [Confessoris [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Semiduplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Semiduplex ([m. t. v.](58-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-francisci-borgiae .oration}
@@ -254,13 +254,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Ecce nos relíquimus, [de Communi Abbatum 1 loco. [107]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Ecce nos relíquimus, [de Communi Abbatum 1 loco. [107]]{.rubric}](59-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus)
 
 ::: heading
 [AD LAUDES]{#s-francisci-borgiae-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 

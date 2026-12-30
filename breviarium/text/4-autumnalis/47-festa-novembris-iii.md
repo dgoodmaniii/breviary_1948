@@ -1,14 +1,14 @@
 ::: heading
 [Die 19 Novembris]{#dies-19-novembris .day}
 
-[S. Elisabeth]{#s-elisabeth .feast} [Viduæ [130]]{.rubric}
+[S. Elisabeth]{#s-elisabeth .feast} [Viduæ [[130]](61-commune-non-virginum.md#commune-non-virginum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](60-commune-virginum.md#versus-specie-tua)
 
 <!-- brev_4-17.pdf p. 20 = p. 820 -->[]{#pg-820}
 
@@ -22,7 +22,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-pontiani .oration}
@@ -72,7 +72,7 @@ Te Deum laudámus.
 
 <!-- brev_4-17.pdf p. 22 = p. 822 -->[]{#pg-822}
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile est, [de Communi non Virginum. [134]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Símile est, [de Communi non Virginum. [134]]{.rubric}](61-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)
 
 ::: heading
 [Pro S. Pontiano Papa et Mart.]{.variant}
@@ -90,7 +90,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-elisabeth-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Date ei \* de fructu mánuum suárum, et laudent eam in portis ópera ejus.
 
@@ -104,7 +104,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -117,12 +117,12 @@ Te Deum laudámus.
 ::: heading
 [Die 20 Novembris]{#dies-20-novembris .day}
 
-[S. Felicis de Valois]{#s-felicis-de-valois .feast} [Confessoris [94]]{.rubric}
+[S. Felicis de Valois]{#s-felicis-de-valois .feast} [Confessoris [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Duplex ([m. t. v.](58-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -136,7 +136,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem, et panem otiósa non comédit.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [[Oratio]{.rubric} Tuórum corda, [ut supra. 822]{.rubric}](#oratio-s-elisabeth-ad-laudes)
 
@@ -180,13 +180,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére, [de Communi Confessoris non Pontificis 2 loco. [105]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére, [de Communi Confessoris non Pontificis 2 loco. [105]]{.rubric}](59-commune-confessoris-non-pontificis.md#homilia-nolite-timere)
 
 ::: heading
 [AD LAUDES]{#s-felicis-de-valois-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra <!-- sic: multa omitted --> te constítuam, intra in gáudium Dómini tui.
 

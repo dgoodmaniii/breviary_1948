@@ -6,7 +6,7 @@
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Comm. Festorum B. Mariæ Virg. [174], præter ea quæ hic habentur propria.]{.rubric}
+[Omnia de [Comm. Festorum B. Mariæ Virg. [174]](63-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis), præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#in-praesentatione-beatae-mariae-virginis-in-i-vesperis .hour}
@@ -28,7 +28,7 @@
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -80,7 +80,7 @@
 
 <!-- brev_4-17.pdf p. 28 = p. 828 -->[]{#pg-828}
 
-[In III Nocturno Homilia in Ev.]{.rubric} Loquénte Jesu. [[186]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Loquénte Jesu. [[186]]{.rubric}](63-commune-festorum-b-mariae-virginis.md#homilia-loquente-jesu-ad-turbas)
 
 [In ℟. vii dicitur :]{.rubric} tuam sanctam Præsentatiónem.
 

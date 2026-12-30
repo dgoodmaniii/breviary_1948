@@ -6,13 +6,13 @@
 [Duplex majus]{.rank}
 :::
 
-[Omnia de Communi Dedicationis Ecclesiæ [140], præter Lectiones, ut infra.]{.rubric}
+[Omnia de [Communi Dedicationis Ecclesiæ [140]](62-commune-dedicationis-ecclesiae.md#commune-dedicationis-ecclesiae), præter Lectiones, ut infra.]{.rubric}
 
 [In I Vesperis fit Commemoratio [præcedentis](45-festa-novembris-ii.md#s-gregorii-thaumaturgi) :]{.rubric}
 
 [Ant.]{.antiphon} Amávit eum Dóminus, et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Da quǽsumus, [ut supra.]{.rubric}](45-festa-novembris-ii.md#oratio-s-gregorii-thaumaturgi)
 
@@ -90,6 +90,6 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Ingréssus Jesus, [ut in die Octava Dedicationis. [172]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Ingréssus Jesus, [ut in die Octava Dedicationis. [172]]{.rubric}](62-commune-dedicationis-ecclesiae.md#homilia-ingressus-jesus-perambulabat-8)
 
 [In Vesperis fit Commemoratio [sequentis](47-festa-novembris-iii.md#s-elisabeth) ac [S. Pontiani](47-festa-novembris-iii.md#s-pontiani) Papæ et Martyris.]{.rubric}

@@ -3,17 +3,17 @@
 
 [Die 1 Octobris]{#dies-1-octobris .day}
 
-[S. Remigii]{#s-remigii .feast} [Ep. et Conf. [69]]{.rubric}
+[S. Remigii]{#s-remigii .feast} [Ep. et Conf. [[69]](58-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
-[Simplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Simplex ([m. t. v.](58-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
 [Ant.]{.antiphon} Sacérdos et Póntifex, et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
-[Oratio]{#oratio-s-remigii .oration} [C 1<!-- ref pending: #commune-confessoris-pontificis-oratio-1, p. ? -->]{.oration}
+[Oratio]{#oratio-s-remigii .oration} [[C 1](58-commune-confessoris-pontificis.md#commune-confessoris-pontificis-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}a, quǽsumus, omnípotens Deus : ut beáti Remígii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat, et salútem. Per Dóminum.
@@ -26,7 +26,7 @@
 
 Te Deum laudámus.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -57,7 +57,7 @@ Te Deum laudámus.
 [5]{.antiphon} Laudáte Deum, \* omnes Angeli ejus : laudáte eum, omnes Virtútes ejus.
 
 ::: heading
-[In II Vesperis]{#ss-angelorum-custodum-psalmus-137 .variant}
+[In II Vesperis]{.variant}
 :::
 
 ::: heading

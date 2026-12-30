@@ -12,13 +12,13 @@
 [AD VESPERAS]{#in-commemoratione-omnium-fidelium-defunctorum-ad-vesperas .hour}
 :::
 
-[In II Vesperis Omnium Sanctorum vel alterius Officii, [ut supra](38-in-festo-omnium-sanctorum.md#in-festo-omnium-sanctorum-in-ii-vesperis), post Versum]{.rubric} Benedicámus Dómino, [immediate dicuntur Vesperæ Defunctorum, eisque non præmittitur]{.rubric} [Pater noster](01-ordinarium.md#pater-noster) [et]{.rubric} [Ave María,](01-ordinarium.md#ave-maria) [nisi quando extra Chorum a Vesperis antecedentis Officii separentur, sed absolute incipitur ab Antiphona]{.rubric} Placébo Dómino, [ut infra.]{.rubric}<!-- ref pending: #officium-defunctorum-ad-vesperas, p. ? -->
+[In II Vesperis Omnium Sanctorum vel alterius Officii, [ut supra](38-in-festo-omnium-sanctorum.md#in-festo-omnium-sanctorum-in-ii-vesperis), post Versum]{.rubric} Benedicámus Dómino, [immediate dicuntur Vesperæ Defunctorum, eisque non præmittitur]{.rubric} [Pater noster](01-ordinarium.md#pater-noster) [et]{.rubric} [Ave María,](01-ordinarium.md#ave-maria) [nisi quando extra Chorum a Vesperis antecedentis Officii separentur, sed absolute incipitur ab Antiphona]{.rubric} [Placébo Dómino, [ut infra.]{.rubric}](66-officium-defunctorum.md#officium-defunctorum-ad-vesperas)
 
 [Antiphonæ autem ad Vesperas, sicuti et ad Matutinum ac Laudes, ante et post Psalmos et Canticum integræ dicuntur.]{.rubric}
 
-[Ant.]{.antiphon} Placébo [cum Psalmis ut infra. [202]]{.rubric}<!-- ref pending: #officium-defunctorum-ad-vesperas, p. ? -->
+[Ant.]{.antiphon} [Placébo [cum Psalmis ut infra. [202]]{.rubric}](66-officium-defunctorum.md#officium-defunctorum-ad-vesperas)
 
-[Repetita post Canticum]{.rubric} Magníficat<!-- ref pending: #officium-defunctorum-magnificat, p. ? --> [Aña, dicitur flexis genibus :]{.rubric}
+[Repetita post Canticum]{.rubric} [Magníficat](66-officium-defunctorum.md#officium-defunctorum-magnificat) [Aña, dicitur flexis genibus :]{.rubric}
 
 [Pater noster](01-ordinarium.md#pater-noster) [secreto usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
 
@@ -184,9 +184,9 @@ Orémus.
 
 [Invit.]{.invitatory} Regem, cui ómnia vivunt, \* Veníte, adorémus.
 
-[Ps. 94]{.rubric} Veníte, exsultémus [(cum Invitatorio). [209]]{.rubric}
+[[Ps. 94]{.rubric} Veníte, exsultémus [(cum Invitatorio). [209]]{.rubric}](66-officium-defunctorum.md#psalmus-94-officium-defunctorum)
 
-[Antiphonæ cum Psalmis ac Versibus trium Nocturnorum ut in Communi Officio Defunctorum. [210]]{.rubric}
+[[Antiphonæ cum Psalmis ac Versibus trium Nocturnorum ut in Communi Officio Defunctorum. [210]]{.rubric}](66-officium-defunctorum.md#officium-defunctorum-in-i-nocturno)
 
 [¶ Lectiones trium Noct. dicuntur sine Absolutione et Benedictionibus, et Lectiones I Nocturni insuper sine Titulo.]{.rubric}
 
@@ -304,9 +304,9 @@ Réquiem ætérnam.
 [AD LAUDES]{#in-commemoratione-omnium-fidelium-defunctorum-ad-laudes .hour}
 :::
 
-[Si Laudes extra Chorum separentur a Matutino, ante eas dicitur secreto]{.rubric} [Pater noster](01-ordinarium.md#pater-noster) [et]{.rubric} [Ave María;](01-ordinarium.md#ave-maria) [secus absolute incipitur ab Antiphona]{.rubric} Exsultábunt Dómino. [[222]]{.rubric}
+[Si Laudes extra Chorum separentur a Matutino, ante eas dicitur secreto]{.rubric} [Pater noster](01-ordinarium.md#pater-noster) [et]{.rubric} [Ave María;](01-ordinarium.md#ave-maria) [secus absolute incipitur ab Antiphona]{.rubric} [Exsultábunt Dómino. [[222]]{.rubric}](66-officium-defunctorum.md#officium-defunctorum-ad-laudes)
 
-[Repetita post Canticum]{.rubric} Benedíctus<!-- ref pending: #officium-defunctorum-benedictus, p. ? --> [Antiphona, dicitur flexis genibus :]{.rubric}
+[Repetita post Canticum]{.rubric} [Benedíctus](66-officium-defunctorum.md#officium-defunctorum-benedictus) [Antiphona, dicitur flexis genibus :]{.rubric}
 
 [Pater noster](01-ordinarium.md#pater-noster) [secreto usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
 

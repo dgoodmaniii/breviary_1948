@@ -1,14 +1,14 @@
 ::: heading
 [Die 11 Novembris]{#dies-11-novembris .day}
 
-[S. Martini]{#s-martini .feast} [Ep. et Conf. [69]]{.rubric}
+[S. Martini]{#s-martini .feast} [Ep. et Conf. [[69]](58-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 
 [IN I VESPERIS]{#s-martini-in-i-vesperis .hour}
 :::
 
-[Si dicendæ sint integræ,]{.rubric} [[Añæ erunt de Laud. 794;]{.rubric}](#s-martini-ad-laudes) [Psalmi ut in I Vesp. de Communi App. [3]]{.rubric}
+[Si dicendæ sint integræ,]{.rubric} [[Añæ erunt de Laud. 794;]{.rubric}](#s-martini-ad-laudes) [[Psalmi ut in I Vesp. de Communi App. [3]]{.rubric}](55-commune-apostolorum.md#commune-apostolorum)
 
 ::: heading
 [Capit.]{.capitulum} [Eccli. 44, 16-17]{.citation}
@@ -45,7 +45,7 @@ Qui, super cæli sólio corúscans, \
 Tótius mundi sériem gubérnat \
 Trinus et unus. Amen.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 <!-- brev_4-16.pdf p. 34 = p. 784 -->[]{#pg-784}
 
@@ -61,7 +61,7 @@ Trinus et unus. Amen.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -73,7 +73,7 @@ Trinus et unus. Amen.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-mennae .oration}
@@ -544,7 +544,7 @@ Nunc et per omne sǽculum. Amen.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -604,11 +604,11 @@ Nunc et per omne sǽculum. Amen.
 [IN II VESPERIS]{#s-martini-in-ii-vesperis .hour}
 :::
 
-[[Añæ de Laud. 794;]{.rubric}](#s-martini-ad-laudes) [Psalmi ut in I Vesperis de Communi Apost. [3],]{.rubric} [sed loco ultimi dicitur]{.rubric} [Ps. 131]{.rubric} Meménto, Dómine. [[69]]{.rubric}
+[[Añæ de Laud. 794;]{.rubric}](#s-martini-ad-laudes) [[Psalmi ut in I Vesperis de Communi Apost. [3],]{.rubric}](55-commune-apostolorum.md#commune-apostolorum) [sed loco ultimi dicitur]{.rubric} [[Ps. 131]{.rubric} Meménto, Dómine. [[69]]{.rubric}](58-commune-confessoris-pontificis.md#psalmus-131-commune-confessoris-pontificis)
 
-[Capitulum et Hymnus de Communi. [70]]{.rubric}
+[[Capitulum et Hymnus de Communi. [70]]{.rubric}](58-commune-confessoris-pontificis.md#commune-confessoris-pontificis-capitulum)
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O beátum Pontíficem, \* qui totis viscéribus diligébat Christum Regem, et non formidábat impérii principátum! o sanctíssima ánima, quam etsi gládius persecutóris non ábstulit, palmam tamen martýrii non amísit!
 

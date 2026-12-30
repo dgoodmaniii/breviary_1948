@@ -1,12 +1,12 @@
 ::: heading
 [Die 26 Novembris]{#dies-26-novembris .day}
 
-[S. Silvestri]{#s-silvestri .feast} [Abb. [94]]{.rubric}
+[S. Silvestri]{#s-silvestri .feast} [Abb. [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -22,7 +22,7 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 ::: heading
 [Oratio]{.oration}
@@ -34,7 +34,7 @@
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-petri-alexandrini .oration}
@@ -82,7 +82,7 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Evang.]{.rubric} Ecce nos relíquimus, [de Communi Abbatum 1 loco. [107]]{.rubric}
+[[In III Nocturno Homilia in Evang.]{.rubric} Ecce nos relíquimus, [de Communi Abbatum 1 loco. [107]]{.rubric}](59-commune-confessoris-non-pontificis.md#homilia-ecce-nos-reliquimus)
 
 ::: heading
 [Pro S. Petro Alexandrino Ep. et Mart.]{.variant}
@@ -100,7 +100,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-silvestri-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -114,7 +114,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}
@@ -126,7 +126,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-silvestri-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
@@ -150,7 +150,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-saturnini .oration}
@@ -164,7 +164,7 @@ Te Deum laudámus.
 [In Vigilia S. Andreæ]{#vigilia-s-andreae .feast} [Apostoli]{.rubric}
 :::
 
-[Officium fit de Feria, ut pro Vigiliis Apostolorum in Communi [1], præter Lectiones et Orationem ut infra :]{.rubric}
+[Officium fit de Feria, [ut pro Vigiliis Apostolorum in Communi [1],](55-commune-apostolorum.md#vigilia-apostolorum) præter Lectiones et Orationem ut infra :]{.rubric}
 
 ::: heading
 [Léctio sancti Evangélii secúndum Joánnem]{.source}
@@ -208,7 +208,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{.oration}

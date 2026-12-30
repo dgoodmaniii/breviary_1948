@@ -1,14 +1,14 @@
 ::: heading
 [Die 25 Octobris]{#dies-25-octobris .day}
 
-[Ss. Chrysanthi et Dariæ]{#ss-chrysanthi-et-dariae .feast} [Martyrum [49]]{.rubric}
+[Ss. Chrysanthi et Dariæ]{#ss-chrysanthi-et-dariae .feast} [Martyrum [[49]](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rubric}
 
 [Simplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{#oratio-ss-chrysanthi-et-dariae .oration}
@@ -26,7 +26,7 @@
 
 Te Deum laudámus.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
@@ -35,14 +35,14 @@ Te Deum laudámus.
 ::: heading
 [Die 26 Octobris]{#dies-26-octobris .day}
 
-[S. Evaristi]{#s-evaristi .feast} [Papæ et Mart. [29]]{.rubric}
+[S. Evaristi]{#s-evaristi .feast} [Papæ et Mart. [[29]](56-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Simplex]{.rank}
 :::
 
 [¶ Si hodie fuerit Sabbatum, fit de Vigilia anticipata Ss. Simonis et Judæ App., ut [die sequenti](#in-vigilia-ss-simonis-et-judae) notatur, et de S. Evaristo fit tantum Commemoratio in Vesperis Feriæ præcedentis et ad Laudes.]{.rubric}
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Iste Sanctus \* pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
@@ -60,7 +60,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -70,7 +70,7 @@ Te Deum laudámus.
 [In Vigilia Ss. Simonis et Judæ]{#in-vigilia-ss-simonis-et-judae .feast} [Apostolorum]{.rubric}
 :::
 
-[Officium fit de Feria, ut pro Vigiliis Apostolorum in Communi [1], præter Lectiones et Orationem, ut infra.]{.rubric}
+[Officium fit de Feria, ut pro [Vigiliis Apostolorum in Communi [1]](55-commune-apostolorum.md#vigilia-apostolorum), præter Lectiones et Orationem, ut infra.]{.rubric}
 
 ::: heading
 [Léctio sancti Evangélii secúndum Joánnem]{.source}
@@ -120,7 +120,7 @@ Te Deum laudámus.
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3], præter ea quæ hic habentur propria.]{.rubric}
+[Omnia de [Communi Apostolorum [3]](55-commune-apostolorum.md#commune-apostolorum), præter ea quæ hic habentur propria.]{.rubric}
 
 ℣. In omnem terram exívit sonus eórum. ℟. Et in fines orbis terræ verba eórum.
 
@@ -268,7 +268,7 @@ Te Deum laudámus.
 [In Vigilia Omnium Sanctorum]{#in-vigilia-omnium-sanctorum .feast}
 :::
 
-[Officium fit de Feria, ut in Ordinario et Psalterio, præter Lectiones quæ dicuntur de]{.rubric} [Homilia in Ev.]{.rubric} Descéndens Jesus, [ut in Communi plurimorum Martyrum 2 loco [66],]{.rubric} [cum Responsoriis tamen de Feria currenti ut in Proprio de Tempore, et Oratione, ut infra.]{.rubric}
+[Officium fit de Feria, ut in Ordinario et Psalterio, præter Lectiones quæ dicuntur de]{.rubric} [[Homilia in Ev.]{.rubric} Descéndens Jesus, [ut in Communi plurimorum Martyrum 2 loco [66],]{.rubric}](57-commune-plurimorum-martyrum.md#homilia-descendens-jesus) [cum Responsoriis tamen de Feria currenti ut in Proprio de Tempore, et Oratione, ut infra.]{.rubric}
 
 [Ad Nocturnum vero in Feria IV tres ultimæ Antiphonæ cum suis Psalmis, et ad Laudes in qualibet Feria Antiphonæ omnes et Psalmi sumuntur de 2 loco; ad Primam additur quartus Psalmus, ut in Psalterio notatur, et ad omnes Horas dicuntur [Preces feriales, ut in Ordinario.](01-ordinarium.md#preces-ad-laudes)]{.rubric}
 

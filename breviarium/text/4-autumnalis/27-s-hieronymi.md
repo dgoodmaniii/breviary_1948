@@ -1,14 +1,14 @@
 ::: heading
 [Die 30 Septembris]{#dies-30-septembris .day}
 
-[S. Hieronymi]{#s-hieronymi .feast} [Presb. Conf. et Eccl. Doct. [94]]{.rubric}
+[S. Hieronymi]{#s-hieronymi .feast} [Presb. Conf. et Eccl. Doct. [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Hierónyme, divínæ <!-- brev_4-12.pdf p. 39 = p. 589 -->[]{#pg-589} legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-hieronymi .oration}
@@ -16,7 +16,7 @@
 
 [D]{.lettrine}eus, qui Ecclésiæ tuæ in exponéndis sacris Scriptúris beátum Hierónymum, Confessórem tuum, Doctórem máximum providére dignátus es : præsta, quǽsumus; ut, ejus suffragántibus méritis, quod ore simul et ópere dócuit, te adjuvánte exercére valeámus. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Sapiéntiam. [[87]]{.rubric}
+[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} [Sapiéntiam. [[87]]{.rubric}](58-commune-confessoris-pontificis.md#lectiones-sapientiam)
 
 ::: heading
 [In II Nocturno]{#s-hieronymi-in-ii-nocturno .nocturn}
@@ -102,7 +102,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-hieronymi-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -118,7 +118,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-hieronymi-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} O Doctor óptime, \* Ecclésiæ sanctæ lumen, beáte Hierónyme, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 

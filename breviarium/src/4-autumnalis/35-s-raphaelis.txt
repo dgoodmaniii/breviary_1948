@@ -15,7 +15,7 @@
 
 {ant|5} Pax vobis, * nolíte timére : Deum benedícite, et cantáte illi.
 
-= variant: In II Vesperis #s-raphaelis-psalmus-137
+= variant: In II Vesperis
 
 = psalm: Psalmus 137 #s-raphaelis-psalmus-137
 

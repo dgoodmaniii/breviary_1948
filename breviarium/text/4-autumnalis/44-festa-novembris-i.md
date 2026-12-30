@@ -3,14 +3,14 @@
 ::: heading
 [Die 12 Novembris]{#dies-12-novembris .day}
 
-[S. Martini I]{#s-martini-i .feast} [Papæ et Martyris [29]]{.rubric}
+[S. Martini I]{#s-martini-i .feast} [Papæ et Martyris [[29]](56-commune-unius-martyris.md#commune-unius-martyris)]{.rubric}
 
 [Semiduplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit; fundátus enim erat supra firmam petram.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-s-martini-i .oration}
@@ -60,15 +60,15 @@ Te Deum laudámus.
 
 <!-- brev_4-16.pdf p. 49 = p. 799 -->[]{#pg-799}
 
-[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus, [de Communi unius vel plurium Summorum Pontificum. [28¹]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Venit Jesus, [de Communi unius vel plurium Summorum Pontificum. [28¹]]{.rubric}](56-commune-unius-martyris.md#homilia-venit-jesus)
 
-[℟. viii]{.rubric} Dómine, prævenísti. [[28³]]{.rubric}
+[[℟. viii]{.rubric} Dómine, prævenísti. [[28³]]{.rubric}](56-commune-unius-martyris.md#responsorium-domine-praevenisti-summorum-pontificum)
 
 ::: heading
 [AD LAUDES]{#s-martini-i-ad-laudes .hour}
 :::
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Qui odit \* ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
@@ -83,14 +83,14 @@ Te Deum laudámus.
 ::: heading
 [Die 13 Novembris]{#dies-13-novembris .day}
 
-[S. Didaci]{#s-didaci .feast} [Conf. [94]]{.rubric}
+[S. Didaci]{#s-didaci .feast} [Conf. [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Semiduplex]{.rank}
 :::
 
 [Si de hoc Festo in I Vesperis facta fuerit tantum Commemoratio,]{.rubric} m. t. v.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -104,7 +104,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui vult veníre post me, ábneget semetípsum, et tollat crucem suam, et sequátur me.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [[Oratio]{.rubric} Gregem tuum, [ut supra.]{.rubric}](#oratio-s-martini-i)
 
@@ -148,13 +148,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére, [de Comm. Conf. non Pont. 2 loco. [105]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére, [de Comm. Conf. non Pont. 2 loco. [105]]{.rubric}](59-commune-confessoris-non-pontificis.md#homilia-nolite-timere)
 
 ::: heading
 [AD LAUDES]{#s-didaci-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 

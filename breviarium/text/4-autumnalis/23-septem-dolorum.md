@@ -14,7 +14,7 @@
 
 [Añæ 1]{.antiphon} Quo ábiit \* diléctus tuus, o pulchérrima mulíerum? quo declinávit diléctus tuus, et quærémus eum tecum?
 
-[Psalmi de Communi Festorum B. Mariæ Virginis. [174]]{.rubric}
+[[Psalmi de Communi Festorum B. Mariæ Virginis. [174]]{.rubric}](63-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)
 
 [2]{.antiphon} Recédite a me, \* amáre flebo, nolíte incúmbere ut consolémini me.
 
@@ -702,7 +702,7 @@ In sempitérna sǽcula. Amen.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 <!-- brev_4-11.pdf p. 30 = p. 530 -->[]{#pg-530}
 

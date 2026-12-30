@@ -8,11 +8,11 @@
 [IN I VESPERIS]{#s-caeciliae-in-i-vesperis .hour}
 :::
 
-[Quando I Vesperæ dicendæ sint integræ,]{.rubric} [[Añæ erunt de Laud. 840;]{.rubric}](#s-caeciliae-ad-laudes) [Psalmi ut in Communi Festorum B. Mariæ Virginis [174];]{.rubric} [[Capitulum et Hymnus de Laudibus. 840]{.rubric}](#s-caeciliae-capitulum)
+[Quando I Vesperæ dicendæ sint integræ,]{.rubric} [[Añæ erunt de Laud. 840;]{.rubric}](#s-caeciliae-ad-laudes) [[Psalmi ut in Communi Festorum B. Mariæ Virginis [174];]{.rubric}](63-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis) [[Capitulum et Hymnus de Laudibus. 840]{.rubric}](#s-caeciliae-capitulum)
 
 [Ant.]{.antiphon} Est secrétum, Valeriáne, quod tibi volo dícere : Angelum Dei hábeo amatórem, qui nímio zelo custódit corpus meum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](60-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-caeciliae .oration}
@@ -586,7 +586,7 @@ In sæculórum sǽcula. Amen.
 [IN II VESPERIS]{#s-caeciliae-in-ii-vesperis .hour}
 :::
 
-[[Antiphonæ de Laudibus 840;]{.rubric}](#s-caeciliae-ad-laudes) [Psalmi ut in Communi Festorum B. Mariæ Virg. [174]]{.rubric}
+[[Antiphonæ de Laudibus 840;]{.rubric}](#s-caeciliae-ad-laudes) [[Psalmi ut in Communi Festorum B. Mariæ Virg. [174]]{.rubric}](63-commune-festorum-b-mariae-virginis.md#commune-festorum-b-mariae-virginis)
 
 [A Capitulo fit de [sequenti](50-s-clementis-i.md#s-clementis-i), Commemoratio præcedentis et [S. Felicitatis](50-s-clementis-i.md#s-felicitatis) Martyris.]{.rubric}
 

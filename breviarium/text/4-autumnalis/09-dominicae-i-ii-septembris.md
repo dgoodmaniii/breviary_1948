@@ -272,7 +272,7 @@
 
 ℟. Non abscóndas me, Dómine, a fácie tua : manum tuam longe fac a me, \* Et formído tua non me térreat. ℣. Córripe me, Dómine, in misericórdia, non in furóre tuo, ne forte ad níhilum rédigas me. — Et. Glória Patri. Et.
 
-[Ad Vesperas, nisi sequenti die persolvendum sit Officium de Festo novem Lectionum, aut de qualibet Octava vel de Vigilia, a Capitulo fit]{.rubric} [de sancta Maria,]{.rubric}<!-- ref pending: #officium-s-mariae-in-sabbato, p. ? --> [et de ea dicitur Officium in Sabbato sequenti. Quod item servatur in omnibus Sabbatis usque ad Sabbatum ante Dominicam I Adventus inclusive, præterquam in Sabbato Quatuor Temporum Septembris, et in Sabbato, in quo anticipanda sit Dominica XXIII post Pentecosten.]{.rubric}
+[Ad Vesperas, nisi sequenti die persolvendum sit Officium de Festo novem Lectionum, aut de qualibet Octava vel de Vigilia, a Capitulo fit]{.rubric} [[de sancta Maria,]{.rubric}](64-officium-s-mariae-in-sabbato.md#officium-s-mariae-in-sabbato) [et de ea dicitur Officium in Sabbato sequenti. Quod item servatur in omnibus Sabbatis usque ad Sabbatum ante Dominicam I Adventus inclusive, præterquam in Sabbato Quatuor Temporum Septembris, et in Sabbato, in quo anticipanda sit Dominica XXIII post Pentecosten.]{.rubric}
 
 ::: heading
 [SABBATO]{#hebdomada-i-septembris-sabbato .day}

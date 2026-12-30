@@ -83,14 +83,14 @@ Te Deum laudámus.
 ::: heading
 [Die 4 Novembris]{#dies-4-novembris .day}
 
-[S. Caroli]{#s-caroli .feast} [Ep. et Conf. [69]]{.rubric}
+[S. Caroli]{#s-caroli .feast} [Ep. et Conf. [[69]](58-commune-confessoris-pontificis.md#commune-confessoris-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-[Si de hoc Festo in I Vesperis facta fuerit tantum Commemoratio,]{.rubric} (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)
+[Si de hoc Festo in I Vesperis facta fuerit tantum Commemoratio,]{.rubric} ([m. t. v.](58-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Sacérdos et Póntifex, \* et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
 
@@ -106,7 +106,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} O quam gloriósum est regnum in quo cum Christo gaudent omnes Sancti, amícti stolis albis sequúntur Agnum quocúmque íerit!
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Si vero die 3 Nov. celebrata fuerit [Commemoratio Omnium Fidelium Defunctorum](39-in-commemoratione-omnium-fidelium-defunctorum.md#in-commemoratione-omnium-fidelium-defunctorum), pro Com. Octavæ sumuntur seq. Ant. et ℣. de I Vesp. :]{.rubric}
 
@@ -114,7 +114,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Angeli, Archángeli, Throni et Dominatiónes, Principátus et Potestátes, Virtútes cælórum, Chérubim atque Séraphim, Patriárchæ et Prophétæ, sancti legis Doctóres, Apóstoli, omnes Christi Mártyres, sancti Confessóres, Vírgines Dómini, Anachorítæ, Sanctíque omnes, intercédite pro nobis.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{.oration}
@@ -126,7 +126,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{#oratio-ss-vitalis-et-agricolae .oration}
@@ -174,7 +174,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Evang.]{.rubric} Homo péregre, [de Comm. Conf. Pont. 1 loco. [80]]{.rubric}
+[[In III Nocturno Homilia in Evang.]{.rubric} Homo péregre, [de Comm. Conf. Pont. 1 loco. [80]]{.rubric}](58-commune-confessoris-pontificis.md#homilia-homo-peregre)
 
 ::: heading
 [Pro Ss. Vitale et Agricola Martyribus]{.variant}
@@ -192,7 +192,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-caroli-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
 
@@ -208,7 +208,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Te gloriósus Apostolórum chorus, te Prophetárum laudábilis númerus, te Mártyrum candidátus laudat exércitus; te omnes Sancti et elécti voce confiténtur unánimes, beáta Trínitas, unus Deus.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 ::: heading
 [Oratio]{#oratio-omnium-sanctorum-in-commemoratione .oration}
@@ -220,7 +220,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{.oration}
@@ -232,7 +232,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-caroli-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Amávit eum Dóminus, \* et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.
 
@@ -250,7 +250,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Angeli, Archángeli, Throni et Dominatiónes, Principátus et Potestátes, Virtútes cælórum, Chérubim atque Séraphim, Patriárchæ et Prophétæ, sancti legis Doctóres, Apóstoli, omnes Christi Mártyres, sancti Confessóres, Vírgines Dómini, Anachorítæ, Sanctíque omnes, intercédite pro nobis.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 <!-- brev_4-16.pdf p. 13 = p. 763 -->[]{#pg-763}
 
@@ -258,7 +258,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} O quam gloriósum est regnum in quo cum Christo gaudent omnes Sancti, amícti stolis albis sequúntur Agnum quocúmque íerit!
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [[Oratio]{.rubric} Omnípotens, [ut supra. 762]{.rubric}](#oratio-omnium-sanctorum-in-commemoratione)
 
@@ -518,7 +518,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 ::: heading
 [Oratio]{#oratio-ss-quatuor-coronatorum .oration}
@@ -608,7 +608,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
 [Oratio]{.oration}

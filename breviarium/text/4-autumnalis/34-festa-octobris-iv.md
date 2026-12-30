@@ -6,7 +6,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Evangelistarum [3] et [24], præter ea quæ hic habentur propria.]{.rubric}
+[Omnia de Communi [Evangelistarum [3]](55-commune-apostolorum.md#commune-apostolorum) et [[24]](55-commune-apostolorum.md#commune-evangelistarum), præter ea quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [Oratio]{#oratio-s-lucae .oration}
@@ -18,13 +18,13 @@
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Diffúsa est.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [[Oratio]{.rubric} Dómine Jesu, [ut supra.]{.rubric}](33-festa-octobris-iii.md#oratio-s-margaritae-mariae-alacoque-ad-laudes)
 
 <!-- brev_4-14.pdf p. 19 = p. 669 -->[]{#pg-669}
 
-[In I Nocturno Lectiones]{.rubric} Et factum est.[[24]]{.rubric}
+[[In I Nocturno Lectiones]{.rubric} Et factum est.[[24]]{.rubric}](55-commune-apostolorum.md#commune-evangelistarum)
 
 ::: heading
 [In II Nocturno]{#s-lucae-in-ii-nocturno .nocturn}
@@ -73,14 +73,14 @@
 ::: heading
 [Die 19 Octobris]{#dies-19-octobris .day}
 
-[S. Petri de Alcantara]{#s-petri-de-alcantara .feast} [Conf. [94]]{.rubric}
+[S. Petri de Alcantara]{#s-petri-de-alcantara .feast} [Conf. [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->), nisi tamen alicubi I Vesperas habeat.]{.rank}
+[Duplex ([m. t. v.](58-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus)), nisi tamen alicubi I Vesperas habeat.]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
 [Oratio]{#oratio-s-petri-de-alcantara .oration}
@@ -128,7 +128,7 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére, [de Comm. Conf. non Pont. 2 loco. [105]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Nolíte timére, [de Comm. Conf. non Pont. 2 loco. [105]]{.rubric}](59-commune-confessoris-non-pontificis.md#homilia-nolite-timere)
 
 <!-- brev_4-14.pdf p. 23 = p. 673 -->[]{#pg-673}
 
@@ -136,7 +136,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-petri-de-alcantara-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -151,7 +151,7 @@ Te Deum laudámus.
 ::: heading
 [Die 20 Octobris]{#dies-20-octobris .day}
 
-[S. Joannis Cantii]{#s-joannis-cantii .feast} [Confessoris [94]]{.rubric}
+[S. Joannis Cantii]{#s-joannis-cantii .feast} [Confessoris [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 
@@ -200,7 +200,7 @@ Clemens, adóret, Trínitas, \
 Et nos novi per grátiam \
 Novum canámus cánticum. Amen.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -208,7 +208,7 @@ Novum canámus cánticum. Amen.
 [In II Vesperis]{.variant}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
@@ -224,7 +224,7 @@ Novum canámus cánticum. Amen.
 
 [Ant.]{.antiphon} Hic vir, despíciens mundum et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{.oration}
@@ -313,7 +313,7 @@ Beáta nobis gáudia. Amen
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi, [de Communi Conf. non Pont. 1 loco. [98]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi, [de Communi Conf. non Pont. 1 loco. [98]]{.rubric}](59-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)
 
 ::: heading
 [AD LAUDES]{#s-joannis-cantii-ad-laudes .hour}
@@ -356,7 +356,7 @@ O trina semper Unitas : \
 Da, supplicánte Cántio, \
 Ætérna nobis prǽmia. Amen.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -374,7 +374,7 @@ Da, supplicánte Cántio, \
 
 [Capit. et Hymnus]{.rubric} [Gentis Polónæ, [ut in I Vesp. 673]{.rubric}](#s-joannis-cantii-in-i-vesperis)
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir, despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
@@ -383,17 +383,17 @@ Da, supplicánte Cántio, \
 ::: heading
 [Die 21 Octobris]{#dies-21-octobris .day}
 
-[S. Hilarionis]{#s-hilarionis .feast} [Abbatis [107]]{.rubric}
+[S. Hilarionis]{#s-hilarionis .feast} [Abbatis [[107]](59-commune-confessoris-non-pontificis.md#commune-abbatum)]{.rubric}
 
 [Simplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 ::: heading
-[Oratio]{#oratio-s-hilarionis .oration} [C 4<!-- ref pending: #commune-abbatum-oratio, p. ? -->]{.oration}
+[Oratio]{#oratio-s-hilarionis .oration} [[C 4](59-commune-confessoris-non-pontificis.md#commune-abbatum-oratio)]{.oration}
 :::
 
 [I]{.lettrine}ntercéssio nos, quǽsumus, Dómine, beáti Hilariónis Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. [(]{.rubric}Per Dóminum.[)]{.rubric}
@@ -422,7 +422,7 @@ Da, supplicánte Cántio, \
 [AD LAUDES]{#s-hilarionis-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 

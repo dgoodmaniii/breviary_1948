@@ -20,7 +20,7 @@
 
 {ant|5} Hymnus * ómnibus Sanctis ejus : fíliis Israël, pópulo appropinquánti sibi : glória hæc est ómnibus Sanctis ejus.
 
-= variant: In II Vesperis #in-festo-omnium-sanctorum-psalmus-115
+= variant: In II Vesperis
 
 = psalm: Psalmus 115 #in-festo-omnium-sanctorum-psalmus-115
 

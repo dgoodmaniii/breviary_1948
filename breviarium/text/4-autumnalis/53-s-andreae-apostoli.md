@@ -6,7 +6,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Communi Apostolorum [3], præter ea, quæ hic habentur propria.]{.rubric}
+[Omnia de [Communi Apostolorum [3]](55-commune-apostolorum.md#commune-apostolorum), præter ea, quæ hic habentur propria.]{.rubric}
 
 ::: heading
 [IN I VESPERIS]{#s-andreae-apostoli-in-i-vesperis .hour}
@@ -14,7 +14,7 @@
 
 [[Añæ, Capitulum et Hymnus de Laudibus. 872]{.rubric}](#s-andreae-apostoli-ad-laudes)
 
-[Psalmi ut in I Vesperis de Communi App. [3]]{.rubric}
+[[Psalmi ut in I Vesperis de Communi App. [3]]{.rubric}](55-commune-apostolorum.md#commune-apostolorum)
 
 ℣. In omnem terram exívit sonus eórum. ℟. Et in fines orbis terræ verba eórum.
 

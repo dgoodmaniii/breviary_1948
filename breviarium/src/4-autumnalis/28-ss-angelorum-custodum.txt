@@ -42,7 +42,7 @@ Te Deum laudámus.
 
 {ant|5} Laudáte Deum, * omnes Angeli ejus : laudáte eum, omnes Virtútes ejus.
 
-= variant: In II Vesperis #ss-angelorum-custodum-psalmus-137
+= variant: In II Vesperis
 
 = psalm: Psalmus 137 #ss-angelorum-custodum-psalmus-137
 

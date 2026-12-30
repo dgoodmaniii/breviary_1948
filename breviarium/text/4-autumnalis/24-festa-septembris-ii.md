@@ -1,17 +1,17 @@
 ::: heading
 [Die 16 Septembris]{#dies-16-septembris .day}
 
-[Ss. Cornelii {Papæ} et Cypriani {Ep.,}]{#ss-cornelii-et-cypriani .feast} [Mm. [49]]{.rubric}
+[Ss. Cornelii {Papæ} et Cypriani {Ep.,}]{#ss-cornelii-et-cypriani .feast} [Mm. [[49]](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rubric}
 
 [Semidupl.]{.rank}
 :::
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 ::: heading
-[Oratio]{#oratio-ss-cornelii-et-cypriani .oration} [C 1<!-- ref pending: #commune-plurimorum-martyrum-oratio-1, p. ? -->]{.oration}
+[Oratio]{#oratio-ss-cornelii-et-cypriani .oration} [[C 1](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum-oratio-1)]{.oration}
 :::
 
 [B]{.lettrine}eatórum Mártyrum paritérque Pontíficum Cornélii et Cypriáni nos, quǽsumus, Dómine, festa tueántur : et eórum comméndet orátio veneránda. Per Dóminum.
@@ -60,7 +60,7 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Cum audiéritis, [de Communi plurimorum Martyrum 1 loco. [60]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Cum audiéritis, [de Communi plurimorum Martyrum 1 loco. [60]]{.rubric}](57-commune-plurimorum-martyrum.md#homilia-cum-audieritis)
 
 [In Feria IV Quatuor Temporum Lectio ix de Homilia Feriæ, et fit ejus Commemoratio ad Laudes, alias]{.rubric}
 
@@ -77,7 +77,7 @@ Te Deum laudámus.
 Te Deum laudámus.
 
 ::: heading
-[Oratio]{#oratio-ss-cornelii-et-cypriani-ad-laudes .oration} [C 1<!-- ref pending: #commune-plurimorum-martyrum-oratio-1, p. ? -->]{.oration}
+[Oratio]{#oratio-ss-cornelii-et-cypriani-ad-laudes .oration} [[C 1](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum-oratio-1)]{.oration}
 :::
 
 [B]{.lettrine}eatórum Mártyrum paritérque Pontíficum Cornélii et Cypriáni nos, quǽsumus, Dómine, festa tueántur : et eórum comméndet orátio veneránda. Per Dóminum.
@@ -101,7 +101,7 @@ Te Deum laudámus.
 ::: heading
 [Die 17 Septembris]{#dies-17-septembris .day}
 
-[In Impressione Ss. Stigmatum S. Francisci]{#in-impressione-ss-stigmatum-s-francisci .feast} [Confessoris [94]]{.rubric}
+[In Impressione Ss. Stigmatum S. Francisci]{#in-impressione-ss-stigmatum-s-francisci .feast} [Confessoris [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 
@@ -160,7 +160,7 @@ Trinus et unus. Amen.
 ℣. Exsultábunt Sancti in glória. ℟. Lætabúntur in cubílibus suis.
 
 ::: heading
-[Oratio]{.oration} [C 1<!-- ref pending: #commune-plurimorum-martyrum-oratio-1, p. ? -->]{.oration}
+[Oratio]{.oration} [[C 1](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum-oratio-1)]{.oration}
 :::
 
 [B]{.lettrine}eatórum Mártyrum paritérque Pontíficum Cornélii et Cypriáni nos, quǽsumus, Dómine, festa tueántur : et eórum comméndet orátio veneránda. Per Dóminum.
@@ -364,14 +364,14 @@ Per omne semper sǽculum. Amen.
 ::: heading
 [Die 18 Septembris]{#dies-18-septembris .day}
 
-[S. Josephi a Cupertino]{#s-josephi-a-cupertino .feast} [Confessoris [94]]{.rubric}
+[S. Josephi a Cupertino]{#s-josephi-a-cupertino .feast} [Confessoris [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
 [Duplex]{.rank}
 
 [IN I VESPERIS]{#s-josephi-a-cupertino-in-i-vesperis .hour}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Mórtuus sum, \* et vita mea est abscóndita cum Christo in Deo.
 
@@ -509,7 +509,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-josephi-a-cupertino-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Osténdit mihi \* Dóminus flúvium aquæ vivæ, spléndidum tamquam crystállum, procedéntem de sede Dei et Agni.
 
@@ -524,17 +524,17 @@ Te Deum laudámus.
 ::: heading
 [Die 19 Septembris]{#dies-19-septembris .day}
 
-[SS. Januarii {Ep.} et Sociorum]{#ss-januarii-et-sociorum .feast} [Mm. [49]]{.rubric}
+[SS. Januarii {Ep.} et Sociorum]{#ss-januarii-et-sociorum .feast} [Mm. [[49]](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Istórum est enim \* regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
 ::: heading
-[Oratio]{#oratio-ss-januarii-et-sociorum .oration} [C 3<!-- ref pending: #commune-plurimorum-martyrum-oratio-3, p. ? -->]{.oration}
+[Oratio]{#oratio-ss-januarii-et-sociorum .oration} [[C 3](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos ánnua sanctórum Mártyrum tuórum Januárii et Sociórum ejus solemnitáte lætíficas : concéde propítius; ut, quorum gaudémus méritis, accendámur exémplis. Per Dóminum.
@@ -543,7 +543,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Exístimo ómnia detriméntum esse propter eminéntem sciéntiam Jesu Christi Dómini mei.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [[Oratio]{.rubric} Deus qui ad, [ut supra.]{.rubric}](#oratio-s-josephi-a-cupertino-ad-laudes)
 
@@ -633,12 +633,12 @@ Te Deum laudámus.
 [AD LAUDES]{#ss-januarii-et-sociorum-ad-laudes .hour}
 :::
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte <!-- brev_4-12.pdf p. 2 = p. 552 -->[]{#pg-552} timére : multis passéribus melióres estis vos.
 
 ::: heading
-[Oratio]{#oratio-ss-januarii-et-sociorum-ad-laudes .oration} [C 3<!-- ref pending: #commune-plurimorum-martyrum-oratio-3, p. ? -->]{.oration}
+[Oratio]{#oratio-ss-januarii-et-sociorum-ad-laudes .oration} [[C 3](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum-oratio-3)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos ánnua sanctórum Mártyrum tuórum Januárii et Sociórum ejus solemnitáte lætíficas : concéde propítius; ut, quorum gaudémus méritis, accendámur exémplis. Per Dóminum.
@@ -648,17 +648,17 @@ Te Deum laudámus.
 ::: heading
 [Die 20 Septembris]{#dies-20-septembris .day}
 
-[Ss. Eustachii et Sociorum]{#ss-eustachii-et-sociorum .feast} [Mm. [49]]{.rubric}
+[Ss. Eustachii et Sociorum]{#ss-eustachii-et-sociorum .feast} [Mm. [[49]](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Istórum est enim \* regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
 ::: heading
-[Oratio]{#oratio-ss-eustachii-et-sociorum .oration} [C 2<!-- ref pending: #commune-plurimorum-martyrum-oratio-2, p. ? -->]{.oration}
+[Oratio]{#oratio-ss-eustachii-et-sociorum .oration} [[C 2](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum-oratio-2)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos concédis sanctórum Mártyrum tuórum Eustáchii et Sociórum ejus natalítia cólere : da nobis in ætérna beatitúdine de eórum societáte gaudére. Per Dóminum.
@@ -667,7 +667,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Gaudent in cælis ánimæ Sanctórum, qui Christi vestígia sunt secúti; et, quia pro ejus amóre sánguinem suum fudérunt, ídeo cum Christo exsúltant sine fine.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [[Oratio]{.rubric} Deus qui nos ánnua, [ut supra.]{.rubric}](#oratio-ss-januarii-et-sociorum-ad-laudes)
 
@@ -699,7 +699,7 @@ Te Deum laudámus.
 
 ℟. Tamquam aurum in fornáce probávit eléctos Dóminus, et quasi holocáusti hóstiam accépit illos; et in témpore erit respéctus illórum, \* Quóniam donum et pax est eléctis Dei. ℣. Qui confídunt in illum, intélligent veritátem : et fidéles in dilectióne acquiéscent illi. — Quóniam. Glória Patri. Quóniam.
 
-[In III Nocturno Homilia in Evang.]{.rubric} Descéndens Jesus, [de Communi plurimorum Martyrum 2 loco. [66]]{.rubric}
+[[In III Nocturno Homilia in Evang.]{.rubric} Descéndens Jesus, [de Communi plurimorum Martyrum 2 loco. [66]]{.rubric}](57-commune-plurimorum-martyrum.md#homilia-descendens-jesus)
 
 [In Feriis Quatuor Temporum ix Lectio de Homilia <!-- brev_4-12.pdf p. 4 = p. 554 -->[]{#pg-554} Feriæ, et fit ejus Commemoratio ad Laudes tantum, alias]{.rubric}
 
@@ -733,12 +733,12 @@ Te Deum laudámus.
 [AD LAUDES]{#ss-eustachii-et-sociorum-ad-laudes .hour}
 :::
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Vestri capílli cápitis \* omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
 ::: heading
-[Oratio]{#oratio-ss-eustachii-et-sociorum-ad-laudes .oration} [C 2<!-- ref pending: #commune-plurimorum-martyrum-oratio-2, p. ? -->]{.oration}
+[Oratio]{#oratio-ss-eustachii-et-sociorum-ad-laudes .oration} [[C 2](57-commune-plurimorum-martyrum.md#commune-plurimorum-martyrum-oratio-2)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui nos concédis sanctórum Mártyrum tuórum Eustáchii et Sociórum ejus natalítia cólere : da nobis in ætérna beatitúdine de eórum societáte gaudére. Per Dóminum.

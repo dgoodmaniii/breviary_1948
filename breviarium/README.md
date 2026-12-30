@@ -270,6 +270,26 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 4 Autumnalis | [Festa Novembris V](text/4-autumnalis/52-festa-novembris-v.md) | 855–861 | done |
 | 4 Autumnalis | [S. Andreæ Apostoli](text/4-autumnalis/53-s-andreae-apostoli.md) | 861–874 | done |
 | 4 Autumnalis | [Festum Decembris: S. Bibianæ](text/4-autumnalis/54-festum-decembris.md) | 875–877 | done |
+| 4 Autumnalis | [](text/4-autumnalis/55-commune-apostolorum.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/56-commune-unius-martyris.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/57-commune-plurimorum-martyrum.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/58-commune-confessoris-pontificis.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/59-commune-confessoris-non-pontificis.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/60-commune-virginum.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/61-commune-non-virginum.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/62-commune-dedicationis-ecclesiae.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/63-commune-festorum-b-mariae-virginis.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/64-officium-s-mariae-in-sabbato.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/65-officium-parvum-b-mariae-virginis.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/66-officium-defunctorum.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/67-psalmi-graduales.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/68-septem-psalmi-paenitentiales.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/69-ordo-commendationis-animae.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/70-benedictio-mensae.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/71-itinerarium.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/72-preces-ante-et-post-missam.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/73-litaniae-et-consecratio-ss-cordi-jesu.md) |  | done |
+| 4 Autumnalis | [](text/4-autumnalis/74-benedictiones-variae-et-formulae-brevissimae.md) |  | done |
 | 4 Autumnalis | the rest | | to do |
 
 The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. The scan of volume 3 likewise begins at p. 1 and ends at p. [280]. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

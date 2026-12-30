@@ -10,7 +10,7 @@
 [Semiduplex]{.rank}
 :::
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](60-commune-virginum.md#versus-specie-tua)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Veni, Sponsa Christi, \* áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
@@ -20,7 +20,7 @@
 
 [D]{.lettrine}eus, ómnium largítor bonórum, qui in fámula tua Bibiána cum virginitátis flore martýrii palmam conjunxísti : mentes nostras ejus intercessióne tibi caritáte conjúnge; ut, amótis perículis, prǽmia consequámur ætérna. Per Dóminum.
 
-[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Confitébor, [2 loco. [126]]{.rubric}
+[[In I Nocturno, si sumendæ sint de Communi, Lectiones]{.rubric} Confitébor, [2 loco. [126]]{.rubric}](60-commune-virginum.md#lectiones-confitebor-2)
 
 ::: heading
 [In II Nocturno]{#s-bibianae-in-ii-nocturno .nocturn}
@@ -62,13 +62,13 @@
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Símile est regnum cælórum thesáuro abscóndito, [ut in Communi non Virginum cum Responsoriis de Communi Virginum ibi notatis. [134]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Símile est regnum cælórum thesáuro abscóndito, [ut in Communi non Virginum cum Responsoriis de Communi Virginum ibi notatis. [134]]{.rubric}](61-commune-non-virginum.md#homilia-simile-est-regnum-caelorum-thesauro)
 
 ::: heading
 [AD LAUDES]{#s-bibianae-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 

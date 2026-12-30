@@ -36,7 +36,7 @@
 
 [Ant.]{.antiphon} O Doctor óptime, Ecclésiæ sanctæ lumen, beáte Augustíne, divínæ legis amátor, deprecáre pro nobis Fílium Dei.
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 ::: heading
 [Oratio]{#oratio-s-augustini .oration}
@@ -56,7 +56,7 @@
 
 [Ant.]{.antiphon} Misso Heródes spiculatóre, præcépit amputári caput Joánnis in cárcere. Quo audíto, discípuli ejus venérunt, et tulérunt corpus ejus, et posuérunt illud in monuménto.
 
-℣. Glória et honóre.<!-- ref pending: #versus-gloria-et-honore, p. ? -->
+℣. [Glória et honóre.](56-commune-unius-martyris.md#versus-gloria-et-honore)
 
 ::: heading
 [Oratio]{#oratio-in-decollatione-s-joannis-baptistae .oration}
@@ -70,10 +70,10 @@
 
 [Ant.]{.antiphon} Símile est regnum cælórum hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](60-commune-virginum.md#versus-specie-tua)
 
 ::: heading
-[Oratio]{#oratio-s-sabinae .oration} [C 1<!-- ref pending: #commune-non-virginum-oratio-1, p. ? -->]{.oration}
+[Oratio]{#oratio-s-sabinae .oration} [[C 1](61-commune-non-virginum.md#commune-non-virginum-oratio-1)]{.oration}
 :::
 
 [D]{.lettrine}eus, qui inter cétera poténtiæ tuæ mirácula étiam in sexu frágili victóriam martýrii contulísti : concéde propítius; ut, qui beátæ Sabínæ Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.
@@ -84,27 +84,27 @@
 
 [Ant.]{.antiphon} Misso Heródes spiculatóre, præcépit amputári caput Joánnis in cárcere. Quo audíto, discípuli ejus venérunt, et tulérunt corpus ejus, et posuérunt illud in monuménto.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [Pro Com. S. Sabinæ Mart. :]{.rubric}
 
 [Ant.]{.antiphon} Date ei de fructu mánuum suárum, et laudent eam in portis ópera ejus.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [[Oratio]{.rubric} Deus, [ut supra.]{.rubric}](#oratio-s-sabinae)
 
 ::: heading
 [Die 30 Augusti]{#dies-30-augusti .day}
 
-[S. Rosæ a S. Maria]{#s-rosae-a-s-maria .feast} [Virg. Limanæ [111]]{.rubric}
+[S. Rosæ a S. Maria]{#s-rosae-a-s-maria .feast} [Virg. Limanæ [[111]](60-commune-virginum.md#commune-virginum)]{.rubric}
 
 [Duplex]{.rank}
 :::
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Spécie tua et.<!-- ref pending: #versus-specie-tua, p. ? -->
+℣. [Spécie tua et.](60-commune-virginum.md#versus-specie-tua)
 
 ::: heading
 [Oratio]{#oratio-s-rosae .oration}
@@ -116,7 +116,7 @@
 
 [Ant.]{.antiphon} Misit rex incrédulus minístros detestábiles, et amputári jussit caput Joánnis Baptístæ.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 [[Oratio]{.rubric} Sancti Joánnis, [ut supra. 468]{.rubric}](#oratio-in-decollatione-s-joannis-baptistae)
 
@@ -124,7 +124,7 @@
 
 [Ant.]{.antiphon} Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
 
-℣. Lætámini in Dómino.<!-- ref pending: #versus-laetamini-in-domino, p. ? -->
+℣. [Lætámini in Dómino.](57-commune-plurimorum-martyrum.md#versus-laetamini-in-domino)
 
 <!-- brev_4-10.pdf p. 20 = p. 470 -->[]{#pg-470}
 
@@ -178,7 +178,7 @@ Te Deum laudámus.
 
 <!-- brev_4-10.pdf p. 22 = p. 472 -->[]{#pg-472}
 
-[In III Nocturno Homilia in Evangelium]{.rubric} Símile erit regnum cælórum, [de Communi Virginum 1 loco. [122]]{.rubric}
+[[In III Nocturno Homilia in Evangelium]{.rubric} Símile erit regnum cælórum, [de Communi Virginum 1 loco. [122]]{.rubric}](60-commune-virginum.md#homilia-simile-erit-regnum-caelorum)
 
 ::: heading
 [Pro Ss. Felice et Adaucto Mm.]{.variant}
@@ -196,7 +196,7 @@ Te Deum laudámus.
 [AD LAUDES]{#s-rosae-a-s-maria-ad-laudes .hour}
 :::
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa, dedit ómnia sua, et comparávit eam.
 
@@ -210,7 +210,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
 
-℣. Exsultábunt Sancti.<!-- ref pending: #versus-exsultabunt-sancti, p. ? -->
+℣. [Exsultábunt Sancti.](57-commune-plurimorum-martyrum.md#versus-exsultabunt-sancti)
 
 ::: heading
 [Oratio]{.oration}
@@ -225,12 +225,12 @@ Te Deum laudámus.
 ::: heading
 [Die 31 Augusti]{#dies-31-augusti .day}
 
-[S. Raymundi Nonnati]{#s-raymundi-nonnati .feast} [Confessoris [94]]{.rubric}
+[S. Raymundi Nonnati]{#s-raymundi-nonnati .feast} [Confessoris [[94]](59-commune-confessoris-non-pontificis.md#commune-confessoris-non-pontificis)]{.rubric}
 
-[Duplex (m. t. v.<!-- ref pending: #commune-confessoris-mutatur-tertius-versus, p. ? -->)]{.rank}
+[Duplex ([m. t. v.](58-commune-confessoris-pontificis.md#commune-confessoris-mutatur-tertius-versus))]{.rank}
 :::
 
-℣. Amávit eum Dóminus.<!-- ref pending: #versus-amavit-eum-dominus, p. ? -->
+℣. [Amávit eum Dóminus.](58-commune-confessoris-pontificis.md#versus-amavit-eum-dominus)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Similábo eum \* viro sapiénti, qui ædificávit domum suam supra petram.
 
@@ -244,7 +244,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Veni, Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.
 
-℣. Diffúsa est grátia.<!-- ref pending: #versus-diffusa-est-gratia, p. ? -->
+℣. [Diffúsa est grátia.](60-commune-virginum.md#versus-diffusa-est-gratia)
 
 [[Oratio]{.rubric} Bonórum ómnium, [ut supra. 472]{.rubric}](#oratio-s-rosae-ad-laudes)
 
@@ -288,13 +288,13 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi, [de Comm. Conf. non Pont. 1 loco. [98]]{.rubric}
+[[In III Nocturno Homilia in Ev.]{.rubric} Sint lumbi, [de Comm. Conf. non Pont. 1 loco. [98]]{.rubric}](59-commune-confessoris-non-pontificis.md#homilia-sint-lumbi)
 
 ::: heading
 [AD LAUDES]{#s-raymundi-nonnati-ad-laudes .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
@@ -310,7 +310,7 @@ Te Deum laudámus.
 [IN II VESPERIS]{#s-raymundi-nonnati-in-ii-vesperis .hour}
 :::
 
-℣. Justum dedúxit.<!-- ref pending: #versus-justum-deduxit, p. ? -->
+℣. [Justum dedúxit.](58-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 

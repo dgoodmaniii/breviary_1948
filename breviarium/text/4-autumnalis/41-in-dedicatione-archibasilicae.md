@@ -8,7 +8,7 @@
 [DUPLEX II CLASSIS]{.rank}
 :::
 
-[Omnia de Comm. Dedicat. Ecclesiæ [140], præter Lectiones I et II Nocturni, ut infra.]{.rubric}
+[Omnia de [Comm. Dedicat. Ecclesiæ [140],](62-commune-dedicationis-ecclesiae.md#commune-dedicationis-ecclesiae) præter Lectiones I et II Nocturni, ut infra.]{.rubric}
 
 [In I Vesp. fit Com. [præced.](40-infra-octavam-omnium-sanctorum.md#in-octava-omnium-sanctorum) :]{.rubric}
 
@@ -82,7 +82,7 @@
 
 ℟. Mane surgens Jacob, erigébat lápidem in títulum, fundens óleum désuper; votum vovit Dómino : \* Vere locus iste sanctus est, et ego nesciébam. ℣. Cumque evigilásset Jacob de somno, ait. — Vere. Glória Patri. Vere.
 
-[In III Nocturno Homilia in Evang.]{.rubric} Ingréssus Jesus, [de eodem Communi. [152]]{.rubric}
+[[In III Nocturno Homilia in Evang.]{.rubric} Ingréssus Jesus, [de eodem Communi. [152]]{.rubric}](62-commune-dedicationis-ecclesiae.md#homilia-ingressus-jesus-perambulabat)
 
 ::: heading
 [Pro S. Theodoro Martyre]{#s-theodori .variant}
@@ -100,7 +100,7 @@ Te Deum laudámus.
 
 [Ant.]{.antiphon} Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
 
-℣. Justus ut palma.<!-- ref pending: #versus-justus-ut-palma, p. ? -->
+℣. [Justus ut palma.](56-commune-unius-martyris.md#versus-justus-ut-palma)
 
 ::: heading
 [Oratio]{#oratio-s-theodori .oration}

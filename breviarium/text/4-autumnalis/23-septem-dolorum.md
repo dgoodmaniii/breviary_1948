@@ -406,11 +406,11 @@ Inhabitábunt et abscóndent : \* ipsi calcáneum meum observábunt.
 
 Sicut sustinuérunt ánimam meam, pro níhilo salvos fácies illos : \* in ira pópulos confrínges.
 
-Deus, vitam meam annuntiávi tibi : \* posuísti lácrimas meas in conspéctu tuo.
+Deus, vitam meam annuntiávi tibi : \* posuísti lácrimas meas in conspéctu tuo,
 
 Sicut et in promissióne tua : \* tunc converténtur inimíci mei retrórsum :
 
-In quacúmque die invocávero te : \* ecce, cognóvi, quóniam Deus meus es.
+In quacúmque die invocávero te : \* ecce cognóvi quóniam Deus meus es.
 
 In Deo laudábo verbum, in Dómino laudábo sermónem : \* in Deo sperávi, non timébo quid fáciat mihi homo.
 

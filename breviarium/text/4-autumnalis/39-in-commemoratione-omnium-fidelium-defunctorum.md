@@ -60,7 +60,7 @@ Orémus.
 
 [A]{.lettrine image="../../images/initials/A.png"}d te levávi óculos meos, \* qui hábitas in cælis.
 
-Ecce, sicut óculi servórum \* in mánibus dominórum suórum.
+Ecce sicut óculi servórum \* in mánibus dominórum suórum.
 
 Sicut óculi ancíllæ in mánibus dóminæ suæ : \* ita óculi nostri ad Dóminum, Deum nostrum, donec misereátur nostri.
 

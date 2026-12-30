@@ -270,27 +270,26 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 4 Autumnalis | [Festa Novembris V](text/4-autumnalis/52-festa-novembris-v.md) | 855–861 | done |
 | 4 Autumnalis | [S. Andreæ Apostoli](text/4-autumnalis/53-s-andreae-apostoli.md) | 861–874 | done |
 | 4 Autumnalis | [Festum Decembris: S. Bibianæ](text/4-autumnalis/54-festum-decembris.md) | 875–877 | done |
-| 4 Autumnalis | [](text/4-autumnalis/55-commune-apostolorum.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/56-commune-unius-martyris.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/57-commune-plurimorum-martyrum.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/58-commune-confessoris-pontificis.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/59-commune-confessoris-non-pontificis.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/60-commune-virginum.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/61-commune-non-virginum.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/62-commune-dedicationis-ecclesiae.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/63-commune-festorum-b-mariae-virginis.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/64-officium-s-mariae-in-sabbato.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/65-officium-parvum-b-mariae-virginis.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/66-officium-defunctorum.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/67-psalmi-graduales.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/68-septem-psalmi-paenitentiales.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/69-ordo-commendationis-animae.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/70-benedictio-mensae.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/71-itinerarium.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/72-preces-ante-et-post-missam.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/73-litaniae-et-consecratio-ss-cordi-jesu.md) |  | done |
-| 4 Autumnalis | [](text/4-autumnalis/74-benedictiones-variae-et-formulae-brevissimae.md) |  | done |
-| 4 Autumnalis | the rest | | to do |
+| 4 Autumnalis | [Commune Sanctorum: In Vigiliis Apostolorum, Commune Apostolorum et Evangelistarum](text/4-autumnalis/55-commune-apostolorum.md) | [1]–[28] | done |
+| 4 Autumnalis | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/4-autumnalis/56-commune-unius-martyris.md) | [28¹]–[48] | done |
+| 4 Autumnalis | [Commune Sanctorum: plurimorum Martyrum](text/4-autumnalis/57-commune-plurimorum-martyrum.md) | [49]–[68] | done |
+| 4 Autumnalis | [Commune Sanctorum: Confessoris Pontificis, Doctorum](text/4-autumnalis/58-commune-confessoris-pontificis.md) | [69]–[93] | done |
+| 4 Autumnalis | [Commune Sanctorum: Confessoris non Pontificis, Abbatum](text/4-autumnalis/59-commune-confessoris-non-pontificis.md) | [94]–[111] | done |
+| 4 Autumnalis | [Commune Sanctorum: Virginum](text/4-autumnalis/60-commune-virginum.md) | [111]–[130] | done |
+| 4 Autumnalis | [Commune Sanctorum: non Virginum](text/4-autumnalis/61-commune-non-virginum.md) | [130]–[140] | done |
+| 4 Autumnalis | [Commune Sanctorum: Dedicationis Ecclesiæ](text/4-autumnalis/62-commune-dedicationis-ecclesiae.md) | [140]–[173] | done |
+| 4 Autumnalis | [Commune Sanctorum: Festorum B. Mariæ Virginis](text/4-autumnalis/63-commune-festorum-b-mariae-virginis.md) | [174]–[189] | done |
+| 4 Autumnalis | [Commune Sanctorum: Officium S. Mariæ in Sabbato](text/4-autumnalis/64-officium-s-mariae-in-sabbato.md) | [189]–[195] | done |
+| 4 Autumnalis | [Commune Sanctorum: Officium Parvum B. Mariæ Virginis](text/4-autumnalis/65-officium-parvum-b-mariae-virginis.md) | [195]–[201] | done |
+| 4 Autumnalis | [Officium Defunctorum](text/4-autumnalis/66-officium-defunctorum.md) | [202]–[226] | done |
+| 4 Autumnalis | [Psalmi Graduales](text/4-autumnalis/67-psalmi-graduales.md) | [227]–[228] | done |
+| 4 Autumnalis | [Septem Psalmi Pænitentiales cum Litaniis](text/4-autumnalis/68-septem-psalmi-paenitentiales.md) | [228]–[239] | done |
+| 4 Autumnalis | [Ordo Commendationis animæ](text/4-autumnalis/69-ordo-commendationis-animae.md) | [239]–[246] | done |
+| 4 Autumnalis | [Benedictio mensæ](text/4-autumnalis/70-benedictio-mensae.md) | [247]–[249] | done |
+| 4 Autumnalis | [Itinerarium](text/4-autumnalis/71-itinerarium.md) | [249]–[250] | done |
+| 4 Autumnalis | [Preces ante et post Missam](text/4-autumnalis/72-preces-ante-et-post-missam.md) | [251]–[269] | done |
+| 4 Autumnalis | [Litaniæ; Consecratio Sacratissimo Cordi Jesu](text/4-autumnalis/73-litaniae-et-consecratio-ss-cordi-jesu.md) | [270]–[276] | done |
+| 4 Autumnalis | [Benedictiones variæ; Formulæ brevissimæ](text/4-autumnalis/74-benedictiones-variae-et-formulae-brevissimae.md) | [276]–[280] | done |
 
 The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. The scan of volume 3 likewise begins at p. 1 and ends at p. [280]. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
 

@@ -305,5 +305,6 @@ The pictures of all four volumes are already extracted (`images/`, listed by sca
 - `src/`: the transcription itself, in a compact notation. Edit this, then run `python3 breviarium/tools/build.py`.
 - `src/*/pending.tsv`: link targets on pages not yet transcribed.
 - `CONVENTIONS.md`: markup and notation.
+- `SIC.md`: list of the misprints kept as printed, by volume and page.
 - `tools/reuse.py`: fills in text that the book prints again, once compared with the new page (see `CONVENTIONS.md`).
 - `tools/images.py`: cuts and cleans the pictures.

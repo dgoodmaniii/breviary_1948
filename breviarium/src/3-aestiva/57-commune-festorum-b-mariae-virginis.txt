@@ -650,7 +650,7 @@ Solémnem Commemoratiónem.
 
 Ant: Dum esset Rex * in accúbitu suo, nardus mea dedit odórem suavitátis.
 
-{In ℟. br., etiam per Octavas communes, dicitur} ℟. <!-- sic: for ℣. --> Qui natus es de María Vírgine.
+{In ℟. br., etiam per Octavas communes, dicitur} ℣. <!-- corr: printed ℟. --> Qui natus es de María Vírgine.
 
 = hour: AD TERTIAM #commune-festorum-b-mariae-virginis-ad-tertiam
 

@@ -98,7 +98,7 @@
 
 <!-- brev_3-15.pdf p. 18 = p. 718 -->[]{#pg-718}
 
-℟. Beáta quæ credidísti, quóniam perficiéntur in te quæ dicta sunt tibi a Dómino. Et ait María : \* Magníficat ánima mea Dóminum. ℣. Veníte, et audíte. et <!-- sic: for audíte, et --> narrábo quanta fecit Deus ánimæ meæ. — Magníficat. Glória Patri. Magníficat.
+℟. Beáta quæ credidísti, quóniam perficiéntur in te quæ dicta sunt tibi a Dómino. Et ait María : \* Magníficat ánima mea Dóminum. ℣. Veníte, et audíte, et <!-- corr: printed audíte. et --> narrábo quanta fecit Deus ánimæ meæ. — Magníficat. Glória Patri. Magníficat.
 
 ::: heading
 [In III Nocturno]{#in-visitatione-b-mariae-virginis-in-iii-nocturno .nocturn}

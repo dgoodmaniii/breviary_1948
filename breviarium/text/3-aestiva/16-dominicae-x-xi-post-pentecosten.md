@@ -22,7 +22,7 @@
 [Lectio ii]{.lesson}
 :::
 
-[C]{.lettrine}umque issent ut sepelírent eam, non invenérunt nisi calváriam et pedes et summas manus. Reversíque nuntiavérunt ei. Et ait Jehu : Sermo Dómini est, quem locútus est per servum suum Elíam Thesbíten dicens : In agro Jézrahel cómedent canes carnes Jézabel, et erunt carnes Jézabel sicut stercus super fáciem terræ in agro Jézrahel, ita ut prætereúntes dicant : Hǽccine est illa Jézabel? Erant autem Achab septuagínta fílii in Samária <!-- sic: for Samaría -->. Scripsit ergo Jehu lítteras et misit in Samaríam ad optimátes civitátis et ad majóres natu et ad nutrícios Achab dicens : Statim ut accepéritis lítteras has, qui habétis fílios dómini vestri et currus et equos et <!-- brev_3-10.pdf p. 15 = p. 465 -->[]{#pg-465} civitátes firmas et arma, elígite meliórem et eum qui vobis placúerit de fíliis dómini vestri et eum pónite super sólium patris sui et pugnáte pro domo dómini vestri.
+[C]{.lettrine}umque issent ut sepelírent eam, non invenérunt nisi calváriam et pedes et summas manus. Reversíque nuntiavérunt ei. Et ait Jehu : Sermo Dómini est, quem locútus est per servum suum Elíam Thesbíten dicens : In agro Jézrahel cómedent canes carnes Jézabel, et erunt carnes Jézabel sicut stercus super fáciem terræ in agro Jézrahel, ita ut prætereúntes dicant : Hǽccine est illa Jézabel? Erant autem Achab septuagínta fílii in Samaría <!-- corr: printed Samária -->. Scripsit ergo Jehu lítteras et misit in Samaríam ad optimátes civitátis et ad majóres natu et ad nutrícios Achab dicens : Statim ut accepéritis lítteras has, qui habétis fílios dómini vestri et currus et equos et <!-- brev_3-10.pdf p. 15 = p. 465 -->[]{#pg-465} civitátes firmas et arma, elígite meliórem et eum qui vobis placúerit de fíliis dómini vestri et eum pónite super sólium patris sui et pugnáte pro domo dómini vestri.
 
 ℟. Deus ómnium exaudítor est : ipse misit Angelum suum, et tulit me de óvibus patris mei; \* Et unxit me unctióne misericórdiæ suæ. ℣. Dóminus, qui erípuit me de ore leónis, et de manu béstiæ liberávit me. — Et.
 
@@ -154,7 +154,7 @@
 [Lectio i]{.lesson}
 :::
 
-[E]{.lettrine}liséus autem ægrotábat infirmitáte, qua et mórtuus est; descendítque ad eum Jonas <!-- sic: for Joas -->, rex Israël, et flebat coram eo dicebátque : Pater mi, pater mi, currus Israël et auríga ejus. Et ait illi Eliséus : Affer arcum et sagíttas. Cumque attulísset ad eum arcum et sagíttas, dixit ad regem Israël : Pone manum tuam super arcum. Et, cum posuísset ille manum suam, superpósuit Eliséus manus suas mánibus regis et ait : Aperi fenéstram orientálem. Cumque aperuísset, dixit Eliséus : Jace sagíttam. Et jecit. Et ait Eliséus : Sagítta salútis Dómini, et sagítta salútis contra Sýriam; percutiésque Sýriam in Aphec donec consúmas eam.
+[E]{.lettrine}liséus autem ægrotábat infirmitáte, qua et mórtuus est; descendítque ad eum Joas <!-- corr: printed Jonas -->, rex Israël, et flebat coram eo dicebátque : Pater mi, pater mi, currus Israël et auríga ejus. Et ait illi Eliséus : Affer arcum et sagíttas. Cumque attulísset ad eum arcum et sagíttas, dixit ad regem Israël : Pone manum tuam super arcum. Et, cum posuísset ille manum suam, superpósuit Eliséus manus suas mánibus regis et ait : Aperi fenéstram orientálem. Cumque aperuísset, dixit Eliséus : Jace sagíttam. Et jecit. Et ait Eliséus : Sagítta salútis Dómini, et sagítta salútis contra Sýriam; percutiésque Sýriam in Aphec donec consúmas eam.
 
 <!-- brev_3-10.pdf p. 20 = p. 470 -->[]{#pg-470}
 

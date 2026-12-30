@@ -318,7 +318,7 @@ Te Deum laudámus.
 
 ℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
-[Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam. <!-- sic: for constítuam, --> intra in gáudium Dómini tui.
+[Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, <!-- corr: printed constítuam. --> intra in gáudium Dómini tui.
 
 ::: heading
 [Oratio]{#oratio-s-camilli-de-lellis-ad-laudes .oration}

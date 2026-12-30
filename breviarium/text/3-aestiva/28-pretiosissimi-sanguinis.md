@@ -56,7 +56,7 @@ Non fecit táliter omni natióni : \* et judícia sua non manifestávit eis.
 [Capit.]{#capitulum-fratres-christus-assistens .capitulum} [Hebr. 9, 11-12]{.citation}
 :::
 
-[F]{.lettrine}ratres : Christus assístens Póntifex futurórum bonórum, per ámplius et perféctius tabernáculum non manufáctum, id est, non hujus creatiónis : neque per sánguinem hircórum aut vitulórum, sed per próprium sánguinem introívit semel in Sancta, ætérna redémptióne <!-- sic: for redemptióne --> invénta.
+[F]{.lettrine}ratres : Christus assístens Póntifex futurórum bonórum, per ámplius et perféctius tabernáculum non manufáctum, id est, non hujus creatiónis : neque per sánguinem hircórum aut vitulórum, sed per próprium sánguinem introívit semel in Sancta, ætérna redemptióne <!-- corr: printed redémptióne --> invénta.
 
 ::: heading
 [Hymnus]{#hymnus-festivis-resonant .hymn}
@@ -97,7 +97,7 @@ Ut, quos unígenæ sánguine Fílii \
 Emísti, et plácido Flámine récreas, \
 Cæli ad cúlmina tránsferas. Amen.
 
-℣. Redemísti nos, Dómine, in sánguine suo <!-- sic: for tuo -->. ℟. Et fecísti nos Deo nostro regnum.
+℣. Redemísti nos, Dómine, in sánguine tuo <!-- corr: printed suo -->. ℟. Et fecísti nos Deo nostro regnum.
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Accessístis \* ad Sion montem, et civitátem Dei vivéntis, Jerúsalem cæléstem, et Testaménti novi mediatórem Jesum, et sánguinis aspersiónem mélius loquéntem quam Abel.
 
@@ -319,7 +319,7 @@ Parásti in conspéctu meo mensam, \* advérsus eos, qui tríbulant me.
 
 Impinguásti in óleo caput meum : \* et calix meus inébrians quam præclárus est!
 
-Et miséricórdia <!-- sic: for misericórdia --> tua subsequétur me \* ómnibus diébus vitæ meæ :
+Et misericórdia <!-- corr: printed miséricórdia --> tua subsequétur me \* ómnibus diébus vitæ meæ :
 
 Et ut inhábitem in domo Dómini, \* in longitúdinem diérum.
 
@@ -603,7 +603,7 @@ Et reddet illis iniquitátem ipsórum : et in malítia eórum dispérdet eos : \
 [Tractatus 120 in Joannem]{.citation}
 :::
 
-[V]{.lettrine image="../../images/initials/V.png"}igilánti verbo Evangelísta usus est, ut non díceret : Latus ejus percússit, aut vulnerávit, aut quid áliud, sed Apéruit; ut illic quodámmodo vitæ óstium panderétur, unde sacraménta Ecclésiæ manavérunt, sine quibus ad vitam, quæ vera vita est, non intrátur. Ille sanguis qui fusus est, in remissiónem fusus est peccatórum. Aqua illa salutáre témperat póculum; hæc et lavácrum præstat et potum. <!-- brev_3-15.pdf p. 11 = p. 711 -->[]{#pg-711} Hoc prænuntiábat quod Noë in látere arcæ óstium fácere jussus est, quo intrárent animália quæ non erant dilúvio peritúra, quibus præfigurabátur Ecclésia. Propter hoc prima múlier facta est de látere viri dormiéntis, et appelláta est vita matérque vivórum. Magnum quippe significávit bonum, ante magnum prævaricatióris <!-- sic: for prævaricatiónis --> malum. Hic secúndus Adam, inclináto cápite, in cruce dormívit, ut inde formarétur ei conjux, quæ de látere dormiéntis efflúxit. O mors, unde mórtui reviviscunt! Quid isto sánguine múndius? Quid vúlnere isto salúbrius?
+[V]{.lettrine image="../../images/initials/V.png"}igilánti verbo Evangelísta usus est, ut non díceret : Latus ejus percússit, aut vulnerávit, aut quid áliud, sed Apéruit; ut illic quodámmodo vitæ óstium panderétur, unde sacraménta Ecclésiæ manavérunt, sine quibus ad vitam, quæ vera vita est, non intrátur. Ille sanguis qui fusus est, in remissiónem fusus est peccatórum. Aqua illa salutáre témperat póculum; hæc et lavácrum præstat et potum. <!-- brev_3-15.pdf p. 11 = p. 711 -->[]{#pg-711} Hoc prænuntiábat quod Noë in látere arcæ óstium fácere jussus est, quo intrárent animália quæ non erant dilúvio peritúra, quibus præfigurabátur Ecclésia. Propter hoc prima múlier facta est de látere viri dormiéntis, et appelláta est vita matérque vivórum. Magnum quippe significávit bonum, ante magnum prævaricatiónis <!-- corr: printed prævaricatióris --> malum. Hic secúndus Adam, inclináto cápite, in cruce dormívit, ut inde formarétur ei conjux, quæ de látere dormiéntis efflúxit. O mors, unde mórtui reviviscunt! Quid isto sánguine múndius? Quid vúlnere isto salúbrius?
 
 ℟. Hic est, qui venit per aquam et sánguinem, Jesus Christus : \* Non in aqua solum, sed in aqua et sánguine. ℣. In die illa erit fons patens dómui David et habitántibus Jerúsalem in ablutiónem peccatóris. — Non.
 
@@ -782,6 +782,6 @@ Sanctóque firmat Spíritu. Amen.
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Habébitis autem hunc diem in monuméntum : et celebrábitis eum solémnem Dómino in generatiónibus vestris cultu sempitérno.
 
-[Et fit Commemoratio tantam <!-- sic: for tantum --> sequentis, [ut infra.](29-in-visitatione-b-mariae-virginis.md#in-visitatione-b-mariae-virginis-in-i-vesperis)]{.rubric}
+[Et fit Commemoratio tantum <!-- corr: printed tantam --> sequentis, [ut infra.](29-in-visitatione-b-mariae-virginis.md#in-visitatione-b-mariae-virginis-in-i-vesperis)]{.rubric}
 
 [[Completorium de Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-completorium) et conclusio Hymni ut in Communi Festorum B. Mariæ Virginis.]{.rubric}

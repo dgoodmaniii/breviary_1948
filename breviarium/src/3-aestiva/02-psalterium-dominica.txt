@@ -385,9 +385,9 @@ Ant: Benedícam te in vita mea, Dómine : et in nómine tuo levábo manus meas, 
 Ant> Tres púeri.
 
 = canticle: Canticum trium Puerorum ; order: 4 #canticum-trium-puerorum
-= citation: Dan. 57-88 et 56
+= citation: Dan. 3, 57-88 et 56
 
-<!-- sic: for Dan. 3, 57-88 et 56 -->
+<!-- corr: printed Dan. 57-88 -->
 
 ^B^enedícite, ómnia ópera Dómini, Dómino : * laudáte et superexaltáte eum in sǽcula.
 
@@ -1402,7 +1402,7 @@ Ant: @ant-dominica-alleluja-faciem-tuam@Allelúja, fáciem tuam, Dómine, illúm
 
 ^E^mpti enim estis prétio magno. Glorificáte et portáte Deum in córpore vestro.
 
-℟. {br|br.} Clamávi in toto corde meo : * Exáudi me, Dómine. Clámavi. <!-- sic: Clámavi for Clamávi --> ℣. Justificatiónes tuas requíram. Exáudi. Glória Patri. Clamávi. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
+℟. {br|br.} Clamávi in toto corde meo : * Exáudi me, Dómine. Clamávi. <!-- corr: printed Clámavi. --> ℣. Justificatiónes tuas requíram. Exáudi. Glória Patri. Clamávi. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
 
 {Oratio conveniens.}
 

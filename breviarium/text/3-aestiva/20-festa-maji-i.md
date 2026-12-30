@@ -103,7 +103,7 @@ Nos rore grátiæ írriga.
 [¶ Sequens Conclusio numquam mutatur.]{.rubric}
 
 Sit laus Patri, sit Fílio, \
-Tibíque, Sancte Spítitus <!-- sic: for Spíritus --> : \
+Tibíque, Sancte Spíritus <!-- corr: printed Spítitus --> : \
 Da per preces Venántii \
 Beáta nobis gáudia. \
 Amen.

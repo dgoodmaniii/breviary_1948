@@ -358,7 +358,7 @@ Te Deum laudámus.
 [Lectio ix]{.lesson}
 :::
 
-[M]{.lettrine}artha, nobílibus et copiósis paréntibus nata, sed Christi Dómini hospítio clárior, post ejus ascénsum in cælum, cum fratre, soróre multísque áliis Christiánis comprehénsa a Judǽis et in navem sine velo ac remígio impósita. <!-- sic: for impósita, --> Massíliam appulísse tráditur. Eo miráculo et horum prædicatióne Massiliénses et finítimæ gentes in Christum credidérunt. Martha autem, mirábili vitæ sanctitáte et caritáte ómnium Massiliénsium ánimis in sui amórem et admiratiónem addúctis, in locum a viris remótum cum áliquot honestíssimis féminis se recépit; ubi summa cum laude pietátis et prudéntiæ diu vixit, ac demum, morte sua multo ante prædícta, miráculis clara migrávit ad Dóminum.
+[M]{.lettrine}artha, nobílibus et copiósis paréntibus nata, sed Christi Dómini hospítio clárior, post ejus ascénsum in cælum, cum fratre, soróre multísque áliis Christiánis comprehénsa a Judǽis et in navem sine velo ac remígio impósita, <!-- corr: printed impósita. --> Massíliam appulísse tráditur. Eo miráculo et horum prædicatióne Massiliénses et finítimæ gentes in Christum credidérunt. Martha autem, mirábili vitæ sanctitáte et caritáte ómnium Massiliénsium ánimis in sui amórem et admiratiónem addúctis, in locum a viris remótum cum áliquot honestíssimis féminis se recépit; ubi summa cum laude pietátis et prudéntiæ diu vixit, ac demum, morte sua multo ante prædícta, miráculis clara migrávit ad Dóminum.
 
 Te Deum laudámus.
 

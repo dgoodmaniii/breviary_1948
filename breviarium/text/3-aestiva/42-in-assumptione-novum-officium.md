@@ -81,7 +81,7 @@ Qui natus es de Vírgine,
 [Oratio]{#oratio-in-assumptione-novum .oration}
 :::
 
-[O]{.lettrine}mnípotens sempitér <!-- sic: for sempitérne --> Deus, qui Immaculátam Vírginem Maríam, Fílii tui genitrícem, córpore et ánima ad cæléstem glóriam assumpsísti; concéde quǽsumus, ut ad supérna semper inténti, ipsíus glóriæ mereámur esse consórtes. Per eúmdem Dóminum.
+[O]{.lettrine}mnípotens sempitérne <!-- corr: printed sempitér --> Deus, qui Immaculátam Vírginem Maríam, Fílii tui genitrícem, córpore et ánima ad cæléstem glóriam assumpsísti; concéde quǽsumus, ut ad supérna semper inténti, ipsíus glóriæ mereámur esse consórtes. Per eúmdem Dóminum.
 
 [[Complet. de Dominica.]{.rubric}](02-psalterium-dominica.md#psalterium-dominica-ad-completorium)
 
@@ -91,7 +91,7 @@ Qui natus es de Vírgine,
 
 [Invit.]{.invitatory} Veníte adorémus Regem regum, \* Cujus hódie ad æthéreum Virgo Mater assúmpta est cælum.
 
-[Ps. 94]{.psalm} [Veníte, exsultemus.](01-ordinarium.md#psalmus-94) <!-- sic: for exsultémus -->
+[Ps. 94]{.psalm} [Veníte, exsultémus.](01-ordinarium.md#psalmus-94) <!-- corr: printed exsultemus. -->
 
 ::: heading
 [Hymnus]{#hymnus-surge-jam-terris .hymn}
@@ -225,7 +225,7 @@ Attóllite, portæ, cápita vestra, et attóllite vos, fores antíquæ, \* ut in
 
 “Quis est iste rex glóriæ?” \* “Dóminus exercítuum: ipse est rex glóriæ.”
 
-[Ant.]{.antiphon} Benedícta tu in muliéribus, et benedíctus fructus ventris tui- <!-- sic: for tui. -->
+[Ant.]{.antiphon} Benedícta tu in muliéribus, et benedíctus fructus ventris tui. <!-- corr: printed tui- -->
 
 <!-- brev_3-18.pdf p. 50 = p. 5 (booklet of the Assumption) -->[]{#pg-A5}
 
@@ -243,7 +243,7 @@ Attóllite, portæ, cápita vestra, et attóllite vos, fores antíquæ, \* ut in
 
 [V]{.lettrine}ocavítque Dóminus Deus Adam, et dixit ei: Ubi es? Qui ait: Vocem tuam audívi in paradíso; et tímui eo quod nudus essem, et abscóndi me. Cui dixit: Quis enim indicávit tibi quod nudus esses, nisi quod ex ligno de quo præcéperam tibi ne coméderes, comedísti? Dixítque Adam: Múlier, quam dedísti, mihi sóciam, dedit mihi de ligno, et comédi. Et dixit Dóminus Deus ad mulíerem: Quare hoc fecísti? Quæ respóndit: Serpens decépit me, et comédi. Et ait Dóminus Deus ad serpéntem: Quia fecísti hoc, maledíctus es inter ómnia animántia et béstias terræ; super pectus tuum gradiéris, et terram cómedes cunctis diébus vitæ tuæ. Inimicítias ponam inter te et mulíerem, et semen tuum et semen illíus; ipsa cónteret caput tuum, et tu insidiáberis calcáneo ejus.
 
-℟. Vidi speciósam sicut colúmbam, ascendéntum <!-- sic: for ascendéntem --> désuper rivos aquárum, cujus inæstimábilis odor erat nimis in vestiméntis ejus: \* Et sicut dies verni circúmdabant eam flores rosárum et lília convállium. ℣. Quæ est ista quæ ascéndit per desértum sicut vírgula fumi ex aromátibus myrrhæ et thuris? Et.
+℟. Vidi speciósam sicut colúmbam, ascendéntem <!-- corr: printed ascendéntum --> désuper rivos aquárum, cujus inæstimábilis odor erat nimis in vestiméntis ejus: \* Et sicut dies verni circúmdabant eam flores rosárum et lília convállium. ℣. Quæ est ista quæ ascéndit per desértum sicut vírgula fumi ex aromátibus myrrhæ et thuris? Et.
 
 [Bened.]{.blessing} [Unigénitus.](01-ordinarium.md#benedictio-ii)
 
@@ -409,7 +409,7 @@ Et cantábunt, dum chorum ducent: \* “Omnes fontes mei sunt in te.”
 [Lectio vi]{.lesson}
 :::
 
-[Q]{.lettrine}uóniam vero univérsa Ecclésia fidem in corpóream beátæ Maríæ Vírginis Assumptiónem per sæculórum decúrsum manifestávit, et totíus orbis Epíscopi prope unánimi consensióne petiérunt ut hæc véritas, quæ Sacris Lítteris innítitur, Christifidélium ánimis pénitus est ínsita, ceterísque revelátis veritátibus plane cónsona, tamquam divínæ et cátholicæ <!-- sic: for cathólicæ --> fídei dogma definirétur, Pius duodécimus Póntifex Máximus, totíus Ecclésiæ votis ánnuens, státuit hoc Beátæ Maríæ Vírginis privilégium sollémniter renuntiáre. Itaque die prima Novémbris anni máximi Jubilǽi millésimi nongentésimi <!-- brev_3-19.pdf p. 5 = p. 10 (booklet of the Assumption) -->[]{#pg-A10} quinquagésimi, Romæ in foro ad sancti Petri Basílicam paténte, plurimórum Sanctæ Románæ Ecclésiæ Cardinálium atque Episcopórum ex díssitis étiam regiónibus astánte cœtu, coram ingénti Christifidélium multitúdine, univérso cathólico orbe plaudénte, corpóream Beátæ Maríæ Vírginis Assumptiónem in cælum infallíbili oráculo in hæc verba proclamávit: Postquam súpplices étiam atque étiam ad Deum admóvimus preces, ac Veritátis Spíritus lumen invocávimus, ad omnipoténtis Dei glóriam, qui peculiárem benevoléntiam suam Maríæ Vírgini dilargítus est, ad sui Fílii honórem, immortális sæculórum Regis ac peccáti mortísque victóris, ad ejúsdem augústæ Matris augéndam glóriam et ad totíus Ecclésiæ gáudium exsultationémque, auctoritáte Dómini Nostri Jesu Christi, Beatórum Apostolórum Petri et Pauli ac Nostra pronuntiámus, declarámus et definímus divínitus revelátum dogma esse: Immaculátam Deíparam semper Vírginem Maríam, expléto terréstris vitæ cursu, fuísse córpore et ánima ad cæléstem glóriam assúmptam.
+[Q]{.lettrine}uóniam vero univérsa Ecclésia fidem in corpóream beátæ Maríæ Vírginis Assumptiónem per sæculórum decúrsum manifestávit, et totíus orbis Epíscopi prope unánimi consensióne petiérunt ut hæc véritas, quæ Sacris Lítteris innítitur, Christifidélium ánimis pénitus est ínsita, ceterísque revelátis veritátibus plane cónsona, tamquam divínæ et cathólicæ <!-- corr: printed cátholicæ --> fídei dogma definirétur, Pius duodécimus Póntifex Máximus, totíus Ecclésiæ votis ánnuens, státuit hoc Beátæ Maríæ Vírginis privilégium sollémniter renuntiáre. Itaque die prima Novémbris anni máximi Jubilǽi millésimi nongentésimi <!-- brev_3-19.pdf p. 5 = p. 10 (booklet of the Assumption) -->[]{#pg-A10} quinquagésimi, Romæ in foro ad sancti Petri Basílicam paténte, plurimórum Sanctæ Románæ Ecclésiæ Cardinálium atque Episcopórum ex díssitis étiam regiónibus astánte cœtu, coram ingénti Christifidélium multitúdine, univérso cathólico orbe plaudénte, corpóream Beátæ Maríæ Vírginis Assumptiónem in cælum infallíbili oráculo in hæc verba proclamávit: Postquam súpplices étiam atque étiam ad Deum admóvimus preces, ac Veritátis Spíritus lumen invocávimus, ad omnipoténtis Dei glóriam, qui peculiárem benevoléntiam suam Maríæ Vírgini dilargítus est, ad sui Fílii honórem, immortális sæculórum Regis ac peccáti mortísque victóris, ad ejúsdem augústæ Matris augéndam glóriam et ad totíus Ecclésiæ gáudium exsultationémque, auctoritáte Dómini Nostri Jesu Christi, Beatórum Apostolórum Petri et Pauli ac Nostra pronuntiámus, declarámus et definímus divínitus revelátum dogma esse: Immaculátam Deíparam semper Vírginem Maríam, expléto terréstris vitæ cursu, fuísse córpore et ánima ad cæléstem glóriam assúmptam.
 
 ℟. Beáta es, Virgo María, quæ Dóminum portásti, Creatórem mundi: \* Genuísti qui te fecit, et in ætérnum pérmanes Virgo. ℣. Ave, María, grátia plena; Dóminus tecum. Genuísti. Glória Patri. Genuísti.
 
@@ -517,7 +517,7 @@ Reget orbem terrárum cum justítia \* et pópulos cum æquitáte.
 
 [Ant.]{.antiphon} Cantáte Dómino cánticum novum, quia mirabília fecit in te, O María.
 
-℣. María Virgo assúmpta est ad æthéreum thálamum. ℟. In quo Rex regum stelláto sedet solio. <!-- sic: for sólio -->
+℣. María Virgo assúmpta est ad æthéreum thálamum. ℟. In quo Rex regum stelláto sedet sólio. <!-- corr: printed solio. -->
 
 [Pater noster.](01-ordinarium.md#pater-noster) [Absolutio]{.absolution} [A vínculis.](01-ordinarium.md#absolutio-a-vinculis) [Bened.]{.blessing} [Evangélica.](01-ordinarium.md#benedictiones-iii-nocturni)
 
@@ -547,7 +547,7 @@ Reget orbem terrárum cum justítia \* et pópulos cum æquitáte.
 [Lectio viii]{.lesson}
 :::
 
-[Q]{.lettrine}uare nos étiam, qui te Filiúmque tuum amámus, o ter beáta et vere augústa Mater, non póssumus huic præcláræ et incomparábili felicitáti tuæ non ex ánimo gratulári, quandóquidem quæcúmque a Dómino tibi et de te dicta sunt, tam pulchro éxitu concludúntur, ac omni ex parte tandem perficiúntur. Beátæ <!-- sic: for Beáta --> quæ non modo credidísti, sed fídei étiam omnísque virtútis fructum et finem hódie consecúta es, et ejus quem tantópere amásti atque desiderásti, jucundíssimo conspéctu nunc demum pérfrui meruísti. Emanuélem in castéllum mundi hujus intrántem, tanquam hóspitem, hóspita excepísti: hódie ab illo vicíssim in regále suum palátium excíperis, et tanquam mater tali Salomóne digna magnífice primum honoráris.
+[Q]{.lettrine}uare nos étiam, qui te Filiúmque tuum amámus, o ter beáta et vere augústa Mater, non póssumus huic præcláræ et incomparábili felicitáti tuæ non ex ánimo gratulári, quandóquidem quæcúmque a Dómino tibi et de te dicta sunt, tam pulchro éxitu concludúntur, ac omni ex parte tandem perficiúntur. Beáta <!-- corr: printed Beátæ --> quæ non modo credidísti, sed fídei étiam omnísque virtútis fructum et finem hódie consecúta es, et ejus quem tantópere amásti atque desiderásti, jucundíssimo conspéctu nunc demum pérfrui meruísti. Emanuélem in castéllum mundi hujus intrántem, tanquam hóspitem, hóspita excepísti: hódie ab illo vicíssim in regále suum palátium excíperis, et tanquam mater tali Salomóne digna magnífice primum honoráris.
 
 ℟. Beáta es, Virgo María, Dei Génitrix, quæ credidísti Dómino: <!-- brev_3-19.pdf p. 9 = p. 14 (booklet of the Assumption) -->[]{#pg-A14} perfécta sunt in te quæ dicta sunt tibi: ecce exaltáta es super choros Angelórum: \* Intercéde pro nobis ad Dóminum, Deum nostrum. ℣. Ave, María, grátia plena; Dóminus tecum. Intercéde. Glória Patri. Intercéde.
 
@@ -664,10 +664,10 @@ Próvida matrem. Amen.
 ℣. María Virgo assúmpta est ad æthéreum thálamum. ℟. In quo Rex regum stelláto sedet sólio.
 
 ::: heading
-[Ad Nonan]{#in-assumptione-novum-ad-nonam .hour}
+[Ad Nonam]{#in-assumptione-novum-ad-nonam .hour}
 :::
 
-<!-- sic: for Nonam -->
+<!-- corr: printed Ad Nonan -->
 
 [Ant.]{.antiphon} Pulchra es \* et decóra, fília Jerúsalem, terríbilis ut castrórum ácies ordináta.
 
@@ -827,16 +827,16 @@ Tribus honor unus. Amen.
 :::
 
 ::: heading
-[Ex Constitutióne Apostólica Pii Papa XII]{.source}
+[Ex Constitutióne Apostólica Pii Papæ XII]{.source}
 :::
 
-<!-- sic: for Papæ -->
+<!-- corr: printed Papa XII -->
 
 ::: heading
 [Lectio iv]{.lesson}
 :::
 
-[H]{.lettrine}æc ómnia Sanctórum Patrum ac theologórum arguménta considerationésque Sacris Lítteris, tamquam último fundaménto, nitúntur; quæ quidem almam Dei Matrem nobis véluti ante óculos propónunt divíno Fílio suo conjunctíssimam, ejúsque semper participántem <!-- brev_3-19.pdf p. 15 = p. 20 (booklet of the Assumption) -->[]{#pg-A20} sortem. Quámobrem quasi impossíbile vidétur eam cérnere, quæ Christum concépit, péperit, suo lacte áluit, eúmque inter ulnas hábuit pectoríque obstrínxit suo, ab eódem post terréstrem hanc vitam, etsi non ánima, córpore separátam. Cum Redémptor noster Maríæ Fílius sit, haud póterat profécto, útpote divínæ legis observátor perfectíssimus, præter Ætérnum Patrem, Matrem quoque suam dilectíssimam non honoráre. Atqui, cum eam posset tam magno honóre exornáre, ut eam a sepúlchri corruptíone <!-- sic: for corruptióne --> serváret incólumem, id reápse fecísse credéndum est.
+[H]{.lettrine}æc ómnia Sanctórum Patrum ac theologórum arguménta considerationésque Sacris Lítteris, tamquam último fundaménto, nitúntur; quæ quidem almam Dei Matrem nobis véluti ante óculos propónunt divíno Fílio suo conjunctíssimam, ejúsque semper participántem <!-- brev_3-19.pdf p. 15 = p. 20 (booklet of the Assumption) -->[]{#pg-A20} sortem. Quámobrem quasi impossíbile vidétur eam cérnere, quæ Christum concépit, péperit, suo lacte áluit, eúmque inter ulnas hábuit pectoríque obstrínxit suo, ab eódem post terréstrem hanc vitam, etsi non ánima, córpore separátam. Cum Redémptor noster Maríæ Fílius sit, haud póterat profécto, útpote divínæ legis observátor perfectíssimus, præter Ætérnum Patrem, Matrem quoque suam dilectíssimam non honoráre. Atqui, cum eam posset tam magno honóre exornáre, ut eam a sepúlchri corruptióne <!-- corr: printed corruptíone --> serváret incólumem, id reápse fecísse credéndum est.
 
 ℟. Ornátam monílibus fíliam Jerúsalem Dóminus concupívit: \* Et vidéntes eam fíliæ Sion, beatíssimam prædicavérunt, dicéntes: Unguéntum effúsum nomen tuum. ℣. Astitit regína a dextris tuis in vestítu deauráto, circúmdata varietáte. Et.
 
@@ -928,7 +928,7 @@ Te Deum laudámus.
 
 [L]{.lettrine}ætétur Ecclésia tua, Deus, beáti Agapíti Mártyris tui confísa suffrágiis: atque, ejus précibus gloriósis, et devóta permáneat, et secúra consístat. Per Dóminum.
 
-[Vesp. de seq., Com. præced]{.rubric} <!-- sic: for præced. -->
+[Vesp. de seq., Com. præced.]{.rubric} <!-- corr: printed præced -->
 
 ![Ornamental rule](../../images/3-19-18-t1.png){.ornament}
 

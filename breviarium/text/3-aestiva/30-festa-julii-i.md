@@ -88,7 +88,7 @@ Te Deum laudámus.
 
 ℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
-[Ad Magnif.]{.rubric} [Ant.]{.antiphon} Dum esset summus Póntifex, \* terréna non métuit, sed ad cæléstia regna gloriosus <!-- sic: for gloriósus --> migrávit.
+[Ad Magnif.]{.rubric} [Ant.]{.antiphon} Dum esset summus Póntifex, \* terréna non métuit, sed ad cæléstia regna gloriósus <!-- corr: printed gloriosus --> migrávit.
 
 ::: heading
 [Oratio]{.oration}
@@ -226,7 +226,7 @@ Te Deum laudámus.
 
 [F]{.lettrine}ac nos, Dómine Deus, supereminéntem Jesu Christi sciéntiam, spíritu Pauli Apóstoli edíscere; qua beátus Antónius María mirabíliter erudítus, novas in Ecclésia tua clericórum et vírginum famílias congregávit. Per eúmdem Dóminum.
 
-[Et fit Com. præc. diei infra Oct. Ss <!-- sic: for Ss. --> Petri et Pauli App. :]{.rubric}
+[Et fit Com. præc. diei infra Oct. Ss. <!-- corr: printed Ss --> Petri et Pauli App. :]{.rubric}
 
 [Ant.]{.antiphon} Petrus Apóstolus et Paulus Doctor géntium, ipsi nos docuérunt legem tuam, Dómine.
 
@@ -499,7 +499,7 @@ Amen.
 
 [Q]{.lettrine}uod autem ascéndit solus oráre, non ad eum réferas, qui de quinque pánibus quinque míllia saturávit hóminum, excéptis párvulis et muliéribus; sed ad eum, qui, audíta morte Joánnis, secéssit in solitúdinem : non quod persónam Dómini separémus, sed quod ópera ejus inter Deum hominémque divísa sint. Navícula autem in médio mari jactabátur flúctibus. Recte quasi invíti et retractántes Apóstoli a Dómino recésserant, ne, illo absénte, naufrágia sustinérent.
 
-℟. Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam : \* Quorum doctrína fulget Ecclésia, ut sole luna. ℣. Sancti per fidem vicérunt regna : operáti sunt justítiam. — Quórum <!-- sic: for Quorum -->. Glória Patri. Quorum.
+℟. Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam : \* Quorum doctrína fulget Ecclésia, ut sole luna. ℣. Sancti per fidem vicérunt regna : operáti sunt justítiam. — Quorum <!-- corr: printed Quórum -->. Glória Patri. Quorum.
 
 ::: heading
 [Lectio ix]{.lesson}

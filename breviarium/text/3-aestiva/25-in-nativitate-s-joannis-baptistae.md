@@ -196,7 +196,7 @@ Dómini est salus : \* et super pópulum tuum benedíctio tua.
 [Lectio i]{.lesson} [Cap. 1, 1-10]{.citation}
 :::
 
-[V]{.lettrine image="../../images/initials/V.png"}erba Jeremíæ fílii Helcíæ, de sacerdótibus, qui fuérunt in Anathoth, in terra <!-- brev_3-13.pdf p. 49 = p. 649 -->[]{#pg-649} Bénjamin. Quod factum est verbum Dómini ad eum in diébus Josíæ fílii Amon regis Juda, in tertiodécimo anno regni ejus. Et factum est in diébus Jóakim fílii Josíæ regis Juda, usque da <!-- sic: for ad --> consummatiónem undécimi anni Sedecíæ fílii Josíæ regis Juda, usque ad transmigratiónem Jerúsalem, in mense quinto. Et factum est verbum Dómini ad me, dicens : Priúsquam te formárem in útero, novi te : et ántequam exíres de vulva, sanctificávi te, et Prophétam in géntibus dedi te.
+[V]{.lettrine image="../../images/initials/V.png"}erba Jeremíæ fílii Helcíæ, de sacerdótibus, qui fuérunt in Anathoth, in terra <!-- brev_3-13.pdf p. 49 = p. 649 -->[]{#pg-649} Bénjamin. Quod factum est verbum Dómini ad eum in diébus Josíæ fílii Amon regis Juda, in tertiodécimo anno regni ejus. Et factum est in diébus Jóakim fílii Josíæ regis Juda, usque ad <!-- corr: printed da --> consummatiónem undécimi anni Sedecíæ fílii Josíæ regis Juda, usque ad transmigratiónem Jerúsalem, in mense quinto. Et factum est verbum Dómini ad me, dicens : Priúsquam te formárem in útero, novi te : et ántequam exíres de vulva, sanctificávi te, et Prophétam in géntibus dedi te.
 
 ℟. Fuit homo missus a Deo, cui nomen erat Joánnes : \* Hic venit in testimónium, ut testimónium perhibéret de lúmine, et paráret Dómino plebem perféctam. ℣. Erat Joánnes in desérto prǽdicans baptísmum pœniténtiæ. — Hic.
 
@@ -260,7 +260,7 @@ Inténde voci oratiónis meæ, \* Rex meus et Deus meus.
 
 Quóniam ad te orábo : \* Dómine, mane exáudies vocem meam.
 
-Mane astábo tibi et vidébo : \* quóniam non Deus volens uniquitátem <!-- sic: for iniquitátem --> tu es.
+Mane astábo tibi et vidébo : \* quóniam non Deus volens iniquitátem <!-- corr: printed uniquitátem --> tu es.
 
 Neque habitábit juxta te malígnus : \* neque permanébunt injústi ante óculos tuos.
 
@@ -276,7 +276,7 @@ Quóniam non est in ore eórum véritas : \* cor eórum vanum est.
 
 Sepúlcrum patens est guttur eórum, linguis suis dolóse agébant, \* júdica illos, Deus.
 
-Décidant a cogitatiónibus suis, secúndum multitúdinem impietátum eórum expélle os <!-- sic: for eos -->, \* quóniam irritavérunt te, Dómine.
+Décidant a cogitatiónibus suis, secúndum multitúdinem impietátum eórum expélle eos <!-- corr: printed os -->, \* quóniam irritavérunt te, Dómine.
 
 Et læténtur omnes, qui sperant in te, \* in ætérnum exsultábunt : et habitábis in eis.
 
@@ -392,7 +392,7 @@ Quóniam rex sperat in Dómino : \* et in misericórdia Altíssimi non commovéb
 
 Inveniátur manus tua ómnibus inimícis tuis : \* déxtera tua invéniat omnes, qui te odérunt.
 
-Pones eos ut clíbanum ignis in témpore vultus tui : \* Dóminus in ira tua <!-- sic: for sua --> conturbábit eos, et devorábit eos ignis.
+Pones eos ut clíbanum ignis in témpore vultus tui : \* Dóminus in ira sua <!-- corr: printed tua --> conturbábit eos, et devorábit eos ignis.
 
 Fructum eórum de terra perdes : \* et semen eórum a fíliis hóminum.
 

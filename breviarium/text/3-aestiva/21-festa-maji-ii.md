@@ -454,7 +454,7 @@ Te Deum laudámus.
 
 ℣. [Diffúsa est grátia.](54-commune-virginum.md#versus-diffusa-est-gratia)
 
-[Ad Bened.]{.rubric} [Ant.]{.antiphon} Símili <!-- sic: for Símile --> est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa dedit ómnia sua, et comparávit eam.
+[Ad Bened.]{.rubric} [Ant.]{.antiphon} Símile <!-- corr: printed Símili --> est regnum cælórum \* hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa dedit ómnia sua, et comparávit eam.
 
 ::: heading
 [Oratio]{#oratio-s-angelae-mericiae-ad-laudes .oration}

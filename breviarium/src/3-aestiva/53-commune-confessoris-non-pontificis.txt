@@ -32,7 +32,7 @@
 {Si non est dies obitus (quod indicant in Proprio litteræ} m. t. v.{) dicatur}
 
 / Hac die lætus méruit suprémos
-/ Laudis honóres <!-- sic: for honóres. -->
+/ Laudis honóres. <!-- corr: printed honóres -->
 
 / Qui pius, prudens, húmilis, pudícus,
 / Sóbriam duxit sine labe vitam,

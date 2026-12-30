@@ -123,7 +123,7 @@ Soli tibi sit glória. Amen.
 [Lectio ix]{.lesson}
 :::
 
-[J]{.lettrine}uliána, ex nóbili Falconéria família, ab incunábulis, vagiéntibus lábiis suavíssima Jesu et Maríæ nómina ultro proférre audíta est. Expléto nondum décimo quinto ætátis anno, re familiári, licet opulénta, terrenísque núptiis posthábitis, Deo virginitátem in mánibus divi Philíppi Benítii solémniter vovit, et ab eo ómnium prima religiósum Mantellatárum, quas vocant, hábitum sumpsit. Cum vero ejus exémplum plúrimæ ex nobilióribus féminis sequeréntur, et mater fíliæ sese instituéndam dedísset, Juliána órdinem Mantellatárum instítuit. Mira humilitáte, assíduo oratiónis stúdio, singulári abstinéntia excélluit. Cum ob advérsam valetúdinem cibum cápere ac retinére nullo modo posset, ideóque ab Eucharística mensa arcerétur, sacerdótem rogávit, ut allátum divínum Panem, quem ore súmere nequíbat, pectóri <!-- sic: for péctori --> saltem extérius admovéret. Quod cum sacérdos præstitísset, íllico divínus Panis dispáruit, et Juliána ridénti vultu exspirávit.
+[J]{.lettrine}uliána, ex nóbili Falconéria família, ab incunábulis, vagiéntibus lábiis suavíssima Jesu et Maríæ nómina ultro proférre audíta est. Expléto nondum décimo quinto ætátis anno, re familiári, licet opulénta, terrenísque núptiis posthábitis, Deo virginitátem in mánibus divi Philíppi Benítii solémniter vovit, et ab eo ómnium prima religiósum Mantellatárum, quas vocant, hábitum sumpsit. Cum vero ejus exémplum plúrimæ ex nobilióribus féminis sequeréntur, et mater fíliæ sese instituéndam dedísset, Juliána órdinem Mantellatárum instítuit. Mira humilitáte, assíduo oratiónis stúdio, singulári abstinéntia excélluit. Cum ob advérsam valetúdinem cibum cápere ac retinére nullo modo posset, ideóque ab Eucharística mensa arcerétur, sacerdótem rogávit, ut allátum divínum Panem, quem ore súmere nequíbat, péctori <!-- corr: printed pectóri --> saltem extérius admovéret. Quod cum sacérdos præstitísset, íllico divínus Panis dispáruit, et Juliána ridénti vultu exspirávit.
 
 Te Deum laudámus.
 
@@ -315,7 +315,7 @@ Te Deum laudámus.
 
 ℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
-[Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, seve <!-- sic: for serve --> bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
+[Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve <!-- corr: printed seve --> bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
 
 ::: heading
 [Oratio]{#oratio-s-aloisii-gonzagae-ad-laudes .oration}

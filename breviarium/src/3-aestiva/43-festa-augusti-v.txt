@@ -103,9 +103,9 @@ Ant: Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
 
 = lesson: Lectio iv
 
-^^H^yacínthus Polónus, nobílibus et christiánis paréntibus, in Camiénsi villa episcopátus Vratislaviénsis natus est. A puerítia lítteris instrúctus, post datam ⟦901⟧ jurisprudéntiæ et sacris lítteris óperam, inter canónicos Cracoviénses adscítus, insígni morum pietáte et summa eruditióne cétetos <!-- sic: for céteros --> antecélluit. Romæ in Prædicatórum órdinem ab ipso institutóre sancto Domínico adscríptus, perféctam vivéndi ratiónem, quam ab ipso didícerat, usque ad finem vitæ sanctíssime retínuit. Virginitátem perpétuo cóluit; modéstiam, patiéntiam, humilitátem, abstinéntiam ceterásque virtútes, ut certum religiósæ vitæ patrimónium, adamávit.
+^^H^yacínthus Polónus, nobílibus et christiánis paréntibus, in Camiénsi villa episcopátus Vratislaviénsis natus est. A puerítia lítteris instrúctus, post datam ⟦901⟧ jurisprudéntiæ et sacris lítteris óperam, inter canónicos Cracoviénses adscítus, insígni morum pietáte et summa eruditióne céteros <!-- corr: printed cétetos --> antecélluit. Romæ in Prædicatórum órdinem ab ipso institutóre sancto Domínico adscríptus, perféctam vivéndi ratiónem, quam ab ipso didícerat, usque ad finem vitæ sanctíssime retínuit. Virginitátem perpétuo cóluit; modéstiam, patiéntiam, humilitátem, abstinéntiam ceterásque virtútes, ut certum religiósæ vitæ patrimónium, adamávit.
 
-℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : * Et dedit illi claritátem ætérnam. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum. <!-- sic: for regnum --> Dei. — Et.
+℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : * Et dedit illi claritátem ætérnam. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum <!-- corr: printed regnum. --> Dei. — Et.
 
 = lesson: Lectio v
 

@@ -332,7 +332,7 @@ Te Deum laudámus.
 
 ℣. [Diffúsa est grátia.](#versus-diffusa-est-gratia)
 
-{Ad Bened.} Ant: Símili <!-- sic: for Símile --> est regnum cælórum * hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa dedit ómnia sua, et comparávit eam.
+{Ad Bened.} Ant: Símile <!-- corr: printed Símili --> est regnum cælórum * hómini negotiatóri quærénti bonas margarítas : invénta una pretiósa dedit ómnia sua, et comparávit eam.
 
 = oration: Oratio #oratio-s-angelae-mericiae-ad-laudes
 

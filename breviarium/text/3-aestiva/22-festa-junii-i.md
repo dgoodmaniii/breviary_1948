@@ -38,7 +38,7 @@ Te Deum laudámus.
 [Oratio]{.oration}
 :::
 
-[D]{.lettrine}eus, qui nos ánnua beatórum Mártyrum tuórum Marcellíni, Petri atque Erásmi solemnitáte lætíficas : præsta, quǽsumus; ut, quorum gaudémus méritis, accendámur. <!-- sic: for accendámur --> exémplis. Per Dóminum.
+[D]{.lettrine}eus, qui nos ánnua beatórum Mártyrum tuórum Marcellíni, Petri atque Erásmi solemnitáte lætíficas : præsta, quǽsumus; ut, quorum gaudémus méritis, accendámur <!-- corr: printed accendámur. --> exémplis. Per Dóminum.
 
 <!-- brev_3-12.pdf p. 43 = p. 593 -->[]{#pg-593}
 
@@ -300,7 +300,7 @@ Te Deum laudámus.
 
 Te Deum laudámus.
 
-[In III Noctuno <!-- sic: for Nocturno --> Homilia in Ev.]{.rubric} [Homo péregre, [de Communi Conf. Pont. 1 loco. [80]]{.rubric}](52-commune-confessoris-pontificis.md#homilia-homo-peregre)
+[In III Nocturno <!-- corr: printed Noctuno --> Homilia in Ev.]{.rubric} [Homo péregre, [de Communi Conf. Pont. 1 loco. [80]]{.rubric}](52-commune-confessoris-pontificis.md#homilia-homo-peregre)
 
 ::: heading
 [AD LAUDES]{#s-norberti-ad-laudes .hour}
@@ -554,7 +554,7 @@ Te Deum laudámus.
 [Lectio vii]{.lesson} [Cap. 10, 16-22]{.citation}
 :::
 
-[I]{.lettrine}n illo témpore : Dixit Jesus discípulis suis : Ecce ego mitto vos sicut oves in médio luporum <!-- sic: for lupórum -->. Et réliqua.
+[I]{.lettrine}n illo témpore : Dixit Jesus discípulis suis : Ecce ego mitto vos sicut oves in médio lupórum <!-- corr: printed luporum -->. Et réliqua.
 
 ::: heading
 [Homilía sancti Joánnis Chrysóstomi]{.source}
@@ -572,7 +572,7 @@ Te Deum laudámus.
 
 [J]{.lettrine}am vero, ut intélligant novum hoc esse belli genus et insólitum præliándi morem, cum illos nudos mítteret, una indútos túnica, sine cálceis, absque virga et absque zona et pera, et ab excipiéntibus ali jubéret, non fecit hic dicéndi finem, sed inexplicábilem virtútem suam próferens, Etiam sic eúntes, inquit, mansuetúdinem tamen óvium osténdite, quamvis ad lupos itúri, nec simplíciter ad lupos, sed étiam in médio lupórum : (neque vero óvium tantum mansuetúdinem habére jubet, sed étiam colúmbæ simplicitátem); sic enim virtútem meam máxime osténdam, cum ab óvibus lupi superabúntur; et quamvis illæ sint in médio lupórum, et innúmeris mórsibus laceréntur, non modo non consúmptæ fúerint, verum étiam illos in sui natúram transmutáverint.
 
-℟. Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam : \* Quorum doctrína fulget Ecclésia, ut sole luna. ℣. Sancti per fidem vicérunt regna : operáti sunt justítiam. — Quórum <!-- sic: for Quorum -->. Glória Patri. Quorum.
+℟. Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam : \* Quorum doctrína fulget Ecclésia, ut sole luna. ℣. Sancti per fidem vicérunt regna : operáti sunt justítiam. — Quorum <!-- corr: printed Quórum -->. Glória Patri. Quorum.
 
 ::: heading
 [Lectio ix]{.lesson}

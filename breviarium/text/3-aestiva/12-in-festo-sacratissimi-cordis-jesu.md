@@ -530,7 +530,7 @@ Et reddet illis iniquitátem ipsórum : et in malítia eórum dispérdet eos : \
 [Lectio vi]{.lesson}
 :::
 
-[A]{.lettrine}nno tandem millésimo septingentésimo sexagésimo quinto, Clemens décimus tértius Póntifex Máximus offícium et missam in honórem Sacratíssimi Cordis Jesu approbávit; Pius vero nonus festum ad univérsam Ecclésiam exténdit. Exínde, cultus Sacratíssimi Cordis, quasi flumen exúndans, prólutis impediméntis ómnibus, per totum se orbem effúdit et, novo illucescénte sǽculo, jubilǽo indícto, Leo décimus tértius humánum genus univérsum Sacratíssimo Cordi devótum vóluit. Quæ consecrátio, in ómnibus quidem cathólici orbis ecclésiis, sollémni ritu perácta, ingens áttulit devotiónis hujus increméntum, et ad eam non solum pópulos, verum étiam singuláres famílias addúxit, quæ Divíno Cordi innumerábiles se dévovent, regióque ejus império subjíciunt. Dénique, Pius undécimus Póntifex Máximus, quo plénius festi sollémnitas pópuli christiáni devotióni tam late paténti respóndéret <!-- sic: for respondéret -->, Sacratíssimi Cordis Jesu festum ad ritum dúplicem primæ classis cum octáva evéxit; ac prætérea, ut violáta jura Christi summi Regis ac Dómini amantíssimi resarciréntur, populorúmque peccáta defleréntur, eódem festo die piaculárem precatiónem in <!-- brev_3-8.pdf p. 5 = p. 355 -->[]{#pg-355} ómnibus christiáni orbis templis quotánnis recitándam mandávit.
+[A]{.lettrine}nno tandem millésimo septingentésimo sexagésimo quinto, Clemens décimus tértius Póntifex Máximus offícium et missam in honórem Sacratíssimi Cordis Jesu approbávit; Pius vero nonus festum ad univérsam Ecclésiam exténdit. Exínde, cultus Sacratíssimi Cordis, quasi flumen exúndans, prólutis impediméntis ómnibus, per totum se orbem effúdit et, novo illucescénte sǽculo, jubilǽo indícto, Leo décimus tértius humánum genus univérsum Sacratíssimo Cordi devótum vóluit. Quæ consecrátio, in ómnibus quidem cathólici orbis ecclésiis, sollémni ritu perácta, ingens áttulit devotiónis hujus increméntum, et ad eam non solum pópulos, verum étiam singuláres famílias addúxit, quæ Divíno Cordi innumerábiles se dévovent, regióque ejus império subjíciunt. Dénique, Pius undécimus Póntifex Máximus, quo plénius festi sollémnitas pópuli christiáni devotióni tam late paténti respondéret <!-- corr: printed respóndéret -->, Sacratíssimi Cordis Jesu festum ad ritum dúplicem primæ classis cum octáva evéxit; ac prætérea, ut violáta jura Christi summi Regis ac Dómini amantíssimi resarciréntur, populorúmque peccáta defleréntur, eódem festo die piaculárem precatiónem in <!-- brev_3-8.pdf p. 5 = p. 355 -->[]{#pg-355} ómnibus christiáni orbis templis quotánnis recitándam mandávit.
 
 ℟. Omnes gentes quascúmque fecísti vénient \* Et adorábunt coram te, Dómine. ℣. Et glorificábunt nomen tuum quóniam magnus es tu, et fáciens mirabília. — Et adorábunt. Glória Patri. Et adorábunt.
 
@@ -546,7 +546,7 @@ Et reddet illis iniquitátem ipsórum : et in malítia eórum dispérdet eos : \
 
 [D]{.lettrine image="../../images/initials/D.png"}óminus regnávit, exsúltet terra : \* læténtur ínsulæ multæ.
 
-Nubes, et cáligo <!-- sic: for calígo --> in circúitu ejus : \* justítia, et judícium corréctio sedis ejus.
+Nubes, et calígo <!-- corr: printed cáligo --> in circúitu ejus : \* justítia, et judícium corréctio sedis ejus.
 
 Ignis ante ipsum præcédet, \* et inflammábit in circúitu inimícos ejus.
 
@@ -580,7 +580,7 @@ Lætámini, justi, in Dómino : \* et confitémini memóriæ sanctificatiónis e
 
 [C]{.lettrine}antáte Dómino cánticum novum : \* quia mirabília fecit.
 
-Salvábit <!-- sic: for Salvávit --> sibi déxtera ejus : \* et bráchium sanctum ejus.
+Salvávit <!-- corr: printed Salvábit --> sibi déxtera ejus : \* et bráchium sanctum ejus.
 
 Notum fecit Dóminus salutáre suum : \* in conspéctu géntium revelávit justítiam suam.
 

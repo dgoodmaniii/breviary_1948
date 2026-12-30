@@ -62,7 +62,7 @@ Dómine, in unióne illíus divínæ intentiónis, qua ipse in terris laudes Deo
 
 []{#deus-in-adjutorium}℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína.
 
-[]{#gloria-patri}Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Allelúia. <!-- sic: for Allelúja -->
+[]{#gloria-patri}Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Allelúja. <!-- corr: printed Allelúia. -->
 
 [Postea dicitur conveniens Invitatorium, quod ante Psalmum bis integrum recitatur, et ad singulos ejusdem Psalmi versus vel integrum vel dimidiatum ab Asterisco \* alternis vicibus, ut infra, repetitur.]{.rubric}
 
@@ -1060,7 +1060,7 @@ Orémus.
 [In Officio dominicali]{.variant}
 :::
 
-[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu. <!-- sic: full stop, for a comma --> Capitulum, Hymnus et Versus ad I Vesperas [e Sabbato](08-psalterium-sabbato.md#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
+[In omnibus Dominicis, extra Octavas Ssmi Corporis Christi ac Sacrat. Cordis Jesu, <!-- corr: printed Jesu. --> Capitulum, Hymnus et Versus ad I Vesperas [e Sabbato](08-psalterium-sabbato.md#psalterium-sabbato-ad-vesperas), ad II Vesperas [e Dominica](02-psalterium-dominica.md#psalterium-dominica-ad-vesperas), ut in Psalterio.]{.rubric}
 
 ::: heading
 [In Officio feriali]{.variant}

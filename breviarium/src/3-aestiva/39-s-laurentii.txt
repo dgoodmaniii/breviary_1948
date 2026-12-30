@@ -284,7 +284,7 @@ Quid est homo, quod memor es ejus? * aut fílius hóminis, quóniam vísitas eum
 
 Minuísti eum paulo minus ab Angelis, glória et honóre coronásti eum : * et constituísti eum super ópera mánuum tuárum.
 
-Omnia subjecísti sub pédibus ejus, * oves et boves univérsas : ínsuper et pécóra <!-- sic: for pécora --> campi.
+Omnia subjecísti sub pédibus ejus, * oves et boves univérsas : ínsuper et pécora <!-- corr: printed pécóra --> campi.
 
 Vólucres cæli, et pisces maris, * qui perámbulant sémitas maris.
 
@@ -325,7 +325,7 @@ Ant: Strinxérunt * córporis membra pósita super cratículam : subjiciéntibus
 
 Qui ingréditur sine mácula, * et operátur justítiam :
 
-Quo <!-- sic: for Qui --> lóquitur veritátem in corde suo, * qui non egit dolum in lingua sua :
+Qui <!-- corr: printed Quo --> lóquitur veritátem in corde suo, * qui non egit dolum in lingua sua :
 
 Nec fecit próximo suo malum, * et oppróbrium non accépit advérsus próximos suos.
 
@@ -361,7 +361,7 @@ A resisténtibus déxteræ tuæ custódi me, * ut pupíllam óculi.
 
 Sub umbra alárum tuárum prótege me : * a fácie impiórum qui me afflixérunt.
 
-Inimíci mei ánimam meam circumdedérunt, ádipem suum concludérunt <!-- sic: for conclusérunt --> : * os eórum locútum est supérbiam.
+Inimíci mei ánimam meam circumdedérunt, ádipem suum conclusérunt <!-- corr: printed concludérunt --> : * os eórum locútum est supérbiam.
 
 Projiciéntes me nunc circumdedérunt me : * óculos suos statuérunt declináre in terram.
 

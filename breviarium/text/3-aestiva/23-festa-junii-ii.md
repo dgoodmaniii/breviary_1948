@@ -500,7 +500,7 @@ Te Deum laudámus.
 
 ℣. [Justum dedúxit.](52-commune-confessoris-pontificis.md#versus-justum-deduxit)
 
-[Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gaúdium <!-- sic: for gáudium --> Dómini tui.
+[Ad Bened.]{.rubric} [Ant.]{.antiphon} Euge, serve bone \* et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium <!-- corr: printed gaúdium --> Dómini tui.
 
 ::: heading
 [Oratio]{#oratio-s-ephraem-syri-ad-laudes .oration}

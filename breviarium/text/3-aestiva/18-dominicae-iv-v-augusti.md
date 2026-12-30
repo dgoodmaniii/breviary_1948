@@ -128,7 +128,7 @@
 
 ℟. Inítium sapiéntiæ timor Dómini : \* Intelléctus bonus ómnibus faciéntibus eum; laudátio ejus <!-- brev_3-11.pdf p. 18 = p. 518 -->[]{#pg-518} manet in sǽculum sǽculi. ℣. Diléctio illíus custódia legum est : quia omnis sapiéntia timor Dómini. — Intelléctus bonus ómnibus faciéntibus eum; laudátio ejus manet in sǽculum sǽculi.
 
-[In Octavis et Festis ritus simplicis :]{.rubric} Glória Patri. Intélléctus. <!-- sic: for Intelléctus -->
+[In Octavis et Festis ritus simplicis :]{.rubric} Glória Patri. Intelléctus. <!-- corr: printed Intélléctus. -->
 
 ::: heading
 [Lectio iii]{.lesson}

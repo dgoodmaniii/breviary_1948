@@ -40,7 +40,7 @@ Scándere sedes.
 [Si non est dies obitus (quod indicant in Proprio litteræ]{.rubric} m. t. v.[) dicatur]{.rubric}
 
 Hac die lætus méruit suprémos \
-Laudis honóres <!-- sic: for honóres. -->
+Laudis honóres. <!-- corr: printed honóres -->
 
 Qui pius, prudens, húmilis, pudícus, \
 Sóbriam duxit sine labe vitam, \

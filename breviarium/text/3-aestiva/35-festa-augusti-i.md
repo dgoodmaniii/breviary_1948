@@ -244,7 +244,7 @@ Te Deum laudámus.
 [Oratio 20 in Machabæos]{.citation}
 :::
 
-[Q]{.lettrine}uidnam Machabǽi? Horum enim nómine dies festus præsénti frequéntia celebrátur. Qui, etsi apud multos non sunt in honóre, quod illud certámen post Christum non suscepérunt; tamen digni sunt qui ab ómnibus honoréntur, quia pro pátriis légibus et institútis fortes constantésque se præbuérunt. Nam qui martýrium subiére ante Christi passiónem, quid factúri erant, si post Christum persecutiónem passi fuíssent, ejúsque mortem, nostræ salútis causa suscéptam, ad imitándum propósitam habuíssent? Quorum enim, nullo propósito exémplo, talis tántaque virtus fuit; an non ii, exémplum illud intuéntes, fórtius in certámen descendíssent? Quin étiam mýstica quædam et occúlta rátio, mihi quidem atque ómnibus Dei amatóribus valde probábilis, est, <!-- sic: for probábilis est, --> néminem eórum qui ante Christi advéntum martýrio consummáti sunt, id sine fide in Christum cónsequi potuísse.
+[Q]{.lettrine}uidnam Machabǽi? Horum enim nómine dies festus præsénti frequéntia celebrátur. Qui, etsi apud multos non sunt in honóre, quod illud certámen post Christum non suscepérunt; tamen digni sunt qui ab ómnibus honoréntur, quia pro pátriis légibus et institútis fortes constantésque se præbuérunt. Nam qui martýrium subiére ante Christi passiónem, quid factúri erant, si post Christum persecutiónem passi fuíssent, ejúsque mortem, nostræ salútis causa suscéptam, ad imitándum propósitam habuíssent? Quorum enim, nullo propósito exémplo, talis tántaque virtus fuit; an non ii, exémplum illud intuéntes, fórtius in certámen descendíssent? Quin étiam mýstica quædam et occúlta rátio, mihi quidem atque ómnibus Dei amatóribus valde probábilis est, <!-- corr: printed probábilis, est, --> néminem eórum qui ante Christi advéntum martýrio consummáti sunt, id sine fide in Christum cónsequi potuísse.
 
 Te Deum laudámus.
 
@@ -728,7 +728,7 @@ Nunc, et per omne sǽculum. Amen.
 
 [[Capit.]{.capitulum} Stéphanus autem, [ut supra.]{.rubric}](#in-inventione-s-stephani-capitulum-stephanus-autem)
 
-℟. [br.]{.responsory} Glória et honóre \* Coronásti eum, Dómine, <!-- sic: for Dómine. --> Glória et. ℣. Et constituísti eum super ópera mánuum tuárum. Coronásti. Glória Patri. Glória et.
+℟. [br.]{.responsory} Glória et honóre \* Coronásti eum, Dómine. <!-- corr: printed Dómine, --> Glória et. ℣. Et constituísti eum super ópera mánuum tuárum. Coronásti. Glória Patri. Glória et.
 
 ℣. Posuísti, Dómine, super caput ejus. ℟. Corónam de lápide pretióso.
 
@@ -742,7 +742,7 @@ Nunc, et per omne sǽculum. Amen.
 
 [S]{.lettrine}urrexérunt autem quidam de synagóga, quæ appellátur Libertinórum, et Cyrenénsium, et Alexandrinórum, et eórum qui erant a Cilícia, et Asia, disputántes cum Stéphano : et non póterant resístere sapiéntiæ, et Spirítui qui loquebátur.
 
-℟. [br.]{.responsory} Posuísti, Dómine, \* Super caput ejus. Posuísti. ℣. Corónam de lápide pretiósa. <!-- sic: for pretióso. --> Super. Glória Patri. Posuísti.
+℟. [br.]{.responsory} Posuísti, Dómine, \* Super caput ejus. Posuísti. ℣. Corónam de lápide pretióso. <!-- corr: printed pretiósa. --> Super. Glória Patri. Posuísti.
 
 ℣. Magna est glória ejus in salutári tuo. ℟. Glóriam et magnum decórem impónes super eum.
 

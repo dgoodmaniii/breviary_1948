@@ -400,7 +400,7 @@ Etenim corréxit orbem terræ qui non commovébitur : * judicábit pópulos in �
 
 Tunc exsultábunt ómnia ligna silvárum a fácie Dómini, quia venit : * quóniam venit judicáre terram.
 
-Judicábit orbem terræ in æquitáte, * et pópulos in veritáte tua. <!-- sic: for sua -->
+Judicábit orbem terræ in æquitáte, * et pópulos in veritáte sua. <!-- corr: printed tua. -->
 
 Ant: Cantáte Dómino, et benedícite nómini ejus.
 
@@ -770,7 +770,7 @@ Ant: Laudáte Dóminum, quia benígnus est, et in servis suis deprecábitur.
 
 ℣. Repléti sumus mane misericórdia tua. ℟. Exsultávimus, et delectáti sumus.
 
-{Ad Bened.} Ant: Eréxit nobis * Dóminus cornu salútis in domo David, púeri tui. <!-- sic: p. 108 has sui -->
+{Ad Bened.} Ant: Eréxit nobis * Dóminus cornu salútis in domo David, púeri sui. <!-- corr: printed púeri tui. -->
 
 {Expleto Cantico ac repetita Antiphona, dicuntur sequentes}
 
@@ -944,7 +944,7 @@ Ant: Deus meus, in te confído, non erubéscam.
 
 [Confíteor. Misereátur. Indulgéntiam.](#confessio-ad-primam)
 
-℣. Dignáre, Dómine, die isto. ℟. Sine peccáto nos custódire <!-- sic: for custodíre -->. ℣. Miserére nostri, Dómine. ℟. Miserére nostri. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+℣. Dignáre, Dómine, die isto. ℟. Sine peccáto nos custodíre <!-- corr: printed custódire -->. ℣. Miserére nostri, Dómine. ℟. Miserére nostri. ℣. Fiat misericórdia tua, Dómine, super nos. ℟. Quemádmodum sperávimus in te. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
 ℣. Dóminus vobíscum.
 
@@ -986,9 +986,9 @@ Orémus.
 
 ^D^óminus autem dírigat corda et córpora nostra in caritáte Dei, et patiéntia Christi. [Tu autem.](#tu-autem-domine)
 
-= section: E Proprio de Tempore
+= section: E Proprio Sanctorum
 
-<!-- sic: for E Proprio Sanctorum -->
+<!-- corr: printed de Tempore -->
 
 = feast: Pro Oct. S. Joannis Bapt.
 
@@ -1667,7 +1667,7 @@ Ant: Salva nos, Dómine, vigilántes, custódi nos dormiéntes : ut vigilémus c
 
 ℣. Benedicámus Dómino.
 
-{ben|Bendictio} <!-- sic: for Benedictio --> Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus. ℟. Amen.
+{ben|Benedictio} <!-- corr: printed Bendictio --> Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus. ℟. Amen.
 
 [{Antiphona finalis B. M. V.}](#antiphonae-finales)
 

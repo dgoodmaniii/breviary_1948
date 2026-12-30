@@ -4,7 +4,7 @@
 
 [Sicubi recitentur in Choro, congrue dicuntur post Matutinum et Laudes diei flexis genibus, dicto]{.rubric} Benedicámus Dómino [et]{.rubric} Deo grátias; [extra Chorum pro temporis opportunitate.]{.rubric}
 
-[Litaniæ similiter, quando dicendæ sunt sine Psalmis Pænitentialibus, dicuntur, extra Processionem, flexis genibus in Choro post Matutinum et Laudes diei, dicto]{.rubric} Benedicámus Dómino [et]{.rubric} Deo <!-- brev_3-25.pdf p. 23 = p. [229] -->[]{#pg-C229} grátias; [extra Chorum vero pro temporis opportunitate. Sed neque in Choro neque extra Chorum anticipari possunt de sero]{.rubric} <!-- sic: no full stop -->
+[Litaniæ similiter, quando dicendæ sunt sine Psalmis Pænitentialibus, dicuntur, extra Processionem, flexis genibus in Choro post Matutinum et Laudes diei, dicto]{.rubric} Benedicámus Dómino [et]{.rubric} Deo <!-- brev_3-25.pdf p. 23 = p. [229] -->[]{#pg-C229} grátias; [extra Chorum vero pro temporis opportunitate. Sed neque in Choro neque extra Chorum anticipari possunt de sero.]{.rubric} <!-- corr: printed sero -->
 
 [Ant.]{.antiphon} [Ne reminiscáris.](#ant-septem-psalmi-paenitentiales-1-ne-reminiscaris)
 

@@ -596,7 +596,7 @@ Te Deum laudámus.
 [Lectio ix]{.lesson}
 :::
 
-[C]{.lettrine}ui mox, Ephphetha, id est, Adaperíre dícitur : et statim apértæ sunt aures ejus, et solútum est vínculus <!-- sic: for vínculum --> linguæ ejus. Qua in re notándum est, quia propter clausas aures dictum est, Adaperíre. Sed cui aures cordis ab obediéndum <!-- sic: for ad obediéndum --> apértæ fúerint, ex subsequénti procul dúbio étiam linguæ ejus vínculum sólvitur; ut bona, quæ ipse fécerit, étiam faciénda áliis loquátur. Ubi bene ádditur : Et loquebátur recte. Ille enim recte lóquitur, qui prius obediéndo fécerit, quæ loquéndo ádmonet esse faciénda.
+[C]{.lettrine}ui mox, Ephphetha, id est, Adaperíre dícitur : et statim apértæ sunt aures ejus, et solútum est vínculum <!-- corr: printed vínculus --> linguæ ejus. Qua in re notándum est, quia propter clausas aures dictum est, Adaperíre. Sed cui aures cordis ad obediéndum <!-- corr: printed ab obediéndum --> apértæ fúerint, ex subsequénti procul dúbio étiam linguæ ejus vínculum sólvitur; ut bona, quæ ipse fécerit, étiam faciénda áliis loquátur. Ubi bene ádditur : Et loquebátur recte. Ille enim recte lóquitur, qui prius obediéndo fécerit, quæ loquéndo ádmonet esse faciénda.
 
 Te Deum laudámus.
 
@@ -728,7 +728,7 @@ Te Deum laudámus.
 [Liber 2 quæst. Evang. cap. 40]{.citation}
 :::
 
-[D]{.lettrine}e decem leprósis, quos Dóminus ita mundávit, cum ait : Ite, osténdite vos sacerdótibus; quæri potest, cur eos ad sacerdótes míserit, ut, cum irent, mundaréntur. Nullum enim eórum, quibus hæc corporália benefícia prǽstitit, invenítur misísse ad sacerdótes, nisi leprósos. Nam et illum a lepra mundáverat, cui dixit : Vade, osténde te sacerdótibus, et offer pro te sacrifícium, quod præcépit Móyses, in testimónium illis. Quæréndum igitur <!-- sic: for ígitur --> est, quid ipsa lepra signíficet : non enim sanáti, sed mundáti dicúntur, qui ea caruérunt. Colóris quippe vítium est, non valetúdinis, aut integritátis sénsuum atque membrórum.
+[D]{.lettrine}e decem leprósis, quos Dóminus ita mundávit, cum ait : Ite, osténdite vos sacerdótibus; quæri potest, cur eos ad sacerdótes míserit, ut, cum irent, mundaréntur. Nullum enim eórum, quibus hæc corporália benefícia prǽstitit, invenítur misísse ad sacerdótes, nisi leprósos. Nam et illum a lepra mundáverat, cui dixit : Vade, osténde te sacerdótibus, et offer pro te sacrifícium, quod præcépit Móyses, in testimónium illis. Quæréndum ígitur <!-- corr: printed igitur --> est, quid ipsa lepra signíficet : non enim sanáti, sed mundáti dicúntur, qui ea caruérunt. Colóris quippe vítium est, non valetúdinis, aut integritátis sénsuum atque membrórum.
 
 ℟. Dómine, pater et Deus vitæ meæ, ne derelínquas me in cogitátu malígno : extolléntiam oculórum meórum ne déderis mihi, et desidérium malígnum avérte a me, Dómine; aufer a me concupiscéntiam, \* Et ánimo irreverénti et infruníto ne tradas me, Dómine. ℣. Ne derelínquas me, Dómine, ne accréscant ignorántiæ meæ, nec multiplicéntur delícta mea. — Et.
 

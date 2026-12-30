@@ -258,7 +258,7 @@ Ant: Fili, * præbe mihi cor tuum et óculi tui custódiant vias meas.
 
 = capitulum: Capitulum ; citation: 1 Petri 5, 6-7
 
-^C^aríssimi, humiliámini sub poténti manu Dei, ut vos exáltet in témpore visitatiónis; omnem sollicitúdinem vestram projiciéntes in eum, quóniam ipsi cura est de nobis <!-- sic: for vobis -->.
+^C^aríssimi, humiliámini sub poténti manu Dei, ut vos exáltet in témpore visitatiónis; omnem sollicitúdinem vestram projiciéntes in eum, quóniam ipsi cura est de vobis <!-- corr: printed nobis -->.
 
 [{Hymnus} En ut supérba, {ut supra. 362}](#hymnus-en-ut-superba-criminum-in-ii-vesperis)
 
@@ -272,7 +272,7 @@ Ant: Fili, * præbe mihi cor tuum et óculi tui custódiant vias meas.
 
 {Et fit Commemoratio sequentis diei infra Octavam :}
 
-Ant: Ignem veni míttere in terram, et quid volo nisi ut accedéntur <!-- sic: for accendátur -->?
+Ant: Ignem veni míttere in terram, et quid volo nisi ut accendátur <!-- corr: printed accedéntur -->?
 
 ℣. Tóllite jugum meum super vos et díscite a me. ℟. Quia mitis sum et húmilis Corde.
 
@@ -498,7 +498,7 @@ Ant: Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérun
 
 ^I^n illo témpore : Judǽi, quóniam parascéve erat, ut non remanérent in cruce córpora sábbato, erat enim magnus dies ille sábbati, rogavérunt Pilátum, ut frangeréntur eórum crura et tolleréntur. Et réliqua.
 
-= source: Homília <!-- sic: for Homilía --> sancti Petri Canísii presbýteri
+= source: Homilía <!-- corr: printed Homília --> sancti Petri Canísii presbýteri
 = citation: Exhortationes domesticæ Med. 6-7
 
 ^^D^iligénter tecum ánimo versa, quam ineffábilis fúerit illa cáritas qua Deus summus, in máximis Cordis angústiis et totíus mundi oppróbriis, pro te vilíssimo vermículo illam crucis acerbíssimam mortem ⟦388⟧ perpéssus fúerat. Advérte ut summam Christus Servátor suis liberalitátem ómnibus exhíbuit. Aliquándo enim in médio pópuli stans, ita clamábat : Si quis sitit véniat ad me et bibat : parátum se osténdens ómnibus ómnium necessitátibus subveníre. Consideráto ut liberalíssime tibi Cordis sui pretiósum sánguinem propinávit, quando, sacro látere apérto, quidquid relíquum erat in córpore sánguinis profúdit.
@@ -637,7 +637,7 @@ Ant: Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérun
 
 ^E^go vero fidénter quod ex me mihi déest, usúrpo mihi ex viscéribus Dómini, quóniam misericórdiæ áffluunt; nec desunt forámina, per quæ éffluant. Fodérunt manus ejus et pedes, latúsque láncea foravérunt; et per has rimas licet mihi súgere mel de petra, oleúmque de saxo duríssimo; id est gustáre et vidére quóniam suávis est Dóminus. Cogitábat cogitatiónes pacis, et ego nesciébam. Quis enim cognóvit sensum Dómini? aut quis consiliárius ejus fuit? At clavis réserans, clavus pénetrans factus est mihi ut vídeam voluntátem Dómini. Quidni vídeam per forámen? Clamat clavus, clamat vulnus, quod vere Deus sit in Christo mundum reconcílians sibi.
 
-℟. Confíteor tibi, Pater, Dómini <!-- sic: for Dómine --> cæli et terræ, quia abscondísti hæc a sapiéntibus et prudéntibus * Et revelásti ea párvulis. ℣. Ita, Pater, quóniam sic fuit plácitum ante te. — Et.
+℟. Confíteor tibi, Pater, Dómine <!-- corr: printed Dómini --> cæli et terræ, quia abscondísti hæc a sapiéntibus et prudéntibus * Et revelásti ea párvulis. ℣. Ita, Pater, quóniam sic fuit plácitum ante te. — Et.
 
 = lesson: Lectio vi
 
@@ -656,7 +656,7 @@ Ant: Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérun
 = source: Homilía sancti Augustíni Epíscopi
 = citation: Tractatus 120 in Joannem, nn. 2-3
 
-^^A^d Jesum autem cum veníssent, ut vidérunt eam <!-- sic: for eum --> jam mórtuum, non fregérunt ejus crura, sed unus mílitum láncea latus ejus apéruit, et contínuo exívit sanguis et aqua. Vigilánti verbo Evangelísta usus est, ut non díceret : Latus ejus percússit, aut vulnerávit, aut quid áliud, sed apéruit, ut illic quodámmodo vitæ óstium panderétur, unde Sacraménta Ecclésiæ manavérunt, sine quibus ad vitam, quæ vera vita est, non intrátur. Ille sanguis in remissiónem fusus est peccatórum. Aqua illa salutáre témperat póculum, hæc et lavácrum præstat et potum. Hoc prænuntiábat quod Noë in látere arcæ óstium fácere jussus est, qua intrárent animália quæ non erant dilúvio peritúra, quibus præfigurabátur Ecclésia.
+^^A^d Jesum autem cum veníssent, ut vidérunt eum <!-- corr: printed eam --> jam mórtuum, non fregérunt ejus crura, sed unus mílitum láncea latus ejus apéruit, et contínuo exívit sanguis et aqua. Vigilánti verbo Evangelísta usus est, ut non díceret : Latus ejus percússit, aut vulnerávit, aut quid áliud, sed apéruit, ut illic quodámmodo vitæ óstium panderétur, unde Sacraménta Ecclésiæ manavérunt, sine quibus ad vitam, quæ vera vita est, non intrátur. Ille sanguis in remissiónem fusus est peccatórum. Aqua illa salutáre témperat póculum, hæc et lavácrum præstat et potum. Hoc prænuntiábat quod Noë in látere arcæ óstium fácere jussus est, qua intrárent animália quæ non erant dilúvio peritúra, quibus præfigurabátur Ecclésia.
 
 ℟. Ego si exaltátus fúero a terra * Omnia traham ad meípsum. ℣. Hoc autem dicébat signíficans qua morte esset moritúrus. — Omnia.
 
@@ -694,7 +694,7 @@ Ant: Ad Jesum autem cum veníssent, ut vidérunt eum jam mórtuum, non fregérun
 
 = lesson: Lectio iii
 
-^E^t vocávit Isai Abínadab et addúxit eum coram Samuéle. Qui dixit : Nec hunc elégit Dóminus. Addúxit autem Isai Samma, de quo ait : Etiam hunc non elégit Dóminus. Addúxit ítaque Isai septem fílios suos coram Samuéle, et ait Sámuel ad Isai : Non elégit Dóminus ex istis. Dixítque Sámuel ad Isai : Numquid jam compléti sunt fílii? Qui respóndit : Adhuc réliquus est párvulus et pascit oves. Et ait Sámuel ad Isai : Mitte et adhuc <!-- sic: for adduc --> eum.
+^E^t vocávit Isai Abínadab et addúxit eum coram Samuéle. Qui dixit : Nec hunc elégit Dóminus. Addúxit autem Isai Samma, de quo ait : Etiam hunc non elégit Dóminus. Addúxit ítaque Isai septem fílios suos coram Samuéle, et ait Sámuel ad Isai : Non elégit Dóminus ex istis. Dixítque Sámuel ad Isai : Numquid jam compléti sunt fílii? Qui respóndit : Adhuc réliquus est párvulus et pascit oves. Et ait Sámuel ad Isai : Mitte et adduc <!-- corr: printed adhuc --> eum.
 
 ℟. Audi, Dómine, hymnum et oratiónem, quam servus tuus orat coram te hódie : ut sint óculi tui apérti, et aures tuæ inténtæ, * Super domum istam die ac nocte. ℣. Réspice, Dómine, de sanctuário tuo, et de excélso cælórum habitáculo. — Super. Glória Patri. Super.
 

@@ -242,7 +242,7 @@ Ant: O sacrum convívium, in quo Christus súmitur; recólitur memória passión
 
 = lesson: Lectio ii
 
-^M^isit ergo pópulus in Silo, et tulérunt inde arcam fœ́deris Dómini exercítuum sedéntis super Chérubim; erántque duo fílii Heli cum arca fœ́deris Dei, Ophni et Phínees. Cumque venísset arca fœ́deris Dómini in castra, vociferátus est omnis Israël clamóre grandi, et persónuit terra. Et audiérunt Philístiim <!-- sic: for Philísthiim --> vocem clamóris dixerúntque : Quænam est hæc vox clamóris magni in castris Hebræórum? Et cognovérunt quod arca Dómini venísset in castra.
+^M^isit ergo pópulus in Silo, et tulérunt inde arcam fœ́deris Dómini exercítuum sedéntis super Chérubim; erántque duo fílii Heli cum arca fœ́deris Dei, Ophni et Phínees. Cumque venísset arca fœ́deris Dómini in castra, vociferátus est omnis Israël clamóre grandi, et persónuit terra. Et audiérunt Philísthiim <!-- corr: printed Philístiim --> vocem clamóris dixerúntque : Quænam est hæc vox clamóris magni in castris Hebræórum? Et cognovérunt quod arca Dómini venísset in castra.
 
 ℟. Comedétis carnes, et saturabímini pánibus : * Iste est panis, quem dedit vobis Dóminus ad vescéndum. ℣. Non Móyses dedit vobis panem de cælo, sed Pater meus dat vobis panem de cælo verum. — Iste.
 
@@ -544,7 +544,7 @@ Ant: O sacrum convívium, in quo Christus súmitur; recólitur memória passión
 
 ^^I^n sacerdóte Melchísedech sacrifícii Domínici sacraméntum præfigurátum vidémus, secúndum quod Scriptúra divína testátur, et dicit : Et Melchísedech rex Salem prótulit panem et vinum. Fuit autem sacérdos Dei summi, et benedíxit Abraham. Quod autem Melchísedech typum Christi portáret, declárat in Psalmis Spíritus Sanctus, ex persóna Patris ad Fílium dicens : Ante lucíferum génui te : Tu es sacérdos in ætérnum secúndum órdinem Melchísedech. Qui ordo útique hic est, de sacrifício illo véniens et inde descéndens, quod Melchísedech sacérdos Dei summi fuit, quod panem et vinum óbtulit, quod Abraham benedíxit.
 
-℟. Cœnántibus illis, accépit Jesus panem, et benedíxit, ac fregit, dedítque discípulis suis, et ait : * Accípite et comédite; hoc est corpus meum. ℣. Dixérunt viri tabernáculi mei : Qui <!-- sic: for Quis --> det de cárnibus ejus, ut saturémur? — Accípite.
+℟. Cœnántibus illis, accépit Jesus panem, et benedíxit, ac fregit, dedítque discípulis suis, et ait : * Accípite et comédite; hoc est corpus meum. ℣. Dixérunt viri tabernáculi mei : Quis <!-- corr: printed Qui --> det de cárnibus ejus, ut saturémur? — Accípite.
 
 = lesson: Lectio v
 

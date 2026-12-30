@@ -171,7 +171,7 @@ Dirumpámus víncula eórum : \* et projiciámus a nobis jugum ipsórum.
 
 Qui hábitat in cælis, irridébit eos : \* et Dóminus subsannábit eos.
 
-Tunc loquébar <!-- sic: for loquétur --> ad eos in ira sua, \* et in furóre suo conturbábit eos.
+Tunc loquétur <!-- corr: printed loquébar --> ad eos in ira sua, \* et in furóre suo conturbábit eos.
 
 Ego autem constitútus sum Rex ab eo super Sion montem sanctum ejus, \* prǽdicans præcéptum ejus.
 

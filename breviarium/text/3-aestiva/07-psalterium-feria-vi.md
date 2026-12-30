@@ -690,7 +690,7 @@ Ecce enim, veritátem dilexísti : \* incérta et occúlta sapiéntiæ tuæ mani
 
 Aspérges me hyssópo, et mundábor : \* lavábis me, et super nivem dealbábor.
 
-Audítui meo dabis gaudium <!-- sic: no accent --> et lætítiam : \* et exsultábunt ossa humiliáta.
+Audítui meo dabis gáudium <!-- corr: printed gaudium --> et lætítiam : \* et exsultábunt ossa humiliáta.
 
 <!-- brev_3-5.pdf p. 13 = p. 213 -->[]{#pg-213}Avérte fáciem tuam a peccátis meis : \* et omnes iniquitátes meas dele.
 
@@ -722,7 +722,7 @@ Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : \* tunc 
 [Psalmus 142]{#psalmus-142-feria-vi .psalm}
 :::
 
-[D]{.lettrine}ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem meam in virtúte <!-- sic: for veritáte --> tua : \* exáudi me in tua justítia.
+[D]{.lettrine}ómine, exáudi oratiónem meam : áuribus pércipe obsecratiónem meam in veritáte <!-- corr: printed virtúte --> tua : \* exáudi me in tua justítia.
 
 Et non intres in judícium cum servo tuo : \* quia non justificábitur in conspéctu tuo omnis vivens.
 
@@ -1091,7 +1091,7 @@ Tu parásti directiónes : \* judícium et justítiam in Jacob tu fecísti.
 
 Exaltáte Dóminum, Deum nostrum, et adoráte scabéllum pedum ejus : \* quóniam sanctum est.
 
-Móyses et Aaron in saserdótibus <!-- sic: for sacerdótibus --> ejus : \* et Sámuel inter eos, qui ínvocant nomen ejus :
+Móyses et Aaron in sacerdótibus <!-- corr: printed saserdótibus --> ejus : \* et Sámuel inter eos, qui ínvocant nomen ejus :
 
 Invocábant Dóminum, et ipse exaudiébat eos : \* in colúmna nubis loquebátur ad eos.
 

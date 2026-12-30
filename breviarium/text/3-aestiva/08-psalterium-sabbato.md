@@ -168,7 +168,7 @@ Ut custódiant justificatiónes ejus, \* et legem ejus requírant.
 [In Festis novem Lectionum :]{.office}
 :::
 
-℣. Memor fuit Dóminus verbi sancti tui <!-- sic: for sui -->. ℟. Quod locútus est ad Abraham, púerum suum.
+℣. Memor fuit Dóminus verbi sancti sui <!-- corr: printed tui -->. ℟. Quod locútus est ad Abraham, púerum suum.
 
 [Absolutio.]{.absolution} [Exáudi, Dómine.](01-ordinarium.md#absolutio-exaudi-domine)
 
@@ -558,7 +558,7 @@ Lætábitur justus in Dómino, et sperábit in eo, \* et laudabúntur omnes rect
 
 [Ant.]{.antiphon} Lætábitur justus in Dómino, et sperábit in eo.
 
-[Ant.]{.antiphon} Osténde nobis, Dómine, \* lumen <!-- sic: for lucem --> miseratiónum tuárum.
+[Ant.]{.antiphon} Osténde nobis, Dómine, \* lucem <!-- corr: printed lumen --> miseratiónum tuárum.
 
 ::: heading
 [Canticum Ecclesiastici]{#canticum-ecclesiastici .canticle}
@@ -622,7 +622,7 @@ Laudáte eum in cýmbalis benesonántibus : laudáte eum in cýmbalis jubilatió
 
 [In Officio Festi vel Octavæ ac sanctæ Mariæ in Sabbato Capitulum, Hymnus, Versus, Ant. ad Benedictus et Oratio ut in Proprio vel Communi.]{.rubric}
 
-[Reliqua [ut in Ordinario. 19](01-ordinarium.md#ordinarium-ad-laudes-post-canticum)]{.rubric} <!-- sic: for 9 -->
+[Reliqua [ut in Ordinario. 9](01-ordinarium.md#ordinarium-ad-laudes-post-canticum)]{.rubric} <!-- corr: printed 19] -->
 
 ::: heading
 [AD LAUDES II]{#sabbato-ad-laudes-ii .hour}
@@ -652,7 +652,7 @@ Tibi soli peccávi, et malum coram te feci : \* ut justificéris in sermónibus 
 
 <!-- brev_3-5.pdf p. 49 = p. 249 -->[]{#pg-249}Ecce enim, in iniquitátibus concéptus sum : \* et in peccátis concépit me mater mea.
 
-Ecce enim, veritátem dilexísti : \* incérta et occúlta sapiéntiæ <!-- sic: tuæ omitted --> manifestásti mihi.
+Ecce enim, veritátem dilexísti : \* incérta et occúlta sapiéntiæ tuæ <!-- corr: printed sapiéntiæ --> manifestásti mihi.
 
 Aspérges me hyssópo, et mundábor : \* lavábis me, et super nivem dealbábor.
 
@@ -963,7 +963,7 @@ Amen.
 
 ℣. Dómine, salvum fac regem. ℟. Et exáudi nos in die, qua invocavérimus te. ℣. Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ. ℟. Et rege eos, et extólle illos usque in ætérnum. ℣. Meménto Congregatiónis tuæ. ℟. Quam possedísti ab inítio. ℣. Fiat pax in virtúte tua. ℟. Et abundántia in túrribus tuis. ℣. Orémus pro benefactóribus nostris. ℟. Retribúere dignáre, Dómine, ómnibus, nobis bona faciéntibus propter nomen tuum, vitam ætérnam. Amen. ℣. Orémus pro fidélibus defúnctis. ℟. Réquiem ætérnam dona eis, Dómine, et lux perpétua lúceat eis. ℣. Requiéscant <!-- brev_3-6.pdf p. 5 = p. 255 -->[]{#pg-255} in pace. ℟. Amen. ℣. Pro frátribus nostris abséntibus. ℟. Salvos fac servos tuos, Deus meus, sperántes in te. ℣. Pro afflíctis et captívis. ℟. Líbera eos, Deus Israël, ex ómnibus tribulatiónibus suis. ℣. Mitte eis, Dómine, auxílium de sancto. ℟. Et de Sion tuére eos. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
-[Reliqua [ut in Ordinario. 19](01-ordinarium.md#ordinarium-ad-laudes-oratio)]{.rubric} <!-- sic: for 9 -->
+[Reliqua [ut in Ordinario. 9](01-ordinarium.md#ordinarium-ad-laudes-oratio)]{.rubric} <!-- corr: printed 19] -->
 
 ::: heading
 [AD PRIMAM]{#sabbato-ad-primam .hour}
@@ -1035,7 +1035,7 @@ Qui córripit gentes, non árguet : \* qui docet hóminem sciéntiam?
 [Psalmus 93, ii]{#psalmus-93-ii .psalm}
 :::
 
-[B]{.lettrine}eátus homo, quem tu erudíeris, Dómine \* : et <!-- sic: for Dómine : \* et --> de lege tua docúeris eum,
+[B]{.lettrine}eátus homo, quem tu erudíeris, Dómine : \* et <!-- corr: printed Dómine \* : et --> de lege tua docúeris eum,
 
 Ut mítiges ei a diébus malis : \* donec fodiátur peccatóri fóvea.
 
@@ -1193,7 +1193,7 @@ Orémus.
 [Oratio]{.oration}
 :::
 
-[S]{.lettrine}ancta María, et ómnes <!-- sic: for omnes --> Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum. ℟. Amen.
+[S]{.lettrine}ancta María, et omnes <!-- corr: printed ómnes --> Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum. ℟. Amen.
 
 ℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. [Et dicitur ter; ultimo additur :]{.rubric} Glória Patri. Sicut erat.
 

@@ -116,7 +116,7 @@ Per univérsa sæculórum sǽcula. Amen.
 [Lectio iv]{.lesson}
 :::
 
-[O]{.lettrine image="../../images/initials/O.png"}mnium quidem sanctárum solemnitátum, dilectíssimi, totus mundus est párticeps, et uníus fídei píetas éxigit, ut quidquid pro salúte universórum gestum recólitur, commúnibus ubíque gáudiis celebrétur. Verúmtamen hodiérna festívitas, præter illam reveréntiam quam toto terrárum orbe proméruit, speciáli et própria nostræ Urbis exsultatióne veneranda <!-- sic: for veneránda --> est; ut, ubi præcipuórum Apostolórum glorificátus est éxitus, ibi in die martýrii eórum sit lætítiæ principátus. Isti enim sunt viri, per quos tibi Evangélium Christi, Roma, resplénduit; et, quæ eras magístra erróris, facta es discípula veritátis.
+[O]{.lettrine image="../../images/initials/O.png"}mnium quidem sanctárum solemnitátum, dilectíssimi, totus mundus est párticeps, et uníus fídei píetas éxigit, ut quidquid pro salúte universórum gestum recólitur, commúnibus ubíque gáudiis celebrétur. Verúmtamen hodiérna festívitas, præter illam reveréntiam quam toto terrárum orbe proméruit, speciáli et própria nostræ Urbis exsultatióne veneránda <!-- corr: printed veneranda --> est; ut, ubi præcipuórum Apostolórum glorificátus est éxitus, ibi in die martýrii eórum sit lætítiæ principátus. Isti enim sunt viri, per quos tibi Evangélium Christi, Roma, resplénduit; et, quæ eras magístra erróris, facta es discípula veritátis.
 
 ℟. Dómine, si tu es, jube me veníre ad te super aquas. \* Et exténdens manum apprehéndit eum, et dixit Jesus : Módicæ fídei, quare dubitásti? ℣. Cumque vidísset <!-- brev_3-14.pdf p. 29 = p. 679 -->[]{#pg-679} ventum válidum veniéntem, tímuit; et, cum cœpísset mergi, clamávit dicens : Dómine, salvum me fac. — Et.
 
@@ -164,7 +164,7 @@ Per univérsa sæculórum sǽcula. Amen.
 [Lectio viii]{.lesson}
 :::
 
-[V]{.lettrine}os autem quem me esse dícitis? Prudens lector, atténde quod, ex consequéntibus textúque sermónis, Apóstoli nequáquam hómines, sed dii appellántur. Cum enim dixísset : Quem dicunt hómines esse Fílium hómiminis <!-- sic: for hóminis -->? subjécit : Vos autem quem me esse dícitis? Illis, quia hómines sunt, humána opinántibus, vos qui estis dii, quem me esse existimátis? Petrus ex persóna ómnium Apostolórum profitétur : Tu es Christus Fílius Dei vivi. Deum vivum appéllat, ad distinctiónem eórum deórum, qui putántur dii, sed mórtui sunt.
+[V]{.lettrine}os autem quem me esse dícitis? Prudens lector, atténde quod, ex consequéntibus textúque sermónis, Apóstoli nequáquam hómines, sed dii appellántur. Cum enim dixísset : Quem dicunt hómines esse Fílium hóminis <!-- corr: printed hómiminis -->? subjécit : Vos autem quem me esse dícitis? Illis, quia hómines sunt, humána opinántibus, vos qui estis dii, quem me esse existimátis? Petrus ex persóna ómnium Apostolórum profitétur : Tu es Christus Fílius Dei vivi. Deum vivum appéllat, ad distinctiónem eórum deórum, qui putántur dii, sed mórtui sunt.
 
 ℟. Quem dicunt hómines esse Fílium hóminis? dixit Jesus discípulis suis. Respóndens Petrus dixit : Tu es Christus Fílius Dei vivi. \* Et ego dico tibi, quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam. ℣. Beátus es, Simon Bar-Jona, quia caro et sanguis non revelávit tibi, sed Pater meus, qui est in cælis. — Et. Glória Patri. Et.
 

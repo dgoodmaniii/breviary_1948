@@ -28,7 +28,7 @@
 [Lectio ii]{.lesson}
 :::
 
-[S]{.lettrine}tansque clamábat advérsum phalángas Israël et dicébat eis : Quare venístis paráti ad prǽlium? Numquid ego non sum Philisthǽus, et vos servi Saul? Elígite ex vobis virum, et descéndat ad singuláre certámen : si quíverit pugnáre mecum et percússerit me, érimus vobis servi; si autem ego prævalúero et percússero eum, vos servi éritis et serviétis nobis. Et ajébat Philisthǽus : Ego exprobrávi agmínibus Israël hódie : Date mihi virum, et íneat mecum singuláre certámen. Audiens autem Saul et omnes Israelítæ sermónes Philistǽi <!-- sic: for Philisthǽi --> hujuscémodi stupébant et metuébant nimis.
+[S]{.lettrine}tansque clamábat advérsum phalángas Israël et dicébat eis : Quare venístis paráti ad prǽlium? Numquid ego non sum Philisthǽus, et vos servi Saul? Elígite ex vobis virum, et descéndat ad singuláre certámen : si quíverit pugnáre mecum et percússerit me, érimus vobis servi; si autem ego prævalúero et percússero eum, vos servi éritis et serviétis nobis. Et ajébat Philisthǽus : Ego exprobrávi agmínibus Israël hódie : Date mihi virum, et íneat mecum singuláre certámen. Audiens autem Saul et omnes Israelítæ sermónes Philisthǽi <!-- corr: printed Philistǽi --> hujuscémodi stupébant et metuébant nimis.
 
 <!-- brev_3-8.pdf p. 50 = p. 400 -->[]{#pg-400}
 

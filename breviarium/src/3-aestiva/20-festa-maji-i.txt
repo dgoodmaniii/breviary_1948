@@ -87,7 +87,7 @@ Ant: Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impió
 {¶ Sequens Conclusio numquam mutatur.}
 
 / Sit laus Patri, sit Fílio,
-/ Tibíque, Sancte Spítitus <!-- sic: for Spíritus --> :
+/ Tibíque, Sancte Spíritus <!-- corr: printed Spítitus --> :
 / Da per preces Venántii
 / Beáta nobis gáudia.
 / Amen.

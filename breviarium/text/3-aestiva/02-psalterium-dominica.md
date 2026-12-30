@@ -427,10 +427,10 @@ Rex vero lætábitur in Deo, laudabúntur omnes qui jurant in eo : \* quia obstr
 ::: heading
 [Canticum trium Puerorum]{#canticum-trium-puerorum .canticle} [4]{.order}
 
-[Dan. 57-88 et 56]{.citation}
+[Dan. 3, 57-88 et 56]{.citation}
 :::
 
-<!-- sic: for Dan. 3, 57-88 et 56 -->
+<!-- corr: printed Dan. 57-88 -->
 
 [B]{.lettrine}enedícite, ómnia ópera Dómini, Dómino : \* laudáte et superexaltáte eum in sǽcula.
 
@@ -1568,7 +1568,7 @@ Errávi, sicut ovis, quæ périit : \* quære servum tuum, quia mandáta tua non
 
 [E]{.lettrine}mpti enim estis prétio magno. Glorificáte et portáte Deum in córpore vestro.
 
-℟. [br.]{.responsory} Clamávi in toto corde meo : \* Exáudi me, Dómine. Clámavi. <!-- sic: Clámavi for Clamávi --> ℣. Justificatiónes tuas requíram. Exáudi. Glória Patri. Clamávi. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
+℟. [br.]{.responsory} Clamávi in toto corde meo : \* Exáudi me, Dómine. Clamávi. <!-- corr: printed Clámavi. --> ℣. Justificatiónes tuas requíram. Exáudi. Glória Patri. Clamávi. ℣. Ab occúltis meis munda me, Dómine. ℟. Et ab aliénis parce servo tuo.
 
 [Oratio conveniens.]{.rubric}
 

@@ -728,7 +728,7 @@ Amen.
 
 [Capit.]{.capitulum} [Fratres, [ut ad Laudes. 308]{.rubric}](#capitulum-ego-enim-accepi-ad-laudes)
 
-℟. [br.]{.responsory} Panem cæli dedit ei, <!-- sic: for eis, --> \* Allelúja, allelúja. Panem. ℣. Panem Angelórum manducávit homo. Allelúja, allelúja. Glória Patri. Panem cæli.
+℟. [br.]{.responsory} Panem cæli dedit eis, <!-- corr: printed ei, --> \* Allelúja, allelúja. Panem. ℣. Panem Angelórum manducávit homo. Allelúja, allelúja. Glória Patri. Panem cæli.
 
 ℣. Cibávit illos ex ádipe fruménti, allelúja. ℟. Et de petra, melle saturávit eos, allelúja.
 
@@ -754,7 +754,7 @@ Amen.
 
 [Q]{.lettrine}uicúmque manducáverit panem hunc, vel bíberit cálicem Dómini indígne, reus erit córporis et sánguinis Dómini.
 
-℟. [br.]{.responsory} Edúcas panem de terra, \* Allelúja, allelúja. Edúcas. ℣. Et vinum lætíficet cor hóminis. Allelúja. <!-- sic: for Allelúja, --> allelúja. Glória Patri. Edúcas. ℣. Pósuit fines tuos pacem, allelúja. ℟. Et ádipe fruménti sátiat te, allelúja.
+℟. [br.]{.responsory} Edúcas panem de terra, \* Allelúja, allelúja. Edúcas. ℣. Et vinum lætíficet cor hóminis. Allelúja, <!-- corr: printed Allelúja. --> allelúja. Glória Patri. Edúcas. ℣. Pósuit fines tuos pacem, allelúja. ℟. Et ádipe fruménti sátiat te, allelúja.
 
 ::: heading
 [IN II VESPERIS]{#in-festo-ss-corporis-christi-in-ii-vesperis .hour}

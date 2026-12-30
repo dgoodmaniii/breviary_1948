@@ -362,7 +362,7 @@ Te Deum laudámus.
 
 ℣. [Justum dedúxit.](#versus-justum-deduxit)
 
-{Ad Bened.} Ant: Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gaúdium <!-- sic: for gáudium --> Dómini tui.
+{Ad Bened.} Ant: Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium <!-- corr: printed gaúdium --> Dómini tui.
 
 = oration: Oratio #oratio-s-ephraem-syri-ad-laudes
 

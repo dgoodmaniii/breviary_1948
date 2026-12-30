@@ -52,7 +52,7 @@
 [Lectio ix]{.lesson}
 :::
 
-[G]{.lettrine}uliélmus, nobílibus paréntibus Vercéllis natus, vix quartum décimum ætátis annum expléverat, cum Compostellánam peregrinatiónem miro spíritu pœniténtiæ ac pietátis ardóre perégit. Dein, nova peregrinatióne ad Christi Dómini sepúlcrum frustra tentáta, in <!-- brev_3-14.pdf p. 11 = p. 661 -->[]{#pg-661} solitário monte inter assíduas preces, vígílias <!-- sic: for vigílias --> et jejúnia per biénnium delítuit. Cum cæco lumen restituísset, hóminum existimatiónem fúgiens, monastérium in Virgiliáni montis, quod deínde Vírginis est appellátum, loco áspero et inaccésso exædíficat; ibi sócios ascíscit, eósque certis légibus, ex beáti Benedícti institútis magna ex parte desúmptis, verbo et sanctíssimæ vitæ exémplis infórmat. Aliis deínde monastériis eréctis, clárior in dies Guliélmi facta sánctitas multos ad eum úndique viros perdúcit, frequéntium étiam miraculórum fama alléctos. Demum, témpore sui óbitus prænuntiáto, obdormívit in Dómino, anno salútis millésimo centésimo quadragésimo secúndo.
+[G]{.lettrine}uliélmus, nobílibus paréntibus Vercéllis natus, vix quartum décimum ætátis annum expléverat, cum Compostellánam peregrinatiónem miro spíritu pœniténtiæ ac pietátis ardóre perégit. Dein, nova peregrinatióne ad Christi Dómini sepúlcrum frustra tentáta, in <!-- brev_3-14.pdf p. 11 = p. 661 -->[]{#pg-661} solitário monte inter assíduas preces, vigílias <!-- corr: printed vígílias --> et jejúnia per biénnium delítuit. Cum cæco lumen restituísset, hóminum existimatiónem fúgiens, monastérium in Virgiliáni montis, quod deínde Vírginis est appellátum, loco áspero et inaccésso exædíficat; ibi sócios ascíscit, eósque certis légibus, ex beáti Benedícti institútis magna ex parte desúmptis, verbo et sanctíssimæ vitæ exémplis infórmat. Aliis deínde monastériis eréctis, clárior in dies Guliélmi facta sánctitas multos ad eum úndique viros perdúcit, frequéntium étiam miraculórum fama alléctos. Demum, témpore sui óbitus prænuntiáto, obdormívit in Dómino, anno salútis millésimo centésimo quadragésimo secúndo.
 
 Te Deum laudámus.
 
@@ -323,7 +323,7 @@ Pangámus, sócii, géstaque fórtia : \
 Gliscens fert ánimus prómere cántibus \
 Victórum genus óptimum.
 
-Hi sunt, quos fátue mundus abhóruit <!-- sic: for abhórruit -->; \
+Hi sunt, quos fátue mundus abhórruit <!-- corr: printed abhóruit -->; \
 Hunc fructu vácuum, flóribus áridum \
 Contempsére tui nóminis ásseclæ, \
 Jesu, Rex bone cǽlitum.
@@ -513,7 +513,7 @@ Te Deum laudámus.
 
 [C]{.lettrine}um Mártyres ipsi clerúsque Lugdunénsis de pace Ecclesiárum Asiæ, quam Montanistárum fáctio turbárat, sollíciti cum primis essent, Irenǽum, cujus esse potíssimum habéndam ratiónem prædicábant, unum ómnium máxime delegérunt, quem Romam ad Eleuthérium Pontíficem mítterent rogátum, ut, novis sectáriis auctoritáte Sedis Apostólicæ reprobátis, discordiárum causa tollerétur. Jam Pothínus epíscopus martyr decésserat : huic Irenǽus cum successísset, tam felíciter munus óbiit episcopátus, ut sapiéntia, oratióne exemplóque suo <!-- brev_3-14.pdf p. 22 = p. 672 -->[]{#pg-672} non modo brevi cives Lugdunénses omnes, sed multos étiam aliárum Gálliæ úrbium íncolas superstitiónem atque errórem abjecísse, dedísseque christiánæ milítiæ nómina víderit. Intérea, cum de die celebrándi Páschatis orta esset conténtio, ac Victor, Románus Póntifex, Asiános epíscopos ab collégis réliquis fere ómnibus dissidéntes aut prohibuísset communióne sacrórum, aut prohibére minátus esset, eum Irenǽus, sequéster pacis, decénter mónuit, exemplísque usus Pontíficum superiórum indúxit, ut ne tot Ecclésias ob ritum quem a majóribus accepísse se dícerent, avélli ab unitáte cathólica paterétur.
 
-℟. Desidérium ánimæ ejus tribuísti ei, Dómine, \* Et voluntáte labiórum ejus non fraudásti eum. ℣. Quóniam prevenísti <!-- sic: for prævenísti --> eum in benedictiónibus dulcédinis, posuísti in cápite ejus corónam de lápide pretióso. — Et.
+℟. Desidérium ánimæ ejus tribuísti ei, Dómine, \* Et voluntáte labiórum ejus non fraudásti eum. ℣. Quóniam prævenísti <!-- corr: printed prevenísti --> eum in benedictiónibus dulcédinis, posuísti in cápite ejus corónam de lápide pretióso. — Et.
 
 ::: heading
 [Lectio vi]{.lesson}

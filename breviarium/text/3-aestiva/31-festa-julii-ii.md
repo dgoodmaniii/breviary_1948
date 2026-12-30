@@ -691,7 +691,7 @@ Te Deum laudámus.
 [Lectio vi]{.lesson}
 :::
 
-[D]{.lettrine}enique, rebus ómnibus, quæ ad impérii honórem et utilitátem pertinébant, summa prudéntia dispósitis, et illústribus per Gálliam, Itáliam et Germániam religiósæ munificéntiæ vestígiis passim relíctis; postquam heróicæ virtútis suavíssimum odórem longe latéque diffúderat, sanctitáte quam sceptro clárior, ad regni cæléstis prǽmia, consummátis vitæ labóribus, a Dómino vocátus est anno salútis millésimo vigésimo quarto. Cujus corpus in ecclésia beatórum Apostolórum Petri et Pauli Bambérgæ cónditum fuit; statímque ad ejus túmulum multa mirácula, Deo ipsum glorificánte, patráta sunt. Quibus póstea rite probátis. <!-- sic: for probátis, --> Eugénius tértius Sanctórum número illum adscrípsit.
+[D]{.lettrine}enique, rebus ómnibus, quæ ad impérii honórem et utilitátem pertinébant, summa prudéntia dispósitis, et illústribus per Gálliam, Itáliam et Germániam religiósæ munificéntiæ vestígiis passim relíctis; postquam heróicæ virtútis suavíssimum odórem longe latéque diffúderat, sanctitáte quam sceptro clárior, ad regni cæléstis prǽmia, consummátis vitæ labóribus, a Dómino vocátus est anno salútis millésimo vigésimo quarto. Cujus corpus in ecclésia beatórum Apostolórum Petri et Pauli Bambérgæ cónditum fuit; statímque ad ejus túmulum multa mirácula, Deo ipsum glorificánte, patráta sunt. Quibus póstea rite probátis, <!-- corr: printed probátis. --> Eugénius tértius Sanctórum número illum adscrípsit.
 
 ℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : \* Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
 

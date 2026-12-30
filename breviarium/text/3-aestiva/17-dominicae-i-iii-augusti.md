@@ -40,7 +40,7 @@
 
 [T]{.lettrine}imor Dómini princípium sapiéntiæ. Sapiéntiam atque doctrínam stulti despíciunt. Audi, fili mi, disciplínam patris tui et ne dimíttas legem matris tuæ, ut addátur grátia cápiti tuo et torques collo tuo. Fili mi, si te lactáverint peccatóres, ne acquiéscas eis : si díxerint : Veni nobíscum, insidiémur sánguini, abscondámus tendículas contra insóntem frustra, deglutiámus eum sicut inférnus vivéntem et íntegrum quasi descendéntem in lacum; omnem pretiósam substántiam reperiémus, implébimus domos nostras spóliis : sortem mitte nobíscum, marsúpium unum sit ómnium nostrum.
 
-℟. Gyrum cæli circúivi <!-- sic: for circuívi --> sola, et in flúctibus maris ambulávi, in omni gente et in omni pópulo primátum ténui : \* Superbórum et sublímium colla própria virtúte calcávi. ℣. Ego in altíssimis hábito, et thronus meus in colúmna nubis. — Superbórum.
+℟. Gyrum cæli circuívi <!-- corr: printed circúivi --> sola, et in flúctibus maris ambulávi, in omni gente et in omni pópulo primátum ténui : \* Superbórum et sublímium colla própria virtúte calcávi. ℣. Ego in altíssimis hábito, et thronus meus in colúmna nubis. — Superbórum.
 
 ::: heading
 [Lectio iii]{.lesson}
@@ -328,7 +328,7 @@
 [Lectio ii]{.lesson}
 :::
 
-[C]{.lettrine}unctæ res diffíciles : non potest eas homo explicáre sermóne. Non saturátur óculus visu, nec auris audítu implétur. Quid est quod fuit? Ipsum quod futúrum est. Quid est quod factum est? Ipsum quod faciéndum est? <!-- sic: for faciéndum est. --> Nihil sub sole novum, nec valet quisquam dícere : Ecce hoc recens est; jam enim præcéssit in sǽculis quæ fuérunt ante nos. Non est priórum memória; sed nec eórum quidem quæ póstea futúra sunt, erit recordátio apud eos qui futúri sunt in novíssimo.
+[C]{.lettrine}unctæ res diffíciles : non potest eas homo explicáre sermóne. Non saturátur óculus visu, nec auris audítu implétur. Quid est quod fuit? Ipsum quod futúrum est. Quid est quod factum est? Ipsum quod faciéndum est. <!-- corr: printed est? --> Nihil sub sole novum, nec valet quisquam dícere : Ecce hoc recens est; jam enim præcéssit in sǽculis quæ fuérunt ante nos. Non est priórum memória; sed nec eórum quidem quæ póstea futúra sunt, erit recordátio apud eos qui futúri sunt in novíssimo.
 
 ℟. Gyrum cæli circuívi sola, et in flúctibus maris ambulávi, in omni gente et in omni pópulo primátum ténui : \* Superbórum et sublímium colla própria virtúte calcávi. ℣. Ego in altíssimis hábito et thronus meus in colúmna nubis. — Superbórum.
 
@@ -500,7 +500,7 @@
 
 [N]{.lettrine}e déderis os tuum ut peccáre fácias carnem tuam; neque dicas coram Angelo : Non est providéntia; ne forte irátus Deus contra sermónes tuos díssipet cuncta ópera mánuum tuárum. Ubi multa sunt sómnia, plúrimæ sunt vanitátes et sermónes innúmeri; tu vero Deum time. Si víderis calúmnias egenórum et violénta judícia et subvérti justítiam in província, non miréris super hoc negótio; quia excélso excélsior est álius, et super hos quoque eminentióres sunt álii; et ínsuper univérsæ terræ rex ímperat serviénti.
 
-℟. Gyrum cæli circuivi <!-- sic: for circuívi --> sola, et in flúctibus maris ambulávi, in omni gente et in omni pópulo primátum ténui : \* Superbórum et sublímium colla própria virtúte calcávi. ℣. Ego in altíssimis hábito, et thronus meus in colúmna nubis. — Superbórum.
+℟. Gyrum cæli circuívi <!-- corr: printed circuivi --> sola, et in flúctibus maris ambulávi, in omni gente et in omni pópulo primátum ténui : \* Superbórum et sublímium colla própria virtúte calcávi. ℣. Ego in altíssimis hábito, et thronus meus in colúmna nubis. — Superbórum.
 
 [In Octavis et Festis ritus simplicis :]{.rubric} Glória Patri. Superbórum.
 
@@ -780,7 +780,7 @@
 [Lectio i]{.lesson} [Cap. 9, 13-19]{.citation}
 :::
 
-[Q]{.lettrine}uis hóminum póterit scire consílium Dei? aut quis póterit cogitáre quid velit Deus? Cogitatiónes enim mortálium tímidæ, et incértæ providéntiæ nostræ; corpus enim quod corrúmpitur ággravat ánimam, et terréna inhabitátio déprimit sensum multa cogitántem. Et diffícile æstimátus <!-- sic: for æstimámus --> quæ in terra sunt, et quæ in prospéctu sunt invenímus cum labóre; quæ autem in cælis sunt quis investigábit? Sensum autem tuum quis sciet, nisi tu déderis sapiéntiam, et míseris Spíritum Sanctum tuum de altíssimis, et sic corréctæ sint sémitæ eórum qui sunt in terris, et quæ tibi placent didícerint hómines? Nam per sapiéntiam sanáti sunt quicúmque placuérunt tibi, Dómine, a princípio.
+[Q]{.lettrine}uis hóminum póterit scire consílium Dei? aut quis póterit cogitáre quid velit Deus? Cogitatiónes enim mortálium tímidæ, et incértæ providéntiæ nostræ; corpus enim quod corrúmpitur ággravat ánimam, et terréna inhabitátio déprimit sensum multa cogitántem. Et diffícile æstimámus <!-- corr: printed æstimátus --> quæ in terra sunt, et quæ in prospéctu sunt invenímus cum labóre; quæ autem in cælis sunt quis investigábit? Sensum autem tuum quis sciet, nisi tu déderis sapiéntiam, et míseris Spíritum Sanctum tuum de altíssimis, et sic corréctæ sint sémitæ eórum qui sunt in terris, et quæ tibi placent didícerint hómines? Nam per sapiéntiam sanáti sunt quicúmque placuérunt tibi, Dómine, a princípio.
 
 ℟. In princípio Deus ántequam terram fáceret, priúsquam abýssos constitúeret, priúsquam prodúceret fontes aquárum, \* Antequam montes collocaréntur, ante omnes colles generávit me Dóminus. ℣. Quando præparábat cælos, áderam, cum eo cuncta compónens. — Antequam.
 

@@ -36,7 +36,7 @@
 / Dignéris ut te súpplices
 / Laudémus inter cǽlites.
 
-/ ⟦276⟧Patri, simúlque Eílio <!-- sic: for Fílio -->,
+/ ⟦276⟧Patri, simúlque Fílio <!-- corr: printed Eílio -->,
 / Tibíque, Sancte Spíritus,
 / Sicut fuit, sit júgiter
 / Sæclum per omne glória.
@@ -440,7 +440,7 @@ Ant: Pater, et Fílius, et Spíritus Sanctus una substántia est, o beáta Trín
 
 ⟦286⟧
 
-℟. Duo Séraphim clamábant alter ad álterum : * Sanctus, sanctus, sanctus Dóminus, Deus Sábaoth : * Plena est omni <!-- sic: for omnis --> terra glória ejus. ℣. Tres sunt qui testimónium dant in cælo : Pater, Verbum, et Spíritus Sanctus; et hi tres unum sunt. — Sanctus. Glória Patri. Plena.
+℟. Duo Séraphim clamábant alter ad álterum : * Sanctus, sanctus, sanctus Dóminus, Deus Sábaoth : * Plena est omnis <!-- corr: printed omni --> terra glória ejus. ℣. Tres sunt qui testimónium dant in cælo : Pater, Verbum, et Spíritus Sanctus; et hi tres unum sunt. — Sanctus. Glória Patri. Plena.
 
 {ben|Bened.} [Per evangélica dicta.](#benedictio-ix)
 

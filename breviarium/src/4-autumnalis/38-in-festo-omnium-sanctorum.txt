@@ -1,0 +1,562 @@
+⟦722⟧
+
+! 4-15-22.png | headpiece | Two angels holding a scroll: Omnes Sancti et Sanctæ Dei, intercedite pro nobis
+
+= day: FESTA NOVEMBRIS #festa-novembris
+= day: DIE 1 NOVEMBRIS #dies-1-novembris
+= feast: In Festo Omnium Sanctorum #in-festo-omnium-sanctorum
+= rank: DUPLEX I CLASSIS CUM OCTAVA COMMUNI
+= hour: IN I VESPERIS #in-festo-omnium-sanctorum-in-i-vesperis
+
+{ant|Añæ 1} Vidi turbam magnam, * quam dinumeráre nemo póterat, ex ómnibus géntibus stantes ante thronum.
+
+[{Psalmi de Dominica 59,}](#psalterium-dominica-ad-vesperas) {sed loco ultimi} [{Psalmus 116} Laudáte Dóminum, omnes gentes. {76}](#psalmus-116-feria-ii)
+
+{ant|2} Et omnes Angeli * stabant in circúitu throni, et cecidérunt in conspéctu throni in fácies suas et adoravérunt Deum.
+
+{ant|3} Redemísti nos, * Dómine Deus, in sánguine tuo ex omni tribu et lingua et pópulo et natióne, et fecísti nos Deo nostro regnum.
+
+{ant|4} Benedícite Dóminum, * omnes elécti ejus : ágite dies lætítiæ, et confitémini illi.
+
+{ant|5} Hymnus * ómnibus Sanctis ejus : fíliis Israël, pópulo appropinquánti sibi : glória hæc est ómnibus Sanctis ejus.
+
+= variant: In II Vesperis #in-festo-omnium-sanctorum-psalmus-115
+
+= psalm: Psalmus 115 #in-festo-omnium-sanctorum-psalmus-115
+
+^C^rédidi, propter quod locútus sum : * ego autem humiliátus sum nimis.
+
+Ego dixi in excéssu meo : * Omnis homo mendax.
+
+Quid retríbuam Dómino, * pro ómnibus, quæ retríbuit mihi?
+
+Cálicem salutáris accípiam : * et nomen Dómini invocábo.
+
+⟦723⟧Vota mea Dómino reddam coram omni pópulo ejus : * pretiósa in conspéctu Dómini mors sanctórum ejus :
+
+O Dómine, quia ego servus tuus : * ego servus tuus, et fílius ancíllæ tuæ.
+
+Dirupísti víncula mea : * tibi sacrificábo hóstiam laudis, et nomen Dómini invocábo.
+
+Vota mea Dómino reddam in conspéctu omnis pópuli ejus : * in átriis domus Dómini, in médio tui, Jerúsalem.
+
+Ant: Hymnus ómnibus Sanctis ejus : fíliis Israël, pópulo appropinquánti sibi : glória hæc est ómnibus Sanctis ejus.
+
+= capitulum: Capitulum ; citation: Apoc. 7, 2-3 #in-festo-omnium-sanctorum-capitulum
+
+^E^cce ego Joánnes vidi álterum Angelum ascendéntem ab ortu solis, habéntem signum Dei vivi; et clamávit voce magna quátuor Angelis, quibus datum est nocére terræ et mari, dicens : Nolíte nocére terræ et mari neque arbóribus, quoadúsque signémus servos Dei nostri in fróntibus eórum.
+
+= hymn: Hymnus #hymnus-placare-christe-omnium-sanctorum
+
+/ ^P^lacáre, Christe, sérvulis,
+/ Quibus Patris cleméntiam
+/ Tuæ ad tribúnal grátiæ,
+/ Patróna Virgo póstulat.
+
+/ ^E^t vos, beáta per novem
+/ Distíncta gyros ágmina,
+/ Antíqua cum præséntibus,
+/ Futúra damna péllite.
+
+/ ^A^póstoli cum Vátibus,
+/ Apud sevérum Júdicem
+/ Veris reórum flétibus
+/ Expóscite indulgéntiam.
+
+/ ^V^os, purpuráti Mártyres,
+/ Vos, candidáti prǽmio
+/ Confessiónis, éxsules
+/ Vocáte nos in pátriam.
+
+/ ^C^horéa casta Vírginum,
+/ Et quos erémus íncolas
+/ Transmísit astris, cǽlitum
+/ Locáte nos in sédibus.
+
+/ ^A^uférte gentem pérfidam
+/ Credéntium de fínibus,
+/ Ut unus omnes únicum
+/ Ovíle nos Pastor regat.
+
+/ * ^D^eo Patri sit glória,
+/ Natóque Patris único,
+/ Sancto simul Paráclito,
+/ In sempitérna sǽcula. Amen.
+
+℣. Lætámini in Dómino et exsultáte, justi. ℟. Et gloriámini, omnes recti corde.
+
+{Ad Magnif.} Ant: Angeli, * Archángeli, Throni et Dominatiónes, Principátus et Potestátes, Virtútes cælórum, Chérubim atque Séraphim, Patriárchæ et Prophétæ, sancti legis Doctóres, Apóstoli, omnes Christi Mártyres, sancti Confessóres, Vírgines ⟦724⟧ Dómini, Anachorítæ, Sanctíque omnes, intercédite pro nobis.
+
+= variant: In II Vesperis
+
+℣. Exsultábunt Sancti in glória. ℟. Lætabúntur in cubílibus suis.
+
+{Ad Magnif.} Ant: O quam gloriósum est regnum * in quo cum Christo gaudent omnes Sancti, amícti stolis albis sequúntur Agnum quocúmque íerit!
+
+= oration: Oratio #oratio-omnium-sanctorum
+
+^O^mnípotens sempitérne Deus, qui nos ómnium Sanctórum tuórum mérita sub una tribuísti celebritáte venerári : quǽsumus; ut desiderátam nobis tuæ propitiatiónis abundántiam, multiplicátis intercessóribus, largiáris. Per Dóminum.
+
+[{Completorium de Dominica.}](#psalterium-dominica-ad-completorium)
+
+= hour: AD MATUTINUM #in-festo-omnium-sanctorum-ad-matutinum
+
+{inv|Invit.} Regem regum Dóminum, veníte, adorémus : * Quia ipse est coróna Sanctórum ómnium.
+
+{ps|Ps. 94} [Veníte, exsultémus. {3}](#psalmus-94)
+
+[{Hymnus} Placáre, Christe, {ut supra. 723}](#hymnus-placare-christe-omnium-sanctorum)
+
+= nocturn: In I Nocturno #in-festo-omnium-sanctorum-in-i-nocturno
+
+Ant: Novit Dóminus * viam justórum, qui in lege ejus meditántur die ac nocte.
+
+= psalm: Psalmus 1 #in-festo-omnium-sanctorum-psalmus-1
+
+^^B^eátus vir, qui non ábiit in consílio impiórum, et in via peccatórum non stetit, * et in cáthedra pestiléntiæ non sedit :
+
+Sed in lege Dómini volúntas ejus, * et in lege ejus meditábitur die ac nocte.
+
+Et erit tamquam lignum, quod plantátum est secus decúrsus aquárum, * quod fructum suum dabit in témpore suo :
+
+Et fólium ejus non défluet : * et ómnia quæcúmque fáciet, prosperabúntur.
+
+Non sic ímpii, non sic : * sed tamquam pulvis, quem prójicit ventus a fácie terræ.
+
+Ideo non resúrgent ímpii in judício : * neque peccatóres in concílio justórum.
+
+Quóniam novit Dóminus viam justórum : * et iter impiórum períbit.
+
+Ant: Novit Dóminus viam justórum, qui in lege ejus meditántur die ac nocte.
+
+Ant: Mirificávit * Dóminus Sanctos suos, et exaudívit eos clamántes ad se.
+
+= psalm: Psalmus 4 #in-festo-omnium-sanctorum-psalmus-4
+
+^C^um invocárem exaudívit me Deus justítiæ meæ : * in tribulatióne dilatásti mihi.
+
+⟦725⟧Miserére mei, * et exáudi oratiónem meam.
+
+Fílii hóminum, úsquequo gravi corde? * ut quid dilígitis vanitátem, et quǽritis mendácium?
+
+Et scitóte quóniam mirificávit Dóminus sanctum suum : * Dóminus exáudiet me cum clamávero ad eum.
+
+Irascímini, et nolíte peccáre : * quæ dícitis in córdibus vestris, in cubílibus vestris compungímini.
+
+Sacrificáte sacrifícium justítiæ, et speráte in Dómino. * Multi dicunt : Quis osténdit nobis bona?
+
+Signátum est super nos lumen vultus tui, Dómine : * dedísti lætítiam in corde meo.
+
+A fructu fruménti, vini, et ólei sui * multiplicáti sunt.
+
+In pace in idípsum * dórmiam, et requiéscam;
+
+Quóniam tu, Dómine, singuláriter in spe * constituísti me.
+
+Ant: Mirificávit Dóminus Sanctos suos, et exaudívit eos clamántes ad se.
+
+Ant: Admirábile est * nomen tuum, Dómine; quia glória et honóre coronásti Sanctos tuos, et constituísti eos super ópera mánuum tuárum.
+
+= psalm: Psalmus 8 #in-festo-omnium-sanctorum-psalmus-8
+
+^D^ómine, Dóminus noster, * quam admirábile est nomen tuum in univérsa terra!
+
+Quóniam eleváta est magnificéntia tua, * super cælos.
+
+Ex ore infántium et lacténtium perfecísti laudem propter inimícos tuos, * ut déstruas inimícum et ultórem.
+
+Quóniam vidébo cælos tuos, ópera digitórum tuórum : * lunam et stellas, quæ tu fundásti.
+
+Quid est homo, quod memor es ejus? * aut fílius hóminis, quóniam vísitas eum?
+
+Minuísti eum paulo minus ab Angelis, glória et honóre coronásti eum : * et constituísti eum super ópera mánuum tuárum.
+
+Omnia subjecísti sub pédibus ejus, * oves et boves univérsas : ínsuper et pécora campi.
+
+Vólucres cæli, et pisces maris, * qui perámbulant sémitas maris.
+
+Dómine, Dóminus noster, * quam admirábile est nomen tuum in univérsa terra!
+
+Ant: Admirábile est nomen tuum, Dómine; quia glória et honóre coronásti Sanctos tuos, et constituísti eos super ópera mánuum tuárum.
+
+℣. Lætámini in Dómino et exsultáte, justi. ℟. Et gloriámini, omnes recti corde.
+
+⟦726⟧
+
+= source: De libro Apocalýpsis beáti Joánnis Apóstoli
+
+= lesson: Lectio i ; citation: Cap. 4, 2-8
+
+^^E^t ecce sedes pósita erat in cælo, et supra sedem sedens. Et qui sedébat, símilis erat aspéctui lápidis jáspidis et sárdinis : et iris erat in circúitu sedis símilis visióni smarágdinæ. Et in circúitu sedis sedília vigínti quátuor : et super thronos vigintiquátuor senióres sedéntes, circumamícti vestiméntis albis, et in capítibus eórum corónæ áureæ. Et de throno procedébant fúlgura, et voces, et tonítrua : et septem lámpades ardéntes ante thronum, qui sunt septem spíritus Dei. Et in conspéctu sedis tamquam mare vítreum símile crystállo : et in médio sedis, et in circúitu sedis quátuor animália plena óculis ante et retro. Et ánimal primum símile leóni, et secúndum ánimal símile vítulo, et tértium ánimal habens fáciem quasi hóminis, et quartum ánimal símile áquilæ volánti. Et quátuor animália, síngula eórum habébant alas senas : et in circúitu et intus plena sunt óculis, et réquiem non habébant die ac nocte, dicéntia : Sanctus, sanctus, sanctus Dóminus, Deus omnípotens, qui erat, et qui est, et qui ventúrus est.
+
+℟. Vidi Dóminum sedéntem super sólium excélsum et elevátum : et plena erat omnis terra majestáte ejus : * Et ea, quæ sub ipso erant, replébant templum. ℣. Séraphim stabant super illud : sex alæ uni, et sex alæ álteri. — Et.
+
+= lesson: Lectio ii ; citation: Cap. 5, 1-14
+
+^E^t vidi in déxtera sedéntis supra thronum, librum scriptum intus et foris, signátum sigíllis septem. Et vidi Angelum fortem, prædicántem voce magna : Quis est dignus aperíre librum, et sólvere signácula ejus? Et nemo póterat, neque in cælo, neque in terra, neque subtus terram, aperíre librum neque respícere illum. Et ego flebam multum, quóniam nemo dignus invéntus est aperíre librum nec vidére eum. Et unus de senióribus dixit mihi : Ne fléveris : ecce vicit leo de tribu Juda, radix David, aperíre librum, et sólvere septem signácula ejus. Et vidi : et ecce in médio throni et quátuor animálium, et in médio seniórum, Agnum stantem tamquam occísum, habéntem córnua septem et óculos septem : qui sunt septem ⟦727⟧ spíritus Dei, missi in omnem terram. Et venit, et accépit de déxtera sedéntis in throno librum. Et, cum aperuísset librum, quátuor animália et vigínti quátuor senióres cecidérunt coram Agno, habéntes sínguli cítharas, et phíalas áureas plenas odoramentórum, quæ sunt oratiónes Sanctórum.
+
+℟. Beáta es, Virgo María, Dei Génitrix, quæ credidísti Dómino : perfécta sunt in te quæ dicta sunt tibi : ecce exaltáta es super choros Angelórum : * Intercéde pro nobis ad Dóminum, Deum nostrum. ℣. Ave, María, grátia plena; Dóminus tecum. — Intercéde.
+
+= lesson: Lectio iii
+
+^E^t cantábant cánticum novum, dicéntes : Dignus es, Dómine, accípere librum, et aperíre signácula ejus : quóniam occísus es, et redemísti nos Deo in sánguine tuo ex omni tribu et lingua et pópulo et natióne et fecísti nos Deo nostro regnum, et sacerdótes : et regnábimus super terram. Et vidi, et audívi vocem Angelórum multórum in circúitu throni, et animálium, et seniórum : et erat númerus eórum míllia míllium, dicéntium voce magna : Dignus est Agnus, qui occísus est, accípere virtútem, et divinitátem, et sapiéntiam, et fortitúdinem, et honórem, et glóriam, et benedictiónem. Et omnem creatúram, quæ in cælo est, et super terram, et sub terra, et quæ sunt in mari, et quæ in eo, omnes audívi dicéntes : Sedénti in throno, et Agno, benedíctio, et honor, et glória, et potéstas in sǽcula sæculórum. Et quátuor animália dicébant : Amen. Et vigintiquátuor senióres cecidérunt in fácies suas, et adoravérunt vivéntem in sǽcula sæculórum.
+
+℟. In conspéctu Angelórum psallam tibi, * Et adorábo ad templum sanctum tuum : et confitébor nómini tuo, Dómine. ℣. Super misericórdia tua et veritáte tua : quóniam magnificásti super nos nomen sanctum tuum. — Et. Glória Patri. Et.
+
+= nocturn: In II Nocturno #in-festo-omnium-sanctorum-in-ii-nocturno
+
+Ant: Dómine, * qui operáti sunt justítiam, habitábunt in tabernáculo tuo, et requiéscent in monte sancto tuo.
+
+= psalm: Psalmus 14 #in-festo-omnium-sanctorum-psalmus-14
+
+^^D^ómine, quis habitábit in tabernáculo tuo? * aut quis requiéscet in monte sancto tuo?
+
+⟦728⟧Qui ingréditur sine mácula, * et operátur justítiam :
+
+Qui lóquitur veritátem in corde suo * qui non egit dolum in lingua sua :
+
+Nec fecit próximo suo malum, * et oppróbrium non accépit advérsus próximos suos.
+
+Ad níhilum dedúctus est in conspéctu ejus malígnus : * timéntes autem Dóminum gloríficat :
+
+Qui jurat próximo suo, et non décipit, * qui pecúniam suam non dedit ad usúram, et múnera super innocéntem non accépit.
+
+Qui facit hæc, * non movébitur in ætérnum.
+
+Ant: Dómine, qui operáti sunt justítiam, habitábunt in tabernáculo tuo, et requiéscent in monte sancto tuo.
+
+Ant: Hæc est generátio * quæréntium Dóminum, quæréntium fáciem Dei Jacob.
+
+= psalm: Psalmus 23 #in-festo-omnium-sanctorum-psalmus-23
+
+^D^ómini est terra, et plenitúdo ejus : * orbis terrárum, et univérsi qui hábitant in eo.
+
+Quia ipse super mária fundávit eum : * et super flúmina præparávit eum.
+
+Quis ascéndet in montem Dómini? * aut quis stabit in loco sancto ejus?
+
+Innocens mánibus et mundo corde, * qui non accépit in vano ánimam suam, nec jurávit in dolo próximo suo.
+
+Hic accípiet benedictiónem a Dómino : * et misericórdiam a Deo, salutári suo.
+
+Hæc est generátio quæréntium eum, * quæréntium fáciem Dei Jacob.
+
+Attóllite portas, príncipes, vestras, et elevámini, portæ æternáles : * et introíbit Rex glóriæ.
+
+Quis est iste Rex glóriæ? * Dóminus fortis et potens : Dóminus potens in prœ́lio.
+
+Attóllite portas, príncipes, vestras, et elevámini, portæ æternáles : * et introíbit Rex glóriæ.
+
+Quis est iste Rex glóriæ? * Dóminus virtútum ipse est Rex glóriæ.
+
+Ant: Hæc est generátio quæréntium Dóminum, quæréntium fáciem Dei Jacob.
+
+Ant: Lætámini in Dómino * et exsultáte, justi, et gloriámini omnes recti corde.
+
+= psalm: Psalmus 31 #in-festo-omnium-sanctorum-psalmus-31
+
+^B^eáti quorum remíssæ sunt iniquitátes : * et quorum tecta sunt peccáta.
+
+Beátus vir, cui non imputávit Dóminus peccátum, * nec est in spíritu ejus dolus.
+
+⟦729⟧Quóniam tácui, inveteravérunt ossa mea, * dum clamárem tota die.
+
+Quóniam die ac nocte graváta est super me manus tua : * convérsus sum in ærúmna mea, dum confígitur spina.
+
+Delíctum meum cógnitum tibi feci : * et injustítiam meam non abscóndi.
+
+Dixi : Confitébor advérsum me injustítiam meam Dómino : * et tu remisísti impietátem peccáti mei.
+
+Pro hac orábit ad te omnis sanctus, * in témpore opportúno.
+
+Verúmtamen in dilúvio aquárum multárum, * ad eum non approximábunt.
+
+Tu es refúgium meum a tribulatióne, quæ circúmdedit me : * exsultátio mea, érue me a circumdántibus me.
+
+Intelléctum tibi dabo, et ínstruam te in via hac, qua gradiéris : * firmábo super te óculos meos.
+
+Nolíte fíeri sicut equus et mulus, * quibus non est intelléctus.
+
+In camo et freno maxíllas eórum constrínge, * qui non appróximant ad te.
+
+Multa flagélla peccatóris, * sperántem autem in Dómino misericórdia circúmdabit.
+
+Lætámini in Dómino et exsultáte, justi, * et gloriámini, omnes recti corde.
+
+Ant: Lætámini in Dómino et exsultáte, justi, et gloriámini, omnes recti corde.
+
+℣. Exsúltent justi in conspéctu Dei. ℟. Et delecténtur in lætítia.
+
+= source: Sermo sancti Bedæ Venerábilis Presbýteri
+= citation: Sermo 18 de Sanctis
+
+= lesson: Lectio iv
+
+^^H^ódie, dilectíssimi, ómnium Sanctórum sub una solemnitátis lætítia celebrámus festivitátem; quorum societáte cælum exsúltat, quorum patrocíniis terra lætátur, triúmphis Ecclésia sancta coronátur. Quorum conféssio quanto in passióne fórtior, tanto est clárior in honóre; quia, dum crevit pugna, crevit et pugnántium glória, et martýrii triúmphus multíplici passiónum génere adornátur, perque gravióra torménta, gravióra fuére et prǽmia. Dum cathólica mater Ecclésia, quæ per totum orbem longe latéque diffúsa est, in ipso cápite suo Christo Jesu edócta est contumélias, cruces et mortem non timére; magis magísque roboráta, non resisténdo sed perferéndo, univérsis, quos ágmine ínclyto carcer pœnális inclúsit, pari et ⟦730⟧ símili calóre virtútis, ad geréndum certámen, glóriam triumphálem inspirávit.
+
+℟. Præcúrsor Dómini venit, de quo ipse testátur : * Nullus major inter natos mulíerum Joánne Baptísta. ℣. Hic est enim prophéta, et plus quam prophéta, de quo Salvátor ait. — Nullus.
+
+= lesson: Lectio v
+
+= oration: Oratio #ere beáta mater Ecclésia, quam sic honor divínæ dignatiónis illúminat, quam vincéntium gloriósus Mártyrum sanguis exórnat, quam inviolátæ confessiónis cándida índuit virgínitas! Flóribus ejus nec rosæ nec lília desunt. Certent nunc, caríssimi, sínguli ut ad utrósque honóres amplíssimam accípiant dignitátem, corónas vel de virginitáte cándidas vel de passióne purpúreas. In cæléstibus castris pax et ácies habent flores suos, quibus mílites Christi coronántur.
+
+℟. Isti sunt qui vivéntes in carne plantavérunt Ecclésiam sánguine suo : * Cálicem Dómini bibérunt, et amíci Dei facti sunt. ℣. In omnem terram exívit sonus eórum, et in fines orbis terræ verba eórum. — Cálicem.
+
+= lesson: Lectio vi
+
+^D^ei enim ineffábilis et imménsa bónitas étiam hoc provídit, ut labórum quidem tempus et agónis non exténderet nec longum fáceret aut ætérnum, sed breve et, ut ita dicam, momentáneum : ut in hac brevi et exígua vita agónes essent et labóres, in illa vero quæ ætérna est, corónæ et prǽmia meritórum; ut labóres quidem cito finiréntur, meritórum vero prǽmia sine fine durárent; ut post hujus mundi ténebras visúri essent candidíssimam lucem, et acceptúri majórem passiónum cunctárum acerbitátibus beatitúdinem, testánte hoc idem Apóstolo, ubi ait : Non sunt condígnæ passiónes hujus témporis ad superventúram glóriam, quæ revelábitur in nobis.
+
+℟. Sancti mei, qui, in carne pósiti, certámen habuístis : * Mercédem labóris ego reddam vobis. ℣. Veníte, benedícti Patris mei, percípite regnum. — Mercédem. Glória Patri. Mercédem.
+
+= nocturn: In III Nocturno #in-festo-omnium-sanctorum-in-iii-nocturno
+
+Ant: Timéte Dóminum, * omnes Sancti ejus, quóniam nihil deest timéntibus eum : ecce óculi ⟦731⟧ Dómini super justos, et aures ejus ad preces eórum.
+
+= psalm: Psalmus 33 #in-festo-omnium-sanctorum-psalmus-33
+
+^^B^enedícam Dóminum in omni témpore : * semper laus ejus in ore meo.
+
+In Dómino laudábitur ánima mea : * áudiant mansuéti, et læténtur.
+
+Magnificáte Dóminum mecum : * et exaltémus nomen ejus in idípsum.
+
+Exquisívi Dóminum, et exaudívit me : * et ex ómnibus tribulatiónibus meis erípuit me.
+
+Accédite ad eum, et illuminámini : * et fácies vestræ non confundéntur.
+
+Iste pauper clamávit, et Dóminus exaudívit eum : * et de ómnibus tribulatiónibus ejus salvávit eum.
+
+Immíttet Angelus Dómini in circúitu timéntium eum : * et erípiet eos.
+
+Gustáte, et vidéte quóniam suávis est Dóminus : * beátus vir, qui sperat in eo.
+
+Timéte Dóminum, omnes sancti ejus : * quóniam non est inópia timéntibus eum.
+
+Dívites eguérunt et esuriérunt : * inquiréntes autem Dóminum non minuéntur omni bono.
+
+Veníte, fílii, audíte me : * timórem Dómini docébo vos.
+
+Quis est homo qui vult vitam : * díligit dies vidére bonos?
+
+Próhibe linguam tuam a malo : * et lábia tua ne loquántur dolum.
+
+Divérte a malo, et fac bonum : * inquíre pacem, et perséquere eam.
+
+Oculi Dómini super justos : * et aures ejus in preces eórum.
+
+Vultus autem Dómini super faciéntes mala : * ut perdat de terra memóriam eórum.
+
+Clamavérunt justi, et Dóminus exaudívit eos : * et ex ómnibus tribulatiónibus eórum liberávit eos.
+
+Juxta est Dóminus iis, qui tribuláto sunt corde : * et húmiles spíritu salvábit.
+
+Multæ tribulatiónes justórum : * et de ómnibus his liberábit eos Dóminus.
+
+Custódit Dóminus ómnia ossa eórum : * unum ex his non conterétur.
+
+Mors peccatórum péssima : * et qui odérunt justum, delínquent.
+
+Rédimet Dóminus ánimas servórum suórum * et non delínquent omnes qui sperant in eo.
+
+Ant: Timéte Dóminum, omnes Sancti ejus, quóniam nihil deest timéntibus eum : ecce óculi Dómini super justos, et aures ejus ad preces eórum.
+
+⟦732⟧
+
+Ant: Dómine, spes Sanctórum * et turris fortitúdinis eórum, dedísti hereditátem timéntibus nomen tuum, et habitábunt in tabernáculo tuo in sǽcula.
+
+= psalm: Psalmus 60 #in-festo-omnium-sanctorum-psalmus-60
+
+^E^xáudi, Deus, deprecatiónem meam : * inténde oratióni meæ.
+
+A fínibus terræ ad te clamávi : * dum anxiarétur cor meum, in petra exaltásti me.
+
+Deduxísti me, quia factus es spes mea : * turris fortitúdinis a fácie inimíci.
+
+Inhabitábo in tabernáculo tuo in sǽcula : * prótegar in velaménto alárum tuárum.
+
+Quóniam tu, Deus meus, exaudísti oratiónem meam : * dedísti hereditátem timéntibus nomen tuum.
+
+Dies super dies regis adjícies : * annos ejus usque in diem generatiónis et generatiónis.
+
+Pérmanet in ætérnum in conspéctu Dei : * misericórdiam et veritátem ejus quis requíret?
+
+Sic psalmum dicam nómini tuo in sǽculum sǽculi : * ut reddam vota mea de die in diem.
+
+Ant: Dómine, spes Sanctórum et turris fortitúdinis eórum, dedísti hereditátem timéntibus nomen tuum, et habitábunt in tabernáculo tuo in sǽcula.
+
+Ant: Qui dilígitis Dóminum, * lætámini in Dómino, et confitémini memóriæ sanctitátis ejus.
+
+= psalm: Psalmus 96 #in-festo-omnium-sanctorum-psalmus-96
+
+^D^óminus regnávit, exsúltet terra : * læténtur ínsulæ multæ.
+
+Nubes, et calígo in circúitu ejus : * justítia, et judícium corréctio sedis ejus.
+
+Ignis ante ipsum præcédet, * et inflammábit in circúitu inimícos ejus.
+
+Illuxérunt fúlgura ejus orbi terræ : * vidit, et commóta est terra.
+
+Montes, sicut cera fluxérunt a fácie Dómini : * a fácie Dómini omnis terra.
+
+Annuntiavérunt cæli justítiam ejus : * et vidérunt omnes pópuli glóriam ejus.
+
+Confundántur omnes, qui adórant sculptília : * et qui gloriántur in simulácris suis.
+
+Adoráte eum, omnes Angeli ejus : * audívit, et lætáta est Sion.
+
+Et exsultavérunt fíliæ Judæ, * propter judícia tua, Dómine :
+
+Quóniam tu Dóminus Altíssimus super omnem terram : * nimis exaltátus es super omnes deos.
+
+Qui dilígitis Dóminum, odíte malum : * custódit ⟦733⟧ Dóminus ánimas sanctórum suórum, de manu peccatóris liberábit eos.
+
+Lux orta est justo, * et rectis corde lætítia.
+
+Lætámini, justi, in Dómino : * et confitémini memóriæ sanctificatiónis ejus.
+
+Ant: Qui dilígitis Dóminum, lætámini in Dómino, et confitémini memóriæ sanctitátis ejus.
+
+℣. Justi autem in perpétuum vivent. ℟. Et apud Dóminum est merces eórum.
+
+= source: Léctio sancti Evangélii secúndum Matthǽum
+
+= lesson: Lectio vii ; citation: Cap. 5, 1-12
+
+^I^n illo témpore : Videns Jesus turbas, ascéndit in montem, et cum sedísset, accessérunt ad eum discípuli ejus. Et réliqua.
+
+= source: Homilía sancti Augustíni Epíscopi
+= citation: Liber 1 de Sermone Domini in monte, sub initium
+
+^^S^i quǽritur quid signíficet mons, bene intellígitur significáre majóra præcépta justítiæ, quia minóra erant quæ Judǽis data sunt. Unus tamen Deus, per sanctos prophétas et fámulos suos, secúndum ordinatíssimam distributiónem témporum, dedit minóra præcépta pópulo quem adhuc timóre alligári oportébat; et, per Fílium suum, majóra pópulo quem caritáte jam liberári convénerat. Cum autem minóra minóribus, majóra majóribus dantur, ab eo dantur, qui solus novit congruéntem suis tempóribus géneri humáno exhibére medicínam.
+
+℟. Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris : * Et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis. ℣. Vigiláte ergo, quia nescítis qua hora Dóminus vester ventúrus sit. — Et.
+
+{ben|Bened.} Quorum festum.
+
+= lesson: Lectio viii
+
+^N^ec mirum est quod dantur præcépta majóra propter regnum cælórum, et minóra data sunt propter regnum terrénum, ab eódem uno Deo, qui fecit cælum et terram. De hac ergo justítia, quæ major est, per prophétam dícitur : Justítia tua sicut montes Dei; et hoc bene signíficat, quod ab uno magístro, solo docéndis tantis rebus idóneo, docétur in monte. Sedens autem docet, quod pértinet ad dignitátem magistérii. Et accédunt ad eum discípuli ejus, ut ⟦734⟧ audiéndis illíus verbis hi essent étiam córpore vicinióres, qui præcéptis adimpléndis étiam ánimo propinquábant. Et apériens os suum docébat eos, dicens. Ista circumlocútio, qua scríbitur, Et apériens os suum, fortássis, ipsa mora, comméndat aliquánto longiórem futúrum esse sermónem; nisi forte non vacet quod nunc eum dictum est aperuísse os suum, quod ipse, in lege véteri, aperíre soléret ora prophetárum.
+
+℟. Média nocte clamor factus est : * Ecce sponsus venit, exíte óbviam ei. ℣. Prudéntes vírgines, aptáte vestras lámpades. — Ecce. Glória Patri. Ecce.
+
+= lesson: Lectio ix
+
+^Q^uid ergo dicit? Beáti páuperes spíritu; quóniam ipsórum est regnum cælórum. Légimus scriptum de appetitióne rerum temporálium : Omnia vánitas, et præsúmptio spíritus. Præsúmptio autem spíritus, audáciam et supérbiam signíficat. Vulgo étiam magnos spíritus supérbi habére dicúntur; et recte, quandóquidem spíritus étiam ventus vocátur. Unde scriptum est : Ignis, grando, nix, glácies, spíritus procellárum. Quis vero nésciat supérbos inflátos dici tamquam vento disténtos? Unde est étiam illud Apóstoli : Sciéntia inflat, cáritas vero ædíficat. Quaprópter recte hic intelligúntur páuperes spíritu, húmiles et timéntes Deum, id est, non habéntes inflántem spíritum.
+
+Te Deum laudámus.
+
+= hour: AD LAUDES #in-festo-omnium-sanctorum-ad-laudes
+
+{et per Horas, Añæ}
+
+{ant|1} Vidi turbam magnam, * quam dinumeráre nemo póterat, ex ómnibus géntibus stantes ante thronum.
+
+[{Psalmi de Dominica. 37}](#psalterium-dominica-ad-laudes)
+
+{ant|2} Et omnes Angeli * stabant in circúitu throni, et cecidérunt in conspéctu throni in fácies suas et adoravérunt Deum.
+
+{ant|3} Redemísti nos, * Dómine Deus, in sánguine tuo ex omni tribu et lingua et pópulo et natióne, et fecísti nos Deo nostro regnum.
+
+{ant|4} Benedícite Dóminum, * omnes elécti ejus : ágite dies lætítiæ, et confitémini illi.
+
+{ant|5} Hymnus * ómnibus Sanctis ejus : fíliis Israël, pópulo appropinquánti sibi : glória hæc est ómnibus Sanctis ejus.
+
+⟦735⟧
+
+= capitulum: Capitulum ; citation: Apoc. 7, 2-3 #in-festo-omnium-sanctorum-capitulum-ad-laudes
+
+^E^cce ego Joánnes vidi álterum Angelum ascendéntem ab ortu solis, habéntem signum Dei vivi; et clamávit voce magna quátuor Angelis, quibus datum est nocére terræ et mari, dicens : Nolíte nocére terræ et mari neque arbóribus, quoadúsque signémus servos Dei nostri in fróntibus eórum.
+
+= hymn: Hymnus #hymnus-salutis-aeternae-dator
+
+/ ^S^alútis ætérnæ dator,
+/ Jesu, redémptis súbveni;
+/ Virgo, Parens cleméntiæ,
+/ Dona salútem sérvulis.
+
+/ ^V^os, Angelórum míllia,
+/ Patrúmque cœtus, ágmina
+/ Canóra Vatum; vos, reis
+/ Precámini indulgéntiam.
+
+/ ^B^aptísta Christi prǽvius,
+/ Summíque cæli Cláviger
+/ Cum céteris Apóstolis
+/ Nexus resólvant críminum.
+
+/ ^C^ohors triúmphans Mártyrum,
+/ Almus Sacerdótum chorus,
+/ Et virginális cástitas
+/ Nostros reátus ábluant.
+
+/ ^Q^uicúmque in alta síderum
+/ Regnátis aula príncipes,
+/ Favéte votis súpplicum,
+/ Qui dona cæli flágitant.
+
+/ * ^V^irtus, honor, laus, glória
+/ Deo Patri cum Fílio,
+/ Sancto simul Paráclito,
+/ In sæculórum sǽcula. Amen.
+
+℣. Exsultábunt Sancti in glória. ℟. Lætabúntur in cubílibus suis.
+
+{Ad Bened.} Ant: Te gloriósus * Apostolórum chorus, te Prophetárum laudábilis númerus, te Mártyrum candidátus laudat exércitus; te omnes Sancti et elécti voce confiténtur unánimes, beáta Trínitas, unus Deus.
+
+= oration: Oratio
+
+^O^mnípotens sempitérne Deus, qui nos ómnium Sanctórum tuórum mérita sub una tribuísti celebritáte venerári : quǽsumus; ut desiderátam nobis tuæ propitiatiónis abundántiam, multiplicátis intercessóribus, largiáris. Per Dóminum.
+
+[{Ad Horas Psalmi de Dominica, ad Primam tamen ut in Festis.}](#ad-horas-psalmi-de-dominica-ad-primam-tamen-ut-in-festis)
+
+= hour: AD PRIMAM #in-festo-omnium-sanctorum-ad-primam
+
+{ant|Ant.} [Vidi turbam magnam, {ut supra. 734}](#in-festo-omnium-sanctorum-ad-laudes)
+
+= hour: AD TERTIAM #in-festo-omnium-sanctorum-ad-tertiam
+
+{ant|Ant.} [Et omnes Angeli, {ut supra. 734}](#in-festo-omnium-sanctorum-ad-laudes)
+
+{n|Capit.} [Ecce ego Joánnes, {ut supra.}](#in-festo-omnium-sanctorum-capitulum-ad-laudes)
+
+⟦736⟧
+
+℟. {br|br.} Lætámini in Dómino, * Et exsultáte, justi. Lætámini. ℣. Et gloriámini, omnes recti corde. Et. Glória Patri. Lætámini. ℣. Exsúltent justi in conspéctu Dei. ℟. Et delecténtur in lætítia.
+
+= hour: AD SEXTAM #in-festo-omnium-sanctorum-ad-sextam
+
+Ant: Redemísti nos, * Dómine Deus, in sánguine tuo ex omni tribu et lingua et pópulo et natióne, et fecísti nos Deo nostro regnum.
+
+= capitulum: Capitulum ; citation: Apoc. 7, 9
+
+^P^ost hæc vidi turbam magnam, quam dinumeráre nemo póterat, ex ómnibus géntibus et tríbubus et pópulis et linguis stantes ante thronum Dei in conspéctu Agni, amícti stolis albis et palmæ in mánibus eórum.
+
+℟. {br|br.} Exsúltent justi * In conspéctu Dei. Exsúltent. ℣. Et delecténtur in lætítia. In. Glória Patri. Exsúltent. ℣. Justi autem in perpétuum vivent. ℟. Et apud Dóminum est merces eórum.
+
+= hour: AD NONAM #in-festo-omnium-sanctorum-ad-nonam
+
+Ant: Hymnus * ómnibus Sanctis ejus : fíliis Israël, pópulo appropinquánti sibi : glória hæc est ómnibus Sanctis ejus.
+
+= capitulum: Capitulum ; citation: Apoc. 7, 12
+
+^B^enedíctio et cláritas et sapiéntia et gratiárum áctio, honor, virtus et fortitúdo Deo nostro in sǽcula sæculórum. Amen.
+
+℟. {br|br.} Justi autem * In perpétuum vivent. Justi. ℣. Et apud Dóminum est merces eórum. In. Glória Patri. Justi. ℣. Exsultábunt Sancti in glória. ℟. Lætabúntur in cubílibus suis.
+
+= hour: IN II VESPERIS #in-festo-omnium-sanctorum-in-ii-vesperis
+
+{Omnia ut [in I Vesperis 722,](#in-festo-omnium-sanctorum-in-i-vesperis) sed loco ultimi Psalmi dicitur} [{Ps. 115} Crédidi, {ut ibidem notatur.}](#in-festo-omnium-sanctorum-psalmus-115)
+
+℣. Exsultábunt Sancti in glória. ℟. Lætabúntur in cubílibus suis.
+
+{Ad Magnif.} Ant: O quam gloriósum est regnum * in quo cum Christo gaudent omnes Sancti, amícti stolis albis sequúntur Agnum quocúmque íerit!
+
+= oration: Oratio
+
+^O^mnípotens sempitérne Deus, qui nos ómnium Sanctórum tuórum mérita sub una tribuísti celebritáte venerári : quǽsumus; ut desiderátam nobis tuæ propitiatiónis abundántiam, multiplicátis intercessóribus, largiáris. Per Dóminum.
+
+⟦737⟧
+
+{Post Vesperas diei dicuntur [Vesperæ](#in-commemoratione-omnium-fidelium-defunctorum-ad-vesperas) et [Completorium Defunctorum](#in-commemoratione-omnium-fidelium-defunctorum-ad-completorium), ut inferius notatur. Si tamen hodie fuerit Sabbatum, in II Vesperis Omnium Sanctorum fit Commemoratio sequentis Dominicæ, de qua die sequenti fiet Officium cum Commemoratione Octavæ, et dicitur [Completorium pariter de Dominica. 62](#psalterium-dominica-ad-completorium)}
+
+{Infra Octavam et in die Octava Antiphonæ et Psalmi ad omnes Horas et Versus Nocturnorum de occurrenti hebdomadæ die, ut in Psalterio; reliqua ut in Festo præter Lectiones cum suis Responsoriis, quæ in I Nocturno dicuntur de Scriptura occurrenti, in II et III pro singulis diebus assignantur propriæ.}

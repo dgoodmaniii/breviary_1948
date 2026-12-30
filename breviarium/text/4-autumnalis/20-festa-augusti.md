@@ -314,4 +314,4 @@ Te Deum laudámus.
 
 [Ad Magnif.]{.rubric} [Ant.]{.antiphon} Hic vir despíciens mundum \* et terréna, triúmphans, divítias cælo cóndidit ore, manu.
 
-[Et fit Commem. sequentis<!-- ref pending: #s-aegidii, p. ? --> et Ss. duodecim Fratrum Mm.<!-- ref pending: #ss-duodecim-fratrum, p. ? -->]{.rubric}
+[Et fit Commem. [sequentis](21-festa-septembris-i.md#s-aegidii) et [Ss. duodecim Fratrum Mm.](21-festa-septembris-i.md#ss-duodecim-fratrum)]{.rubric}

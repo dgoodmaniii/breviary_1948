@@ -18,7 +18,7 @@
 [DOMINICA V OCTOBRIS]{#dominica-v-octobris .day}
 :::
 
-[In Dominica occurrente a die 25 ad diem 31 Octobris inclusive, recolitur]{.rubric} [Festum Domini nostri Jesu Christi Regis,]{.rubric}<!-- ref pending: #in-festo-d-n-jesu-christi-regis, p. ? --> [ut in Proprio Sanctorum notatur.]{.rubric}
+[In Dominica occurrente a die 25 ad diem 31 Octobris inclusive, recolitur]{.rubric} [[Festum Domini nostri Jesu Christi Regis,]{.rubric}](36-in-festo-d-n-jesu-christi-regis.md#in-festo-d-n-jesu-christi-regis) [ut in Proprio Sanctorum notatur.]{.rubric}
 
 <!-- brev_4-8.pdf p. 25 = p. 375 -->[]{#pg-375}
 

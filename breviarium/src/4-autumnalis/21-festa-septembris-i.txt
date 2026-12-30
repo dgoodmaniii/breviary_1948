@@ -1,0 +1,680 @@
+= title: FESTA SEPTEMBRIS #festa-septembris
+= day: Die 1 Septembris #dies-1-septembris
+= feast: S. Ægidii ; rubric: Abbatis [[94]](#commune-confessoris-non-pontificis) #s-aegidii
+= rank: Simplex
+
+Ant: Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.
+
+℣. [Amávit eum Dóminus.](#versus-amavit-eum-dominus)
+
+= oration: Oratio ; oration: [C 4](#commune-confessoris-non-pontificis-oratio-4) #oratio-s-aegidii
+
+^I^ntercéssio nos, quǽsumus, Dómine, beáti Ægídii Abbátis comméndet : ut, quod nostris méritis non valémus, ejus patrocínio assequámur. {(}Per Dóminum.{)}
+
+@ss-duodecim-fratrum@{Pro Commem. Ss. duodecim Fratrum Martyrum :}
+
+Ant: Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
+
+℣. [Lætámini in Dómino.](#versus-laetamini-in-domino)
+
+= oration: Oratio #oratio-ss-duodecim-fratrum
+
+^F^ratérna nos, Dómine, Mártyrum tuórum coróna lætíficet : quæ et fídei nostræ prǽbeat increménta virtútum, et multíplici nos suffrágio consolétur. Per Dóminum.
+
+= lesson: Lectio iii
+
+^Æ^gídius Atheniénsis, régiæ stirpis, a prima ætáte divínis lítteris et caritátis offíciis ita déditus fuit, ut nihil prætérea curáre viderétur. Itaque, paréntibus mórtuis, totum patrimónium in páuperes erogávit; quin étiam túnicam éxuit, ut ægrótum egéntem tégeret, qua ille indútus, statim conváluit. Sed multis deínceps clárior miráculis, timens sui nóminis celebritátem, Arelátem ad beátum Cæsárium conténdit. A quo post biénnium discédens, secéssit in erémum; ubi diútius herbárum radícibus et cervæ lacte, quæ statis ad eum horis veniébat, admirábili sanctitáte vixit. Quæ cerva, insequéntibus quodam die cánibus régiis, cum in antrum Ægídii refugísset, Gálliæ regem ímpulit, ut ab eo summis précibus péteret, ut in loco spelúncæ monastérium éxstrui paterétur. Cujus ⟦477⟧ administratiónem, flagitánte rege, invítus suscépit; eóque múnere áliquot annis prudénter piéque gesto, migrávit in cælum.
+
+Te Deum laudámus.
+
+= hour: AD LAUDES #s-aegidii-ad-laudes
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Bened.} Ant: Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
+
+{Pro Commem. Ss. duodecim Fratrum Martyrum :}
+
+Ant: Vestri capílli cápitis omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
+
+℣. [Exsultábunt Sancti.](#versus-exsultabunt-sancti)
+
+{Vesperæ de [sequenti](#s-stephani-regis).}
+
+= day: Die 2 Septembris #dies-2-septembris
+= feast: S. Stephani ; rubric: Regis, Conf. [[94]](#commune-confessoris-non-pontificis) #s-stephani-regis
+= rank: Semiduplex ([m. t. v.](#commune-confessoris-mutatur-tertius-versus))
+
+℣. [Amávit eum Dóminus.](#versus-amavit-eum-dominus)
+
+{Ad Magnif.} Ant: Similábo eum * viro sapiénti, qui ædificávit domum suam supra petram.
+
+= oration: Oratio #oratio-s-stephani-regis
+
+^C^oncéde, quǽsumus, Ecclésiæ tuæ, omnípotens Deus : ut beátum Stéphanum Confessórem tuum, quem regnántem in terris propagatórem hábuit, propugnatórem habére mereátur gloriósum in cælis. Per Dóminum.
+
+= nocturn: In II Nocturno #s-stephani-regis-in-ii-nocturno
+
+= lesson: Lectio iv
+
+^^S^téphanus in Hungáriam Christi fidem et régium nomen invéxit. Régia coróna a Románo Pontífice impetráta, ejúsque jussu in regem inúnctus, regnum Sedi apostólicæ óbtulit. Vária pietátis domicília Romæ, Jerosólymis, Constantinópoli; in Hungária archiepiscopátum Strigoniénsem, episcopátus decem admirábili religióne et munificéntia fundávit. Par in páuperes amor et liberálitas, quos véluti Christum ipsum compléctens, néminem a se mæréntem ac vácuum umquam dimísit; quin ad eórum inópiam sublevándam, amplíssimis facultátibus erogátis, domésticam quoque supelléctilem exímia benignitáte frequénter distríbuit. Suis ínsuper mánibus laváre páuperum pedes, noctu solus et ignótus nosocomía frequentáre, decumbéntibus inservíre ac cétera caritátis offícia exhibére consuévit. Quarum virtútum mérito, illíus ⟦478⟧ déxtera, resolúto cétero córpore, incorrúpta permánsit.
+
+℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : * Et dedit illi claritátem ætérnam. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei. — Et.
+
+= lesson: Lectio v
+
+^O^rándi stúdio noctes pene totas ducébat insómnes; atque in cæléstium rerum contemplatióne defíxus, intérdum extra sensus raptus, sublímis in áëra ferri visus fuit. Perduéllium conspiratiónes ac validórum hóstium ímpetus, miro prorsus modo, non semel oratiónis præsídio evitávit. Suscéptum ex Ghisélla Bavárica, sancti Henríci imperatóris soróre, quam sibi matrimónio júnxerat, Emerícum fílium tanta morum disciplína talíque pietáte enutrívit, quantum ejus póstea sánctitas declarávit. Regni vero negótia ita dispósuit, ut, accítis úndique prudentíssimis et sanctíssimis viris, nihil umquam sine illórum consílio molirétur; humíllimis ínterim précibus in cínere et cilício Deum déprecans, ut univérsum Hungáriæ regnum, ántequam e vita migráret, cathólicum vidére mererétur; vere, propter ingens dilatándæ fídei stúdium, illíus gentis Apóstolus nuncupátus, facta a Románo Pontífice ipsi posterísque régibus præferéndæ crucis potestáte.
+
+℟. Amávit eum Dóminus, et ornávit eum : stolam glóriæ índuit eum, * Et ad portas paradísi coronávit eum. ℣. Induit eum Dóminus lorícam fídei, et ornávit eum. — Et.
+
+= lesson: Lectio vi
+
+^D^ei Genitrícem, quam ardentíssime venerabátur, amplíssimo in ejus honórem constrúcto templo, Hungáriæ patrónam instítuit; ab eádem vicíssim Vírgine recéptus in cælum ipso suæ Assumptiónis die, quem Húngari e sancti Regis institúto Magnæ Dóminæ diem appéllant. Sacrum ejus corpus, suavíssimo fragrans odóre, liquóre cælésti scatens, inter multa et vária mirácula, Románi Pontíficis jussu, nobiliórem in locum translátum est atque honorificéntius cónditum. Ejus autem festum Innocéntius undécimus Póntifex máximus, quarto Nonas Septémbris, ob insígnem victóriam ab ⟦479⟧ exércitu Leopóldi primi, Romanórum elécti imperatóris et Hungáriæ regis, eádem die in Budæ expugnatióne, ope divína, e Turcis reportátam, celebrándum instítuit.
+
+℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : * Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^S^téphanus, Hungarórum rex, in Hungáriam Christi fidem et régium nomen invéxit. Régia coróna a Románo Pontífice impetráta, ejúsque jussu rex inúnctus, regnum Sedi apostólicæ óbtulit. Vária pietátis domicília Romæ, Jerosólymis, Constantinópoli constítuit; in Hungária archiepiscopátum Strigoniénsem et episcopátus decem admirábili religióne et munificéntia fundávit. Exímia in páuperes caritáte et assíduo orándi stúdio enítuit. Dei Genitrícem, quam ardentíssime venerabátur, amplíssimo in ejus honórem constrúcto templo, Hungáriæ patrónam instítuit; ab eádem vicíssim Vírgine recéptus in cælum ipso suæ Assumptiónis die, quem Húngari e sancti Regis institúto Magnæ Dóminæ diem appéllant. Ejus tamen festum ex constitutióne Innocéntii Papæ undécimi hac die potíssimum recólitur, qua Budæ munitíssima arx, sancti Regis ope, ab exércitu christiáno strénue recuperáta fuit.
+
+Te Deum laudámus.
+
+= nocturn: In III Nocturno #s-stephani-regis-in-iii-nocturno
+
+= source: Léctio sancti Evangélii secúndum Lucam
+
+= lesson: Lectio vii ; citation: Cap. 19, 12-26
+
+^I^n illo témpore : Dixit Jesus discípulis suis parábolam hanc : Homo quidam nóbilis ábiit in regiónem longínquam accípere sibi regnum et revérti. Et réliqua.
+
+= source: Homilía sancti Ambrósii Epíscopi
+= citation: Liber 8 in Lucam
+
+^^B^onus ordo, ut vocatúrus gentes, et Judǽos jussúrus intérfici, qui noluérunt regnáre supra se Christum, hanc præmítteret comparatiónem, ne dicerétur : Nihil déderat pópulo Judæórum; unde póterat ⟦480⟧ mélior fíeri? ut quid ab eo, qui nihil recépit, exígitur? Non medíocris ista est mna, quam supra múlier evangélica, quia non invénit, lucérnam accéndit, lúmine quærit admóto, gratulátur invéntam.
+
+℟. Iste est, qui ante Deum magnas virtútes operátus est, et de omni corde suo laudávit Dóminum : * Ipse intercédat pro peccátis ómnium populórum. ℣. Ecce homo sine queréla, verus Dei cultor, ábstinens se ab omni ópere malo, et pérmanens in innocéntia sua. — Ipse.
+
+= lesson: Lectio viii
+
+^D^énique ex una decem mnas álius fecit, álius quinque. Fortásse iste morália habet, quia quinque sunt córporis sensus; ille duplícia, id est, mýstica legis et morália probitátis. Unde et Matthǽus quinque talénta et duo talénta pósuit : in quinque taléntis, ut sint morália; in duóbus utrúmque, mýsticum atque morále. Ita quod número inférius, re ubérius.
+
+℟. Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris : * Et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis. ℣. Vigiláte ergo, quia nescítis qua hora Dóminus vester ventúrus sit. — Et. Glória Patri. Et.
+
+= lesson: Lectio ix
+
+^E^t hic póssumus decem mnas decem verba intellígere, id est, legis doctrínam; quinque autem mnas, magistéria disciplínæ. Sed legisperítum in ómnibus volo esse perféctum; non enim in sermóne sed in virtúte est regnum Dei. Bene autem, quia de Judǽis dicit, duo soli multiplicátam pecúniam déferunt; non útique æris, sed dispensatiónis usúris. Alia est enim pecúniæ fǽnebris, ália doctrínæ cæléstis usúra.
+
+Te Deum laudámus.
+
+= hour: AD LAUDES #s-stephani-regis-ad-laudes
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Bened.} Ant: Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
+
+= oration: Oratio
+
+^C^oncéde, quǽsumus, Ecclésiæ tuæ, omnípotens Deus : ut beátum Stéphanum Confessórem tuum, quem regnántem in terris propagatórem hábuit, propugnatórem habére mereátur gloriósum in cælis. Per Dóminum.
+
+⟦481⟧
+
+= hour: IN II VESPERIS #s-stephani-regis-in-ii-vesperis
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Magnif.} Ant: Hic vir despíciens mundum * et terréna, triúmphans, divítias cælo cóndidit ore, manu.
+
+= day: Die 5 Septembris #dies-5-septembris
+= feast: S. Laurentii Justiniani ; rubric: Ep. et Conf. [[69]](#commune-confessoris-pontificis) #s-laurentii-justiniani
+= rank: Semiduplex ([m. t. v.](#commune-confessoris-mutatur-tertius-versus))
+
+℣. [Amávit eum Dóminus.](#versus-amavit-eum-dominus)
+
+{Ad Magnif.} Ant: Sacérdos et Póntifex, * et virtútum ópifex, pastor bone in pópulo, ora pro nobis Dóminum.
+
+= oration: Oratio ; oration: [C 1](#commune-confessoris-pontificis-oratio-1) #oratio-s-laurentii-justiniani
+
+^D^a, quǽsumus, omnípotens Deus : ut beáti Lauréntii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat et salútem. Per Dóminum.
+
+= nocturn: In II Nocturno #s-laurentii-justiniani-in-ii-nocturno
+
+= lesson: Lectio iv
+
+^^L^auréntius, ex illústri Justinianórum família Venétiis natus, exímiam vel puer morum gravitátem præ se tulit. Exácta inter pietátis offícia adolescéntia, ad castum verbi et ánimæ connúbium a divína sapiéntia invitátus, de religiósæ vitæ institúto capesséndo deliberáre cœpit. Novæ ítaque milítiæ clam prolúdens, præter álias córporis afflictatiónes, super nudos cubábat ásseres; sedénsque velut árbiter hinc inter sǽculi blandiménta paratásque a matre núptias, illinc claustráles inter austeritátes, óculis in Christi patiéntis crucem convérsis : Tu, inquit, es, Dómine, spes mea : ibi posuísti certíssimum refúgium tuum; ad canonicórum sancti Geórgii in Alga congregatiónem convolávit. Ubi, novis excogitátis cruciátibus, ácrius in seípsum, véluti in hostem infensíssimum, instáurans bellum, nullam ádeo sibi oblectatiónem indulgébat, ut ne in domésticum umquam hortum, nec in patérnam quidem domum, nisi cum moriénti matri extréma pietátis offícia siccis óculis persólvit, exínde intráverit. Par erat obediéntiæ, mansuetúdinis ac præcípue humilitátis stúdium, cum abjectíssima quæque cœnóbii múnia sibi ultro desúmeret, celebérrima per urbis loca non tam victum quam ludíbria emendicáret, illatásque contumélias ac calúmnias immótus ac silens perférret; assíduæ præsértim oratiónis subsídio, qua ⟦482⟧ sæpe per mentis excéssum rapiebátur in Deum, tantóque cor ejus æstuábat ardóre, ut nutántes étiam sodáles ad perseverántiam ac Jesu Christi amórem inflammáret.
+
+℟. Invéni David servum meum, óleo sancto meo unxi eum : * Manus enim mea auxiliábitur ei. ℣. Nihil profíciet inimícus in eo, et fílius iniquitátis non nocébit ei. — Manus.
+
+= lesson: Lectio v
+
+^A^b Eugénio quarto pátriæ epíscopus designátus, quem magna contentióne honórem detrectáverat, majóri gessit cum laude. Nam consuéta vivéndi ratióne nihil ádmodum immutáta, paupertátem, quam semper colúerat, in mensa, supelléctili ac lecto, perpétuo retínuit. Módicam domi alébat famíliam, quod grandem álteram sibi esse díceret, páuperes Christi signíficans. Quacúmque adirétur hora, præsto ómnibus erat, patérna omnes caritáte allevábat, non rénuens vel ære se aliéno graváre, illórum ne inópiæ deésset. Rogátus qua spe id fáceret : Dómini mei, qui pro me dissólvere fácile póterit, respondébat. Spem autem non confúndere divína providéntia, summíssis inopináto subsídiis, júgiter declarábat. Plura vírginum monastéria constrúxit, quas étiam ad perfectióris vitæ ratiónem sua vigilántia compósuit. Matrónis a sǽculi pompis et ornátus vanitáte revocándis, ecclesiásticæ disciplínæ ac móribus reformándis maximópere stúduit; dignus sane, qui ab eódem Eugénio glória et decus prǽsulum coram cardinálibus vocarétur, et qui a Nicoláo quinto ejus successóre, transláto e Gradénsi civitáte título, primus Venetiárum patriárcha renuntiarétur.
+
+℟. Pósui adjutórium super poténtem, et exaltávi eléctum de plebe mea : * Manus enim mea auxiliábitur ei. ℣. Invéni David servum meum, óleo sancto meo unxi eum. — Manus.
+
+= lesson: Lectio vi
+
+^L^acrimárum dono insignítus omnipoténti Deo placatiónis hóstiam quotídie offerébat. Quod cum aliquándo nocte Domínicæ Nativitátis perágeret, Christum Jesum sub pulchérrimi infántis spécie vidére proméruit. Tantúmque in eo erat commíssi gregis præsídium, ut cǽlitus aliquándo ⟦483⟧ accéptum fúerit, pontíficis sui intercessióne ac méritis stetísse rempúblicam. Prophetíæ spíritu afflátus, plura humánæ cognitióni prorsus impérvia prædíxit; morbos ac dǽmones suis précibus sæpe fugávit; libros étiam cæléstem doctrínam ac pietátem spirántes, grammáticæ pene rudis, conscrípsit. Dénique, cum lethálem incidísset in morbum, et commodiórem doméstici lectum seni atque ægro parárent, aversátus ejúsmodi delícias, tamquam a duríssima moriéntis Dómini sui cruce plus nímio abhorréntes, consuéto in strámine se jussit depóni, et finem vitæ suæ adventáre prænóscens, sublátis in cælum óculis : Vénio, inquit, ad te, o bone Jesu; ac die octáva Januárii obdormívit in Dómino. Pretiósam ejus mortem testáti sunt angélici concéntus, a Carthusiánis quibúsdam mónachis audíti, et sacrum cadáver, per duos ultra menses inhumátum, suávi fragrans odóre, et rubescénte fácie, íntegrum atque incorrúptum, ac nova post mortem patráta mirácula. Quibus permótus Alexánder octávus Póntifex máximus eum Sanctórum número adscrípsit. Innocéntius vero duodécimus quintam Septémbris diem, qua vir sanctus ad pontifíciam primo cáthedram fúerat evéctus, celebrándo illíus festo assignávit.
+
+℟. Iste est, qui ante Deum magnas virtútes operátus est, et omnis terra doctrína ejus repléta est : * Ipse intercédat pro peccátis ómnium populórum. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Ipse. Glória Patri. Ipse.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^L^auréntius, ex illústri Justinianórum família Venétiis natus, miro affligéndi córporis stúdio ab adolescéntia cláruit, et, mundi illécebris paratísque a matre núptiis spretis, in congregatiónem canonicórum sancti Geórgii in Alga recéptus est. Ab Eugénio quarto pátriæ epíscopus renuntiátus, consuéta vivéndi forma nihil ádmodum immutáta, páuperum necessitátes subleváre, étiam ære se aliéno gravans, numquam déstitit, divínæ fidens providéntiæ, quæ inopinátis subsídiis illi semper ádfuit. Plura vírginum monastéria excitávit, vel ad ⟦484⟧ perfectióris vitæ normas compósuit. Christiánæ humilitátis exémplar exímium, ecclesiásticæ disciplínæ ac móribus reformándis maximópere stúduit, dignus, qui a summis Pontifícibus glória prǽsulum vocarétur, et primus Venetiárum patriárcha, e Gradénsi civitáte transláto título, renuntiarétur. Lacrimárum, prophetíæ, et curatiónum dono insígnis, libros étiam cælésti doctrína ac pietáte conspícuos, grammáticæ pene rudis, conscrípsit. Obdormívit in Dómino die octáva Januárii. Ejus vero festum hac die recólitur, qua vir Dei ad episcopálem cáthedram evéctus est.
+
+Te Deum laudámus.
+
+[{In III Nocturno Homilia in Ev.} Homo péregre, {de Comm. Conf. Pont. 1 loco. [80]}](#homilia-homo-peregre)
+
+= hour: AD LAUDES #s-laurentii-justiniani-ad-laudes
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Bened.} Ant: Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, dicit Dóminus.
+
+= oration: Oratio ; oration: [C 1](#commune-confessoris-pontificis-oratio-1)
+
+^D^a, quǽsumus, omnípotens Deus : ut beáti Lauréntii Confessóris tui atque Pontíficis veneránda solémnitas, et devotiónem nobis áugeat, et salútem. Per Dóminum.
+
+= hour: AD VESPERAS #s-laurentii-justiniani-ad-vesperas
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Magnif.} Ant: Amávit eum Dóminus, * et ornávit eum : stolam glóriæ índuit eum, et ad portas paradísi coronávit eum.
+
+= day: DIE 8 SEPTEMBRIS #dies-8-septembris
+= feast: In Nativitate Beatæ Mariæ Virginis #in-nativitate-b-mariae-virginis
+= rank: DUPLEX II CLASSIS CUM OCTAVA SIMPLICI
+
+[{Omnia de Communi Festorum B. Mariæ V. [174], præter ea quæ hic habentur propria.}](#commune-festorum-b-mariae-virginis)
+
+= hour: IN I VESPERIS #in-nativitate-b-mariae-virginis-in-i-vesperis
+
+{ant|Ant. 1} Natívitas gloriósæ * Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David.
+
+{ant|2} Natívitas est hódie * sanctæ Maríæ Vírginis, cujus vita ínclyta cunctas illústrat ecclésias.
+
+⟦485⟧
+
+{ant|3} Regáli ex progénie * María exórta refúlget; cujus précibus nos adjuvári, mente et spíritu devotíssime póscimus.
+
+{ant|4} Corde et ánimo * Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ.
+
+{ant|5} Cum jucunditáte * Nativitátem beátæ Maríæ celebrémus, ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.
+
+= capitulum: Capitulum ; citation: Eccli. 24, 14
+
+^A^b inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.
+
+{Prima stropha sequentis Hymni dicitur flexis genibus.}
+
+= hymn: Hymnus #in-nativitate-b-mariae-virginis-hymnus-ave-maris-stella
+
+/ ^A^ve, maris stella,
+/ Dei Mater alma,
+/ Atque semper Virgo,
+/ Felix cæli porta.
+
+/ Sumens illud Ave
+/ Gabriélis ore,
+/ Funda nos in pace,
+/ Mutans Hevæ nomen.
+
+/ Solve vincla reis,
+/ Profer lumen cæcis,
+/ Mala nostra pelle,
+/ Bona cuncta posce.
+
+/ Monstra te esse matrem,
+/ Sumat per te preces,
+/ Qui pro nobis natus
+/ Tulit esse tuus.
+
+/ Virgo singuláris,
+/ Inter omnes mitis,
+/ Nos, culpis solútos,
+/ Mites fac et castos.
+
+/ Vitam præsta puram,
+/ Iter para tutum,
+/ Ut, vidéntes Jesum,
+/ Semper collætémur.
+
+/ Sit laus Deo Patri,
+/ Summo Christo decus,
+/ Spirítui Sancto,
+/ Tribus honor unus. Amen.
+
+℣. Natívitas est hódie sanctæ Maríæ Vírginis. ℟. Cujus vita ínclyta cunctas illústrat ecclésias.
+
+{Ad Magnif.} Ant: Gloriósæ * Vírginis Maríæ ortum digníssimum recolámus, quæ et Genitrícis dignitátem obtínuit, et virginálem pudicítiam non amísit.
+
+= variant: In II Vesperis
+
+{Ad Magnif.} Ant: Natívitas tua, * Dei Génitrix Virgo, gáudium annuntiávit univérso mundo : ex te enim ortus est sol justítiæ, Christus Deus noster : qui solvens maledictiónem, dedit benedictiónem; et confúndens mortem, donávit nobis vitam sempitérnam.
+
+⟦486⟧
+
+= oration: Oratio #oratio-in-nativitate-b-mariae-virginis
+
+^F^ámulis tuis, quǽsumus, Dómine, cæléstis grátiæ munus impertíre : ut, quibus beátæ Vírginis partus éxstitit salútis exórdium; Nativitátis ejus votíva solémnitas pacis tríbuat increméntum. Per Dóminum.
+
+= hour: AD MATUTINUM #in-nativitate-b-mariae-virginis-ad-matutinum
+
+{inv|Invit.} Nativitátem Vírginis Maríæ celebrémus : * Christum ejus Fílium adorémus Dóminum.
+
+{ps|Ps. 94} [Veníte, exsultémus.](#psalmus-94)
+
+= nocturn: In I Nocturno #in-nativitate-b-mariae-virginis-in-i-nocturno
+
+= source: Incípiunt Cántica canticórum
+
+= lesson: Lectio i ; citation: Cap. 1, 1-16
+
+^^O^sculétur me ósculo oris sui, quia melióra sunt úbera tua vino, fragrántia unguéntis óptimis. Oleum effúsum nomen tuum; ídeo adolescéntulæ dilexérunt te. Trahe me : post te currémus in odórem unguentórum tuórum. Introdúxit me rex in cellária sua; exsultábimus et lætábimur in te mémores úberum tuórum super vinum. Recti díligunt te. Nigra sum, sed formósa, fíliæ Jerúsalem, sicut tabernácula Cedar, sicut pelles Salomónis.
+
+℟. Hódie nata est beáta Virgo María ex progénie David; * Per quam salus mundi credéntibus appáruit, cujus vita gloriósa lucem dedit sǽculo. ℣. Nativitátem beátæ Maríæ Vírginis cum gáudio celebrémus. — Per quam.
+
+= lesson: Lectio ii
+
+^N^olíte me consideráre quod fusca sim, quia decolorávit me sol. Fílii matris meæ pugnavérunt contra me, posuérunt me custódem in víneis, víneam meam non custodívi. Indica mihi, quem díligit ánima mea, ubi pascas, ubi cubes in merídie, ne vagári incípiam post greges sodálium tuórum. Si ignóras te, o pulchérrima inter mulíeres, egrédere et abi post vestígia gregum, et pasce hædos tuos juxta tabernácula pastórum. Equitátui meo in cúrribus pharaónis assimilávi te, amíca mea. Pulchræ sunt genæ tuæ sicut túrturis, collum tuum sicut monília.
+
+℟. Beatíssimæ Vírginis Maríæ Nativitátem devotíssime celebrémus, * Ut ipsa pro nobis intercédat ad Dóminum Jesum Christum. ℣. Cum jucunditáte Nativitátem beátæ Maríæ Vírginis devotíssime celebrémus. — Ut.
+
+⟦487⟧
+
+= lesson: Lectio iii
+
+^M^urénulas áureas faciémus tibi vermiculátas argénto. Dum esset rex in accúbito suo, nardus mea dedit odórem suum. Fascículus myrrhæ diléctus meus mihi, inter úbera mea commorábitur. Botrus Cypri diléctus meus mihi in víneis Engáddi. Ecce tu pulchra es, amíca mea, ecce tu pulchra es; óculi tui columbárum. Ecce tu pulcher es, dilécte mi, et decórus. Léctulus noster flóridus, tigna domórum nostrárum cédrina, laqueária nostra cypréssina.
+
+℟. Gloriósæ Vírginis Maríæ ortum digníssimum recolámus, * Cujus Dóminus humilitátem respéxit, quæ, Angelo nuntiánte, concépit Salvatórem mundi. ℣. Beatíssimæ Vírginis Maríæ Nativitátem devotíssime celebrémus. — Cujus. Glória Patri. Cujus.
+
+= nocturn: In II Nocturno #in-nativitate-b-mariae-virginis-in-ii-nocturno
+
+= source: Sermo sancti Augustíni Epíscopi
+= citation: Sermo 18 de Sanctis, qui est 2 de Annunt. Dominica
+
+= lesson: Lectio iv
+
+^^A^dest nobis, dilectíssimi, optátus dies beátæ ac venerábilis semper Vírginis Maríæ; ídeo cum summa exsultatióne gáudeat terra nostra tantæ Vírginis illustráta natáli. Hæc est enim flos campi, de qua ortum est pretiósum lílium convállium, per cujus partum mutátur natúra protoplastórum, delétur et culpa. Præcísum est in ea illud Hevæ infelicitátis elógium, quo dícitur : In dolóre páries fílios tuos; quia ista in lætítia Dóminum péperit.
+
+℟. Natívitas gloriósæ Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David; * Cujus vita ínclyta cunctas illústrat ecclésias. ℣. Hódie nata est beáta Virgo María ex progénie David. — Cujus.
+
+= lesson: Lectio v
+
+^H^eva enim luxit, ista exsultávit : Heva lácrimas, María gáudium in ventre portávit; quia illa peccatórem, ista édidit innocéntem. Mater géneris nostri pœnam íntulit mundo, Génitrix Dómini nostri salútem íntulit mundo. Auctrix peccáti Heva, auctrix mériti María. Heva occidéndo óbfuit. María vivificándo prófuit. Illa percússit, ista sanávit. Pro inobediéntia enim obediéntia commutátur, fides pro perfídia compensátur.
+
+⟦488⟧
+
+℟. Cum jucunditáte Nativitátem beátæ Maríæ celebrémus, * Ut ipsa pro nobis intercédat ad Dóminum Jesum Christum. ℣. Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ. — Ut.
+
+= lesson: Lectio vi
+
+^P^laudat nunc órganis María, et inter velóces artículos týmpana puérperæ cóncrepent. Cóncinant lætántes chori, et alternántibus módulis dulcísona cármina misceántur. Audíte ígitur quemádmodum tympanístria nostra cantáverit; ait enim : Magníficat ánima mea Dóminum : et exsultávit spíritus meus in Deo, salutári meo. Quia respéxit humilitátem ancíllæ suæ : ecce enim ex hoc beátam me dicent omnes generatiónes. Quia fecit mihi magna qui potens est. Causam ígitur invalescéntis erráti, miráculum novi partus evícit; et Hevæ planctum Maríæ cantus exclúsit.
+
+℟. Natívitas tua, Dei Génitrix Virgo, gáudium annuntiávit univérso mundo; * Ex te enim ortus est sol justítiæ, Christus Deus noster : * Qui, solvens maledictiónem, dedit benedictiónem, et confúndens mortem, donávit nobis vitam sempitérnam. ℣. Benedícta tu in muliéribus, et benedíctus fructus ventris tui. — Ex te enim. Glória Patri. Qui solvens.
+
+= nocturn: In III Nocturno #in-nativitate-b-mariae-virginis-in-iii-nocturno
+
+= source: Léctio sancti Evangélii secúndum Matthǽum
+
+= lesson: Lectio vii ; citation: Cap. 1, 1-16
+
+^L^iber generatiónis Jesu Christi, fílii David, fílii Abraham. Abraham génuit Isaac, Isaac autem génuit Jacob. Et réliqua.
+
+= source: Homilía sancti Hierónymi Presbýteri
+= citation: Liber 1 Comment. in Matth. in initium
+
+^^I^n Isaía légimus : Generatiónem ejus quis enarrábit? Non ergo putémus Evangelístam Prophétæ esse contrárium, ut quod ille impossíbile dixit effátu, hic narráre incípiat : quia ibi de generatióne Divinitátis, hic de incarnatióne est dictum. A carnálibus autem cœpit, ut per hóminem, Deum díscere incipiámus. Fílii David, fílii Abraham. Ordo præpósterus, sed necessário commutátus. Si enim primum posuísset Abraham et póstea David, rursus ei repeténdus fúerat Abraham, ut generatiónis séries texerétur.
+
+⟦489⟧
+
+℟. Beátam me dicent omnes generatiónes, * Quia fecit mihi Dóminus magna qui potens est, et sanctum nomen ejus. ℣. Et misericórdia ejus a progénie in progénies timéntibus eum. — Quia.
+
+{ben|Bened.} Cujus festum cólimus, ipsa Virgo vírginum.
+
+= lesson: Lectio viii
+
+^I^deo autem, céteris prætermíssis, horum fílium nuncupávit, quia ad hos tantum facta est de Christo repromíssio. Ad Abraham : In sémine, inquit, tuo benedicéntur omnes gentes, quod est Christus. Ad David : De fructu ventris tui ponam super sedem tuam. Judas autem génuit Phares et Zaram de Thamar. Notándum, in genealógia Salvatóris nullam sanctárum assúmi mulíerum, sed eas quas Scriptúra reprehéndit; ut, qui propter peccatóres vénerat, de peccatóribus nascens, ómnium peccáta deléret. Unde et in consequéntibus Ruth Moabítis pónitur, et Bethsabée uxor Uríæ.
+
+℟. Felix namque es, sacra Virgo María, et omni laude digníssima : * Quia ex te ortus est sol justítiæ, * Christus Deus noster. ℣. Ora pro pópulo, intérveni pro clero, intercéde pro devóto femíneo sexu : séntiant omnes tuum juvámen, quicúmque célebrant tuam sanctam Nativitátem. — Quia. Glória Patri. Christus.
+
+= variant: Pro S. Hadriano Martyre #s-hadriani
+
+= lesson: Lectio ix
+
+^H^adriánus, jussu Maximiáni imperatóris apud Nicomedíam pérsequens Christiános, cum sǽpius eórum in fídei confessióne et tormentórum perpessióne constántiam demirátus esset, veheménter ea re commótus, ad Christum sese convértit. Quam ob rem cum áliis vigínti tribus Christiánis conjéctus est in cárcerem; ubi eum vísitans Natália uxor, quæ et ipsa ántea in Christum credíderat, ad martýrium incéndit. Itaque, e custódia edúctus, támdiu flagéllis cæsus est, donec intestína difflúerent. Postrémo, fractis crúribus, mánibus pedibúsque præcísis, una cum multis áliis martýrii certámen felíciter absólvit.
+
+Te Deum laudámus.
+
+{Si autem Lectio ix alicujus Officii commemorati non sit dicenda, erit sequens}
+
+= lesson: Lectio ix
+
+^J^acob autem génuit Joseph. Hunc locum objécit nobis Juliánus ⟦490⟧ Augústus de dissonántia Evangelistárum, cur Evangelísta Matthǽus Joseph díxerit fílium Jacob, et Lucas eum fílium appellárit Heli; non intélligens consuetúdinem Scripturárum, quod alter secúndum natúram, alter secúndum legem ei pater sit. Scimus enim hoc per Móysen, Deo jubénte præcéptum, ut, si frater aut propínquus absque líberis mórtuus fúerit, álius accípiat uxórem ad suscitándum semen fratris vel propínqui sui. Joseph virum Maríæ. Cum virum audíeris, suspício tibi non súbeat nuptiárum; sed recordáre consuetúdinis Scripturárum, quod sponsi viri, et sponsæ vocéntur uxóres.
+
+Te Deum laudámus.
+
+= hour: AD LAUDES ; rubric: et per Horas, Añæ #in-nativitate-b-mariae-virginis-ad-laudes
+
+{ant|1} Natívitas gloriósæ * Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David.
+
+{ant|2} Natívitas est hódie * sanctæ Maríæ Vírginis, cujus vita ínclyta cunctas illústrat ecclésias.
+
+{ant|3} Regáli ex progénie * María exórta refúlget; cujus précibus nos adjuvári, mente et spíritu devotíssime póscimus.
+
+{ant|4} Corde et ánimo * Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ.
+
+{ant|5} Cum jucunditáte * Nativitátem beátæ Maríæ celebrémus, ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.
+
+= capitulum: Capitulum ; citation: Eccli. 24, 14 #in-nativitate-b-mariae-virginis-capitulum-ab-initio
+
+^A^b inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi.
+
+= hymn: Hymnus #in-nativitate-b-mariae-virginis-hymnus-o-gloriosa-virginum
+
+/ ^O^ gloriósa vírginum,
+/ Sublímis inter sídera,
+/ Qui te creávit, párvulum
+/ Lacténte nutris úbere.
+
+/ Quod Heva tristis ábstulit,
+/ Tu reddis almo gérmine :
+/ Intrent ut astra flébiles,
+/ Cæli reclúdis cárdines.
+
+/ Tu Regis alti jánua
+/ Et aula lucis fúlgida :
+/ Vitam datam per Vírginem,
+/ Gentes redémptæ, pláudite.
+
+/ Jesu, tibi sit glória,
+/ Qui natus es de Vírgine,
+/ Cum Patre, et almo Spíritu,
+/ In sempitérna sǽcula.
+/ Amen.
+
+℣. Natívitas est hódie sanctæ Maríæ Vírginis. ℟. Cujus vita ínclyta cunctas illústrat ecclésias.
+
+⟦491⟧
+
+{Ad Bened.} Ant: Nativitátem hodiérnam * perpétuæ Vírginis Genitrícis Dei Maríæ solémniter celebrémus, qua celsitúdo throni procéssit, allelúja.
+
+= oration: Oratio #oratio-in-nativitate-b-mariae-virginis-ad-laudes
+
+^F^ámulis tuis, quǽsumus, Dómine, cæléstis grátiæ munus impertíre : ut, quibus beátæ Vírginis partus éxstitit salútis exórdium; Nativitátis ejus votíva solémnitas pacis tríbuat increméntum. Per Dóminum.
+
+{Ad Laudes tantum fit Commemoratio [S. Hadriani](#s-hadriani) Mart. :}
+
+Ant: Qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+= oration: Oratio #oratio-s-hadriani
+
+^P^ræsta, quǽsumus, omnípotens Deus : ut, qui beáti Hadriáni Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.
+
+= hour: AD PRIMAM #in-nativitate-b-mariae-virginis-ad-primam
+
+{ant|Ant.} [Natívitas gloriósæ, {ut supra. 490}](#in-nativitate-b-mariae-virginis-ad-laudes)
+
+= hour: AD TERTIAM #in-nativitate-b-mariae-virginis-ad-tertiam
+
+{ant|Ant.} [Natívitas est, {ut supra. 490}](#in-nativitate-b-mariae-virginis-ad-laudes)
+
+[{Capitulum} Ab inítio, {ut supra. 490}](#in-nativitate-b-mariae-virginis-capitulum-ab-initio)
+
+℟. {br|br.} Spécie tua * Et pulchritúdine tua. Spécie. ℣. Inténde, próspere procéde, et regna. Et. Glória Patri. Spécie.
+
+℣. Adjuvábit eam Deus vultu suo. ℟. Deus in médio ejus, non commovébitur.
+
+= hour: AD SEXTAM #in-nativitate-b-mariae-virginis-ad-sextam
+
+{ant|Ant.} [Regáli, {ut supra. 490}](#in-nativitate-b-mariae-virginis-ad-laudes)
+
+= capitulum: Capit. ; citation: Eccli. 24, 15-16
+
+^E^t sic in Sion firmáta sum, et in civitáte sanctificáta simíliter requiévi, et in Jerúsalem potéstas mea. Et radicávi in pópulo honorificáto, et in parte Dei mei heréditas illíus, et in plenitúdine sanctórum deténtio mea.
+
+℟. {br|br.} Adjuvábit eam * Deus vultu suo. Adjuvábit. ℣. Deus in médio ejus, non commovébitur. Deus vultu suo. Glória Patri. Adjuvábit.
+
+℣. Elégit eam Deus, et præelégit eam. ℟. In tabernáculo suo habitáre facit eam.
+
+= hour: AD NONAM #in-nativitate-b-mariae-virginis-ad-nonam
+
+{ant|Ant.} [Cum jucunditáte, {ut supra. 490}](#in-nativitate-b-mariae-virginis-ad-laudes)
+
+= capitulum: Capit. ; citation: Eccli. 24, 19-20
+
+^I^n platéis sicut cinnamómum et bálsamum aromatízans odórem dedi : quasi myrrha elécta, dedi suavitátem odóris.
+
+⟦492⟧
+
+℟. {br|br.} Elégit eam Deus, * Et præelégit eam. Elégit. ℣. In tabernáculo suo habitáre facit eam. Et. Glória Patri. Elégit.
+
+℣. Diffúsa est grátia in lábiis tuis. ℟. Proptérea benedíxit te Deus in ætérnum.
+
+= hour: IN II VESPERIS #in-nativitate-b-mariae-virginis-in-ii-vesperis
+
+[{Omnia ut in primis præter Ant. ad Magnificat.}](#in-nativitate-b-mariae-virginis-in-i-vesperis)
+
+℣. Natívitas est hódie sanctæ Maríæ Vírginis. ℟. Cujus vita ínclyta cunctas illústrat ecclésias.
+
+{Ad Magnif.} Ant: Natívitas tua, * Dei Génitrix Virgo, gáudium annuntiávit univérso mundo : ex te enim ortus est sol justítiæ Christus Deus noster : qui solvens maledictiónem, dedit benedictiónem; et confúndens mortem, donávit nobis vitam sempitérnam.
+
+{Et non fit Com. sequentis.}
+
+{De Octava Nativitatis B. Mariæ Virginis nihil fit, ne in ipsa quidem die Octava, nisi in ea celebretur aliquod Officium duplex II classis, quod non sit de eadem B. Maria, ut suo loco notatur. [515](#in-octava-nativitatis-b-mariae-virginis)}
+
+= day: SABBATO POST FESTUM NATIVITATIS BEATÆ MARIÆ VIRGINIS, #sabbato-post-nativitatem-b-mariae-virginis
+
+{quod non fuerit impeditum juxta Rubricas, fit [Officium sanctæ Mariæ in Sabbato.](#officium-s-mariae-in-sabbato) In eo tamen omnia quæ ex Ordinario et Psalterio accipienda non sunt, sumuntur de ipso [Festo Nativitatis,](#in-nativitate-b-mariae-virginis) præter Absolutionem et Benedictiones e communi Officio sanctæ Mariæ in Sabbato sumendas, necnon Lectiones I et II cum suis Responsoriis de Sabbato currenti, et Lectionem III, quæ dicitur ut infra.}
+
+= source: Sermo sancti Bernárdi Abbátis
+= citation: In Dom. infra Oct. Assumpt. B. Mariæ Virg.
+
+= lesson: Lectio iii
+
+^Q^uid ergo sidéreum micat in generatióne Maríæ? Plane quod ex régibus orta, quod ex sémine Abrahæ, quod generósa ex stirpe David. Si id parum vidétur, adde quod generatióni illi ob singuláre privilégium sanctitátis divínitus nóscitur esse concéssa, quod longe ante eísdem pátribus cǽlitus repromíssa, quod mýsticis præfiguráta miráculis, quod oráculis prænuntiáta prophéticis. Hanc enim sacerdotális virga, dum sine radíce flóruit; hanc Gedeónis vellus, dum in médio siccæ áreæ máduit; hanc in Ezechiélis visióne orientális porta, quæ nulli umquam pátuit, præsignábat. Hanc dénique præ céteris Isaías nunc virgam de radíce Jesse oritúram promittébat, nunc evidéntius vírginem paritúram. ⟦493⟧ Mérito signum hoc magnum in cælo apparuísse scríbitur, quod tanto ante de cælo nóscitur fuísse promíssum. [Te Deum.](#te-deum)
+
+= day: Die 9 Septembris #dies-9-septembris
+= feast: S. Gorgonii ; rubric: Mart. [[29]](#commune-unius-martyris) #s-gorgonii
+= rank: Simplex
+
+= lesson: Lectio iii
+
+^G^orgónius, Nicomedíæ natus, Diocletiáni imperatóris cubiculárius, Dorótheo colléga suo adjutóre, réliquos omnes cubículi minístros ad Christi fidem perdúxit. Utérque autem, cum vidísset quodam die Mártyrem coram Diocletiáno acerbíssime cruciári, ejus exémplo martýrii amóre incénsus est. Itaque ambórum hæc vox erúpit : Quid est, imperátor, quod hujus condemnáta senténtia, quæ nobis cum eo commúnis est, unum illum punis? Istíus nostra étiam est fides, idem propósitum. Eos ígitur vinctos imperátor flagéllis concídi jubet, ita ut toto córpore cutis dirumperétur, et in plagas acétum infúndi sale permíxtum; mox revínctis in cratícula súbjici ímperat vim candéntium carbónum. Dénique, várie torti, suspéndio necáti sunt. Ac sancti Gorgónii corpus aliquándo Romam portátum, inter duas Lauros via Latína sepúltum, póstea a Gregório quarto summo Pontífice in basílicam Príncipis Apostolórum translátum est.
+
+Te Deum laudámus.
+
+= hour: AD LAUDES #s-gorgonii-ad-laudes
+
+℣. [Justus ut palma.](#versus-justus-ut-palma)
+
+{Ad Bened.} Ant: Qui odit * ánimam suam in hoc mundo, in vitam ætérnam custódit eam.
+
+= oration: Oratio #oratio-s-gorgonii
+
+^S^anctus tuus, Dómine, Gorgónius sua nos intercessióne lætíficet : et pia fáciat solemnitáte gaudére. Per Dóminum.
+
+{Vesperæ de [sequenti](#s-nicolai-de-tolentino).}
+
+= day: Die 10 Septembris #dies-10-septembris
+= feast: S. Nicolai de Tolentino ; rubric: Confessoris [[94]](#commune-confessoris-non-pontificis) #s-nicolai-de-tolentino
+= rank: Duplex
+
+℣. [Amávit eum Dóminus.](#versus-amavit-eum-dominus)
+
+{Ad Magnif.} Ant: Similábo eum * viro sapiénti, qui ædificávit domum suam supra petram.
+
+= oration: Oratio ; oration: [C 2](#commune-confessoris-non-pontificis-oratio-2) #oratio-s-nicolai-de-tolentino
+
+^A^désto, Dómine, supplicatiónibus nostris, quas in beáti Nicolái Confessóris tui solemnitáte deférimus : ut, qui nostræ justítiæ fidúciam non habémus, ejus qui tibi plácuit, précibus adjuvémur. Per Dóminum.
+
+⟦494⟧
+
+= nocturn: In II Nocturno #s-nicolai-de-tolentino-in-ii-nocturno
+
+= lesson: Lectio iv
+
+^^N^icoláus, Tolentínas a diutúrno illíus civitátis domicílio appellátus, in óppido sancti Angeli in Picéno est natus piis paréntibus; qui, liberórum desidério Bárium voti causa profécti, ibíque a sancto Nicoláo de futúra prole confirmáti, quem suscepérunt fílium de illíus nómine appellárunt. Is ab infántia multárum virtútum, sed abstinéntiæ in primis, spécimen dedit. Nam anno vix séptimo, beátum ipsum Nicoláum imitátus, complúres hebdómadæ dies jejunáre cœpit; eámque póstea consuetúdinem retínuit, solo pane et aqua conténtus.
+
+℟. Honéstum fecit illum Dóminus, et custodívit eum ab inimícis, et a seductóribus tutávit illum : * Et dedit illi claritátem ætérnam. ℣. Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei. — Et.
+
+= lesson: Lectio v
+
+^A^dúlta ætáte, jam clericáli milítiæ adscríptus et canónicus factus, cum quodam die concionatórem órdinis Eremitárum sancti Augustíni de mundi contémptu dicéntem audísset, eo sermóne inflammátus, statim eúmdem órdinem est ingréssus. In quo tam exáctam religiósæ vitæ ratiónem cóluit, ut áspero vestítu, verbéribus et férrea caténa corpus domans, atque a carne et omni fere obsónio ábstinens, caritáte, humilitáte, patiéntia ceterísque virtútibus, áliis prælucéret.
+
+℟. Amávit eum Dóminus, et ornávit eum : stolam glóriæ índuit eum, * Et ad portas paradísi coronávit eum. ℣. Induit eum Dóminus lorícam fídei, et ornávit eum. — Et.
+
+= lesson: Lectio vi
+
+^O^rándi assíduum stúdium, quamvis sátanæ insídiis várie vexátus et flagéllis intérdum cæsus, non intermittébat. Demum, sex ante óbitum ménsibus, síngulis nóctibus angélicum concéntum audívit; cujus suavitáte cum jam paradísi gáudia prægustáret, crebro illud Apóstoli repetébat : Cúpio dissólvi, et esse cum Christo. Dénique óbitus sui diem frátribus prædíxit, qui fuit quarto Idus Septémbris. Miráculis multis étiam post mortem cláruit; quibus rite et órdine cógnitis, ab Eugénio Papa quarto in Sanctórum númerum est relátus.
+
+⟦495⟧
+
+℟. Iste homo perfécit ómnia quæ locútus est ei Deus, et dixit ad eum : Ingrédere in réquiem meam : * Quia te vidi justum coram me ex ómnibus géntibus. ℣. Iste est, qui contémpsit vitam mundi, et pervénit ad cæléstia regna. — Quia. Glória Patri. Quia.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^N^icoláus, Tolentínas a diutúrno illíus civitátis domicílio appellátus, in óppido sancti Angeli in Picéno natus est piis paréntibus, qui illum ex voto, sancti Nicolái intercessióne, a Deo impetrárunt. Puer, multárum virtútum, abstinéntiæ in primis, spécimen dedit. Clericáli milítiæ dein adscríptus et canónicus factus, cum quodam die concionatórem órdinis Eremitárum sancti Augustíni de mundi contémptu dicéntem audísset, eo sermóne inflammátus, statim eúmdem órdinem est ingréssus; in quo tam exáctam religiósæ vitæ ratiónem cóluit, ut jejúnio, rudi vestítu, verbéribus et áspera caténa corpus domáret, atque ómnibus áliis virtútibus prælucéret. Orándi assíduum stúdium, quamvis sátanæ insídiis várie vexátus et flagéllis intérdum cæsus, non intermittébat. Sex ante óbitum ménsibus síngulis nóctibus angélicum concéntum audívit, et tandem, óbitus die prænuntiáto, obdormívit in Dómino. Miráculis in vita et post mortem clarus, ab Eugénio quarto in Sanctórum númerum relátus est.
+
+Te Deum laudámus.
+
+[{In III Nocturno Homilia in Ev.} Nolíte timére, {de Comm. Conf. non Pont. 2 loco. [105]}](#homilia-nolite-timere)
+
+= hour: AD LAUDES #s-nicolai-de-tolentino-ad-laudes
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Bened.} Ant: Euge, serve bone * et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui.
+
+= oration: Oratio ; oration: [C 2](#commune-confessoris-non-pontificis-oratio-2)
+
+^A^désto, Dómine, supplicatiónibus nostris, quas in beáti Nicolái Confessóris tui solemnitáte deférimus : ut, qui nostræ justítiæ fidúciam non habémus, ejus qui tibi plácuit, précibus adjuvémur. Per Dóminum.
+
+= hour: IN II VESPERIS #s-nicolai-de-tolentino-in-ii-vesperis
+
+℣. [Justum dedúxit.](#versus-justum-deduxit)
+
+{Ad Magnif.} Ant: Hic vir despíciens mundum * et terréna, triúmphans, ⟦496⟧ divítias cælo cóndidit ore, manu.
+
+{Et fit Commemoratio [sequ.](#ss-proti-et-hyacinthi)}
+
+= day: Die 11 Septembris #dies-11-septembris
+= feast: Ss. Proti et Hyacinthi ; rubric: Martyrum [[49]](#commune-plurimorum-martyrum) #ss-proti-et-hyacinthi
+= rank: Simplex
+
+Ant: Istórum est enim regnum cælórum, qui contempsérunt vitam mundi, et pervenérunt ad prǽmia regni, et lavérunt stolas suas in sánguine Agni.
+
+℣. [Lætámini in Dómino.](#versus-laetamini-in-domino)
+
+= oration: Oratio #oratio-ss-proti-et-hyacinthi
+
+^B^eatórum Mártyrum tuórum Proti et Hyacínthi nos, Dómine, fóveat pretiósa conféssio : et pia júgiter intercéssio tueátur. Per Dóminum.
+
+= lesson: Lectio iii
+
+^P^rotus et Hyacínthus fratres, beátæ Eugéniæ Vírginis eunúchi, una cum illa ab Héleno epíscopo baptizáti, ac stúdiis déditi divinárum litterárum, aliquámdiu in Ægýpto inter ascétas mira humilitáte et vitæ sanctitáte vixérunt. Sed póstea, sanctam Vírginem Eugéniam Romam prosecúti, Galliéno imperatóre, in Urbe propter christiánæ fídei professiónem comprehénsi sunt. A quibus cum nullo modo impetrári posset ut, christiánam religiónem deseréntes, deos cólerent, acérbis verbéribus cæsi, secúri feriúntur tértio Idus Septémbris.
+
+Te Deum laudámus.
+
+℣. [Exsultábunt Sancti.](#versus-exsultabunt-sancti)
+
+{Ad Bened.} Ant: Vestri capílli cápitis * omnes numeráti sunt : nolíte timére : multis passéribus melióres estis vos.
+
+{Vesperæ de [sequenti](#ssmi-nominis-mariae).}
+
+= day: Die 12 Septembris #dies-12-septembris
+= feast: Ssmi Nominis Mariæ #ssmi-nominis-mariae
+= rank: Duplex majus
+
+[{Omnia de Communi Festorum B. Mariæ Virg. [174], præter ea quæ hic habentur propria.}](#commune-festorum-b-mariae-virginis)
+
+= hour: IN I VESPERIS #ssmi-nominis-mariae-in-i-vesperis
+
+℣. Dignáre me laudáre te, Virgo sacráta. ℟. Da mihi virtútem contra hostes tuos.
+
+{Ad Magnif.} Ant: Sancta María, * succúrre míseris, juva pusillánimes, réfove flébiles, ora pro pópulo, intérveni pro clero, intercéde pro devóto femíneo sexu : séntiant omnes tuum juvámen, quicúmque célebrant tui sancti nóminis commemoratiónem.
+
+= oration: Oratio #oratio-ssmi-nominis-mariae
+
+^C^oncéde quǽsumus, omnípotens Deus : ut fidéles tui, qui sub ⟦497⟧ sanctíssimæ Vírginis Maríæ Nómine et protectióne lætántur; ejus pia intercessióne a cunctis malis liberéntur in terris, et ad gáudia ætérna perveníre mereántur in cælis. Per Dóminum.
+
+= nocturn: In II Nocturno #ssmi-nominis-mariae-in-ii-nocturno
+
+= source: Sermo sancti Bernárdi Abbátis
+= citation: Homilia 2 super {n|Missus est,} circa finem
+
+= lesson: Lectio iv
+
+^^E^t nomen, inquit, Vírginis María. Loquámur pauca, et super hoc nómine, quod interpretátum maris stella dícitur, et Matri Vírgini valde conveniénter aptátur. Ipsa namque aptíssime síderi comparátur, quia sicut sine sui corruptióne sidus suum emíttit rádium, sic absque sui læsióne Virgo parturívit Fílium. Nec síderi rádius suam mínuit claritátem, nec Vírgini Fílius suam integritátem. Ipsa est ígitur nóbilis illa stella ex Jacob orta, cujus rádius univérsum orbem illúminat, cujus splendor et præfúlget in supérnis, et ínferos pénetrat; terras étiam perlústrans, et calefáciens magis mentes quam córpora, fovet virtútes, éxcoquit vítia. Ipsa, inquam, est præclára et exímia stella super hoc mare magnum et spatiósum necessário subleváta, micans méritis, illústrans exémplis.
+
+℟. Sicut cedrus exaltáta sum in Líbano, et sicut cypréssus in monte Sion : quasi myrrha elécta, * Dedi suavitátem odóris. ℣. Et sicut cinnamómum et bálsamum aromatízans. — Dedi.
+
+= lesson: Lectio v
+
+= oration: Oratio #uisquis te intélligis in hujus sǽculi proflúvio magis inter procéllas et tempestátes fluctuáre, quam per terram ambuláre; ne avértas óculos a fulgóre hujus síderis, si non vis óbrui procéllis. Si insúrgant venti tentatiónum, si incúrras scópulos tribulatiónum, réspice stellam, voca Maríam. Si jactáris supérbiæ undis, si ambitiónis, si detractiónis, si æmulatiónis, réspice stellam, voca Maríam. Si iracúndia aut avarítia aut carnis illécebra navículam concússerit mentis, réspice ad Maríam. Si críminum immanitáte turbátus, consciéntiæ fœditáte confúsus, judícii horróre pertérritus, bárathro incípias absorbéri tristítiæ, desperatiónis abýsso, cógita Maríam.
+
+℟. Quæ est ista quæ procéssit sicut sol, et formósa ⟦498⟧ tamquam Jerúsalem? * Vidérunt eam fíliæ Sion, et beátam dixérunt, et regínæ laudavérunt eam. ℣. Et sicut dies verni circúmdabant eam flores rosárum et lília convállium. — Vidérunt.
+
+= lesson: Lectio vi
+
+^I^n perículis, in angústiis, in rebus dúbiis Maríam cógita, Maríam ínvoca. Non recédat ab ore, non recédat a corde; et, ut ímpetres ejus oratiónis suffrágium, non déseras conversatiónis exémplum. Ipsam sequens, non dévias; ipsam rogans, non despéras; ipsam cógitans, non erras; ipsa tenénte, non córruis; ipsa protegénte, non métuis; ipsa duce, non fatigáris; ipsa propítia, pérvenis : et sic in temetípso experíris quam mérito dictum sit : Et nomen Vírginis María. — Quod quidem venerábile nomen, jamprídem in quibúsdam christiáni orbis pártibus speciáli ritu cultum, Innocéntius undécimus Románus Póntifex, ob insígnem victóriam sub ejúsdem Vírginis Maríæ præsídio de immaníssimo Turcárum tyránno, cervícibus pópuli christiáni insultánti, Viénnæ in Austria partam, et in perénne tanti benefícii monuméntum, in Ecclésia universáli síngulis annis celebrári præcépit.
+
+℟. Ornátam monílibus fíliam Jerúsalem Dóminus concupívit : * Et vidéntes eam fíliæ Sion, beatíssimam prædicavérunt, dicéntes : * Unguéntum effúsum nomen tuum. ℣. Astitit regína a dextris tuis in vestítu deauráto, circúmdata varietáte. — Et. Glória. Unguéntum.
+
+= variant: Pro hoc Festo simplificato
+
+= lesson: Lectio ix
+
+^V^enerábile Vírginis Maríæ nomen, quod interpretátum maris stella dícitur, Matri Vírgini valde conveniénter aptátur. Ipsa namque aptíssime síderi comparátur, quia, sicut sine sui corruptióne sidus suum emíttit rádium, sic absque sui læsióne Virgo parturívit Fílium. Nec síderi rádius suam mínuit claritátem, nec Vírgini Fílius suam integritátem. Ipsa est ígitur nóbilis illa stella ex Jacob orta, super hoc mare magnum et spatiósum necessário subleváta, micans méritis, illústrans exémplis. O quisquis te intélligis in hujus sǽculi proflúvio magis inter procéllas et tempestátes fluctuáre quam per terram ambuláre, ne avértas ⟦499⟧ óculos a fulgóre hujus síderis. Maríam cógita, Maríam ínvoca, ut sic in temetípso experiáris quam mérito dictum sit : Et nomen Vírginis María. — Quod quidem dulcíssimum nomen, jamprídem in quibúsdam christiáni orbis pártibus speciáli ritu cultum, Innocéntius undécimus Románus Póntifex, ob insígnem victóriam de immaníssimo Turcárum tyránno, cervícibus pópuli christiáni insultánti, Viénnæ in Austria partam, et in perénne tanti benefícii monuméntum, in Ecclésia universáli síngulis annis celebrári præcépit. [Te Deum.](#te-deum)
+
+= nocturn: In III Nocturno #ssmi-nominis-mariae-in-iii-nocturno
+
+= source: Léctio sancti Evangélii secúndum Lucam
+
+= lesson: Lectio vii ; citation: Cap. 1, 26-38
+
+^I^n illo témpore : Missus est Angelus Gábriel a Deo in civitátem Galilǽæ, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph, de domo David, et nomen Vírginis María. Et réliqua.
+
+= source: Homilía sancti Petri Chrysólogi
+= citation: Sermo 142, de Annuntiatione
+
+^^A^udístis hódie, fratres caríssimi, Angelum cum mulíere de hóminis reparatióne tractántem. Audístis agi, ut homo cúrsibus eísdem, quibus dilápsus fúerat ad mortem, redíret ad vitam. Agit, agit cum María Angelus de salúte, quia cum Heva ángelus égerat de ruína. Audístis Angelum de carnis nostræ limo templum divínæ majestátis arte ineffábili construéntem. Audístis in terris Deum, in cælis hóminem sacraménto incomprehensíbili collocári. Audístis inaudíta ratióne in uno córpore Deum hominémque miscéri. Audístis frágilem nostræ carnis natúram ad portándam totam Deitátis glóriam angélica exhortatióne roborári.
+
+℟. Felix namque es, sacra Virgo María, et omni laude digníssima : * Quia ex te ortus est sol justítiæ, Christus Deus noster. ℣. Ora pro pópulo, intérveni pro clero, intercéde pro devóto femíneo sexu : séntiant omnes tuum juvámen, quicúmque célebrant tui sancti nóminis commemoratiónem. — Quia.
+
+{ben|Bened.} Cujus festum cólimus, ipsa Virgo vírginum.
+
+= lesson: Lectio viii
+
+^D^énique, ne tanto pónderi cæléstis fábricæ in María subtílis nostri córporis aréna ⟦500⟧ succúmberet, et in Vírgine totíus géneris humáni portatúra fructum, virga ténuis frangerétur; fugatúra metum vox Angeli mox præcéssit, dicens : Ne tímeas, María. Ante causam dígnitas Vírginis annuntiátur ex nómine; nam María Hebrǽo sermóne, Latíne Dómina nuncupátur. Vocat ergo Angelus Dóminam, ut Dominatóris Genitrícem trepidátio déserat servitútis, quam nasci et vocári Dóminam ipsa sui Gérminis fecit et impetrávit auctóritas. Ne tímeas, María, invenísti enim grátiam. Verum est, quia, qui invénit grátiam, nescit timére : Invenísti grátiam.
+
+℟. Beátam me dicent omnes generatiónes : * Quia fecit mihi Dóminus magna qui potens est, et sanctum nomen ejus. ℣. Et misericórdia ejus a progénie in progénies timéntibus eum. — Quia. Glória Patri. Quia.
+
+= lesson: Lectio ix
+
+^B^eáta, quæ inter hómines audíre sola méruit præ ómnibus : Invenísti grátiam. Quantam? Quantam supérius díxerat : plenam. Et vere plenam, quæ largo imbre totam fúnderet et infúnderet creatúram : Invenísti enim grátiam apud Deum. Hæc cum dicit, et ipse Angelus mirátur, aut féminam tantum, aut omnes hómines vitam meruísse per féminam : stupet Angelus totum Deum veníre intra virginális úteri angústias, cui tota simul angústa est creatúra. Hinc est quod remorátur Angelus, hinc est quod vírginem vocat de mérito, de grátia compéllat, vix causam prodit audiénti, sane ut sensum promóveat, vix longa trepidatióne compónit.
+
+Te Deum laudámus.
+
+= hour: AD LAUDES #ssmi-nominis-mariae-ad-laudes
+
+℣. [Diffúsa est grátia.](#versus-diffusa-est-gratia)
+
+{Ad Bened.} Ant: Beáta es, * María, quæ credidísti : perficiéntur in te, quæ dicta sunt tibi a Dómino, allelúja.
+
+= oration: Oratio
+
+^C^oncéde quǽsumus, omnípotens Deus : ut fidéles tui, qui sub sanctíssimæ Vírginis Maríæ Nómine et protectióne lætántur; ejus pia intercessióne, a cunctis malis liberéntur in terris, et ad gáudia ætérna perveníre mereántur in cælis. Per Dóminum.
+
+= hour: IN II VESPERIS #ssmi-nominis-mariae-in-ii-vesperis
+
+℣. Dignáre me laudáre te.
+
+{Ad Magnif.} Ant: Beátam me dicent * omnes generatiónes, quia ancíllam húmilem respéxit Deus.

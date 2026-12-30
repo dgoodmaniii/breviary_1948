@@ -236,6 +236,26 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 4 Autumnalis | [Dominica V Novembris](text/4-autumnalis/18-dominica-v-novembris.md) | 425–434 | done |
 | 4 Autumnalis | [Homiliæ et Orationes in Dominicis post Pentecosten](text/4-autumnalis/19-homiliae-post-pentecosten.md) | 434–466 | done |
 | 4 Autumnalis | [Proprium Sanctorum: Festa Augusti](text/4-autumnalis/20-festa-augusti.md) | 467–476 | done |
+| 4 Autumnalis | [Festa Septembris I](text/4-autumnalis/21-festa-septembris-i.md) | 476–500 | done |
+| 4 Autumnalis | [In Exaltatione S. Crucis](text/4-autumnalis/22-in-exaltatione-s-crucis.md) | 501–515 | done |
+| 4 Autumnalis | [Septem Dolorum B. Mariæ Virginis](text/4-autumnalis/23-septem-dolorum.md) | 515–531 | done |
+| 4 Autumnalis | [Festa Septembris II](text/4-autumnalis/24-festa-septembris-ii.md) | 531–554 | done |
+| 4 Autumnalis | [S. Matthæi; Festa Septembris III](text/4-autumnalis/25-s-matthaei.md) | 555–573 | done |
+| 4 Autumnalis | [In Dedicatione S. Michaëlis Archangeli](text/4-autumnalis/26-in-dedicatione-s-michaelis.md) | 573–588 | done |
+| 4 Autumnalis | [S. Hieronymi](text/4-autumnalis/27-s-hieronymi.md) | 588–593 | done |
+| 4 Autumnalis | [Ss. Angelorum Custodum](text/4-autumnalis/28-ss-angelorum-custodum.md) | 593–607 | done |
+| 4 Autumnalis | [Festa Octobris I](text/4-autumnalis/29-festa-octobris-i.md) | 607–619 | done |
+| 4 Autumnalis | [Sacratissimi Rosarii B. Mariæ Virginis](text/4-autumnalis/30-sacratissimi-rosarii.md) | 619–634 | done |
+| 4 Autumnalis | [Festa Octobris II](text/4-autumnalis/31-festa-octobris-ii.md) | 635–644 | done |
+| 4 Autumnalis | [Maternitatis B. Mariæ Virginis](text/4-autumnalis/32-maternitatis-b-mariae-virginis.md) | 644–652 | done |
+| 4 Autumnalis | [Festa Octobris III](text/4-autumnalis/33-festa-octobris-iii.md) | 653–668 | done |
+| 4 Autumnalis | [S. Lucæ; Festa Octobris IV](text/4-autumnalis/34-festa-octobris-iv.md) | 668–679 | done |
+| 4 Autumnalis | [S. Raphaëlis Archangeli](text/4-autumnalis/35-s-raphaelis.md) | 679–695 | done |
+| 4 Autumnalis | [In Festo D. N. Jesu Christi Regis](text/4-autumnalis/36-in-festo-d-n-jesu-christi-regis.md) | 696–713 | done |
+| 4 Autumnalis | [Festa Octobris V; Ss. Simonis et Judæ](text/4-autumnalis/37-festa-octobris-v.md) | 713–721 | done |
+| 4 Autumnalis | [In Festo Omnium Sanctorum](text/4-autumnalis/38-in-festo-omnium-sanctorum.md) | 722–737 | done |
+| 4 Autumnalis | [In Commemoratione Omnium Fidelium Defunctorum](text/4-autumnalis/39-in-commemoratione-omnium-fidelium-defunctorum.md) | 737–755 | done |
+| 4 Autumnalis | [Infra Octavam Omnium Sanctorum](text/4-autumnalis/40-infra-octavam-omnium-sanctorum.md) | 755–774 | done |
 | 4 Autumnalis | the rest | | to do |
 
 The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. The scan of volume 3 likewise begins at p. 1 and ends at p. [280]. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].

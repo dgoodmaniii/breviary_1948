@@ -557,7 +557,7 @@ def index(files):
         short = re.sub(r'( (a|ad|de|et|ex|in|me|qui|quæ|sunt|cum|ejus:))+$', '', short)
         if len(short.split()) > 2 and n[clean(x)] > 1 or len(short.split()) > 2 and not any(j != k and clean(y).startswith(clean(short)) for j, y in name.items()):
             name[k] = short
-    out = [r'\clearpage', heading(['= section: Index Psalmorum #index-psalmorum'])]
+    out = [r'\opensection', heading(['= section: Index Psalmorum #index-psalmorum'])]
     letter = ''
     for k in sorted(name, key=lambda k: (build.plain(name[k]), k)):
         first = build.plain(name[k])[0][0]

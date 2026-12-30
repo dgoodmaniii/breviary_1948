@@ -1158,7 +1158,11 @@ In qua reflórent ómnia : \
 Lætémur et nos, in viam \
 Tua redúcti déxtera.
 
-<!-- brev_2-4.pdf p. 34 = p. 184 -->[]{#pg-184}/ Te prona mundi máchina, / Clemens, adóret, Trínitas, / Et nos novi per grátiam / Novum canámus cánticum. / Amen.
+<!-- brev_2-4.pdf p. 34 = p. 184 -->[]{#pg-184}Te prona mundi máchina, \
+Clemens, adóret, Trínitas, \
+Et nos novi per grátiam \
+Novum canámus cánticum. \
+Amen.
 
 ℣. Angelis suis Deus mandávit de te. ℟. Ut custódiant te in ómnibus viis tuis.
 
@@ -1264,7 +1268,10 @@ Ne litis horror ínsonet : \
 Visum fovéndo cóntegat, \
 Ne vanitátes háuriat.
 
-<!-- brev_2-4.pdf p. 36 = p. 186 -->[]{#pg-186}/ Sint pura cordis íntima, / Absístat et vecórdia : / Carnis terat supérbiam / Potus cibíque párcitas.
+<!-- brev_2-4.pdf p. 36 = p. 186 -->[]{#pg-186}Sint pura cordis íntima, \
+Absístat et vecórdia : \
+Carnis terat supérbiam \
+Potus cibíque párcitas.
 
 Ut, cum dies abscésserit \
 Noctémque sors redúxerit, \
@@ -1642,7 +1649,10 @@ Unum Patri cum Fílio, \
 Dignáre promptus íngeri \
 Nostro refúsus péctori.
 
-<!-- brev_2-4.pdf p. 43 = p. 193 -->[]{#pg-193}/ Os, lingua, mens, sensus, vigor / Confessiónem pérsonent, / Flamméscat igne cáritas, / Accéndat ardor próximos.
+<!-- brev_2-4.pdf p. 43 = p. 193 -->[]{#pg-193}Os, lingua, mens, sensus, vigor \
+Confessiónem pérsonent, \
+Flamméscat igne cáritas, \
+Accéndat ardor próximos.
 
 \* Præsta, Pater piíssime, \
 Patríque compar Unice \

@@ -61,7 +61,10 @@ Plorémus ante Júdicem, \
 Clamémus ore súpplici, \
 Dicámus omnes cérnui :
 
-<!-- brev_2-1.pdf p. 42 = p. 42 -->[]{#pg-42}/ Nostris malis offéndimus / Tuam, Deus, cleméntiam : / Effúnde nobis désuper, / Remíssor, indulgéntiam.
+<!-- brev_2-1.pdf p. 42 = p. 42 -->[]{#pg-42}Nostris malis offéndimus \
+Tuam, Deus, cleméntiam : \
+Effúnde nobis désuper, \
+Remíssor, indulgéntiam.
 
 Meménto, quod sumus tui, \
 Licet cadúci, plásmatis : \
@@ -989,7 +992,10 @@ Deum precémur súpplices, \
 Ut in diúrnis áctibus \
 Nos servet a nocéntibus.
 
-<!-- brev_2-2.pdf p. 7 = p. 57 -->[]{#pg-57}/ Linguam refrénans témperet, / Ne litis horror ínsonet : / Visum fovéndo cóntegat, / Ne vanitátes háuriat.
+<!-- brev_2-2.pdf p. 7 = p. 57 -->[]{#pg-57}Linguam refrénans témperet, \
+Ne litis horror ínsonet : \
+Visum fovéndo cóntegat, \
+Ne vanitátes háuriat.
 
 Sint pura cordis íntima, \
 Absístat et vecórdia : \

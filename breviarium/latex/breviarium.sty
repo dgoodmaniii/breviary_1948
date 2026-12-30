@@ -1,0 +1,228 @@
+% breviarium.sty -- typography for the four volumes of the Breviarium Romanum.
+% Needs LuaLaTeX from TeX Live 2026 (LaTeX 2026-06-01) or later.
+\NeedsTeXFormat{LaTeX2e}[2026-06-01]
+\ProvidesPackage{breviarium}[2026-12-30 Breviarium Romanum]
+
+%%%% Page: 6 x 9 in, two columns %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\RequirePackage[paperwidth=6in,paperheight=9in,twoside,
+  inner=0.7in,outer=0.5in,top=0.45in,bottom=0.5in,
+  includehead,headheight=14pt,headsep=4pt,footskip=8pt]{geometry}
+\setlength\columnsep{14pt}
+\setlength\columnseprule{0.3pt}
+
+%%%% Fonts %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\RequirePackage{fontspec}
+\directlua{
+  luaotfload.add_fallback("brevsigns",  {"file:Junicode-Regular.otf:mode=node;"})
+  luaotfload.add_fallback("brevsignsit",{"file:Junicode-Italic.otf:mode=node;"})
+  luaotfload.add_fallback("brevgothic", {"file:Alegreya-Medium.otf:mode=node;","file:Junicode-Regular.otf:mode=node;"})}
+\setmainfont{Alegreya}[
+  Extension=.otf, UprightFont=*-Regular, ItalicFont=*-Italic,
+  BoldFont=*-Bold, BoldItalicFont=*-BoldItalic,
+  Ligatures=TeX, Numbers=Lining,
+  UprightFeatures={RawFeature={fallback=brevsigns}},
+  ItalicFeatures={RawFeature={fallback=brevsignsit}}]
+% The Gothic of Yannis Haralambous, in its OpenType form.  It has no accented
+% vowels: tools/latex.py leaves the acutes out of the headings.
+\newfontfamily\gothic{ygoth.otf}[Ligatures=TeX,RawFeature={fallback=brevgothic}]
+\renewcommand\normalsize{\@setfontsize\normalsize{9}{10.8}%
+  \abovedisplayskip 5pt \belowdisplayskip 5pt \let\@listi\@listI}
+\renewcommand\small{\@setfontsize\small{8}{9.6}}
+\renewcommand\footnotesize{\@setfontsize\footnotesize{7.5}{9}}
+\renewcommand\scriptsize{\@setfontsize\scriptsize{6.5}{7.8}}
+\normalsize
+\RequirePackage{microtype}
+
+\RequirePackage[latin]{babel}
+\babelprovide[hyphenrules=liturgicallatin]{latin}
+\babelhyphenmins{2}{2}
+\frenchspacing
+\tolerance=2000 \emergencystretch=2em \hbadness=5000 \hfuzz=0.5pt
+\parindent=0.9em \parskip=0pt plus 0.4pt
+\clubpenalty=1000 \widowpenalty=1000
+
+\RequirePackage{xcolor,graphicx}
+\definecolor{rubric}{RGB}{176,24,24}
+\graphicspath{{../images/}{../images/initials/}}
+
+\RequirePackage[hidelinks,bookmarksopen=false,bookmarksdepth=3]{hyperref}
+
+%%%% Headings %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%   \heading{<instance>}[<keys>]{<title>}
+% Every semantic class of the source has an instance of LaTeX's own `heading'
+% template; its level gives the tag (chapter, section ... subparagraph).
+\NewDocumentCommand\heading{m O{} m}
+  {\ParseLaTeXeHeading{#1}{\BooleanTrue}{#2}{#3}}
+
+\newcommand\headstyle[2]{\gothic\centering\parindent\z@
+  \hyphenpenalty\@M \exhyphenpenalty\@M
+  \fontsize{#1}{#2}\selectfont}
+
+% The format of the head itself: LaTeX tags `display' for the great divisions
+% only, and `hang' for a section and all below it.
+\DeclareInstance{headformat}{brev-great}{display}{heading-indent=0pt}
+\DeclareInstance{headformat}{brev}{hang}{heading-indent=0pt}
+
+% The great divisions
+\DeclareInstance{heading}{part}{display}{
+  name = part, level = 0, placement = top,
+  headformat-instance = brev-great,
+  heading-decls = \headstyle{24}{27},
+  after-penalty-vspace = 0pt,
+  after-vspace = 9pt plus 2pt,
+  mark-cmd = \markboth{#1}{#1}}
+\DeclareInstance{heading}{section}{display}{
+  name = section, level = 1,
+  headformat-instance = brev,
+  heading-decls = \headstyle{18}{20},
+  before-vspace = 16pt plus 5pt minus 3pt,
+  after-vspace = 6pt plus 1pt,
+  mark-cmd = \markboth{#1}{#1}}
+
+% Seasons, days, feasts, offices
+\DeclareInstance{heading}{day}{display}{
+  name = day, level = 2,
+  headformat-instance = brev,
+  heading-decls = \headstyle{14}{16},
+  before-vspace = 13pt plus 4pt minus 2pt,
+  after-vspace = 3pt plus 1pt,
+  mark-cmd = \markright{#1}}
+
+% The Hours and what they are made of
+\DeclareInstance{heading}{hour}{display}{
+  name = hour, level = 3,
+  headformat-instance = brev,
+  heading-decls = \headstyle{13}{14.5}\color{rubric},
+  before-vspace = 10pt plus 3pt minus 2pt,
+  after-vspace = 3pt plus 1pt}
+\DeclareInstance{heading}{nocturn}{display}{
+  name = nocturn, level = 4,
+  headformat-instance = brev,
+  heading-decls = \headstyle{12}{13.5},
+  before-vspace = 8pt plus 3pt minus 1pt,
+  after-vspace = 2pt plus 1pt}
+\DeclareInstance{heading}{lesson}{display}{
+  name = lesson, level = 5,
+  headformat-instance = brev,
+  heading-decls = \headstyle{11}{12.5},
+  before-vspace = 6pt plus 2pt minus 1pt,
+  after-vspace = 1.5pt plus 1pt}
+
+% The other classes start as copies and are then edited.
+\newcommand\copyheading[3]{%
+  \DeclareInstanceCopy{heading}{#1}{#2}%
+  \EditInstance{heading}{#1}{name = #1, #3}}
+\copyheading{volume}{part}{level = -1, heading-decls = \headstyle{34}{38}}
+\copyheading{title}{section}{heading-decls = \headstyle{15}{17},
+  before-vspace = 13pt plus 4pt minus 2pt, after-vspace = 4pt plus 1pt}
+\copyheading{order}{section}{}
+\copyheading{season}{section}{heading-decls = \headstyle{15}{17}}
+\copyheading{office}{day}{}
+\copyheading{feast}{day}{heading-decls = \headstyle{16}{18}}
+\copyheading{preces}{nocturn}{}
+\copyheading{variant}{nocturn}{heading-decls = \headstyle{11}{12.5}}
+\copyheading{psalm}{lesson}{}
+\copyheading{canticle}{lesson}{}
+\copyheading{antiphon}{lesson}{}
+\copyheading{capitulum}{lesson}{}
+\copyheading{hymn}{lesson}{}
+\copyheading{oration}{lesson}{}
+\copyheading{creed}{lesson}{}
+\copyheading{absolution}{lesson}{}
+\copyheading{blessing}{lesson}{}
+\copyheading{source}{lesson}{}
+
+% Levels of the PDF bookmarks
+\def\@tempb#1/#2\@nil{\@namedef{toclevel@#1}{#2}}
+\@for\@tempa:=volume/-1,part/0,section/1,title/1,order/1,season/1,day/2,%
+  office/2,feast/2,hour/3,nocturn/4,preces/4,variant/4,lesson/5,psalm/5,%
+  canticle/5,antiphon/5,capitulum/5,hymn/5,oration/5,creed/5,absolution/5,%
+  blessing/5,source/5\do{\expandafter\@tempb\@tempa\@nil}
+
+% What stands beside or under a heading: rank, rubric, citation, subtitle
+\newcommand\beside[2]{{\normalfont\normalsize\csname beside#1\endcsname{#2}}}
+\newcommand\besiderank[1]{\textit{#1}}
+\newcommand\besiderubric[1]{\textcolor{rubric}{\textit{#1}}}
+\newcommand\besidecitation[1]{\textcolor{rubric}{\textit{#1}}}
+\newcommand\besidesubtitle[1]{#1}
+\newcommand\under[1]{\par\nobreak
+  {\centering\parindent\z@\hyphenpenalty\@M#1\par}%
+  \nobreak\vskip 2pt plus 1pt\@afterheading}
+
+%%%% Words of the text %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcommand\rub[1]{\textcolor{rubric}{\textit{#1}}}     % rubric
+\newcommand\nigra[1]{{\normalfont\color{black}#1}}      % black within a rubric
+\newcommand\quoted[1]{\textit{#1}}                      % quotation
+\newcommand\lbl[2]{\textcolor{rubric}{\textit{#2}}}     % {antiphon}{Ant.} &c.
+\newcommand\Vbar{\textcolor{rubric}{℣.}}
+\newcommand\Rbar{\textcolor{rubric}{℟.}}
+\newcommand\Vsign{\textcolor{rubric}{℣}}
+\newcommand\Rsign{\textcolor{rubric}{℟}}
+\newcommand\crux{\textcolor{rubric}{✠}}
+\newcommand\xref[2]{\hyperref[#1]{#2}}                  % link to the text itself
+\newcommand\pref[1]{\pageref*{#1}}                      % ... and its page here
+\newcommand\target[1]{\MakeLinkTarget*{#1}\label{#1}}
+\newcommand\oldpage[1]{}                                % page of the 1948 edition
+
+%%%% Initials %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcount\init@lines  \newdimen\init@wd  \newdimen\init@shift
+\newcommand\init@start[2]{% lines, material
+  \par\init@lines=#1\relax
+  \settowidth\init@wd{#2}\advance\init@wd 1.6pt
+  \hangindent\init@wd \hangafter-#1\relax
+  \ifnum#1>2 \clubpenalties3 \@M\@M\z@ \else \clubpenalties2 \@M\z@ \fi % keep its lines together
+  \noindent \kern\init@shift
+  \hbox to \z@{\hss\smash{\lower\numexpr#1-1\relax\baselineskip\hbox{#2}}\kern1.6pt}}
+\newcommand\Initial[1]{\init@start2{\gothic\fontsize{23}{23}\selectfont\color{rubric}#1}}
+\newcommand\CutInitial[2]{\init@start3{\includegraphics[height=28pt,actualtext={#1}]{#2}}}
+% a paragraph shorter than its initial is filled up with blank lines
+\newcommand\EndInitial{\par
+  \ifnum\prevgraf<\init@lines
+    \nobreak\vskip\numexpr\init@lines-\prevgraf\relax\baselineskip\fi
+  \clubpenalties\z@}
+
+%%%% Verse, lists, pictures, tables %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newdimen\versehang \versehang=1.1em
+\newenvironment{verse*}
+  {\par\addvspace{2pt plus 1pt}\init@shift-\versehang\leftskip\versehang\parindent\z@
+   \rightskip\z@ plus 1fil\relax \hyphenpenalty=2000
+   \def\\{\hfil\break\null\kern-\versehang\ignorespaces}}
+  {\par\addvspace{2pt plus 1pt}}
+\newcommand\versestart{\noindent\kern-\versehang\relax} % a stanza without an initial
+\newcommand\entry[1]{\par{\leftskip1em\noindent\kern-1em\relax#1\par}}
+\newcommand\picture@[3]{\par\addvspace{6pt plus 2pt}%
+  {\centering\parindent\z@\includegraphics[width=#1\linewidth,alt={#3}]{#2}\par}%
+  \addvspace{6pt plus 2pt}}
+\newcommand\headpiece[2]{\picture@{1}{#1}{#2}\nobreak}
+\newcommand\tailpiece[2]{\picture@{.5}{#1}{#2}}
+\newcommand\ornament[2]{\picture@{.5}{#1}{#2}}
+\newcommand\illustration[2]{\picture@{1}{#1}{#2}}
+\RequirePackage{array}
+% pages of one column for wide tables, and back again
+\newcommand\singlepages{\onecolumn\raggedbottom}
+\newcommand\doublepages{\twocolumn\flushbottom}
+\newcommand\upright[1]{\rotatebox{90}{\parbox{88pt}{\raggedright\strut#1\strut}}}
+\newenvironment{smalltable}
+  {\par\addvspace{5pt}\centering\parindent\z@
+   \scriptsize\tabcolsep=0.9pt\renewcommand\arraystretch{1.1}}
+  {\par\addvspace{5pt}}
+\newenvironment{widetable}
+  {\par\addvspace{6pt}\centering\parindent\z@\footnotesize\tabcolsep=2.6pt}
+  {\par\pagebreak[2]}
+
+%%%% Running heads and page numbers %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\RequirePackage{fancyhdr}
+\renewcommand\headrulewidth{0.3pt}
+\fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\gothic\fontsize{10}{11}\selectfont\leftmark}
+\fancyhead[CO]{\gothic\fontsize{10}{11}\selectfont\rightmark}
+\fancypagestyle{plain}{}
+\pagestyle{fancy}
+% The Commune and what follows it is paged [1], [2] ...
+\def\@bracketed#1{[\number#1]}
+\newcommand\startroman{\clearpage\pagenumbering{roman}}
+\newcommand\startarabic{\clearpage\pagenumbering{arabic}}
+\newcommand\startbracketed{\clearpage\pagenumbering{bracketed}}
+\flushbottom
+\endinput

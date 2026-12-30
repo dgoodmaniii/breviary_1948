@@ -111,6 +111,9 @@ def spans(s):
 
 
 def block(b):
+    m = re.match(r'(⟦[^⟧]+⟧) ?(?=/ )', b)               # a page beginning with a stanza
+    if m:
+        return m[1] + block(b[m.end():])
     lines = b.split('\n')
     if lines[0].startswith('= '):                       # heading block
         out = []

@@ -36,7 +36,10 @@ Hoc prætulérunt, póstmodum \
 Christus sacrávit, ómnium \
 Rex atque factor témporum.
 
-<!-- brev_2-3.pdf p. 24 = p. 124 -->[]{#pg-124}/ Utámur ergo párcius / Verbis, cibis et pótibus, / Somno, jocis, et árctius / Perstémus in custódia.
+<!-- brev_2-3.pdf p. 24 = p. 124 -->[]{#pg-124}Utámur ergo párcius \
+Verbis, cibis et pótibus, \
+Somno, jocis, et árctius \
+Perstémus in custódia.
 
 Vitémus autem nóxia, \
 Quæ súbruunt mentes vagas : \
@@ -1737,7 +1740,11 @@ Aufer calórem nóxium, \
 Confer salútem córporum, \
 Verámque pacem córdium.
 
-<!-- brev_2-4.pdf p. 2 = p. 152 -->[]{#pg-152}/ \* Præsta, Pater piíssime, / Patríque compar Unice, / Cum Spíritu Paráclito / Regnans per omne sǽculum. / Amen.
+<!-- brev_2-4.pdf p. 2 = p. 152 -->[]{#pg-152}\* Præsta, Pater piíssime, \
+Patríque compar Unice, \
+Cum Spíritu Paráclito \
+Regnans per omne sǽculum. \
+Amen.
 
 [In Festis extra Tempus Paschale :]{.rubric} [Ant.]{.antiphon} [Suscepísti me, Dómine.](#ant-feria-iii-20-suscepisti-me-domine)
 
@@ -1913,7 +1920,11 @@ Quo vita nusquam décidat, \
 Sed prǽmium mortis sacræ \
 Perénnis instet glória.
 
-<!-- brev_2-4.pdf p. 5 = p. 155 -->[]{#pg-155}/ \* Præsta, Pater piíssime, / Patríque compar Unice, / Cum Spíritu Paráclito / Regnans per omne sǽculum. / Amen.
+<!-- brev_2-4.pdf p. 5 = p. 155 -->[]{#pg-155}\* Præsta, Pater piíssime, \
+Patríque compar Unice, \
+Cum Spíritu Paráclito \
+Regnans per omne sǽculum. \
+Amen.
 
 [In Festis extra Tempus Paschale :]{.rubric} [Ant.]{.antiphon} [Salvásti nos.](#ant-feria-iii-25-salvasti-nos)
 

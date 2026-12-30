@@ -185,7 +185,7 @@ Amen.
 [Lectio iv]{.lesson} [Sermo 22]{.citation}
 :::
 
-[D]{.lettrine image="../../images/initials/D.png"}^ignum et cóngruum est, fratres, ut post lætítiam Paschæ, quam in Ecclésia celebrávimus, gáudia nostra cum sanctis Martýribus conferámus; et iis annuntiémus Domínicæ resurrectiónis glóriam, qui consórtes sunt Domínicæ passiónis. Qui enim sócii sunt contuméliæ, debent et partícipes esse lætítiæ. Ita enim dicit beátus Apóstolus : Sicut sócii passiónum estis, et resurrectiónis éritis; si tolerábimus, inquit, et conregnábimus. Qui ergo toleravérunt mala propter Christum, debent et glóriam habére cum Christo.
+[D]{.lettrine image="../../images/initials/D.png"}ignum et cóngruum est, fratres, ut post lætítiam Paschæ, quam in Ecclésia celebrávimus, gáudia nostra cum sanctis Martýribus conferámus; et iis annuntiémus Domínicæ resurrectiónis glóriam, qui consórtes sunt Domínicæ passiónis. Qui enim sócii sunt contuméliæ, debent et partícipes esse lætítiæ. Ita enim dicit beátus Apóstolus : Sicut sócii passiónum estis, et resurrectiónis éritis; si tolerábimus, inquit, et conregnábimus. Qui ergo toleravérunt mala propter Christum, debent et glóriam habére cum Christo.
 
 ℟. Lux perpétua lucébit Sanctis tuis, Dómine, \* Et ætérnitas témporum, allelúja, allelúja. ℣. Lætítia sempitérna erit super cápita eórum : gáudium et exsultatiónem obtinébunt. — Et ætérnitas.
 
@@ -239,7 +239,7 @@ Amen.
 [Tract. 80 in Joannem]{.citation}
 :::
 
-[I]{.lettrine image="../../images/initials/I.png"}^ste locus evangélicus, fratres, ubi se dicit Dóminus vitem et discípulos suos pálmites, secúndum hoc dicit, quod est caput Ecclésiæ nosque membra ejus, mediátor Dei et hóminum, homo Christus Jesus. Uníus quippe natúræ sunt vitis et pálmites. Propter quod cum esset Deus, cujus natúræ non sumus, factus est homo, ut in illo esset vitis humána natúra, cujus et nos hómines pálmites esse possémus.
+[I]{.lettrine image="../../images/initials/I.png"}ste locus evangélicus, fratres, ubi se dicit Dóminus vitem et discípulos suos pálmites, secúndum hoc dicit, quod est caput Ecclésiæ nosque membra ejus, mediátor Dei et hóminum, homo Christus Jesus. Uníus quippe natúræ sunt vitis et pálmites. Propter quod cum esset Deus, cujus natúræ non sumus, factus est homo, ut in illo esset vitis humána natúra, cujus et nos hómines pálmites esse possémus.
 
 ℟. Ego sum vitis vera, et vos pálmites : \* Qui manet in me, et ego in eo, hic fert fructum multum, allelúja, allelúja. ℣. Sicut diléxit me Pater, et ego diléxi vos. — Qui.
 
@@ -485,7 +485,7 @@ Amen.
 [Lectio iv]{.lesson}
 :::
 
-[Q]{.lettrine image="../../images/initials/Q.png"}^uibus ego vos láudibus prǽdicem, fortíssimi Mártyres? robur péctoris vestri, et perseverántiam fídei, quo præcónio vocis exórnem? Tolerástis usque ad consummatiónem glóriæ duríssimam quæstiónem; nec cessístis supplíciis, sed vobis pótius supplícia cessérunt. Finem dolóribus, quem torménta non dabant, corónæ dedérunt. Laniéna grávior ad hoc diu perseverávit, non ut stantem fidem dejíceret, sed ut hómines Dei ad Deum velócius mítteret.
+[Q]{.lettrine image="../../images/initials/Q.png"}uibus ego vos láudibus prǽdicem, fortíssimi Mártyres? robur péctoris vestri, et perseverántiam fídei, quo præcónio vocis exórnem? Tolerástis usque ad consummatiónem glóriæ duríssimam quæstiónem; nec cessístis supplíciis, sed vobis pótius supplícia cessérunt. Finem dolóribus, quem torménta non dabant, corónæ dedérunt. Laniéna grávior ad hoc diu perseverávit, non ut stantem fidem dejíceret, sed ut hómines Dei ad Deum velócius mítteret.
 
 ℟. Lux perpétua lucébit Sanctis tuis, Dómine, \* Et ætérnitas témporum, allelúja, allelúja. ℣. Lætítia sempitérna erit super cápita eórum : gáudium et exsultatiónem obtinébunt. — Et.
 
@@ -527,7 +527,7 @@ Amen.
 [Tract. 81 in Joann., sub med.]{.citation}
 :::
 
-[N]{.lettrine image="../../images/initials/N.png"}^e quisquam putáret saltem parvum áliquem fructum posse a semetípso pálmitem ferre, cum dixísset, Hic fert fructum multum; non ait, Quia sine me parum potéstis fácere; sed, Nihil potéstis fácere. Sive ergo parum sive multum, sine illo fíeri non potest, sine quo nihil fíeri potest. Quia, etsi parum attúlerit palmes, eum purgat agrícola, ut plus áfferat; tamen, nisi in vite mánserit et víxerit de radíce, quamtúmlibet fructum a semetípso non potest ferre. Quamvis autem Christus vitis non esset, nisi homo esset, tamen istam grátiam palmítibus <!-- sic: for pálmitibus --> non præbéret, nisi étiam Deus esset.
+[N]{.lettrine image="../../images/initials/N.png"}e quisquam putáret saltem parvum áliquem fructum posse a semetípso pálmitem ferre, cum dixísset, Hic fert fructum multum; non ait, Quia sine me parum potéstis fácere; sed, Nihil potéstis fácere. Sive ergo parum sive multum, sine illo fíeri non potest, sine quo nihil fíeri potest. Quia, etsi parum attúlerit palmes, eum purgat agrícola, ut plus áfferat; tamen, nisi in vite mánserit et víxerit de radíce, quamtúmlibet fructum a semetípso non potest ferre. Quamvis autem Christus vitis non esset, nisi homo esset, tamen istam grátiam palmítibus <!-- sic: for pálmitibus --> non præbéret, nisi étiam Deus esset.
 
 ℟. Ego sum vitis vera, et vos pálmites : \* Qui manet in me, et ego in eo, hic fert fructum multum, allelúja, allelúja. ℣. Sicut diléxit me Pater, et ego diléxi vos. — Qui.
 

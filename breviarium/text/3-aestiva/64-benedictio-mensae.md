@@ -46,7 +46,7 @@ Glória Patri. Sicut erat.
 
 [A]{.lettrine}gimus tibi grátias, omnípotens Deus, pro univérsis benefíciis tuis : Qui vivis et regnas in sǽcula sæculórum. ℟. Amen.
 
-[Deinde alternatim dicitur]{.rubric} [Ps. 50]{.psalm} [Miserére mei, Deus [75]{.rubric}](05-psalterium-feria-iv.md#psalmus-50) [vel [[231].](62-septem-psalmi-paenitentiales.md#psalmus-50-septem-psalmi-paenitentiales)]{.rubric}
+[Deinde alternatim dicitur]{.rubric} [Ps. 50]{.psalm} [Miserére mei, Deus [75]{.rubric}](03-psalterium-feria-ii.md#psalmus-50-feria-ii) [vel [[231].](62-septem-psalmi-paenitentiales.md#psalmus-50-septem-psalmi-paenitentiales)]{.rubric}
 
 ::: heading
 [Vel Psalmus 116]{#psalmus-116-benedictio-mensae .psalm}

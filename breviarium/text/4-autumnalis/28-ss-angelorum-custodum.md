@@ -386,7 +386,7 @@ Rédimet Dóminus ánimas servórum suórum : \* et non delínquent omnes qui sp
 [Sermo sancti Bernárdi Abbátis]{.source}
 :::
 
-~[In Psalmum]{.rubric} Qui hábitat
+[In Psalmum]{.rubric} Qui hábitat
 
 ::: heading
 [Lectio iv]{#ss-angelorum-custodum-lectio-iv .lesson}

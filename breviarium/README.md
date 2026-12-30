@@ -2,6 +2,10 @@
 
 A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part), of the four-volume *Breviarium Romanum* (Pars Hiemalis, Verna, Æstiva, Autumnalis). The OCR layer is used only to find pages and to flag places to read again.
 
+## LaTeX edition
+
+The PDFs are in `pdf/`, one for each volume. Their sources are in `latex/`: `latex/<volume>/*.tex` are written from `src/` by `python3 tools/latex.py` (do not edit them), and all the typography is in `latex/breviarium.sty`, where every kind of heading is an instance of LaTeX's `heading` template (`\DeclareInstance`, `\EditInstance`). `latex/make.sh` typesets them (LuaLaTeX, TeX Live 2026 or later). Page numbers in cross-references are those of the new setting.
+
 ## State of the work
 
 | Volume | Section | Printed pages | State |

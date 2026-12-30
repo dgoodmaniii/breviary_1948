@@ -1552,7 +1552,10 @@ Infírma tu scis vírium : \
 Ad te revérsis éxhibe \
 Remissiónis grátiam.
 
-<!-- brev_2-1.pdf p. 30 = p. 30 -->[]{#pg-30}/ Multum quidem peccávimus, / Sed parce confiténtibus : / Ad nóminis laudem tui / Confer medélam lánguidis.
+<!-- brev_2-1.pdf p. 30 = p. 30 -->[]{#pg-30}Multum quidem peccávimus, \
+Sed parce confiténtibus : \
+Ad nóminis laudem tui \
+Confer medélam lánguidis.
 
 Concéde nostrum cónteri \
 Corpus per abstinéntiam; \

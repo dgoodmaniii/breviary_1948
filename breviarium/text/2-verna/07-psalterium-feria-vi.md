@@ -1145,7 +1145,10 @@ Absístat et vecórdia : \
 Carnis terat supérbiam \
 Potus cibíque párcitas.
 
-<!-- brev_2-6.pdf p. 23 = p. 273 -->[]{#pg-273}/ Ut, cum dies abscésserit / Noctémque sors redúxerit, / Mundi per abstinéntiam / Ipsi canámus glóriam.
+<!-- brev_2-6.pdf p. 23 = p. 273 -->[]{#pg-273}Ut, cum dies abscésserit \
+Noctémque sors redúxerit, \
+Mundi per abstinéntiam \
+Ipsi canámus glóriam.
 
 \* Deo Patri sit glória, \
 Ejúsque soli Fílio, \
@@ -1662,7 +1665,10 @@ Qui témperas rerum vices, \
 Splendóre mane illúminas, \
 Et ígnibus merídiem :
 
-<!-- brev_2-6.pdf p. 32 = p. 282 -->[]{#pg-282}/ Exstíngue flammas lítium, / Aufer calórem nóxium, / Confer salútem córporum, / Verámque pacem córdium.
+<!-- brev_2-6.pdf p. 32 = p. 282 -->[]{#pg-282}Exstíngue flammas lítium, \
+Aufer calórem nóxium, \
+Confer salútem córporum, \
+Verámque pacem córdium.
 
 \* Præsta, Pater piíssime, \
 Patríque compar Unice, \

@@ -173,7 +173,11 @@ Paschále, Jesu, gáudium, \
 A morte dira críminum \
 Vitæ renátos líbera.
 
-<!-- brev_2-5.pdf p. 13 = p. 213 -->[]{#pg-213}/ Deo Patri sit glória, / Et Fílio, qui a mórtuis / Surréxit, ac Paráclito, / In sempitérna sǽcula. / Amen.
+<!-- brev_2-5.pdf p. 13 = p. 213 -->[]{#pg-213}Deo Patri sit glória, \
+Et Fílio, qui a mórtuis \
+Surréxit, ac Paráclito, \
+In sempitérna sǽcula. \
+Amen.
 
 ::: heading
 [In I Nocturno]{#feria-quinta-in-i-nocturno .nocturn}
@@ -1118,7 +1122,11 @@ In qua reflórent ómnia : \
 Lætémur et nos, in viam \
 Tua redúcti déxtera.
 
-<!-- brev_2-5.pdf p. 29 = p. 229 -->[]{#pg-229}/ Te prona mundi máchina, / Clemens, adóret, Trínitas, / Et nos novi per grátiam / Novum canámus cánticum. / Amen.
+<!-- brev_2-5.pdf p. 29 = p. 229 -->[]{#pg-229}Te prona mundi máchina, \
+Clemens, adóret, Trínitas, \
+Et nos novi per grátiam \
+Novum canámus cánticum. \
+Amen.
 
 ℣. Angelis suis Deus mandávit de te. ℟. Ut custódiant te in ómnibus viis tuis.
 
@@ -1224,7 +1232,10 @@ Ne litis horror ínsonet : \
 Visum fovéndo cóntegat, \
 Ne vanitátes háuriat.
 
-<!-- brev_2-5.pdf p. 31 = p. 231 -->[]{#pg-231}/ Sint pura cordis íntima, / Absístat et vecórdia : / Carnis terat supérbiam / Potus cibíque párcitas.
+<!-- brev_2-5.pdf p. 31 = p. 231 -->[]{#pg-231}Sint pura cordis íntima, \
+Absístat et vecórdia : \
+Carnis terat supérbiam \
+Potus cibíque párcitas.
 
 Ut, cum dies abscésserit \
 Noctémque sors redúxerit, \

@@ -163,7 +163,10 @@ Aqua lavas baptísmatis : \
 Hæc est lavácrum méntium : \
 Hæc est sepúlcrum críminum.
 
-<!-- brev_2-2.pdf p. 32 = p. 82 -->[]{#pg-82}/ Nobis diu qui débitæ / Redémptor affíxus cruci, / Nostræ dedísti pródigus / Prétium salútis sánguinem.
+<!-- brev_2-2.pdf p. 32 = p. 82 -->[]{#pg-82}Nobis diu qui débitæ \
+Redémptor affíxus cruci, \
+Nostræ dedísti pródigus \
+Prétium salútis sánguinem.
 
 Ut sis perénne méntibus \
 Paschále, Jesu, gáudium, \

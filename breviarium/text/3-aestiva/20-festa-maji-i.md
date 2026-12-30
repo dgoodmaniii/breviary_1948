@@ -181,7 +181,10 @@ Lustrávit ille pátriam : \
 Quos tinxit unda mílites, \
 In astra misit Mártyres.
 
-<!-- brev_3-12.pdf p. 11 = p. 561 -->[]{#pg-561} / Nunc Angelórum párticeps, / Adésto votis súpplicum : / Procul repélle crímina, / Tuúmque lumen íngere.
+<!-- brev_3-12.pdf p. 11 = p. 561 -->[]{#pg-561}Nunc Angelórum párticeps, \
+Adésto votis súpplicum : \
+Procul repélle crímina, \
+Tuúmque lumen íngere.
 
 [¶ Sequens Conclusio numquam mutatur.]{.rubric}
 

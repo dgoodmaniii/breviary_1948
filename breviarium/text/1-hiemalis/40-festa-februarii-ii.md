@@ -121,7 +121,7 @@ Témporis ævo. Amen.
 [Psalmus 1]{#psalmus-1-s-agathae .psalm}
 :::
 
-^[B]{.lettrine image="../../images/initials/B.png"}eátus vir, qui non ábiit in consílio impiórum, et in via peccatórum non stetit, \* et in cáthedra pestiléntiæ non sedit :
+[B]{.lettrine image="../../images/initials/B.png"}eátus vir, qui non ábiit in consílio impiórum, et in via peccatórum non stetit, \* et in cáthedra pestiléntiæ non sedit :
 
 Sed in lege Dómini volúntas ejus, \* et in lege ejus meditábitur die ac nocte.
 

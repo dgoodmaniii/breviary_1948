@@ -330,7 +330,7 @@ Ant: Immíttet Angelus Dómini in circúitu timéntium eum, et erípiet eos.
 
 = source: Sermo sancti Bernárdi Abbátis
 
-~{In Psalmum} Qui hábitat
+{In Psalmum} Qui hábitat
 
 = lesson: Lectio iv #ss-angelorum-custodum-lectio-iv
 

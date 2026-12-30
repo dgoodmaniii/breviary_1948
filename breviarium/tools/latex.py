@@ -468,6 +468,7 @@ def page_blocks(t, stem):
                 out.append(r'\singlepages' if now else r'\doublepages')
                 one = now
         if not one and ('| headpiece |' in b or bare.startswith('= part: ')
+                        or bare.startswith('= office: ') and k == 0 and 'officium-parvum' in stem
                         or at.mode == 'front' and bare.startswith('= section: ') and 'Pius' not in bare):
             if bare.startswith('= part: ') and '\n' not in bare and k + 1 < len(src) and '| headpiece |' in src[k + 1]:
                 src[k:k + 2] = [src[k + 1], src[k]]     # the headpiece stands over the title, as in the other parts

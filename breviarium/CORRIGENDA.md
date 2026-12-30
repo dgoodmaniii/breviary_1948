@@ -253,7 +253,7 @@ Here the text no longer follows the print. Each place is marked `<!-- corr: prin
 | 248 | [268] | [Ordo Commendationis animæ](text/2-verna/67-ordo-commendationis-animae.md) | Kýrie. eléison | Kýrie, eléison |
 | 249 | [305] | [Benedictiones variæ; Formulæ brevissimæ](text/2-verna/72-benedictiones-variae-et-formulae-brevissimae.md) | Auctoritate | Auctoritáte |
 
-## Volume 3, Pars Aestiva (139)
+## Volume 3, Pars Aestiva (140)
 
 | No. | Page | Section | Printed | Corrected |
 |---|---|---|---|---|
@@ -387,6 +387,7 @@ Here the text no longer follows the print. Each place is marked `<!-- corr: prin
 | 381 | [43] | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/3-aestiva/50-commune-unius-martyris.md) | In I Nocturno | In II Nocturno |
 | 382 | [51] | [Commune Sanctorum: plurimorum Martyrum](text/3-aestiva/51-commune-plurimorum-martyrum.md) | loquébar | loquétur |
 | 383 | [81] | [Commune Sanctorum: Confessoris Pontificis, Doctorum](text/3-aestiva/52-commune-confessoris-pontificis.md) | solémnia | solémnia. |
+| 384 | [88] | [Commune Sanctorum: Confessoris Pontificis, Doctorum](text/3-aestiva/52-commune-confessoris-pontificis.md) | Domini | Dómini |
 | 385 | [94] | [Commune Sanctorum: Confessoris non Pontificis, Abbatum](text/3-aestiva/53-commune-confessoris-non-pontificis.md) | honóres | honóres. |
 | 386 | [113] | [Commune Sanctorum: Virginum](text/3-aestiva/54-commune-virginum.md) | orátu | orátu, |
 | 387 | [132] | [Commune Sanctorum: non Virginum](text/3-aestiva/55-commune-non-virginum.md) | nce | nec |
@@ -397,7 +398,7 @@ Here the text no longer follows the print. Each place is marked `<!-- corr: prin
 | 392 | [244] | [Ordo Commendationis animæ](text/3-aestiva/63-ordo-commendationis-animae.md) | Kýrie. eléison | Kýrie, eléison |
 | 393 | [280] | [Benedictiones variæ; Formulæ brevissimæ](text/3-aestiva/68-benedictiones-variae-et-formulae-brevissimae.md) | Auctoritate | Auctoritáte |
 
-## Volume 4, Pars Autumnalis (71)
+## Volume 4, Pars Autumnalis (72)
 
 | No. | Page | Section | Printed | Corrected |
 |---|---|---|---|---|
@@ -461,6 +462,7 @@ Here the text no longer follows the print. Each place is marked `<!-- corr: prin
 | 454 | [43] | [Commune Sanctorum: Summorum Pontificum, unius Martyris](text/4-autumnalis/56-commune-unius-martyris.md) | In I Nocturno | In II Nocturno |
 | 455 | [51] | [Commune Sanctorum: plurimorum Martyrum](text/4-autumnalis/57-commune-plurimorum-martyrum.md) | loquébar | loquétur |
 | 456 | [81] | [Commune Sanctorum: Confessoris Pontificis, Doctorum](text/4-autumnalis/58-commune-confessoris-pontificis.md) | solémnia | solémnia. |
+| 457 | [88] | [Commune Sanctorum: Confessoris Pontificis, Doctorum](text/4-autumnalis/58-commune-confessoris-pontificis.md) | Domini | Dómini |
 | 458 | [94] | [Commune Sanctorum: Confessoris non Pontificis, Abbatum](text/4-autumnalis/59-commune-confessoris-non-pontificis.md) | honóres | honóres. |
 | 459 | [113] | [Commune Sanctorum: Virginum](text/4-autumnalis/60-commune-virginum.md) | orátu | orátu, |
 | 460 | [132] | [Commune Sanctorum: non Virginum](text/4-autumnalis/61-commune-non-virginum.md) | nce | nec |

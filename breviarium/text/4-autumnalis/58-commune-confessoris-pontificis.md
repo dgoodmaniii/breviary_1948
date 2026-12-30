@@ -881,7 +881,7 @@ Amen.
 
 [S]{.lettrine image="../../images/initials/S.png"}apiéntiam ómnium antiquórum exquíret sápiens, et in prophétis vacábit. Narratiónem virórum nominatórum conservábit, et in versútias parabolárum simul introíbit. Occúlta proverbiórum exquíret, et in abscónditis parabolárum conversábitur. In médio magnatórum ministrábit, et in conspéctu prǽsidis apparébit. In terram alienigenárum géntium pertránsiet; bona enim et mala in homínibus tentábit.
 
-℟. Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam : \* Intra in gáudium Dómini tui. ℣. <!-- brev_4-20.pdf p. 19 = p. [88] -->[]{#pg-C88} Dómine, quinque talénta tradidísti mihi, ecce ália quinque superlucrátus sum. — Intra in gáudium Domini <!-- sic: for Dómini --> tui.
+℟. Euge, serve bone et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam : \* Intra in gáudium Dómini tui. ℣. <!-- brev_4-20.pdf p. 19 = p. [88] -->[]{#pg-C88} Dómine, quinque talénta tradidísti mihi, ecce ália quinque superlucrátus sum. — Intra in gáudium Dómini <!-- corr: printed Domini --> tui.
 
 ::: heading
 [Lectio ii]{.lesson}

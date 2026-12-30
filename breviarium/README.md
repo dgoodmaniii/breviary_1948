@@ -7,7 +7,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | Volume | Section | Printed pages | State |
 |---|---|---|---|
 | 1 Hiemalis | [Approbation; Bulls « Quod a nobis » and « Divino afflatu »](text/1-hiemalis/00a-approbatio-et-bullae.md) | ij–x | done |
-| 1 Hiemalis | [De anno et ejus partibus; Paschal tables; movable feasts 2027–2057](text/1-hiemalis/00b-de-anno-et-ejus-partibus.md) | x–xxiij (xij–xiij missing from the scan) | done |
+| 1 Hiemalis | [De anno et ejus partibus; Paschal tables; movable feasts 2027–2057](text/1-hiemalis/00b-de-anno-et-ejus-partibus.md) | x–xxiij (xij–xiij missing from the scan, supplied) | done |
 | 1 Hiemalis | [Kalendarium](text/1-hiemalis/00c-kalendarium.md) | xxiv–xxxv | done |
 | 1 Hiemalis | [Rubricæ generales Breviarii](text/1-hiemalis/00d-rubricae-generales.md) | xxxvj–lxxj | done |
 | 1 Hiemalis | [Additiones et Variationes in Rubricis Breviarii](text/1-hiemalis/00e-additiones-et-variationes.md) | lxxij–lxxxj | done |
@@ -291,7 +291,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 4 Autumnalis | [Litaniæ; Consecratio Sacratissimo Cordi Jesu](text/4-autumnalis/73-litaniae-et-consecratio-ss-cordi-jesu.md) | [270]–[276] | done |
 | 4 Autumnalis | [Benedictiones variæ; Formulæ brevissimæ](text/4-autumnalis/74-benedictiones-variae-et-formulae-brevissimae.md) | [276]–[280] | done |
 
-The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. The scan of volume 3 likewise begins at p. 1 and ends at p. [280]. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
+The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Their text is supplied, between two `lacuna` comments, from the same chapter in the *Missale Romanum*, Pustet ([archive.org](https://archive.org/details/bc.radom.pl.Missale_romanum_skaryszew), pp. (9)–(10)), compared with the *Breviarium Romanum*, Pustet 1902 ([archive.org](https://archive.org/details/l-breviarium-romanum-ex-decreto-ss.-concilii-tridentini-restitutum-v.-1-pars-hiemalis-ratyzbona-1902), pp. 18–19). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. The scan of volume 3 likewise begins at p. 1 and ends at p. [280]. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
 
 Pages [1]–[189] and [202]–[280] of volume 3 are, with few exceptions, printed from the same plates as volume 1. There the text of volume 1 was carried over, the two scans were laid over each other to find the places that differ, and those places, with the pages set anew, were read from volume 3.
 

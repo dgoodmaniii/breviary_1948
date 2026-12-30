@@ -30,7 +30,35 @@ Igitur ut Aureus numerus quolibet anno proposito inveniatur, composita est [sequ
 
 @tabella-aureorum-numerorum@6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 1, 2, 3, 4, 5.
 
-<!-- lacuna: pp. xij–xiij are not in the scan; brev_1-1.pdf goes from p. xj straight to p. xiv -->
+<!-- lacuna: pp. xij–xiij are not in the scan; brev_1-1.pdf goes from p. xj straight to p. xiv. The text from here to the next lacuna note is supplied from the same chapter in the Missale Romanum, Pustet, Ratisbon (dated 1939 on archive.org), pp. (9)–(10), compared with the Breviarium Romanum, Pustet, Ratisbon 1902, pp. 18–19. The spaced colon and the final j of the numerals follow the rest of this book -->
+
+Anno 1582 tribuatur primus numerus tabellæ, qui est 6, secundus autem, qui est 7, sequenti anno 1583, et ita deinceps in infinitum, donec ad annum, cujus Aureum numerum quæris, perveniatur, redeundo ad principium tabellæ, quotiescumque eam percurreris. Nam numerus, in quem annus propositus cadit, dabit Aureum numerum quæsitum.
+
+= title: Modus brevis cognoscendi Aureum numerum cujusque anni #modus-brevis-cognoscendi-aureum-numerum
+
+^N^umero anni de quo quæris, adde unicam unitatem 1. Exempli gratia : 1833 adde 1 : summam inde conflatam divide per 19 : quod superest, erit Aureus numerus ipsius anni; si nihil superest, erit Aureus numerus 19.
+
+= title: De Epactis et Noviluniis #de-epactis-et-noviluniis
+
+^E^pacta nihil aliud est quam numerus dierum quibus annus solaris communis dierum 365 annum communem lunarem dierum 354 superat : ita ut Epacta primi anni sit 11, cum hoc numero annus solaris communis lunarem annum communem excedat; atque adeo sequenti anno Novilunia contingant 11 diebus prius quam anno primo. Ex quo fit, Epactam secundi anni esse 22, cum eo anno rursum annus solaris lunarem annum superet 11 diebus, qui additi ad 11 dies primi anni, efficiunt 22 : ac proinde, finito hoc anno, Novilunia contingere 22 diebus prius quam primo anno : Epactam autem tertii anni esse 3, quia si rursus 11 dies ad 22 adjiciantur, efficietur numerus 33; a quo si rejiciantur 30 dies, qui unam lunationem embolismalem constituunt, relinquentur 3, atque ita deinceps. Progrediuntur enim Epactæ omnes per continuum augmentum 11 dierum, abjectis tamen 30, quando rejici possunt. Solum quando perventum erit ad ultimam Epactam Aureo numero 19 respondentem, quæ est 29, adduntur 12, ut abjectis 30, ex composito numero 41, habeatur rursus Epacta 11, ut in principio. Quod ideo fit, ut ultima lunatio embolismica, currente Aureo numero 19, sit tantum 29 dierum. Si enim 30 dies contineret, ut aliæ sex lunationes embolismicæ, non redirent Novilunia post 19 annos solares ad eosdem dies, sed versus calcem mensium prolaberentur, contingerentque uno die tardius quam ante 19 annos. De qua re plura invenies in libro novæ rationis restituendi Kalendarii Romani. Sunt autem novemdecim Epactæ, quot et Aurei numeri, respondebantque ipsis Aureis numeris ante Kalendarii correctionem eo modo, quo in [hac tabella](#tabella-epactarum-ante-correctionem) dispositæ sunt.
+
+= title: Tabella Epactarum respondentium Aureis numeris ante Kalendarii correctionem #tabella-epactarum-ante-correctionem
+
+| {Aur. num.} | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+| {Epactæ} | xj | xxij | iij | xiv | xxv | vj | xvij | xxviij | ix | xx | j | xij | xxiij | iv | xv | xxvj | vij | xviij | xxix |
+
+Quia vero cyclus decennovennalis Aurei numeri imperfectus est, cum Novilunia post 19 annos solares non præcise ad eadem loca redeant, ut dictum est, imperfectus etiam erit hic cyclus 19 Epactarum. Quamobrem ita emendatus est, ut in posterum loco Aurei numeri, et dictarum 19 Epactarum, utamur 30 numeris Epactalibus ab 1 usque ad 30 ordine progredientibus, quamvis ultima Epacta, sive quæ ordine est trigesima, notata numero non sit, sed signo hoc *, propterea quod nulla Epacta esse possit 30. Variis autem temporibus ex his 30 Epactis respondent decem et novem Aureis numeris variæ decem et novem Epactæ, prout solaris anni ac lunaris æquatio exposcit; quæ quidem decem et novem Epactæ progrediuntur, ut olim, per eundem numerum 11, addunturque semper 12 illi Epactæ, quæ respondet Aureo numero 19, ut habeatur sequens Epacta respondens Aureo numero 1, ob rationem paulo ante dictam. Id quod [sequens tabella](#tabella-epactarum-1582) perspicuum faciet, quæ continet Aureos numeros, et Epactas inter se respondentes ab anno correctionis 1582, post detractionem decem dierum, usque ad annum 1700 exclusive. Quamvis autem vulgares Epactæ mutentur in Martio, reipsa tamen in principio anni mutandæ sunt, una cum Aureo numero, in cujus locum hæ nostræ Epactæ succedunt.
+
+= title: Tabella Epactarum respondentium Aureis numeris ab Idibus Octobris anni correctionis 1582 (detractis prius decem diebus) inclusive, usque ad annum 1700 exclusive #tabella-epactarum-1582
+
+| {Aur. num.} | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 1 | 2 | 3 | 4 | 5 |
+| {Epactæ} | xxvj | vij | xviij | xxix | x | xxj | ij | xiij | xxiv | v | xvj | xxvij | viij | xix | j | xij | xxiij | iv | xv |
+
+Itaque si Epacta quocumque anno proposito invenienda sit, quærendus est Aureus numerus illius anni in superiori ordine illius tabellæ, quæ illi tempori, in quo propositus annus continetur, congruit. Mox enim sub Aureo numero in inferiori ordine tabellæ reperietur Epacta anni propositi, vel certe hoc signum *. Ubi ergo illa Epacta vel signum * in [Kalendario](#kalendarium) inventum fuerit, eo die Novilunium fiet. Invenietur autem Aureus numerus vel ex [antecedenti canone](#tabella-aureorum-numerorum), vel ex tabella Epactarum proposito tempori congruenti, tribuendo primum Aureum numerum illius tabellæ illi anno, a quo usus tabellæ incipit, et secundum Aureum numerum sequenti anno, etc. Eodem modo reperietur Epacta sine Aureo numero, si prima Epacta tabellæ tribuatur illi anno, a quo ejus usus incipit, et secunda Epacta sequenti anno, etc.
+
+Exemplum : Anno correctionis 1582 Aureus numerus est 6, nempe primus [primæ tabellæ](#tabella-epactarum-1582), cujus usus incipit ab Idibus Octobris dicti anni 1582, detractis prius decem diebus. Erit ergo tunc Epacta xxvj, quæ sub Aureo numero 6 collocatur, fietque Novilunium die 27 Octobris et 26 Novembris et 25 Decembris. Item anno 1583 jam correcto Aureus numerus est 7, cui in eadem tabella supposita est Epacta vij, quæ toto eo anno in [Kalendario](#kalendarium) Novilunia indicabit : ut in Januario die 24, in Februario die 22, in Martio die 24, etc.
+
+<!-- lacuna: end of the text supplied for pp. xij–xiij -->
 
 ⟦xiv⟧
 

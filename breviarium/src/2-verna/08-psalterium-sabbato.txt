@@ -14,8 +14,6 @@
 
 {inv|Invit.} Non sit vobis vanum mane súrgere ante lucem : * Quia promísit Dóminus corónam vigilántibus. {ps|Ps. 94} [Veníte. 3](#psalmus-94)
 
-⟦297⟧
-
 = hymn: Hymnus
 
 / ^E^x more docti mýstico
@@ -73,6 +71,8 @@
 {In quarto Ps. versu non dicitur :} Hódie, si vocem; {sed, post repetitum Invitatorium, statim subjungitur :} Sicut in exacerbatióne.
 
 {In fine autem hujus Ps. non dicitur} Glória Patri; {sed repetitur Invitatorium.}
+
+⟦297⟧
 
 = hymn: Hymnus
 
@@ -2011,8 +2011,6 @@ Laudatiónem Dómini loquétur os meum : * et benedícat omnis caro nómini sanc
 
 Ant: Fidélis Dóminus in ómnibus verbis suis : et sanctus in ómnibus opéribus suis.
 
-⟦335⟧
-
 = season: Tempore Paschali
 
 Ant: Allelúja, allelúja, allelúja.
@@ -2046,6 +2044,8 @@ Ant: Allelúja, allelúja, allelúja.
 = variant: Extra Tempus Paschale
 
 Ant> Intret orátio mea.
+
+⟦335⟧
 
 = season: Tempore Paschali
 

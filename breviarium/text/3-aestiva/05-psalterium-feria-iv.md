@@ -362,6 +362,18 @@ Docébo iníquos vias tuas : \* et ímpii ad te converténtur.
 
 Líbera me de sanguínibus, Deus, Deus salútis meæ : \* et exsultábit lingua mea justítiam tuam.
 
+Dómine, lábia mea apéries : \* et os meum annuntiábit laudem tuam.
+
+Quóniam si voluísses sacrifícium, dedíssem útique : \* holocáustis non delectáberis.
+
+Sacrifícium Deo spíritus contribulátus : \* cor contrítum, et humiliátum, Deus, non despícies.
+
+Benígne fac, Dómine, in bona voluntáte tua Sion : \* ut ædificéntur muri Jerúsalem.
+
+Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta : \* tunc impónent super altáre tuum vítulos.
+
+[Ant.]{.antiphon} Acceptábis sacrifícium justítiæ super altáre tuum, Dómine.
+
 [In feriali Officio et in Festis :]{.rubric} ℣. Audítui meo dabis gáudium et lætítiam. ℟. Et exsultábunt ossa humiliáta.
 
 ::: heading
@@ -489,6 +501,8 @@ Sacrifícium laudis honorificábit me : \* et illic iter, quo osténdam illi sal
 ::: heading
 [Psalmus 96]{#psalmus-96 .psalm}
 :::
+
+[D]{.lettrine image="../../images/initials/D.png"}óminus regnávit, † exsúltet terra : \* ‡ læténtur ínsulæ multæ.
 
 Nubes, et calígo in circúitu ejus : \* justítia, et judícium corréctio sedis ejus.
 
@@ -1043,6 +1057,8 @@ Quis dabit ex Sion salutáre Israël? \* cum convérterit Deus captivitátem ple
 ::: heading
 [Psalmus 96]{#psalmus-96-feria-iv .psalm}
 :::
+
+[D]{.lettrine}óminus regnávit, exsúltet terra : \* læténtur ínsulæ multæ.
 
 Nubes, et calígo in circúitu ejus : \* justítia, et judícium corréctio sedis ejus.
 

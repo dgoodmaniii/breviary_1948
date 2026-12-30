@@ -20,8 +20,6 @@
 
 [Invit.]{.invitatory} Non sit vobis vanum mane súrgere ante lucem : \* Quia promísit Dóminus corónam vigilántibus. [Ps. 94]{.psalm} [Veníte. 3](01-ordinarium.md#psalmus-94)
 
-<!-- brev_2-5.pdf p. 12 = p. 212 -->[]{#pg-212}
-
 ::: heading
 [Hymnus]{.hymn}
 :::
@@ -83,6 +81,8 @@ Amen.
 [In quarto Ps. versu non dicitur :]{.rubric} Hódie, si vocem; [sed, post repetitum Invitatorium, statim subjungitur :]{.rubric} Sicut in exacerbatióne.
 
 [In fine autem hujus Ps. non dicitur]{.rubric} Glória Patri; [sed repetitur Invitatorium.]{.rubric}
+
+<!-- brev_2-5.pdf p. 12 = p. 212 -->[]{#pg-212}
 
 ::: heading
 [Hymnus]{.hymn}

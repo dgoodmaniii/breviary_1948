@@ -679,7 +679,9 @@ Et ómnia córnua peccatórum confríngam : \* et exaltabúntur córnua justi.
 [Psalmus 96]{#in-commemoratione-s-pauli-psalmus-96 .psalm}
 :::
 
-[N]{.lettrine}ubes, et calígo in circúitu ejus : \* justítia, et judícium corréctio sedis ejus.
+[D]{.lettrine}óminus regnávit, exsúltet terra : \* læténtur ínsulæ multæ.
+
+Nubes, et calígo in circúitu ejus : \* justítia, et judícium corréctio sedis ejus.
 
 Ignis ante ipsum præcédet, \* et inflammábit in circúitu inimícos ejus.
 

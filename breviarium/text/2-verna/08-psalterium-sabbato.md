@@ -20,8 +20,6 @@
 
 [Invit.]{.invitatory} Non sit vobis vanum mane súrgere ante lucem : \* Quia promísit Dóminus corónam vigilántibus. [Ps. 94]{.psalm} [Veníte. 3](01-ordinarium.md#psalmus-94)
 
-<!-- brev_2-6.pdf p. 47 = p. 297 -->[]{#pg-297}
-
 ::: heading
 [Hymnus]{.hymn}
 :::
@@ -83,6 +81,8 @@ Amen.
 [In quarto Ps. versu non dicitur :]{.rubric} Hódie, si vocem; [sed, post repetitum Invitatorium, statim subjungitur :]{.rubric} Sicut in exacerbatióne.
 
 [In fine autem hujus Ps. non dicitur]{.rubric} Glória Patri; [sed repetitur Invitatorium.]{.rubric}
+
+<!-- brev_2-6.pdf p. 47 = p. 297 -->[]{#pg-297}
 
 ::: heading
 [Hymnus]{.hymn}
@@ -2286,8 +2286,6 @@ Laudatiónem Dómini loquétur os meum : \* et benedícat omnis caro nómini san
 
 [Ant.]{.antiphon} []{#ant-sabbato-26-fidelis-dominus}Fidélis Dóminus in ómnibus verbis suis : et sanctus in ómnibus opéribus suis.
 
-<!-- brev_2-7.pdf p. 35 = p. 335 -->[]{#pg-335}
-
 ::: heading
 [Tempore Paschali]{.season}
 :::
@@ -2329,6 +2327,8 @@ Laudatiónem Dómini loquétur os meum : \* et benedícat omnis caro nómini san
 :::
 
 [Ant.]{.antiphon} [Intret orátio mea.](#ant-sabbato-27-intret-oratio-mea)
+
+<!-- brev_2-7.pdf p. 35 = p. 335 -->[]{#pg-335}
 
 ::: heading
 [Tempore Paschali]{.season}

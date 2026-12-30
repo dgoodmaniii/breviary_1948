@@ -421,7 +421,9 @@ Ant: Lux orta est * justo, et rectis corde lætítia.
 
 = psalm: Psalmus 96 #in-transfiguratione-psalmus-96
 
-^N^ubes, et calígo in circúitu ejus : * justítia, et judícium corréctio sedis ejus.
+^D^óminus regnávit, exsúltet terra : * læténtur ínsulæ multæ.
+
+Nubes, et calígo in circúitu ejus : * justítia, et judícium corréctio sedis ejus.
 
 Ignis ante ipsum præcédet, * et inflammábit in circúitu inimícos ejus.
 

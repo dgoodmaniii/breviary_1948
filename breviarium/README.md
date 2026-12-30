@@ -216,7 +216,15 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 | 3 Æstiva | [Preces ante et post Missam](text/3-aestiva/66-preces-ante-et-post-missam.md) | [251]–[269] | done |
 | 3 Æstiva | [Litaniæ; Consecratio Sacratissimo Cordi Jesu](text/3-aestiva/67-litaniae-et-consecratio-ss-cordi-jesu.md) | [270]–[276] | done |
 | 3 Æstiva | [Benedictiones variæ; Formulæ brevissimæ](text/3-aestiva/68-benedictiones-variae-et-formulae-brevissimae.md) | [276]–[280] | done |
-| 4 Autumnalis | all | | to do |
+| 4 Autumnalis | [Ordinarium divini Officii](text/4-autumnalis/01-ordinarium.md) | 1–30 | done |
+| 4 Autumnalis | [Psalterium: Dominica](text/4-autumnalis/02-psalterium-dominica.md) | 31–66 | done |
+| 4 Autumnalis | [Psalterium: Feria II](text/4-autumnalis/03-psalterium-feria-ii.md) | 66–99 | done |
+| 4 Autumnalis | [Psalterium: Feria III](text/4-autumnalis/04-psalterium-feria-iii.md) | 100–132 | done |
+| 4 Autumnalis | [Psalterium: Feria IV](text/4-autumnalis/05-psalterium-feria-iv.md) | 132–168 | done |
+| 4 Autumnalis | [Psalterium: Feria V](text/4-autumnalis/06-psalterium-feria-v.md) | 169–202 | done |
+| 4 Autumnalis | [Psalterium: Feria VI](text/4-autumnalis/07-psalterium-feria-vi.md) | 203–240 | done |
+| 4 Autumnalis | [Psalterium: Sabbato](text/4-autumnalis/08-psalterium-sabbato.md) | 240–277 | done |
+| 4 Autumnalis | the rest | | to do |
 
 The scans hold 5,120 pages. Pages xij–xiij of volume 1 were not scanned: `brev_1-1.pdf` goes from p. xj (its page 10) to p. xiv (page 11). Page [269] of volume 2 was not scanned either: `brev_2-27.pdf` goes from p. [268] (its page 16) to p. [270] (page 17). Its text is supplied from the same prayers in volume 1, between two `lacuna` comments. Page [303] of volume 2 was scanned twice, and the scan of that volume begins at p. 1 and ends at p. [305], without title pages or index. The scan of volume 3 likewise begins at p. 1 and ends at p. [280]. Nothing is missing at `brev_4-24.pdf`: part 4-23 ends at p. [269] and part 4-25 begins at p. [270].
 

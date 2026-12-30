@@ -150,10 +150,42 @@ Et occídit pingues eórum, \* et eléctos Israël impedívit.
 [Ant.]{.antiphon} Jánuas cæli apéruit Dóminus, et pluit illis manna ad manducándum.
 
 ::: heading
-[In Festis novem Lectionum]{.office}
+[In Festis novem Lectionum :]{.office}
 :::
 
 ℣. Deus percússit petram, et fluxérunt aquæ. ℟. Et torréntes inundavérunt.
+
+[Absolutio.]{.absolution} [Exáudi, Dómine.](01-ordinarium.md#absolutio-exaudi-domine)
+
+[Bened. 1]{.blessing} [Benedictióne perpétua.](01-ordinarium.md#benedictiones-i-nocturni) [2]{.blessing} [Unigénitus Dei Fílius.](01-ordinarium.md#benedictio-ii) [3]{.blessing} [Spíritus Sancti grátia.](01-ordinarium.md#benedictio-iii)
+
+::: heading
+[In II Nocturno]{#feria-sexta-in-ii-nocturno .nocturn}
+:::
+
+[Ant.]{.antiphon} Deus adjútor \* est eórum : et Excélsus redémptor eórum est.
+
+::: heading
+[Psalmus 77, iv]{#psalmus-77-iv .psalm}
+:::
+
+[I]{.lettrine image="../../images/initials/I.png"}n ómnibus his peccavérunt adhuc : \* et non credidérunt in mirabílibus ejus.
+
+Et defecérunt in vanitáte dies eórum : \* et anni eórum cum festinatióne.
+
+Cum occíderet eos, quærébant eum : \* et revertebántur, et dilúculo veniébant ad eum.
+
+Et rememoráti sunt quia Deus adjútor est eórum : \* et Deus excélsus redémptor eórum est.
+
+Et dilexérunt eum in ore suo, \* et lingua sua mentíti sunt ei :
+
+Cor autem eórum non erat rectum cum eo : \* nec fidéles hábiti sunt in testaménto ejus.
+
+Ipse autem est miséricors, et propítius fiet peccátis eórum : \* et non dispérdet eos.
+
+Et abundávit ut avérteret iram suam : \* et non accéndit omnem iram suam :
+
+Et recordátus est quia caro sunt : \* spíritus vadens, et non rédiens.
 
 <!-- brev_3-5.pdf p. 4 = p. 204 -->[]{#pg-204}Quóties exacerbavérunt eum in desérto, \* in iram concitavérunt eum in inaquóso?
 

@@ -1222,7 +1222,7 @@ Judicábit orbem terrárum in justítia, \* et pópulos in æquitáte.
 
 [K]{.lettrine}ýrie, eléison. Christe, eléison. Kýrie, eléison.
 
-[Pater noster](01-ordinarium.md#pater-noster) [secreto usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
+[Pater noster](01-ordinarium.md#pater-noster), [secreto usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
 
 [Credo in Deum](01-ordinarium.md#credo) [secreto usque ad]{.rubric} ℣. Carnis resurrectiónem. ℟. Vitam ætérnam. Amen. ℣. Et ego ad te, Dómine, clamávi. ℟. Et mane orátio mea prævéniet te. ℣. Repleátur os meum laude. ℟. Ut cantem glóriam tuam, tota die magnitúdinem tuam. ℣. Dómine, avérte fáciem tuam a peccátis meis. ℟. Et omnes iniquitátes meas dele. ℣. Cor mundum crea in me, Deus. ℟. Et spíritum rectum ínnova in viscéribus meis. ℣. Ne projícias me a fácie tua. ℟. Et spíritum sanctum tuum ne áuferas a me. ℣. Redde mihi lætítiam salutáris tui. ℟. Et spíritu principáli confírma me.
 

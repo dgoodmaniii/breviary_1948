@@ -66,8 +66,6 @@ Auge bonum, quod póscimus : \
 Placére quo tandem tibi \
 Possímus hic, et pérpetim.
 
-[¶ Sequens Conclusio numquam mutatur.]{.rubric}
-
 Præsta, beáta Trínitas, \
 Concéde, simplex Unitas, \
 Ut fructuósa sint tuis \
@@ -1064,8 +1062,6 @@ Dies venit, dies tua, \
 In qua reflórent ómnia : \
 Lætémur et nos, in viam \
 Tua redúcti déxtera.
-
-[¶ Sequens Conclusio numquam mutatur.]{.rubric}
 
 Te prona mundi máchina, \
 Clemens, adóret, Trínitas, \
@@ -2265,8 +2261,6 @@ Corpus per abstinéntiam; \
 Culpæ ut relínquant pábulum \
 Jejúna corda críminum.
 
-[¶ Sequens Conclusio numquam mutatur :]{.rubric}
-
 Præsta, beáta Trínitas, \
 Concéde, simplex Unitas; \
 Ut fructuósa sint tuis \
@@ -2393,7 +2387,7 @@ Regem tenebrárum trahit.
 
 Ut sis perénne méntibus \
 Paschále, Jesu, gáudium, \
-A morte dira críminum, \
+A morte dira críminum \
 Vitæ renátos líbera.
 
 Deo Patri sit glória, \

@@ -64,8 +64,6 @@ Auge bonum, quod póscimus : \
 Placére quo tandem tibi \
 Possímus hic, et pérpetim.
 
-[¶ Sequens Conclusio numquam mutatur.]{.rubric}
-
 Præsta, beáta Trínitas, \
 Concéde, simplex Unitas, \
 Ut fructuósa sint tuis \
@@ -1165,8 +1163,6 @@ Dies venit, dies tua, \
 In qua reflórent ómnia : \
 Lætémur et nos, in viam \
 Tua redúcti déxtera.
-
-[¶ Sequens Conclusio numquam mutatur.]{.rubric}
 
 Te prona mundi máchina, \
 Clemens, adóret, Trínitas, \

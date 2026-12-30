@@ -64,8 +64,6 @@ Auge bonum, quod póscimus : \
 Placére quo tandem tibi \
 Possímus hic, et pérpetim.
 
-[¶ Sequens Conclusio numquam mutatur.]{.rubric}
-
 Præsta, beáta Trínitas, \
 Concéde, simplex Unitas, \
 Ut fructuósa sint tuis \
@@ -1120,8 +1118,6 @@ In qua reflórent ómnia : \
 Lætémur et nos, in viam \
 Tua redúcti déxtera.
 
-[¶ Sequens Conclusio numquam mutatur.]{.rubric}
-
 <!-- brev_2-5.pdf p. 29 = p. 229 -->[]{#pg-229}/ Te prona mundi máchina, / Clemens, adóret, Trínitas, / Et nos novi per grátiam / Novum canámus cánticum. / Amen.
 
 ℣. Angelis suis Deus mandávit de te. ℟. Ut custódiant te in ómnibus viis tuis.
@@ -1401,7 +1397,7 @@ Flúmina plaudent manu, simul montes exsultábunt a conspéctu Dómini : \* quó
 
 [K]{.lettrine}ýrie, eléison. Christe, eléison. Kýrie, eléison.
 
-[Pater noster](01-ordinarium.md#pater-noster) [secreto usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
+[Pater noster](01-ordinarium.md#pater-noster), [secreto usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo.
 
 [Credo in Deum](01-ordinarium.md#credo) [secreto usque ad]{.rubric} ℣. Carnis resurrectiónem. ℟. Vitam ætérnam. Amen. ℣. Et ego ad te, Dómine, clamávi. ℟. Et mane orátio mea prævéniet te. ℣. Repleátur os meum laude. ℟. Ut cantem glóriam tuam, tota die magnitúdinem tuam. ℣. Dómine, avérte fáciem tuam a peccátis meis. ℟. Et omnes iniquitátes meas dele. ℣. Cor mundum crea in me, Deus. ℟. Et spíritum rectum <!-- brev_2-5.pdf p. 34 = p. 234 -->[]{#pg-234} ínnova in viscéribus meis. ℣. Ne projícias me a fácie tua. ℟. Et spíritum sanctum tuum ne áuferas a me. ℣. Redde mihi lætítiam salutáris tui. ℟. Et spíritu principáli confírma me.
 
@@ -2281,8 +2277,6 @@ Corpus per abstinéntiam; \
 Culpæ ut relínquant pábulum \
 Jejúna corda críminum.
 
-[¶ Sequens Conclusio numquam mutatur :]{.rubric}
-
 Præsta, beáta Trínitas, \
 Concéde, simplex Unitas; \
 Ut fructuósa sint tuis \
@@ -2353,7 +2347,7 @@ Regem tenebrárum trahit.
 
 Ut sis perénne méntibus \
 Paschále, Jesu, gáudium, \
-A morte dira críminum, \
+A morte dira críminum \
 Vitæ renátos líbera.
 
 Deo Patri sit glória, \

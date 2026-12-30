@@ -62,7 +62,7 @@ Dómine, in unióne illíus divínæ intentiónis, qua ipse in terris laudes Deo
 
 []{#deus-in-adjutorium}℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína.
 
-[]{#gloria-patri}Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Allelúja.
+[]{#gloria-patri}Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Allelúia. <!-- sic: for Allelúja -->
 
 [Postea dicitur conveniens Invitatorium, quod ante Psalmum bis integrum recitatur, et ad singulos ejusdem Psalmi versus vel integrum vel dimidiatum ab Asterisco \* alternis vicibus, ut infra, repetitur.]{.rubric}
 
@@ -898,7 +898,7 @@ Cum Spíritu Paráclito \
 Regnans per omne sǽculum. \
 Amen.
 
-[Expleto Hymno, conveniens dicitur Antiphona usque ad Asteriscum \*, et tres Psalmi, prouti Officium occurrens requirit; atque, Psalmis absolutis, integra repetitur Antiphona.]{.rubric}
+[Expleto Hymno, conveniens dicitur Antiphona usque ad Asteriscum \*, et tres Psalmi prouti Officium occurrens requirit; atque, Psalmis absolutis, integra repetitur Antiphona.]{.rubric}
 
 ::: heading
 [In Officio dominicali]{.variant}
@@ -1018,7 +1018,7 @@ Amen.
 
 [Expleto Responsorio brevi, si Preces non fuerint recitandæ, statim dicitur Versus]{.rubric} Dóminus vobíscum [cum Oratione et reliquis omnibus usque ad finem Horæ, [ut infra](#ordinarium-ad-nonam-oratio).]{.rubric}
 
-[Quando vero ad Laudes recitatæ sunt [Preces](#preces-ad-laudes) post Responsorium breve dicuntur sequentes flexis genibus :]{.rubric}
+[Quando vero ad Laudes recitatæ sunt [Preces](#preces-ad-laudes), post Responsorium breve dicuntur sequentes flexis genibus :]{.rubric}
 
 [K]{.lettrine}ýrie, eléison. Christe, eléison. Kýrie, eléison.
 

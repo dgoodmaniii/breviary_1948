@@ -54,8 +54,6 @@
 / Placére quo tandem tibi
 / Possímus hic, et pérpetim.
 
-{¶ Sequens Conclusio numquam mutatur.}
-
 / Præsta, beáta Trínitas,
 / Concéde, simplex Unitas,
 / Ut fructuósa sint tuis
@@ -986,8 +984,6 @@ Ant: Lauda Deum tuum, Sion, qui annúntiat judícia sua Israël.
 / Lætémur et nos, in viam
 / Tua redúcti déxtera.
 
-{¶ Sequens Conclusio numquam mutatur.}
-
 / Te prona mundi máchina,
 / Clemens, adóret, Trínitas,
 / Et nos novi per grátiam
@@ -1428,7 +1424,7 @@ Ant: Advenérunt nobis dies pæniténtiæ, ad rediménda peccáta, ad salvándas
 
 ^K^ýrie, eléison. Christe, eléison. Kýrie, eléison.
 
-[Pater noster](#pater-noster) {secreto usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+[Pater noster](#pater-noster), {secreto usque ad} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
 {Reliqua [ut in Ordinario. 25](#ordinarium-ad-tertiam-oratio)}
 
@@ -1931,8 +1927,6 @@ Ant: Allelúja, allelúja, allelúja.
 / Corpus per abstinéntiam;
 / Culpæ ut relínquant pábulum
 / Jejúna corda críminum.
-
-{¶ Sequens Conclusio numquam mutatur :}
 
 / Præsta, beáta Trínitas,
 / Concéde, simplex Unitas;

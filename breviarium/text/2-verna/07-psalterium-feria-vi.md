@@ -62,8 +62,6 @@ Auge bonum, quod póscimus : \
 Placére quo tandem tibi \
 Possímus hic, et pérpetim.
 
-[¶ Sequens Conclusio numquam mutatur.]{.rubric}
-
 Præsta, beáta Trínitas, \
 Concéde, simplex Unitas, \
 Ut fructuósa sint tuis \
@@ -1096,8 +1094,6 @@ In qua reflórent ómnia : \
 Lætémur et nos, in viam \
 Tua redúcti déxtera.
 
-[¶ Sequens Conclusio numquam mutatur.]{.rubric}
-
 Te prona mundi máchina, \
 Clemens, adóret, Trínitas, \
 Et nos novi per grátiam \
@@ -1629,7 +1625,7 @@ Surge, Deus, júdica terram : \* quóniam tu hereditábis in ómnibus géntibus.
 
 [K]{.lettrine}ýrie, eléison. Christe, eléison. Kýrie, eléison.
 
-[Pater noster](01-ordinarium.md#pater-noster) [secreto usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
+[Pater noster](01-ordinarium.md#pater-noster), [secreto usque ad]{.rubric} ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ℣. Dómine, Deus virtútum, convérte nos. ℟. Et osténde fáciem tuam, et salvi érimus. ℣. Exsúrge, Christe, ádjuva nos. ℟. Et líbera nos propter nomen tuum. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.
 
 [Reliqua [ut in Ordinario. 25](01-ordinarium.md#ordinarium-ad-tertiam-oratio)]{.rubric}
 
@@ -2203,8 +2199,6 @@ Concéde nostrum cónteri \
 Corpus per abstinéntiam; \
 Culpæ ut relínquant pábulum \
 Jejúna corda críminum.
-
-[¶ Sequens Conclusio numquam mutatur :]{.rubric}
 
 Præsta, beáta Trínitas, \
 Concéde, simplex Unitas; \

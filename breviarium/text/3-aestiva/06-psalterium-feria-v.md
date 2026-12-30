@@ -875,7 +875,7 @@ Volvámus obscúrum nihil.
 Sic tota decúrrat dies, \
 Ne lingua mendax, ne manus \
 Oculíve peccent lúbrici, \
-Ne noxa corpus ínquinet.
+Ne noxa corpus ínquinet, <!-- sic: comma for full stop -->
 
 Speculátor astat désuper, \
 Qui nos diébus ómnibus, \

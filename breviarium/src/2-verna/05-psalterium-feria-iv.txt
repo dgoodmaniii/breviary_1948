@@ -56,8 +56,6 @@
 / Placére quo tandem tibi
 / Possímus hic, et pérpetim.
 
-{¶ Sequens Conclusio numquam mutatur.}
-
 / Præsta, beáta Trínitas,
 / Concéde, simplex Unitas,
 / Ut fructuósa sint tuis
@@ -1037,8 +1035,6 @@ Ant: Lauda, ánima mea, Dóminum, qui érigit elísos, et díligit justos.
 / In qua reflórent ómnia :
 / Lætémur et nos, in viam
 / Tua redúcti déxtera.
-
-{¶ Sequens Conclusio numquam mutatur.}
 
 ⟦184⟧/ Te prona mundi máchina,
 / Clemens, adóret, Trínitas,
@@ -2086,8 +2082,6 @@ Ant: Allelúja, allelúja, allelúja.
 / Culpæ ut relínquant pábulum
 / Jejúna corda críminum.
 
-{¶ Sequens Conclusio numquam mutatur :}
-
 / Præsta, beáta Trínitas,
 / Concéde, simplex Unitas;
 / Ut fructuósa sint tuis
@@ -2204,7 +2198,7 @@ Ant: Allelúja, allelúja, allelúja.
 
 / Ut sis perénne méntibus
 / Paschále, Jesu, gáudium,
-/ A morte dira críminum,
+/ A morte dira críminum
 / Vitæ renátos líbera.
 
 / Deo Patri sit glória,

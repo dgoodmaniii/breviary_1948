@@ -1501,7 +1501,7 @@ Dóminus narrábit in scriptúris populórum, et príncipum : \* horum, qui fué
 
 Sicut lætántium ómnium \* habitátio est in te.
 
-[Ant.]{.antiphon} []{#ant-feria-vi-8-beati-qui-habitant}Beáti qui hábitant in domo tua, Dómine.
+[Ant.]{.antiphon} []{#ant-feria-vi-8-beati-qui-habitant}Beáti, qui hábitant in domo tua, Dómine.
 
 ::: heading
 [In Officio feriali]{.variant}

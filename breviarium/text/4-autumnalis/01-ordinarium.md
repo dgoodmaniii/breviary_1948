@@ -62,7 +62,7 @@ Dómine, in unióne illíus divínæ intentiónis, qua ipse in terris laudes Deo
 
 []{#deus-in-adjutorium}℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína.
 
-[]{#gloria-patri}Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Allelúja.
+[]{#gloria-patri}Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Allelúia. <!-- sic: for Allelúja -->
 
 [Postea dicitur conveniens Invitatorium, quod ante Psalmum bis integrum recitatur, et ad singulos ejusdem Psalmi versus vel integrum vel dimidiatum ab Asterisco \* alternis vicibus, ut infra, repetitur.]{.rubric}
 
@@ -1350,7 +1350,7 @@ Orémus.
 
 [Absoluta vero Antiphona finali cum suis Versu et Oratione, concluditur :]{.rubric}
 
-℣. Divínum auxílium máneat semper nobíscum. ℟. Amen.
+℣. Divínum auxílium máneat semper nobíscum <!-- sic: no full stop printed --> ℟. Amen.
 
 <!-- brev_4-1.pdf p. 30 = p. 30 -->[]{#pg-30}
 

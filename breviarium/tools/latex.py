@@ -14,32 +14,133 @@ import build
 from build import ANCHOR, LINK, PAGE, ROOT
 
 OUT = ROOT / 'latex'
-PARS = {'1-hiemalis': 'Pars Hiemalis', '2-verna': 'Pars Verna', '3-aestiva': 'Pars Aestiva', '4-autumnalis': 'Pars Autumnalis'}
+PARS = {'0-praeliminaria': 'Præliminaria', '1-hiemalis': 'Pars Hiemalis', '2-verna': 'Pars Verna', '3-aestiva': 'Pars Aestiva', '4-autumnalis': 'Pars Autumnalis'}
 ACUTE = str.maketrans('áéíóúýǽǿÁÉÍÓÚÝñâè', 'aeiouyæœAEIOUYnae')
 ESC = {'&': r'\&', '%': r'\%', '$': r'\$', '#': r'\#', '~': r'\textasciitilde{}'}
 NOT_HEADS = ('rank', 'rubric', 'citation', 'subtitle')
 MARKED = dict(part=0, section=1, title=1, season=1, order=1, day=2, feast=2, office=2, hour=3)
-SMALL = set('ac ad alia aliæ ante cum communi de die dies disposita dispositum et ex extra in infra inter juxta omnes per '
+ORDER = ['0-praeliminaria', '1-hiemalis', '2-verna', '3-aestiva', '4-autumnalis']   # 0: the front matter of volume 1
+SMALL = set('privilegiata ac ad alia aliæ ante cum communi de die dies disposita dispositum et ex extra in infra inter juxta omnes per '
             'persolvendi post pro proximo singulos ultima utrisque vel faciendæ classis ordinis simplici'.split())
 seen = Counter()
 ERR = []
 
 
-def lower(t):
-    """AD MATUTINUM -> Ad Matutinum: whole words in capitals cannot be read in Gothic."""
-    first = True
+def lower(t, start=True):
+    """AD MATUTINUM -> Ad Matutinum: titling capitals for words printed all in capitals."""
+    first = start
 
     def word(m):
         nonlocal first
         w, start = m[0], first
         first = False
-        if len(w) < 2 or not w.isupper() or re.fullmatch('[IVXLC]+', w):
+        if len(w) < 2 or not w.isupper() or re.fullmatch('[IVXLCM]+', w):
             return w
         if w == 'SS':
             return 'Ss'
+        if not re.search('[AEIOUYÆŒÁÉÍÓÚÝǼ]', w):       # DD., an abbreviation
+            return w
         return w.lower() if w.lower() in SMALL and not start else w.capitalize()
 
     return re.sub(r'[^\W\d_]+', word, t)
+
+
+def clean(t):
+    """The bare words of a heading, for bookmarks and running heads."""
+    t = LINK.sub('', re.sub(r'<!--.*?-->|⟦[^⟧]*⟧|⟪[^⟫]*⟫|\(\[[^\]]*\]\(#[^)]*\)\)', '', t))
+    t = re.sub(r'\{(?:\w+\|)?([^{}]*)\}|_', lambda x: x[1] or '', t)
+    return lower(re.sub(r'\s+', ' ', re.sub(r'\[\s*\]', '', t)).strip(' ¶[]():,;'))
+
+
+class Place:
+    """Where we are in the book: what the running heads say, and which headings are minor ones."""
+    OWN = re.compile(r'\d+-(officium-|psalmi-|septem|ordo-|benedict|itiner|preces|litaniae)')
+    WEEKDAY = re.compile(r'(FERIA (SECUNDA|TERTIA|QUARTA|QUINTA|SEXTA)|SABBATO|DOMINICA)$')
+
+    def __init__(self):
+        self.part = self.major = self.sunday = ''
+        self.stem = ''
+        self.clear()
+
+    def clear(self):
+        self.sect = self.day = self.feast = self.hour = ''
+
+    @property
+    def mode(self):
+        for k in ('Ordinarium', 'Psalterium', 'Proprium de', 'Proprium Sanctorum', 'Commune'):
+            if self.part.startswith(k):
+                return 'own' if self.OWN.match(self.stem) else k
+        return 'front' if not self.part else 'own' if self.OWN.match(self.stem) else 'Proprium Sanctorum'
+
+    def minor(self, cls, text):
+        """Headings of parts within an Hour are no larger than those of the psalms."""
+        if self.mode in ('Ordinarium', 'Psalterium'):
+            if cls == 'title':
+                return text.startswith(('Suffragium', 'Commemoratio'))
+            return cls in ('season', 'day', 'feast', 'office', 'section', 'order') and not (cls == 'day' and self.WEEKDAY.match(text))
+        return (cls == 'season' and not re.match('[IVX]+ ', text) or cls == 'section' and text.startswith('¶')
+                or cls == 'office' and text.startswith('In Officio') or cls == 'feast' and text.startswith('Pro '))
+
+    def see(self, cls, raw):
+        if cls not in ('part', 'section', 'title', 'season', 'day', 'feast', 'office', 'hour') or self.minor(cls, raw):
+            return
+        text, mode = clean(raw), self.mode
+        if cls == 'part':
+            self.clear()
+            self.part = self.major = text
+            self.sunday = ''
+            self.part = {'Psalterium Breviarii Romani': 'Psalterium'}.get(text, text)
+            self.major = self.part
+        elif raw.startswith('FESTA'):
+            self.clear()
+            self.sect = text
+        elif cls == 'hour':
+            self.hour = text
+        elif cls == 'section' or cls == 'office' and mode == 'own':
+            self.clear()
+            if mode in ('own', 'front') and not text.startswith('Pius'):
+                self.major = text
+            self.sect = text
+        elif cls in ('title', 'season'):
+            if mode == 'Ordinarium':
+                self.hour = '' if raw.isupper() else text
+            elif mode != 'Psalterium':
+                self.clear()
+                self.sect = text
+        elif cls == 'day':
+            self.day, self.feast, self.hour = text, '', ''
+            if text.startswith('Dominica'):
+                self.sunday = 'Dom.' + text[8:]
+            elif text.startswith('Die'):
+                self.sunday = ''
+            elif mode == 'Proprium de' and self.WEEKDAY.match(raw) and self.sunday:
+                self.day += ' post ' + self.sunday
+        else:
+            self.feast, self.hour = (self.feast + ' ' + text).strip() if cls == 'feast' and self.feast and not self.hour else text, ''
+
+    def recto(self):
+        hour = self.hour[:1].lower() + self.hour[1:]
+        if self.mode in ('Ordinarium',):
+            out = self.hour
+        elif self.mode == 'Proprium Sanctorum':
+            out, hour = ' — '.join(x for x in (self.day, self.feast) if x) or self.sect, ''
+        elif self.mode == 'Proprium de':
+            out = ' — '.join(x for x in (self.day, self.feast) if x)
+        else:
+            out = self.sect or self.day
+            if self.mode == 'Psalterium':
+                out = self.day
+        full = f'{out} {hour}'.strip() if hour and self.mode != 'Ordinarium' else out
+        if len(full) > 68:
+            full = out
+        if len(full) > 68 and self.feast and self.day:
+            full = self.feast
+        if len(full) > 68:
+            full = re.sub(r'[ ,;(—]+[^ ]*$', '', full[:66]) + ' …'
+        return full or self.major
+
+
+at = Place()
 
 
 def pages(t, old):
@@ -178,37 +279,47 @@ def initial(b):
     return m[1], cmd + ('*~' if m[2] else ''), b[m.end():]
 
 
-def heading(lines, top=True):
-    out = []
+def heading(lines, span=False):
+    out, todo = [], []
     for ln in lines:
         out += [rf'\oldpage{{{p}}}' for p in PAGE.findall(ln)]
         ln = re.sub(r'\s*<!--.*?-->', '', PAGE.sub('', ln)).strip()
         m = re.fullmatch(r'= (.*?)(?: #([\w-]+))?', ln)
         parts = [p.split(': ', 1) for p in m[1].split(' ; ')]
-        cls = parts[0][0]
+        todo.append((parts, m[2], at.minor(*parts[0])))
+        at.see(*parts[0])
+    for parts, ident, minor in todo:                    # the running head is that of the whole block
+        cls, raw = parts[0]
         seen['= ' + cls] += 1
-        label = rf'\label{{{m[2]}}}' if m[2] else ''
+        label = rf'\label{{{ident}}}' if ident else ''
         if cls in NOT_HEADS:
-            text = ' '.join(rf'\beside{{{c}}}{{{inline(t)}}}' for c, t in parts)
-            out.append(rf'\under{{{(rf"\target{{{m[2]}}}" if m[2] else "") + text}}}')
+            text = ' '.join(rf'\beside{{{c}}}{{{inline(lower(t, not k))}}}' for k, (c, t) in enumerate(parts))
+            out.append(rf'\under{{{(rf"\target{{{ident}}}" if ident else "") + text}}}')
             continue
-        title = [inline(lower(parts[0][1]) if '](#' not in parts[0][1] else parts[0][1], True)]
+        title, below = [inline(lower(raw), True)], []
         for c, t in parts[1:]:
-            title.append(rf'\beside{{{c}}}{{{inline(t)}}}' if c in NOT_HEADS or '](#' in t else inline(lower(t), True))
-        keys = ''
-        if cls in MARKED:
-            text = LINK.sub(r'\1', parts[0][1])
-            text = re.sub(r'\{(?:\w+\|)?([^{}]*)\}|_', lambda x: x[1] or '', re.sub('⟪[^⟫]*⟫', '', text)).strip(' ¶[]():,;')
-            text = lower(text)
-            keys = f'[bookmark={{{inline(text)}}}'
-            if MARKED[cls] < 3:
-                short = text if len(text) <= 58 else re.sub(r'[ ,;(]+[^ ]*$', '', text[:58]) + ' …'
-                keys += f',running={{{inline(short, True)}}}'
-            keys += ',placement=normal' if cls == 'part' and not top else ''
-            keys += ']'
+            if c == 'rubric':                           # a rubric has a line to itself
+                below.append(rf'\beside{{{c}}}{{{inline(lower(t))}}}')
+            else:
+                title.append(rf'\beside{{{c}}}{{{inline(lower(t))}}}' if c in NOT_HEADS or '](#' in t else inline(lower(t), True))
+        keys = []
+        if cls in MARKED and not minor:
+            keys.append(f'bookmark={{{inline(clean(raw))}}}')
+            if span:
+                keys.append('placement=normal') if cls == 'part' else None
+            else:
+                keys.append(f'running={{{inline(at.recto(), True)}}}')
+                if cls in ('part', 'section', 'office', 'title', 'season'):
+                    out.append(major())
         sep = '\n  '
-        out.append(rf'\heading{{{cls}}}{keys}{{{sep.join(title)}{label}}}')
+        out.append(rf'\heading{{{"minor-" * minor}{cls}}}{"[" + ",".join(keys) + "]" if keys else ""}{{{sep.join(title)}{label}}}')
+        if below:
+            out.append(rf'\under{{{" ".join(below)}}}')
     return '\n'.join(out)
+
+
+def major():
+    return rf'\majorpart{{{inline(at.major, True)}}}'
 
 
 def table(lines, stem, k):
@@ -250,7 +361,7 @@ def table(lines, stem, k):
 PIC = dict(headpiece='headpiece', tailpiece='tailpiece', ornament='ornament', picture='illustration')
 
 
-def block(b, stem, k, top=True):
+def block(b, stem, k):
     b = re.sub(r'\s*<!--.*?-->', '', b, flags=re.S).strip()
     if not b:
         return ''
@@ -263,7 +374,7 @@ def block(b, stem, k, top=True):
         return lead.rstrip()
     lines = b.split('\n')
     if lines[0].startswith('= '):
-        return lead + heading(lines, top)
+        return lead + heading(lines)
     if lines[0].startswith('! '):
         name, cls, alt = lines[0][2:].split(' | ')
         if len(lines) > 1:
@@ -272,69 +383,140 @@ def block(b, stem, k, top=True):
     if lines[0].startswith('/ ') or lines[0] == '/':
         lines = [re.sub(r'^(⟦[^⟧]+⟧)?/ ?', r'\1', ln) for ln in lines]
         pre, init, lines[0] = initial(lines[0])
-        body = '\\\\\n'.join(inline(ln) for ln in lines)
+        body = '\\\\\n'.join(inline(lower(ln) if k else body1(ln, init)) for k, ln in enumerate(lines))
         return lead + '\\begin{verse*}\n' + inline(pre) + (init or r'\versestart ') + body + ('\\EndInitial' if init else '') + '\n\\end{verse*}'
     if lines[0].startswith('| '):
         return lead + table(lines, stem, k)
     if lines[0].startswith('- '):
         return lead + '\n'.join(rf'\entry{{{inline(ln[2:])}}}' for ln in lines)
     pre, init, rest = initial(' '.join(lines))
-    return lead + inline(pre) + init + inline(rest) + (r'\EndInitial' if init else '')
+    return lead + inline(pre) + init + inline(body1(rest, init)) + (r'\EndInitial' if init else '')
+
+
+def body1(t, init):
+    """The word after an initial in small letters: H|ÆC dicit -> H|æc dicit."""
+    if init:
+        t = re.sub(r'^[^\W\d_]+', lambda m: m[0].lower() if m[0].isupper() else m[0], t)
+    return lower(t)
 
 
 def wide(b):
     return b.startswith('| ') and b.count('\n') > 5
 
 
+def split_span(src, k):
+    """A headpiece or a great division at block k: (blocks that go across the page, blocks left over)."""
+    lead = [src[k]] if '| headpiece |' in src[k] else []
+    n = k + len(lead)
+    lines = [ln for ln in src[n].split('\n')] if n < len(src) and '= ' in src[n][:12] else []
+    head = []
+    great = bool(lines) and any(re.match(r'(⟦[^⟧]+⟧)?= part: ', x) for x in lines)
+    stop = r'(⟦[^⟧]+⟧)?= (?!part|title|subtitle|rubric)' if great else r'(⟦[^⟧]+⟧)?= (hour|nocturn|psalm|oration|lesson)'
+    while lines and not re.match(stop, lines[0]):
+        head.append(lines.pop(0))
+    n += 1 if head or lines else 0
+    more = []
+    if great and not lines and n < len(src) and re.match(r'= title: [A-Z ÆŒ]+( #\S+)?$', src[n]):
+        more.append(src[n])
+        n += 1
+    if great and not lines and n < len(src) and src[n].startswith('! ') and '| ornament |' in src[n]:
+        more.append(src[n])
+        n += 1
+    return lead, '\n'.join(head), more, (['\n'.join(lines)] if lines else []) + src[n:]
+
+
 def page_blocks(t, stem):
-    """Blocks as LaTeX; wide tables and their titles go across the page, not into a column."""
-    src = [b for b in re.split(r'\n\s*\n', t.strip()) if re.sub(r'<!--.*?-->|\s', '', b, flags=re.S)]
+    """Blocks as LaTeX.  Across both columns go headpieces with their headings, the great
+    divisions, and wide tables with their titles."""
+    at.stem = stem
+    src = [b.strip() for b in re.split(r'\n\s*\n', t.strip()) if re.sub(r'<!--.*?-->|\s', '', b, flags=re.S)]
     out, single = [], 'kalendarium' in stem
-    one = single
-    for k, b in enumerate(src):
+    one, k = single, 0
+    while k < len(src):
+        b = src[k]
+        bare = PAGE.sub('', b).strip()
+        near = any(wide(x) for x in src[k + 1:k + 4])
         if not single:
             # text between two such tables, notes for instance, stays with them
-            now = wide(b) or b.startswith('= ') and any(wide(x) for x in src[k + 1:k + 2]) \
+            now = wide(b) or bare.startswith('= title') and any(wide(x) for x in src[k + 1:k + 2]) \
+                or at.mode == 'front' and bare.startswith('= section') and near \
                 or one and any(wide(x) for x in src[k + 1:k + 13])
             if now != one:
                 out.append(r'\singlepages' if now else r'\doublepages')
                 one = now
-        # a headpiece stands on the same page as the title of its part
-        if b.startswith('! ') and '| headpiece |' in b and any('= part: ' in x for x in src[k + 1:k + 2]):
-            out.append(r'\clearpage')
-        after = k and '| headpiece |' in src[k - 1]
-        out.append(block(b, stem, k, not after))
+        if not one and ('| headpiece |' in b or bare.startswith('= part: ')
+                        or at.mode == 'front' and bare.startswith('= section: ') and 'Pius' not in bare):
+            lead, head, more, rest = split_span(src, k)
+            inner = [block(x, stem, k) for x in lead]
+            if head:
+                inner.append(heading(head.split('\n'), True))
+            inner += [heading(x.split('\n'), True) if x.startswith('= ') else block(x, stem, k) for x in more]
+            out.append(major() + '\n\\spanhead{%\n' + '\n'.join(inner) + f'}}{{{inline(at.recto(), True)}}}')
+            src, k = rest, 0
+            continue
+        out.append(block(b, stem, k))
+        k += 1
     if one and not single:
         out.append(r'\doublepages')
     return out
 
 
-def volume(vol):
-    name = vol.name
-    taken, old, page = set(), {}, None
-    files = sorted(vol.glob('*.txt'))
-    src = {f: build.expand(f.stem, f.read_text(), taken) for f in files}
-    for t in src.values():                              # printed page of every target
+def sources():
+    """{volume: {file: text}}: the front matter of volume 1 makes a volume of its own."""
+    vols = {v: {} for v in ORDER}
+    for name in ORDER[1:]:
+        taken = set()
+        for f in sorted((ROOT / 'src' / name).glob('*.txt')):
+            vols[ORDER[0] if f.stem.startswith('00') else name][f.stem] = build.expand(f.stem, f.read_text(), taken)
+    return vols
+
+
+def ids(files):
+    """Printed page of every target."""
+    old, page = {}, None
+    for t in files.values():
         for m in re.finditer(r'⟦([^⟧]+)⟧|@([\w-]+)@|^(?:⟦[^⟧]+⟧)?= .* #([\w-]+)$', re.sub(r'<!--.*?-->', '', t, flags=re.S), re.M):
             if m[1]:
                 page = m[1]
             else:
                 p = PAGE.findall(m[0])
                 old[m[2] or m[3]] = page = p[0] if p else page
+    return old
+
+
+def outside(tex, here, there, other):
+    """Links into the other book go to its PDF."""
+    def swap(m):
+        cmd, i = m.groups()
+        if i in here:
+            return m[0]
+        if i not in there:
+            raise SystemExit('no target ' + i)
+        seen['link to another volume'] += 1
+        return rf'\{cmd}out{{{other}}}{{{i}}}'
+    return re.sub(r'\\(xref|pref)\{([^{}]+)\}', swap, tex)
+
+
+def volume(name, vols):
+    global at
+    at = Place()
+    old = ids(vols[name])
+    other = {ORDER[0]: ORDER[1], ORDER[1]: ORDER[0]}.get(name)
+    there = ids(vols[other]) if other else {}
     out = OUT / name
     out.mkdir(parents=True, exist_ok=True)
-    main, style = [], 'roman'
-    for f in files:
-        t = pages(src[f], old)
-        blocks = page_blocks(t, f.stem)
-        (out / f'{f.stem}.tex').write_text('\n\n'.join(b for b in blocks if b) + '\n')
+    main, style = [], ''
+    for stem, text in vols[name].items():
+        t = pages(text, {**there, **old})
         first = PAGE.search(t)
-        now = 'bracketed' if first and first[1][0] == 'C' else 'arabic' if first and first[1].isdigit() else style
+        now = 'bracketed' if first and first[1][0] == 'C' else 'arabic' if first and first[1].isdigit() else style or 'roman'
         if now != style:
             main.append(rf'\start{now}')
             style = now
-        single = 'kalendarium' in f.stem
-        main.append((r'\singlepages' + '\n' if single else '') + rf'\input{{{name}/{f.stem}}}' + ('\n' + r'\doublepages' if single else ''))
+        tex = '\n\n'.join(b for b in page_blocks(t, stem) if b) + '\n'
+        (out / f'{stem}.tex').write_text(outside(tex, old, there, other))
+        single = 'kalendarium' in stem
+        main.append((r'\singlepages' + '\n' if single else '') + rf'\input{{{name}/{stem}}}' + ('\n' + r'\doublepages' if single else ''))
     title = PARS[name]
     (OUT / f'{name}.tex').write_text(rf'''% Written by tools/latex.py; the text is in {name}/, the typography in breviarium.sty.
 \DocumentMetadata{{lang=la,pdfversion=2.0,pdfstandard=ua-2,tagging=on}}
@@ -349,15 +531,14 @@ def volume(vol):
 \under{{\gothic\fontsize{{22}}{{26}}\selectfont {title}}}
 \vspace*{{\stretch{{2}}}}
 \twocolumn
-\startroman
 ''' + '\n'.join(main) + '\n\\end{document}\n')
 
 
 if __name__ == '__main__':
-    for v in sorted((ROOT / 'src').iterdir()):
-        if v.is_dir() and (len(sys.argv) < 2 or v.name in sys.argv[1:]):
-            print(v.name)
-            volume(v)
+    vols = sources()
+    for v in sys.argv[1:] or ORDER:
+        print(v)
+        volume(v, vols)
     print(dict(seen))
     print('numbers kept:', kept.most_common(60))
     if ERR:

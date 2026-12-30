@@ -4,7 +4,7 @@ A transcription, read by eye from the scans `brev_V-N.pdf` (V = volume, N = part
 
 ## LaTeX edition
 
-The PDFs are in `pdf/`, one for each volume. Their sources are in `latex/`: `latex/<volume>/*.tex` are written from `src/` by `python3 tools/latex.py` (do not edit them), and all the typography is in `latex/breviarium.sty`, where every kind of heading is an instance of LaTeX's `heading` template (`\DeclareInstance`, `\EditInstance`). `latex/make.sh` typesets them (LuaLaTeX, TeX Live 2026 or later). Page numbers in cross-references are those of the new setting.
+The PDFs are in `pdf/`: one for each volume, and `breviarium-0-praeliminaria.pdf`, the front matter of volume 1, made a volume by itself (keep it in the same folder as volume 1: its links go there). Their sources are in `latex/`: `latex/<volume>/*.tex` are written from `src/` by `python3 tools/latex.py` (do not edit them), and all the typography is in `latex/breviarium.sty`, where every kind of heading is an instance of LaTeX's `heading` template (`\DeclareInstance`, `\EditInstance`). `latex/make.sh` typesets them (LuaLaTeX, TeX Live 2026 or later). Page numbers in cross-references are those of the new setting.
 
 ## State of the work
 

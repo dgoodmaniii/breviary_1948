@@ -70,14 +70,14 @@
   heading-decls = \headstyle{24}{27},
   after-penalty-vspace = 0pt,
   after-vspace = 9pt plus 2pt,
-  mark-cmd = \markboth{#1}{#1}}
+  mark-cmd = \brevmark{#1}}
 \DeclareInstance{heading}{section}{display}{
   name = section, level = 1,
   headformat-instance = brev,
   heading-decls = \headstyle{18}{20},
   before-vspace = 16pt plus 5pt minus 3pt,
   after-vspace = 6pt plus 1pt,
-  mark-cmd = \markboth{#1}{#1}}
+  mark-cmd = \brevmark{#1}}
 
 % Seasons, days, feasts, offices
 \DeclareInstance{heading}{day}{display}{
@@ -86,15 +86,16 @@
   heading-decls = \headstyle{14}{16},
   before-vspace = 13pt plus 4pt minus 2pt,
   after-vspace = 3pt plus 1pt,
-  mark-cmd = \markright{#1}}
+  mark-cmd = \brevmark{#1}}
 
 % The Hours and what they are made of
 \DeclareInstance{heading}{hour}{display}{
   name = hour, level = 3,
   headformat-instance = brev,
-  heading-decls = \headstyle{13}{14.5}\color{rubric},
+  heading-decls = \headstyle{13}{14.5},
   before-vspace = 10pt plus 3pt minus 2pt,
-  after-vspace = 3pt plus 1pt}
+  after-vspace = 3pt plus 1pt,
+  mark-cmd = \brevmark{#1}}
 \DeclareInstance{heading}{nocturn}{display}{
   name = nocturn, level = 4,
   headformat-instance = brev,
@@ -132,12 +133,27 @@
 \copyheading{blessing}{lesson}{}
 \copyheading{source}{lesson}{}
 
+% Parts within an Hour, for seasons, octaves and kinds of feast: the size of a psalm's heading
+\@for\@tempa:=season,day,feast,office,section,title,order\do{%
+  \edef\@tempa{\noexpand\copyheading{minor-\@tempa}{lesson}{level = 4}}\@tempa}
+
+% Running heads: on the left page the great division, on the right the place in it
+\newcommand\brev@major{}
+\newcommand\majorpart[1]{\gdef\brev@major{#1}}
+\newcommand\brevmark[1]{\markboth{\brev@major}{#1}}
+
+% \spanhead{<headpiece and headings>}{<running head>}: a new page, across both columns
+\newcommand\spanhead[2]{%
+  \twocolumn[{#1\par\vspace{10pt plus 2pt}}]%
+  \brevmark{#2}\@afterheading}
+
 % Levels of the PDF bookmarks
 \def\@tempb#1/#2\@nil{\@namedef{toclevel@#1}{#2}}
 \@for\@tempa:=volume/-1,part/0,section/1,title/1,order/1,season/1,day/2,%
   office/2,feast/2,hour/3,nocturn/4,preces/4,variant/4,lesson/5,psalm/5,%
   canticle/5,antiphon/5,capitulum/5,hymn/5,oration/5,creed/5,absolution/5,%
-  blessing/5,source/5\do{\expandafter\@tempb\@tempa\@nil}
+  blessing/5,source/5,minor-season/4,minor-day/4,minor-feast/4,minor-office/4,%
+  minor-section/4,minor-title/4,minor-order/4\do{\expandafter\@tempb\@tempa\@nil}
 
 % What stands beside or under a heading: rank, rubric, citation, subtitle
 \newcommand\beside[2]{{\normalfont\normalsize\csname beside#1\endcsname{#2}}}
@@ -161,6 +177,33 @@
 \newcommand\crux{\textcolor{rubric}{✠}}
 \newcommand\xref[2]{\hyperref[#1]{#2}}                  % link to the text itself
 \newcommand\pref[1]{\pageref*{#1}}                      % ... and its page here
+% ... and links into another volume, whose .aux file make.sh leaves as build/<volume>.xr
+\directlua{
+  breviarium = {}
+  function breviarium.label(vol, id, k)
+    local v = breviarium[vol]
+    if not v then
+      v = {} ; breviarium[vol] = v
+      local f = io.open("build/" .. vol .. ".xr")
+      if f then
+        for line in f:lines() do
+          local a, b = line:match("^.newlabel{([^{}]+)}(\@percentchar b{})")
+          if a then
+            local t = {}
+            for x in b:sub(2, -2):gmatch("\@percentchar b{}") do table.insert(t, x:sub(2, -2)) end
+            v[a] = {t[2], t[4]}
+          end
+        end
+        f:close()
+      end
+    end
+    if v[id] then tex.sprint(-2, v[id][k])
+    else tex.sprint(-2, "??") ; texio.write_nl("term and log", "Unknown outside: " .. vol .. " " .. id) end
+  end}
+\newcommand\outside@[3]{\directlua{breviarium.label("#1","#2",#3)}}
+\newcommand\xrefout[3]{\edef\@tempa{\outside@{#1}{#2}{2}}%
+  \begingroup\edef\x{\endgroup\noexpand\href{breviarium-#1.pdf\#\@tempa}}\x{#3}}
+\newcommand\prefout[2]{\outside@{#1}{#2}{1}}
 \newcommand\target[1]{\MakeLinkTarget*{#1}\label{#1}}
 \newcommand\oldpage[1]{}                                % page of the 1948 edition
 
@@ -223,8 +266,10 @@
 \pagestyle{fancy}
 % The Commune and what follows it is paged [1], [2] ...
 \def\@bracketed#1{[\number#1]}
-\newcommand\startroman{\clearpage\pagenumbering{roman}}
-\newcommand\startarabic{\clearpage\pagenumbering{arabic}}
-\newcommand\startbracketed{\clearpage\pagenumbering{bracketed}}
+\newcommand\brev@odd{\clearpage\ifodd\c@page\else
+  \null\thispagestyle{empty}\clearpage\fi}
+\newcommand\startroman{\brev@odd\pagenumbering{roman}}
+\newcommand\startarabic{\brev@odd\pagenumbering{arabic}}
+\newcommand\startbracketed{\brev@odd\pagenumbering{bracketed}}
 \flushbottom
 \endinput

@@ -1,0 +1,23 @@
+% Written by tools/latex.py; the text is in 0-praeliminaria/, the typography in breviarium.sty.
+\DocumentMetadata{lang=la,pdfversion=2.0,pdfstandard=ua-2,tagging=on}
+\documentclass[10pt,twoside,twocolumn]{book}
+\usepackage{breviarium}
+\hypersetup{pdftitle={Breviarium Romanum: Præliminaria}}
+\begin{document}
+\onecolumn
+\thispagestyle{empty}
+\vspace*{\stretch{1}}
+\heading{volume}[start-code=\relax]{Breviarium Romanum}
+\under{\gothic\fontsize{22}{26}\selectfont Præliminaria}
+\vspace*{\stretch{2}}
+\twocolumn
+\startroman
+\input{0-praeliminaria/00a-approbatio-et-bullae}
+\input{0-praeliminaria/00b-de-anno-et-ejus-partibus}
+\singlepages
+\input{0-praeliminaria/00c-kalendarium}
+\doublepages
+\input{0-praeliminaria/00d-rubricae-generales}
+\input{0-praeliminaria/00e-additiones-et-variationes}
+\input{0-praeliminaria/00f-tabellae}
+\end{document}

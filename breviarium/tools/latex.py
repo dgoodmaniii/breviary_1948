@@ -288,7 +288,17 @@ def heading(lines, span=False):
         parts = [p.split(': ', 1) for p in m[1].split(' ; ')]
         todo.append((parts, m[2], at.minor(*parts[0])))
         at.see(*parts[0])
-    for parts, ident, minor in todo:                    # the running head is that of the whole block
+    split = []
+    for parts, ident, minor in todo:                    # each name keeps its own rubric under it:
+        group, first = [], True                         # Ss. Nazarii et Celsi | Mm., || Victoris I | Papæ et Mart.
+        for c, x in parts:
+            if group and group[-1][0] == 'rubric' and group[0][0] not in NOT_HEADS and c != 'rubric':
+                split.append((group, ident, minor, first))
+                group, ident, first = [], None, False
+                seen['heading in two'] += 1
+            group.append((c, x))
+        split.append((group, ident, minor, first))
+    for parts, ident, minor, first in split:            # the running head is that of the whole block
         cls, raw = parts[0]
         seen['= ' + cls] += 1
         label = rf'\label{{{ident}}}' if ident else ''
@@ -303,7 +313,7 @@ def heading(lines, span=False):
             else:
                 title.append(rf'\beside{{{c}}}{{{inline(lower(t))}}}' if c in NOT_HEADS or '](#' in t else inline(lower(t), True))
         keys = []
-        if cls in MARKED and not minor:
+        if cls in MARKED and not minor and first:
             keys.append(f'bookmark={{{inline(clean(raw))}}}')
             if span:
                 keys.append('placement=normal') if cls == 'part' else None

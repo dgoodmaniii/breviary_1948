@@ -149,7 +149,7 @@
 | | | | | Feria IV infra Hebdom. II post Oct. Paschæ — Solemnitas S. Joseph, Sponsi B. M. V., Conf. et Eccl. Univers. Patroni, duplex I cl. cum Octava communi. |
 | | | | | Feria IV infra Hebdom. III post Oct. Paschæ — {Octava S. Joseph,} duplex majus. |
 
-= title: Maius #kalendarium-maius
+= title: Majus #kalendarium-majus
 
 | C. E. | L. D. | | D. M. | |
 | 28 | b | {Kal.} | 1 | Ss. Philippi et Jacobi App., dupl. II class. |

@@ -164,7 +164,7 @@
 | | | | | Feria IV infra Hebdom. III post Oct. Paschæ — [Octava S. Joseph,]{.rubric} duplex majus. |
 
 ::: heading
-[Maius]{#kalendarium-maius .title}
+[Majus]{#kalendarium-majus .title}
 :::
 
 | C. E. | L. D. | | D. M. | |

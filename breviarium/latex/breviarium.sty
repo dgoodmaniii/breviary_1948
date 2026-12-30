@@ -235,6 +235,10 @@
    \def\\{\hfil\break\null\kern-\versehang\ignorespaces}}
   {\par\addvspace{2pt plus 1pt}}
 \newcommand\versestart{\noindent\kern-\versehang\relax} % a stanza without an initial
+% index of psalms: opening words, number, page
+\newcommand\psalmentry[3]{\par{\leftskip1em\rightskip\z@\parfillskip\z@\hyphenpenalty\@M\spaceskip.24em\finalhyphendemerits\z@
+  \noindent\kern-1em\relax#1~\hbox{\rub{#2}}\nobreak\hfil\penalty50\hskip.5em\null\nobreak\hfil\hbox{#3}\par}}
+\providecommand\indexspace{}\renewcommand\indexspace{\par\addvspace{4pt plus 2pt}}
 \newcommand\entry[1]{\par{\leftskip1em\noindent\kern-1em\relax#1\par}}
 \newcommand\picture@[3]{\par\addvspace{6pt plus 2pt}%
   {\centering\parindent\z@\includegraphics[width=#1\linewidth,alt={#3}]{#2}\par}%

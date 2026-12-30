@@ -55,7 +55,7 @@ def clean(t):
 
 class Place:
     """Where we are in the book: what the running heads say, and which headings are minor ones."""
-    OWN = re.compile(r'\d+-(officium-|psalmi-|septem|ordo-|benedict|itiner|preces|litaniae)')
+    OWN = re.compile(r'\d+-(officium-|psalmi-|septem|ordo-|benedict|itiner|preces|litaniae|index)')
     WEEKDAY = re.compile(r'(FERIA (SECUNDA|TERTIA|QUARTA|QUINTA|SEXTA)|SABBATO|DOMINICA)$')
 
     def __init__(self):
@@ -477,7 +477,8 @@ def page_blocks(t, stem):
 
 
 # Offices and prayers at the end of all four volumes: once only, after the front matter.
-SHARED = re.compile(r'\d+-(officium-parvum|officium-defunctorum|psalmi-graduales|septem-psalmi|ordo-commendationis|benedictio|itinerarium|preces-ante|litaniae-et)')
+SHARED = re.compile(r'\d+-(officium-parvum|officium-defunctorum|psalmi-graduales|septem-psalmi|ordo-commendationis|preces-ante|litaniae-et|benedictiones-variae)')
+WHOLE = re.compile(r'\d+-(benedictio-mensae|itinerarium)')     # these stay as printed in every volume
 
 
 def sources():
@@ -510,6 +511,61 @@ def same(a, b):
     return a == b or sum(max(j - i, n - m) for op, i, j, m, n in SequenceMatcher(None, a, b, False).get_opcodes() if op != 'equal') <= 2
 
 
+def opening(verse, more=0):
+    """The first words of a psalm, to the end of a phrase; `more' words where that is not enough."""
+    v = re.sub(r'<!--.*?-->|⟦[^⟧]*⟧|[*†]|@[\w-]+@', '', verse, flags=re.S)
+    v = ' '.join(re.sub(r'\^+(\w)[^\^]*\^+', r'\1', v).split())
+    v = re.sub(r' (?=[:;!?])', '', v)
+    if more:
+        return ' '.join(v.split()[:more]).rstrip(' ,:;.')
+    least = 2 if len(' '.join(v.split()[:2])) > 8 else 4
+    return ' '.join(re.match(rf'(?:\W*\w+){{1,{least}}}[^,:;.!?]*', v)[0].split()[:6]).rstrip(' ,:;')
+
+
+def index(files):
+    """Index of the psalms that are printed in full, by their opening words."""
+    head = re.compile(r'(?:⟦[^⟧]+⟧)?= psalm: (?:Vel )?Psalmus (\d+)(?:, (\w+))?(?: ; .*?)? #([\w-]+)$')
+    found = {}                                          # (number, part) -> [first verse, ids]
+    for s, x in files.items():
+        if 'novum-officium' in s:                       # another translation
+            continue
+        bs = [b.strip() for b in re.split(r'\n\s*\n', x) if b.strip()]
+        for k, b in enumerate(bs[:-1]):
+            m = head.match(b.split('\n')[-1])
+            if m:
+                n = k + 1
+                while re.match(r'(\{[^{}]*\}|⟦[^⟧]*⟧|Ant[:>].*)$', bs[n]):
+                    n += 1
+                found.setdefault((int(m[1]), m[2] or ''), [bs[n], []])[1].append(m[3])
+    name = {k: opening(v[0]) for k, v in found.items()}
+    for more in range(3, 10):                           # Dóminus regnávit, decórem | exsúltet | irascántur
+        n = Counter(clean(x) for x in name.values())
+        for k, x in name.items():
+            if n[clean(x)] > 1 and more > len(x.split()):
+                name[k] = opening(found[k][0], more)
+    n = Counter(clean(x) for x in name.values())
+    for k, x in name.items():                           # one line each, where that is enough to tell them apart
+        w = x.split()
+        while len(' '.join(w)) > 29 and len(w) > 3:
+            w.pop()
+        short = ' '.join(w).rstrip(' ,:;')
+        short = re.sub(r'( (a|ad|de|et|ex|in|me|qui|quæ|sunt|cum|ejus:))+$', '', short)
+        if len(short.split()) > 2 and n[clean(x)] > 1 or len(short.split()) > 2 and not any(j != k and clean(y).startswith(clean(short)) for j, y in name.items()):
+            name[k] = short
+    out = [r'\clearpage', heading(['= section: Index Psalmorum #index-psalmorum'])]
+    letter = ''
+    for k in sorted(name, key=lambda k: (build.plain(name[k]), k)):
+        first = build.plain(name[k])[0][0]
+        if letter and first != letter:
+            out.append(r'\indexspace')
+        letter = first
+        number = f'{k[0]}, {k[1]}' if k[1] else str(k[0])
+        out.append(rf'\psalmentry{{\xref{{{found[k][1][0]}}}{{{inline(name[k])}}}}}{{{number}}}{{' +
+                   ', '.join(rf'\xref{{{i}}}{{\pref{{{i}}}}}' for i in found[k][1]) + '}')
+    seen['psalms in an index'] += len({k[0] for k in name})
+    return '\n\n'.join(out) + '\n'
+
+
 def refer(files, name):
     """Outside the Psalter, a psalm that stands there word for word is a reference to it."""
     head = re.compile(r'(?:⟦[^⟧]+⟧)?= psalm: Psalmus (\d+)(?:, (\w+))?(?: #([\w-]+))?$')
@@ -532,7 +588,7 @@ def refer(files, name):
                     psalter.setdefault(m[1], []).append((m[2], m[3], v))
     alias = {}
     for s, bs in cut.items():
-        if '-psalterium-' in s or SHARED.match(s):
+        if '-psalterium-' in s or SHARED.match(s) or WHOLE.match(s):
             continue
         for k, b in enumerate(bs):
             m = head.match(b.split('\n')[-1])
@@ -552,9 +608,7 @@ def refer(files, name):
             seen['psalm by reference'] += 1
             if m[3]:
                 alias[m[3]] = to[0][1]
-            first = re.sub(r'\^+(\w)[^\^]*\^+', r'\1', PAGE.sub('', to[0][2][0]))
-            least = 2 if len(' '.join(first.split()[:2])) > 8 else 4
-            first = ' '.join(re.sub(r'[*†]', '', re.match(rf'(?:\W*\w+){{1,{least}}}[^,:;*.!?]*', first)[0]).split()[:6]).rstrip(' ,:;')
+            first = opening(to[0][2][0])
             if len(to) == 1:
                 line = f'{{ps|Psalmus {m[1]}{", " + m[2] if m[2] else ""}}} [{first}. {{⟪{to[0][1]}⟫}}](#{to[0][1]})'
             else:
@@ -602,9 +656,6 @@ def shared(end):
             more = change(between(v2, '= season: II In Festo'), ('= season: II In', '= season: IV In'), ('= season: III Temp', '= season: V Temp'),
                           ('I Extra Tempus Paschale', 'I Per Annum'))
             t += '\n\n' + re.sub(r'officium-parvum-extra-tempus-paschale', 'officium-parvum-per-annum', more)
-        elif n == 'benedictio-mensae':
-            t = change(t, ('omni tempore hujus Partis Hiemalis, præterquam', 'omni tempore, præterquam'))
-            t += '\n\n' + between(v2, '= title: Feria V in Cœna')
         elif n.startswith('preces-ante'):
             t = v2                                      # with the Allelúja of Paschal time
         out[stem] = t
@@ -660,6 +711,10 @@ def volume(name, vols):
         (out / f'{stem}.tex').write_text(outside(tex, here, others))
         single = 'kalendarium' in stem
         main.append((r'\singlepages' + '\n' if single else '') + rf'\input{{{name}/{stem}}}' + ('\n' + r'\doublepages' if single else ''))
+    at.stem = '99-index-psalmorum'
+    written.add(out / f'{at.stem}.tex')
+    (out / f'{at.stem}.tex').write_text(index(vols[name]))
+    main.append(rf'\input{{{name}/{at.stem}}}')
     for f in set(out.glob('*.tex')) - written:             # moved to another volume
         f.unlink()
     title = PARS[name]

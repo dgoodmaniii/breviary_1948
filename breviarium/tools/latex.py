@@ -195,20 +195,28 @@ def inline(s, gothic=False):
 
 
 # Crosses where he who prays signs himself.  The print has none in these places; its general rubrics
-# ask for one on the lips and for the great one (XIII, 1; XV, 2), use for the one on the heart.
+# ask for one on the lips and for the great one (XIII, 1; XV, 2); the rest are from use: on the heart,
+# at the canticles from the Gospel, and at the blessing of Compline.
 SIGNS = {'☩': r'\signself{}', '✚': r'\signlips{}', '☨': r'\signheart{}'}
 ADJUTORIUM = re.compile(r'\d+-(ordinarium|psalterium|sabbato-sancto|dominica-resurrectionis)')   # at Prime and Compline
 
+BLESSINGS = re.compile(r'\d+-(benedictiones|ordo-commendationis|benedictio-mensae)')
+
 
 def signs(b, stem):
-    n = [0] * 4
+    n = [0] * 7
     # not where the verse is part of a responsory, said to be left out, or among the Preces
     b, n[0] = re.subn(r'((?:^\^D\^|^@domine-labia-mea@\^D\^|℣\. \[?D)ómine, lábia mea)(?=\.| apéries\.)', r'\1 ✚', b, flags=re.M)
     b, n[1] = re.subn(r'(℣\. \[?Deus,?) (?=in adjutórium(?:\.| meum inténde\. ℟\. (?:⟦\d+⟧ ?)?Dómine, ad adjuvándum me (?:⟦\d+⟧ ?)?festína\.(?! \{Et dicitur ter| ℣\. Sanctus Deus)))', r'\1 ☩ ', b)
     if ADJUTORIUM.match(stem):
         b, n[2] = re.subn(r'(℣\. Adjutórium) (?=nostrum(?:\.| in nómine Dómini))', r'\1 ☩ ', b)
     b, n[3] = re.subn(r'(℣\. Convérte nos,) (?=Deus(?:\.|, salutáris))', r'\1 ☨ ', b)
-    for k, x in zip(('labia', 'Deus in adj.', 'Adjutorium', 'Converte'), n):
+    b, n[4] = re.subn(r'(^\^(?:M\^agníficat|N\^unc dimíttis|B\^enedíctus)) (?=\* |servum tuum, Dómine|(?:† )?Dóminus, Deus Israël, \* quia visitávit)', r'\1 ☩ ', b, flags=re.M)
+    b, n[5] = re.subn(r'(Benedícat et custódiat nos omnípotens et miséricors Dóminus,) (?=Pater, et Fílius)', r'\1 ☩ ', b)
+    if BLESSINGS.match(stem):                       # the crosses of the print; those by a signature or seal stay
+        n[6] = b.count('✠')
+        b = b.replace('✠', '☩')
+    for k, x in zip(('labia', 'Deus in adj.', 'Adjutorium', 'Converte', 'canticles', 'Compline', 'blessings'), n):
         seen['cross: ' + k] += x
     return b
 

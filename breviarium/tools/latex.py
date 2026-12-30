@@ -311,7 +311,7 @@ def heading(lines, span=False):
         for c, t in parts[1:]:
             if c == 'rubric':                           # a rubric has a line to itself
                 below.append(rf'\beside{{{c}}}{{{inline(lower(t))}}}')
-            elif c == 'subtitle' and cls == 'section':  # and so has the subtitle of a section
+            elif c == 'subtitle' and cls in ('section', 'title'):  # and so has a subtitle
                 below.append(rf'\undertitle{{{inline(lower(t), True)}}}')
             else:
                 title.append(rf'\beside{{{c}}}{{{inline(lower(t))}}}' if c in NOT_HEADS or '](#' in t else inline(lower(t), True))
